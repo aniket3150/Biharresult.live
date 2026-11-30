@@ -70,6 +70,9 @@
   RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
   RewriteRule ^(.*)$ https://biharresult.live/$1 [L,R=301]
 
+  # Redirect legacy deleted /sections/latest-jobs/* URLs to Central Jobs hub
+  RewriteRule ^sections/latest-jobs/.*$ /central-jobs.html [L,R=301]
+
   # Remove trailing slashes (except for directories)
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^(.+)/$ /$1 [L,R=301]
