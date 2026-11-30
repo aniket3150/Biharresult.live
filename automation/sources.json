@@ -1,0 +1,97 @@
+{
+  "siteUrl": "https://biharresult.live",
+  "defaultMaxPostsPerRun": 2,
+  "officialDomainAllowlist": [
+    ".gov.in",
+    ".nic.in",
+    ".ac.in",
+    ".edu.in",
+    "ibps.in",
+    "sbi.co.in",
+    "ofssbihar.net",
+    "bsebdled.com",
+    "bsebstet.org",
+    "upessc.org",
+    "pup.ac.in",
+    "ppup.ac.in",
+    "lnmu.ac.in"
+  ],
+  "authorityDirectory": [
+    { "key": "UPSC", "name": "Union Public Service Commission (UPSC)", "state": "All India", "url": "https://www.upsc.gov.in/", "keywords": ["upsc", "cse", "nda", "cds", "capf", "ies"] },
+    { "key": "SSC", "name": "Staff Selection Commission (SSC)", "state": "All India", "url": "https://ssc.gov.in/", "keywords": ["ssc", "cgl", "chsl", "mts", "gd constable", "cpo", "ssc je"] },
+    { "key": "RRB", "name": "Railway Recruitment Boards (RRBs)", "state": "All India", "url": "https://indianrailways.gov.in/", "keywords": ["rrb", "railway", "ntpc", "alp", "group d", "rpf", "cen "] },
+    { "key": "IBPS", "name": "Institute of Banking Personnel Selection (IBPS)", "state": "All India", "url": "https://www.ibps.in/", "keywords": ["ibps", "ibps po", "ibps clerk", "ibps rrb", "ibps so"] },
+    { "key": "SBI", "name": "State Bank of India (SBI)", "state": "All India", "url": "https://sbi.co.in/web/careers", "keywords": ["sbi po", "sbi clerk", "sbi sco", "state bank of india"] },
+    { "key": "NTA", "name": "National Testing Agency (NTA)", "state": "All India", "url": "https://nta.ac.in/", "keywords": ["nta", "neet", "jee main", "cuet", "ugc net", "csir net"] },
+    { "key": "CBSE", "name": "Central Board of Secondary Education (CBSE)", "state": "All India", "url": "https://www.cbse.gov.in/", "keywords": ["cbse", "ctet"] },
+    { "key": "BPSC", "name": "Bihar Public Service Commission (BPSC)", "state": "Bihar", "url": "https://bpsc.bihar.gov.in/", "keywords": ["bpsc", "tre 4", "aedo", "72nd cce"] },
+    { "key": "BSSC", "name": "Bihar Staff Selection Commission (BSSC)", "state": "Bihar", "url": "https://bssc.bihar.gov.in/", "keywords": ["bssc", "inter level", "bssc cgl"] },
+    { "key": "BPSSC", "name": "Bihar Police Subordinate Services Commission (BPSSC)", "state": "Bihar", "url": "https://bpssc.bihar.gov.in/", "keywords": ["bpssc", "bihar police si", "daroga", "havildar", "asi"] },
+    { "key": "CSBC", "name": "Central Selection Board of Constable (CSBC)", "state": "Bihar", "url": "https://csbc.bihar.gov.in/", "keywords": ["csbc", "bihar police constable"] },
+    { "key": "BSEB", "name": "Bihar School Examination Board (BSEB)", "state": "Bihar", "url": "https://biharboardonline.bihar.gov.in/", "keywords": ["bseb", "bihar board", "matric", "inter", "deled", "stet", "ofss"] },
+    { "key": "BCECEB", "name": "BCECEB Bihar", "state": "Bihar", "url": "https://bceceboard.bihar.gov.in/", "keywords": ["bcece", "dcece", "bihar polytechnic", "bihar paramedical"] },
+    { "key": "BTSC", "name": "Bihar Technical Service Commission (BTSC)", "state": "Bihar", "url": "https://btsc.bihar.gov.in/", "keywords": ["btsc", "bihar anm", "bihar gnm"] },
+    { "key": "UPPSC", "name": "Uttar Pradesh Public Service Commission (UPPSC)", "state": "Uttar Pradesh", "url": "https://uppsc.up.nic.in/", "keywords": ["uppsc", "uppcs", "up ro aro"] },
+    { "key": "UPSSSC", "name": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)", "state": "Uttar Pradesh", "url": "https://upsssc.gov.in/", "keywords": ["upsssc", "up pet", "up lekhpal"] },
+    { "key": "UPESSC", "name": "Uttar Pradesh Education Service Selection Commission", "state": "Uttar Pradesh", "url": "https://apply.upessc.org/", "keywords": ["uptet", "up tet", "upessc"] },
+    { "key": "RPSC", "name": "Rajasthan Public Service Commission (RPSC)", "state": "Rajasthan", "url": "https://rpsc.rajasthan.gov.in/", "keywords": ["rpsc", "ras", "rajasthan"] },
+    { "key": "JPSC", "name": "Jharkhand Public Service Commission (JPSC)", "state": "Jharkhand", "url": "https://www.jpsc.gov.in/", "keywords": ["jpsc", "jssc", "jharkhand"] },
+    { "key": "NSP", "name": "National Scholarship Portal (NSP)", "state": "All India", "url": "https://scholarships.gov.in/", "keywords": ["nsp scholarship", "national scholarship", "post matric scholarship"] }
+  ],
+  "sources": [
+    {
+      "id": "biharhelp-wp-api",
+      "name": "BiharHelp.in WordPress Public API",
+      "url": "https://biharhelp.in/wp-json/wp/v2/posts?per_page=15&orderby=date&order=desc&_fields=id,date,title,slug,link,excerpt",
+      "type": "wp-json",
+      "category": "Multi-Category Discovery",
+      "reliability": "secondary-discovery",
+      "enabled": true,
+      "rateLimitMs": 1500
+    },
+    {
+      "id": "bpsc-notices",
+      "name": "BPSC Official Notices",
+      "url": "https://bpsc.bihar.gov.in/",
+      "type": "official-html",
+      "authority": "BPSC",
+      "category": "Latest Jobs",
+      "reliability": "primary-official",
+      "enabled": true,
+      "rateLimitMs": 1500
+    },
+    {
+      "id": "ssc-official",
+      "name": "SSC Official Portal",
+      "url": "https://ssc.gov.in/",
+      "type": "official-html",
+      "authority": "SSC",
+      "category": "Latest Jobs",
+      "reliability": "primary-official",
+      "enabled": true,
+      "rateLimitMs": 1500
+    },
+    {
+      "id": "upsc-official",
+      "name": "UPSC Official Portal",
+      "url": "https://www.upsc.gov.in/",
+      "type": "official-html",
+      "authority": "UPSC",
+      "category": "Latest Jobs",
+      "reliability": "primary-official",
+      "enabled": true,
+      "rateLimitMs": 1500
+    },
+    {
+      "id": "nta-official",
+      "name": "NTA Official Portal",
+      "url": "https://nta.ac.in/",
+      "type": "official-html",
+      "authority": "NTA",
+      "category": "Admission",
+      "reliability": "primary-official",
+      "enabled": true,
+      "rateLimitMs": 1500
+    }
+  ]
+}

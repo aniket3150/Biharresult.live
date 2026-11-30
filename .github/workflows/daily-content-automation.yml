@@ -1,0 +1,73 @@
+name: Daily Content Automation & Hostinger Deploy
+
+on:
+  schedule:
+    # 02:30 AM IST daily (UTC+05:30 -> 21:00 UTC)
+    - cron: "0 21 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Run in dry-run mode (no files committed or pushed)"
+        type: boolean
+        default: true
+      max_posts:
+        description: "Maximum verified posts to auto-publish in this run"
+        type: string
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-content-automation
+  cancel-in-progress: false
+
+jobs:
+  daily-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run daily discovery, verification, generation & QA pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          AI_PROVIDER: ${{ vars.AI_PROVIDER || 'gemini' }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+          MAX_POSTS: ${{ github.event_name == 'workflow_dispatch' && inputs.max_posts || '2' }}
+        run: node automation/run-daily.mjs
+
+      - name: Run standalone sitewide QA validation
+        run: node automation/lib/qa.mjs
+
+      - name: Commit and push only intended generated files
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        run: |
+          git config user.name "biharresult-automation[bot]"
+          git config user.email "official.biharresult@gmail.com"
+          git add posts/ js/posts-data.js sitemap.xml automation/state/ automation/reports/ automation/review-queue/
+          if git diff --cached --quiet; then
+            echo "No new content changes to commit."
+            echo "PUSHED=false" >> "$GITHUB_ENV"
+          else
+            DATE_STR=$(date -u +"%Y-%m-%d")
+            git commit -m "chore(daily-auto): publish verified updates & report (${DATE_STR})"
+            git push origin main
+            echo "PUSHED=true" >> "$GITHUB_ENV"
+          fi
+
+      - name: Wait for Hostinger Git auto-deployment & verify live site
+        if: ${{ env.PUSHED == 'true' }}
+        run: |
+          URLS=$(node -e 'const d=require("./automation/state/last-published-urls.json"); console.log((d.urls||[]).join(" "));')
+          node automation/lib/verify-live.mjs --wait=90 $URLS
