@@ -1,5 +1,5 @@
 (function () {
-  const MEASUREMENT_ID = "G-YVN84V93Z6";
+  const MEASUREMENT_ID = "G-SY60ETQTXP";
   let scheduled = false;
 
   function loadAnalytics() {
