@@ -1,72 +1,51 @@
-// Manual Latest Updates List for Homepage
-// Edit this file to control the "Latest Updates" section on index.html.
-// Keep maximum 6 items for best layout.
-// Fields: title, url, updated
+// Manual Latest Updates List for Homepage (100% Internal BiharResult.Live URLs)
 window.latestUpdatesManual = [
   {
-    title: "CURAJ LDC Recruitment 2026: 2 Posts, Apply by 20 December",
-    url: "posts/jobs/curaj-ldc-recruitment-2026.html",
-    updated: "2026-11-28",
-    date: "2026-10-22"
+    title: "UPSC Annual Exam Calendar 2027: CSE Prelims, NDA I (1 Dec) & CDS Schedule",
+    url: "posts/jobs/upsc-annual-exam-calendar-2027.html",
+    updated: "2026-11-30",
+    date: "2026-11-30"
+  },
+  {
+    title: "CTET December 2026 Exam City Slip Out: 12–13 Dec Exam & Admit Card Guide",
+    url: "posts/admit-card/ctet-december-2026-exam-city-admit-card.html",
+    updated: "2026-11-30",
+    date: "2026-11-27"
+  },
+  {
+    title: "IBPS Exam Calendar 2026–27: RRB Prelims/Mains & Clerk Mains in December 2026",
+    url: "posts/jobs/ibps-exam-calendar-2026-27-po-clerk-rrb.html",
+    updated: "2026-11-30",
+    date: "2026-11-30"
   },
   {
     title: "BPSC AEDO Recruitment 2026: 935 Posts, Apply from 1 December",
     url: "posts/jobs/bpsc-aedo-recruitment-2026.html",
-    updated: "2026-11-28",
+    updated: "2026-11-30",
     date: "2026-11-26"
   },
   {
-    title: "BPSC Agriculture Department Recruitment 2026: 147 Assistant Director & Assistant Controller Posts",
-    url: "posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
-    updated: "2026-11-28",
-    date: "2026-11-28"
+    title: "JEE Main 2027 Session 1: Exam Window, Shifts & City Slip Guide",
+    url: "posts/admission/jee-main-2027-session-1-exam-dates.html",
+    updated: "2026-11-30",
+    date: "2026-11-30"
   },
   {
-    title: "BPBCC Lower Division Clerk Recruitment 2026: 12 Posts, ₹28,000 Pay",
-    url: "posts/jobs/bpbcc-lower-division-clerk-recruitment-2026.html",
-    updated: "2026-11-28",
-    date: "2026-11-25"
+    title: "CBSE Class 10th & 12th Date Sheet 2027 Released: Starts 16 February 2027",
+    url: "posts/results/cbse-class-10-12-date-sheet-2027.html",
+    updated: "2026-11-30",
+    date: "2026-11-06"
   },
   {
-    title: "Bihar ECR PGT and TGT Teacher Walk-in Interview 2026 (26–28 November)",
-    url: "posts/jobs/bihar-ecr-teacher-recruitment-2026.html",
-    updated: "2026-11-28",
+    title: "UP TET 2026 Notification: Apply by 23 December, Exam in February 2027",
+    url: "posts/jobs/up-tet-2026-online-application-form.html",
+    updated: "2026-11-30",
     date: "2026-11-24"
   },
   {
-    title: "Bihar Vidhan Sabha Recruitment 2026: 20 JSA and Office Attendant Posts",
-    url: "posts/jobs/bihar-vidhan-sabha-recruitment-2026.html",
-    updated: "2026-11-28",
-    date: "2026-11-09"
-  },
-  {
-    title: "Bihar Board Class 10th / 12th 2nd Dummy Admit Card 2027",
-    url: "posts/admit-card/bihar-board-10th-12th-2nd-dummy-admit-card-2027.html",
-    updated: "2026-11-26"
-  },
-  {
-    title: "BTSC Dresser 2025: Recommended Candidate List Updated",
-    url: "https://btsc.bihar.gov.in/result?title=2026",
-    updated: "2026-11-25"
-  },
-  {
-    title: "Bihar UGMAC Ayush 2026 Stray Vacancy Round 2: Apply and Fill Choices",
-    url: "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_UGAAC26_12.pdf",
-    updated: "2026-11-24"
-  },
-  {
-    title: "Bihar PGMAC Ayush MD Unani 2026 Round 2 Counselling Schedule",
-    url: "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_09.pdf",
-    updated: "2026-11-24"
-  },
-  {
-    title: "BSSC Stenographer Grade III 2025 Admit Card and Exam City Updates",
-    url: "https://bssc.bihar.gov.in/NoticeBoard.htm",
-    updated: "2026-11-24"
-  },
-  {
-    title: "Bihar PGMAC 2026 Round 2 Seat Allotment Result on November 28",
-    url: "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGMAC26_05.pdf",
-    updated: "2026-11-21"
+    title: "BPSC Agriculture Department Recruitment 2026: 147 Posts (Opens 15 Dec)",
+    url: "posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
+    updated: "2026-11-30",
+    date: "2026-11-28"
   }
 ];

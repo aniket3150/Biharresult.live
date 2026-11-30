@@ -39,3 +39,17 @@
 ## 7. Data Needed From Founder
 - **Google Search Console export** (Last 90 days: Top Queries, Top Pages, Indexing report, Core Web Vitals).
 - **SSL confirmation** on `https://biharresult.live` to uncomment HTTPS + non-www 301 redirects in `.htaccess`.
+
+---
+
+## Cycle 2 — Phase B Execution (30 November 2026)
+- **Pre-Phase B Git Checkpoint:** `762874f`
+- **External Homepage Link Leak Fixed:** Replaced all 5 external PDF/gov links in `js/latest-updates-manual.js` with 100% internal `BiharResult.Live` article URLs.
+- **5 Missing Pan-India National Verticals Published (Official-Source Verified):**
+  1. `posts/jobs/upsc-annual-exam-calendar-2027.html` (UPSC NDA I 1 Dec 2026, CDS I 9 Dec 2026, CSE Prelims 23 May 2027)
+  2. `posts/admit-card/ctet-december-2026-exam-city-admit-card.html` (CTET 22nd Edition City Slip out 27 Nov, Exams 12–13 Dec 2026)
+  3. `posts/jobs/ibps-exam-calendar-2026-27-po-clerk-rrb.html` (IBPS RRB Office Assistant Prelims Dec 2026, Clerk CSA Mains 27 Dec 2026)
+  4. `posts/admission/jee-main-2027-session-1-exam-dates.html` (NTA JEE Main 2027 Session 1 CBT late Jan 2027)
+  5. `posts/results/cbse-class-10-12-date-sheet-2027.html` (CBSE Class 10 & 12 exams start 16 Feb 2027)
+- **Social / Google Discover OG Banner:** Generated 1200×630 PNG `assets/og-banner.png` and wired it into `index.html` and all 5 new national posts.
+- **Sitemap & Registry:** Registered all 5 posts in `js/posts-data.js` (`state: "All India"`) and `sitemap.xml` (71 valid indexable URLs).
