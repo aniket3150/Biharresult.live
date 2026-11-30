@@ -53,11 +53,13 @@ function buildDeterministicArticle(candidate, verification) {
   const org = verification.authority.name;
   const shortName = verification.authority.key;
   const state = verification.authority.state || "All India";
-  const cleanTitle = String(candidate.title || "")
+  const rawClean = String(candidate.title || "")
     .replace(/\s*\([^)]*last date[^)]*\)/gi, "")
     .replace(/\s*[-–|:]\s*(apply online now|download pdf|complete guide|full notification|check now).*$/i, "")
-    .trim()
-    .slice(0, 95);
+    .trim();
+  const cleanTitle = rawClean.length <= 95
+    ? rawClean
+    : rawClean.slice(0, 95).replace(/\s+\S*$/, "").replace(/\s+(?:to|of|for|in|on|by|and|the|a|an)$/i, "").trim();
 
   const isResult = candidate.folder === "results";
   const isAdmit = candidate.folder === "admit-card";

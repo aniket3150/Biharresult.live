@@ -92,6 +92,61 @@
       "reliability": "primary-official",
       "enabled": true,
       "rateLimitMs": 1500
+    },
+    {
+      "id": "bssc-notices",
+      "name": "BSSC Official Notice Board",
+      "url": "https://bssc.bihar.gov.in/NoticeBoard.htm",
+      "type": "official-html",
+      "authority": "BSSC",
+      "category": "Latest Jobs",
+      "reliability": "primary-official",
+      "enabled": true,
+      "rateLimitMs": 1500
+    },
+    {
+      "id": "bpssc-notices",
+      "name": "BPSSC Bihar Police Notices",
+      "url": "https://bpssc.bihar.gov.in/",
+      "type": "official-html",
+      "authority": "BPSSC",
+      "category": "Latest Jobs",
+      "reliability": "primary-official",
+      "enabled": true,
+      "rateLimitMs": 1500
+    },
+    {
+      "id": "csbc-notices",
+      "name": "CSBC Bihar Constable Notices",
+      "url": "https://csbc.bihar.gov.in/",
+      "type": "official-html",
+      "authority": "CSBC",
+      "category": "Latest Jobs",
+      "reliability": "primary-official",
+      "enabled": true,
+      "rateLimitMs": 1500
+    },
+    {
+      "id": "bceceb-notices",
+      "name": "BCECEB Official Portal",
+      "url": "https://bceceboard.bihar.gov.in/",
+      "type": "official-html",
+      "authority": "BCECEB",
+      "category": "Admission",
+      "reliability": "primary-official",
+      "enabled": true,
+      "rateLimitMs": 1500
+    },
+    {
+      "id": "cbse-notices",
+      "name": "CBSE Official Latest Notices",
+      "url": "https://www.cbse.gov.in/cbsenew/cbse.html",
+      "type": "official-html",
+      "authority": "CBSE",
+      "category": "Result",
+      "reliability": "primary-official",
+      "enabled": true,
+      "rateLimitMs": 1500
     }
   ]
 }

@@ -16,7 +16,18 @@ function inferSection(title) {
 
 export async function discoverUpdates(config, state) {
   const candidates = [];
+  const seenSlugs = new Set();
+  const seenUrls = new Set();
   const sourceReport = [];
+
+  const pushUnique = (cand) => {
+    const u = String(cand.sourceUrl || "").toLowerCase().replace(/\/+$/, "");
+    if (!cand.slug || seenSlugs.has(cand.slug) || seenUrls.has(u)) return false;
+    seenSlugs.add(cand.slug);
+    seenUrls.add(u);
+    candidates.push(cand);
+    return true;
+  };
 
   for (const src of config.sources.filter((s) => s.enabled)) {
     const nowIso = new Date().toISOString();
@@ -36,7 +47,7 @@ export async function discoverUpdates(config, state) {
           if (!title || EXCLUDE_PATTERN.test(title) || !EXAM_RELEVANT_PATTERN.test(`${title} ${excerpt}`)) continue;
 
           const sec = inferSection(title);
-          candidates.push({
+          if (pushUnique({
             sourceId: src.id,
             sourceName: src.name,
             sourceUrl: item.link || `https://biharhelp.in/${item.slug}/`,
@@ -46,8 +57,7 @@ export async function discoverUpdates(config, state) {
             excerpt: excerpt.slice(0, 500),
             advtNo: extractAdvtNo(`${title} ${excerpt}`),
             ...sec
-          });
-          kept++;
+          })) kept++;
         }
         stat.lastSuccess = nowIso;
         stat.lastError = null;
@@ -65,7 +75,7 @@ export async function discoverUpdates(config, state) {
           if (href.startsWith("javascript:") || href.startsWith("#")) continue;
           try { href = new URL(href, src.url).toString(); } catch { continue; }
           const sec = inferSection(text);
-          candidates.push({
+          if (pushUnique({
             sourceId: src.id,
             sourceName: src.name,
             sourceUrl: href,
@@ -76,8 +86,7 @@ export async function discoverUpdates(config, state) {
             excerpt: text,
             advtNo: extractAdvtNo(text),
             ...sec
-          });
-          kept++;
+          })) kept++;
           if (kept >= 5) break;
         }
         stat.lastSuccess = nowIso;
