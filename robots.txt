@@ -15,17 +15,12 @@ Disallow: /*?*utm_
 Disallow: /*?*fbclid=
 Disallow: /*?*gclid=
 Disallow: /temp/
-Crawl-delay: 1
-Request-rate: 30/60
 
 User-agent: Googlebot
 Allow: /
-Crawl-delay: 0
-Request-rate: 100/60
 
 User-agent: Bingbot
 Allow: /
-Crawl-delay: 1
 
 User-agent: GPTBot
 Allow: /

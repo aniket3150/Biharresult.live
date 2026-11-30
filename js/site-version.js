@@ -1,4 +1,4 @@
-const SITE_VERSION = "20260519";
+const SITE_VERSION = "20261129c";
 
 if (typeof window !== "undefined") {
   window.SITE_VERSION = SITE_VERSION;
