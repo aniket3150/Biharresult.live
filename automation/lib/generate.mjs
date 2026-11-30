@@ -49,11 +49,100 @@ function parseJsonFromModel(text) {
   return JSON.parse(cleaned);
 }
 
-export async function generateArticle(candidate, verification) {
-  const provider = (process.env.AI_PROVIDER || (process.env.GEMINI_API_KEY ? "gemini" : process.env.OPENAI_API_KEY ? "openai" : "none")).toLowerCase();
+function buildDeterministicArticle(candidate, verification) {
+  const org = verification.authority.name;
+  const shortName = verification.authority.key;
+  const state = verification.authority.state || "All India";
+  const cleanTitle = String(candidate.title || "")
+    .replace(/\s*\([^)]*last date[^)]*\)/gi, "")
+    .replace(/\s*[-–|:]\s*(apply online now|download pdf|complete guide|full notification|check now).*$/i, "")
+    .trim()
+    .slice(0, 95);
 
-  if (provider === "none") {
-    return { ok: false, error: "No AI API key configured (set GEMINI_API_KEY or OPENAI_API_KEY in GitHub Secrets)" };
+  const isResult = candidate.folder === "results";
+  const isAdmit = candidate.folder === "admit-card";
+  const isAnswer = candidate.folder === "answer-key";
+  const isAdmission = candidate.folder === "admission";
+
+  const status = isResult
+    ? "Result Update"
+    : isAdmit
+      ? "Admit Card Update"
+      : isAnswer
+        ? "Answer Key Update"
+        : isAdmission
+          ? "Admission Update"
+          : "Active Update";
+
+  const actionVerb = isResult
+    ? "check the official result and merit list"
+    : isAdmit
+      ? "download the official admit card and verify exam centre details"
+      : isAnswer
+        ? "download the official answer key and response sheet"
+        : "read the official notification and submit the application form";
+
+  const intro = `${org} (${shortName}) has published an official update regarding ${cleanTitle}. Candidates from ${state === "All India" ? "across India" : state} can review the verified highlights below and visit the official ${shortName} portal to ${actionVerb}.`;
+
+  const highlights = [
+    ["Issuing Authority", `${org} (${shortName})`],
+    ["Category", candidate.category],
+    ["Region / Coverage", state],
+    ["Update Date", candidate.publishedDate],
+    ...(candidate.advtNo ? [["Reference / Advt. No.", candidate.advtNo]] : []),
+    ["Official Portal", verification.officialUrl]
+  ];
+
+  const importantDates = [
+    ["Notice / Update Date", candidate.publishedDate],
+    ["Application / Exam Schedule", "Refer to official notification PDF on the issuing portal"]
+  ];
+
+  const steps = [
+    `Visit the official ${shortName} website at ${verification.officialUrl}.`,
+    `Open the latest notices or recruitment/examination section for ${cleanTitle}.`,
+    `Download the official PDF notification and carefully verify eligibility, dates, and fee instructions.`,
+    `Complete the required online step using valid registration credentials and save a copy for future reference.`
+  ];
+
+  const faqs = [
+    {
+      q: `Where can I verify official details for ${cleanTitle}?`,
+      a: `All official notices, dates, and direct links are published by ${org} on ${verification.officialUrl}.`
+    },
+    {
+      q: `Who is the conducting authority for this update?`,
+      a: `This update is issued by ${org} (${shortName}) for eligible candidates (${state}).`
+    },
+    {
+      q: `Is BiharResult.Live an official government portal?`,
+      a: `No. BiharResult.Live is an independent educational information portal. Always confirm final deadlines and official notices on ${verification.officialUrl}.`
+    }
+  ];
+
+  return {
+    title: cleanTitle,
+    metaDescription: `${cleanTitle} — Verified ${shortName} (${state}) update with official portal link, key highlights, dates checklist, and step-by-step instructions on BiharResult.Live.`.slice(0, 158),
+    keywords: [cleanTitle, `${shortName} 2026`, candidate.category, `${state} Exams`],
+    status,
+    badge: `${shortName} Official Update`,
+    intro,
+    noticeBox: `Official portal verified (${verification.officialUrl}). Always confirm final dates and eligibility from the original ${shortName} notice.`,
+    highlights,
+    importantDates,
+    eligibility: [
+      `Verify post-specific educational qualification, age limit, and relaxation rules directly in the official ${shortName} notification.`
+    ],
+    steps,
+    faqs
+  };
+}
+
+export async function generateArticle(candidate, verification) {
+  const provider = (process.env.AI_PROVIDER || (process.env.GEMINI_API_KEY ? "gemini" : process.env.OPENAI_API_KEY ? "openai" : "deterministic")).toLowerCase();
+
+  if (provider === "deterministic" || (provider === "gemini" && !process.env.GEMINI_API_KEY) || (provider === "openai" && !process.env.OPENAI_API_KEY)) {
+    return { ok: true, provider: "deterministic-template", article: buildDeterministicArticle(candidate, verification) };
   }
 
   const userPrompt = buildUserPrompt(candidate, verification);
