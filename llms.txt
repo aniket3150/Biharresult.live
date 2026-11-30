@@ -1,29 +1,39 @@
 # BiharResult.Live
 
-> Bihar-focused education and exam updates: results, admit cards, jobs, answer keys, syllabus, university notices, and Bihar Board announcements.
+> Independent Pan-India education and examination information portal covering Central and State government jobs, exam results, admit cards, answer keys, entrance exams, board results, university notices, admissions, and scholarships across India.
 
 ## About
 - Site: https://biharresult.live/
-- Region focus: Bihar, India
-- Language: English + Hindi (Hinglish usage in explainer content)
-- Topic focus: Government exam notifications, board results, admission and admit card updates.
+- Region focus: India (Central Government + All Indian States & UTs, with deep Bihar coverage)
+- Language: English (en-IN)
+- Topic focus: SSC, UPSC, Railway RRB, Banking, Defence, JEE, NEET, CUET, GATE, CBSE & State Boards, BPSC, BSSC, BPSSC, State PSCs, University results, Admissions, and Scholarships.
 
 ## Canonical Sections
 - Home: https://biharresult.live/
-- Latest Result: https://biharresult.live/latest-result.html
-- Admit Card: https://biharresult.live/admit-card.html
-- Latest Jobs: https://biharresult.live/latest-jobs.html
+- Latest Government Jobs: https://biharresult.live/latest-jobs.html
+- Latest Exam Results: https://biharresult.live/latest-result.html
+- Admit Cards: https://biharresult.live/admit-card.html
+- Answer Keys: https://biharresult.live/answer-key.html
+- Central Government Exams: https://biharresult.live/central-jobs.html
+- Entrance Examinations: https://biharresult.live/entrance-exams.html
+- Admissions: https://biharresult.live/admission.html
+- Scholarships: https://biharresult.live/scholarships.html
+- State-Wise Exams: https://biharresult.live/state-exams.html
 - Bihar Board: https://biharresult.live/bihar-board.html
-- Answer Key: https://biharresult.live/answer-key.html
+- University Notices: https://biharresult.live/university.html
 - Syllabus: https://biharresult.live/syllabus.html
-- University: https://biharresult.live/university.html
 
 ## Trust and Verification
+- BiharResult.Live is an independent portal and is not affiliated with any government authority.
 - Always verify final dates, links, and eligibility from official authority websites before any action.
-- Contact and policy pages:
-  - https://biharresult.live/contact.html
+- Trust & policy pages:
   - https://biharresult.live/about.html
+  - https://biharresult.live/editorial-policy.html
+  - https://biharresult.live/correction-policy.html
+  - https://biharresult.live/contact.html
   - https://biharresult.live/disclaimer.html
+  - https://biharresult.live/privacy-policy.html
+  - https://biharresult.live/terms.html
 
 ## Crawling
 - Primary sitemap: https://biharresult.live/sitemap.xml

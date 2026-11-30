@@ -283,12 +283,19 @@ function setupListingFilters(listNode) {
 
 function renderCategoryLists() {
   const posts = getSortedPosts();
-  const blocks = document.querySelectorAll("[data-post-category]");
+  const blocks = document.querySelectorAll("[data-post-category], [data-post-state]");
 
   blocks.forEach((block) => {
     const category = block.getAttribute("data-post-category") || "";
+    const stateFilter = block.getAttribute("data-post-state") || "";
     const max = Number(block.getAttribute("data-max")) || 8;
-    const filtered = posts.filter((post) => matchesCategory(post, category)).slice(0, max);
+    const filtered = posts
+      .filter((post) => {
+        const catOk = !category || matchesCategory(post, category);
+        const stateOk = !stateFilter || stateFilter.split(",").map((s) => s.trim().toLowerCase()).includes(String(post.state || "Bihar").toLowerCase());
+        return catOk && stateOk;
+      })
+      .slice(0, max);
 
     if (!filtered.length) {
       block.innerHTML = `<li><span>Official update will be added after announcement.</span></li>`;
@@ -301,10 +308,12 @@ function renderCategoryLists() {
         .map((post) => {
           const href = escapeHtml(resolveSiteUrl(post.url));
           const status = post.status ? `<span class="status-badge ${statusClass(post.status)}">${escapeHtml(post.status)}</span>` : "";
+          const stateTag = post.state ? `<span class="state-pill">${escapeHtml(post.state)}</span>` : "";
           return `
             <li>
               <a href="${href}">${escapeHtml(post.title)}</a>
               <div class="meta-row">
+                ${stateTag}
                 <span>${escapeHtml(formatDate(post.lastUpdated || post.date))}</span>
                 ${status}
               </div>
@@ -332,45 +341,82 @@ function renderDynamicImportantLinks() {
     .join("");
 }
 
+function scorePostMatch(post, tokens, fullQuery) {
+  const title = String(post.title || "").toLowerCase();
+  const org = String(post.organization || "").toLowerCase();
+  const shortName = String(post.shortName || "").toLowerCase();
+  const category = String(post.category || "").toLowerCase();
+  const state = String(post.state || "bihar").toLowerCase();
+  const status = String(post.status || "").toLowerCase();
+  const keywords = Array.isArray(post.keywords) ? post.keywords.join(" ").toLowerCase() : "";
+  const haystack = `${title} ${org} ${shortName} ${category} ${state} ${status} ${keywords}`;
+
+  if (!tokens.every((t) => haystack.includes(t))) return 0;
+
+  let score = 1;
+  if (title.includes(fullQuery)) score += 12;
+  if (shortName === fullQuery) score += 10;
+  tokens.forEach((t) => {
+    if (title.includes(t)) score += 5;
+    if (shortName.includes(t) || org.includes(t)) score += 3;
+    if (keywords.includes(t)) score += 2;
+    if (category.includes(t) || state.includes(t)) score += 2;
+  });
+  if (post.priority) score += 1;
+  return score;
+}
+
+function searchPosts(posts, rawQuery) {
+  const query = String(rawQuery || "").trim().toLowerCase();
+  if (!query) return [];
+  const tokens = query.split(/\s+/).filter(Boolean);
+  return posts
+    .map((post) => ({ post, score: scorePostMatch(post, tokens, query) }))
+    .filter((item) => item.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .map((item) => item.post);
+}
+
 function setupSearch() {
   const posts = getSortedPosts();
   const searchInput = document.getElementById("search-input");
   const resultsNode = document.getElementById("search-results");
   if (!searchInput || !resultsNode) return;
 
+  let activeIdx = -1;
+
+  const updateActiveItem = (links) => {
+    links.forEach((a, i) => {
+      a.classList.toggle("kbd-active", i === activeIdx);
+      if (i === activeIdx) a.scrollIntoView({ block: "nearest" });
+    });
+  };
+
   const runSearch = () => {
-    const query = searchInput.value.trim().toLowerCase();
-    if (!query) {
+    activeIdx = -1;
+    const raw = searchInput.value.trim();
+    if (!raw) {
       resultsNode.classList.remove("active");
       resultsNode.innerHTML = "";
       return;
     }
 
-    const matches = posts.filter((post) => {
-      const haystack = [
-        post.title,
-        post.category,
-        post.organization,
-        post.shortName,
-        post.status,
-        Array.isArray(post.keywords) ? post.keywords.join(" ") : ""
-      ]
-        .join(" ")
-        .toLowerCase();
-
-      return haystack.includes(query);
-    });
+    const matches = searchPosts(posts, raw);
+    const searchPageUrl = resolveSiteUrl(`search.html?q=${encodeURIComponent(raw)}`);
 
     if (!matches.length) {
       resultsNode.classList.add("active");
-      resultsNode.innerHTML = `<p style="padding:0.85rem;margin:0;color:#475569;">No update found for "<strong>${escapeHtml(searchInput.value.trim())}</strong>". Try searching BPSC, BSSC, Bihar Board, or Admit Card.</p>`;
+      resultsNode.innerHTML = `<p style="padding:0.85rem;margin:0;color:#475569;">No update found for "<strong>${escapeHtml(raw)}</strong>". Try SSC, RRB, BPSC, NEET, Bihar Board, or Admit Card. <a href="${escapeHtml(searchPageUrl)}">Open Smart Search &rarr;</a></p>`;
       return;
     }
 
     resultsNode.classList.add("active");
-    const shown = matches.slice(0, 12);
+    const shown = matches.slice(0, 10);
     resultsNode.innerHTML = `
-      <div class="search-results-head">${matches.length} ${matches.length === 1 ? "result" : "results"} found</div>
+      <div class="search-results-head">
+        <span>${matches.length} ${matches.length === 1 ? "result" : "results"} found</span>
+        <a href="${escapeHtml(searchPageUrl)}" class="search-all-link">Filter all &rarr;</a>
+      </div>
       <ul>${shown
         .map(
           (post) => `
@@ -378,9 +424,11 @@ function setupSearch() {
             <a href="${escapeHtml(resolveSiteUrl(post.url))}">
               <strong>${escapeHtml(post.title)}</strong>
               <div class="search-result-meta">
+                <span>${escapeHtml(post.state || "India")}</span>
+                <span>&bull;</span>
                 <span>${escapeHtml(post.category)}</span>
                 <span>&bull;</span>
-                <span>${escapeHtml(post.shortName || post.organization || "Bihar Update")}</span>
+                <span>${escapeHtml(post.shortName || post.organization || "Official Update")}</span>
                 <span class="status-badge ${statusClass(post.status)}">${escapeHtml(post.status)}</span>
               </div>
             </a>
@@ -392,14 +440,41 @@ function setupSearch() {
 
   searchInput.addEventListener("input", runSearch);
   searchInput.addEventListener("keydown", (event) => {
+    const links = Array.from(resultsNode.querySelectorAll("ul a"));
     if (event.key === "Escape") {
       resultsNode.classList.remove("active");
       searchInput.blur();
+    } else if (event.key === "ArrowDown" && links.length) {
+      event.preventDefault();
+      activeIdx = (activeIdx + 1) % links.length;
+      updateActiveItem(links);
+    } else if (event.key === "ArrowUp" && links.length) {
+      event.preventDefault();
+      activeIdx = (activeIdx - 1 + links.length) % links.length;
+      updateActiveItem(links);
+    } else if (event.key === "Enter") {
+      if (activeIdx >= 0 && links[activeIdx]) {
+        event.preventDefault();
+        window.location.href = links[activeIdx].href;
+      } else if (searchInput.value.trim()) {
+        event.preventDefault();
+        window.location.href = resolveSiteUrl(`search.html?q=${encodeURIComponent(searchInput.value.trim())}`);
+      }
     }
   });
 
+  const heroForm = document.getElementById("hero-search-form");
+  const heroInput = document.getElementById("hero-search-input");
+  if (heroForm && heroInput) {
+    heroForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const q = heroInput.value.trim();
+      window.location.href = resolveSiteUrl(q ? `search.html?q=${encodeURIComponent(q)}` : "search.html");
+    });
+  }
+
   const initialQuery = new URLSearchParams(window.location.search).get("q");
-  if (initialQuery && initialQuery.trim()) {
+  if (initialQuery && initialQuery.trim() && !document.getElementById("full-search-input")) {
     searchInput.value = initialQuery.trim();
     runSearch();
   }
@@ -409,6 +484,71 @@ function setupSearch() {
       resultsNode.classList.remove("active");
     }
   });
+}
+
+function setupFullSearchPage() {
+  const input = document.getElementById("full-search-input");
+  const catSelect = document.getElementById("search-filter-category");
+  const stateSelect = document.getElementById("search-filter-state");
+  const statusSelect = document.getElementById("search-filter-status");
+  const sortSelect = document.getElementById("search-filter-sort");
+  const listNode = document.getElementById("full-search-results");
+  const countNode = document.getElementById("full-search-count");
+  if (!input || !listNode) return;
+
+  const posts = getSortedPosts();
+  const params = new URLSearchParams(window.location.search);
+  if (params.get("q")) input.value = params.get("q");
+  if (params.get("category") && catSelect) catSelect.value = params.get("category");
+  if (params.get("state") && stateSelect) stateSelect.value = params.get("state");
+
+  const render = () => {
+    const q = input.value.trim();
+    const cat = catSelect ? catSelect.value : "";
+    const st = stateSelect ? stateSelect.value : "";
+    const status = statusSelect ? statusSelect.value : "all";
+    const sortBy = sortSelect ? sortSelect.value : "updated";
+
+    let results = q ? searchPosts(posts, q) : posts.slice();
+    if (cat) results = results.filter((p) => matchesCategory(p, cat));
+    if (st) results = results.filter((p) => String(p.state || "Bihar").toLowerCase() === st.toLowerCase());
+    if (status && status !== "all") results = results.filter((p) => statusGroup(p.status) === status);
+
+    if (!q || sortBy !== "updated") {
+      if (sortBy === "published-desc") {
+        results.sort((a, b) => parseDate(b.date) - parseDate(a.date));
+      } else if (sortBy === "published-asc") {
+        results.sort((a, b) => parseDate(a.date) - parseDate(b.date));
+      } else if (sortBy === "updated" && !q) {
+        results.sort((a, b) => parseDate(b.lastUpdated || b.date) - parseDate(a.lastUpdated || a.date));
+      }
+    }
+
+    if (countNode) {
+      countNode.textContent = `${results.length} ${results.length === 1 ? "update" : "updates"} found`;
+    }
+
+    if (!results.length) {
+      listNode.innerHTML = `<li class="filter-empty-state"><span>No matching updates found. Try broadening your search terms or clearing a filter.</span></li>`;
+      return;
+    }
+
+    listNode.innerHTML = results.map((p) => renderRichUpdateItem(p, true)).join("");
+  };
+
+  [input, catSelect, stateSelect, statusSelect, sortSelect].forEach((el) => {
+    if (el) el.addEventListener(el.tagName === "INPUT" ? "input" : "change", render);
+  });
+
+  document.querySelectorAll("[data-quick-search]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      input.value = btn.getAttribute("data-quick-search") || "";
+      render();
+      input.focus();
+    });
+  });
+
+  render();
 }
 
 function setupActiveNavigation() {
@@ -425,6 +565,11 @@ function setupActiveNavigation() {
   else if (path.includes("syllabus") || path.includes("/posts/syllabus/")) targetSection = "syllabus.html";
   else if (path.includes("university") || path.includes("/posts/university/")) targetSection = "university.html";
   else if (path.includes("bihar-board") || path.includes("scrutiny-result")) targetSection = "bihar-board.html";
+  else if (path.includes("central-jobs")) targetSection = "central-jobs.html";
+  else if (path.includes("entrance-exams")) targetSection = "entrance-exams.html";
+  else if (path.includes("scholarships")) targetSection = "scholarships.html";
+  else if (path.includes("state-exams")) targetSection = "state-exams.html";
+  else if (path.includes("admission") || path.includes("/posts/admission/")) targetSection = "admission.html";
   else if (path.includes("contact")) targetSection = "contact.html";
 
   links.forEach((link) => {
@@ -614,6 +759,7 @@ document.addEventListener("DOMContentLoaded", () => {
   renderCategoryLists();
   renderDynamicImportantLinks();
   setupSearch();
+  setupFullSearchPage();
   setupArticleEnhancements();
   setupMenuToggle();
   setupBrandHomeNavigation();

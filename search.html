@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Exam &amp; Job Search | BiharResult.Live</title>
+  <meta name="description" content="Search across all Pan-India government jobs, exam results, admit cards, answer keys, entrance exams, university notices, and state updates on BiharResult.Live.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://biharresult.live/search.html">
+  <link rel="icon" type="image/svg+xml" href="https://biharresult.live/favicon.svg">
+  <link rel="stylesheet" href="css/style.css?v=20261130a">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-grid">
+      <div class="brand-wrap">
+        <img src="assets/logo/logo.svg" alt="BiharResult.Live logo" width="52" height="52" loading="eager">
+        <div>
+          <p class="brand-title">BiharResult.Live</p>
+          <p class="brand-tagline">Pan-India Sarkari Result, Govt Jobs, Admit Card &amp; Exam Portal</p>
+        </div>
+      </div>
+      <div class="search-wrap">
+        <label for="search-input" class="sr-only">Quick search updates</label>
+        <input id="search-input" type="search" placeholder="Quick search SSC, RRB, BPSC, NEET..." aria-label="Quick search updates" autocomplete="off">
+        <div id="search-results" class="search-results" aria-live="polite"></div>
+      </div>
+      <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-menu">Menu</button>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <div class="container">
+      <ul id="main-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="latest-jobs.html">Latest Jobs</a></li>
+        <li><a href="latest-result.html">Results</a></li>
+        <li><a href="admit-card.html">Admit Card</a></li>
+        <li><a href="answer-key.html">Answer Key</a></li>
+        <li><a href="central-jobs.html">Central Exams</a></li>
+        <li><a href="entrance-exams.html">Entrance</a></li>
+        <li><a href="admission.html">Admissions</a></li>
+        <li><a href="scholarships.html">Scholarships</a></li>
+        <li><a href="state-exams.html">State Exams</a></li>
+        <li><a href="bihar-board.html">Bihar Board</a></li>
+        <li><a href="university.html">University</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main-content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li>Smart Search</li>
+      </ol>
+    </nav>
+
+    <section class="section-card">
+      <h1>Smart Exam, Job &amp; Result Search</h1>
+      <p>Search by examination name, recruiting body (SSC, RRB, UPSC, BPSC, BSSC, NTA, BSEB), state, university, or status. Supports multi-word partial search.</p>
+
+      <div class="smart-search-controls">
+        <label for="full-search-input" class="sr-only">Search keyword</label>
+        <input id="full-search-input" type="search" placeholder="Type exam, post, board, university, or state (e.g. SSC admit, BPSC 2026)..." autocomplete="off">
+
+        <label for="search-filter-category" class="sr-only">Category filter</label>
+        <select id="search-filter-category" aria-label="Filter by category">
+          <option value="">All Categories</option>
+          <option value="Latest Jobs,All India Jobs,BPSC,BSSC,RRB,Railway">Latest Jobs</option>
+          <option value="Result,Merit List">Results</option>
+          <option value="Admit Card,SSC,Bihar Police,BCECEB">Admit Cards</option>
+          <option value="Answer Key">Answer Keys</option>
+          <option value="Admission,OFSS">Admissions</option>
+          <option value="Bihar Board">Bihar Board</option>
+          <option value="University">University</option>
+          <option value="Syllabus">Syllabus</option>
+        </select>
+
+        <label for="search-filter-state" class="sr-only">State or region filter</label>
+        <select id="search-filter-state" aria-label="Filter by state or region">
+          <option value="">All India &amp; States</option>
+          <option value="All India">Central / All India</option>
+          <option value="Bihar">Bihar</option>
+          <option value="Uttar Pradesh">Uttar Pradesh</option>
+          <option value="Rajasthan">Rajasthan</option>
+        </select>
+
+        <label for="search-filter-status" class="sr-only">Status filter</label>
+        <select id="search-filter-status" aria-label="Filter by status">
+          <option value="all">All Statuses</option>
+          <option value="active">Open / Active</option>
+          <option value="released">Released</option>
+          <option value="upcoming">Upcoming / Expected</option>
+          <option value="closed">Closed / Archive</option>
+        </select>
+
+        <label for="search-filter-sort" class="sr-only">Sort results</label>
+        <select id="search-filter-sort" aria-label="Sort results">
+          <option value="updated">Sort: Recently Updated</option>
+          <option value="published-desc">Sort: Newest Published</option>
+          <option value="published-asc">Sort: Oldest First (Asc)</option>
+        </select>
+      </div>
+
+      <div class="quick-search-tags" aria-label="Popular search filters">
+        <button type="button" class="quick-search-tag" data-quick-search="SSC">SSC</button>
+        <button type="button" class="quick-search-tag" data-quick-search="RRB">Railway RRB</button>
+        <button type="button" class="quick-search-tag" data-quick-search="BPSC">BPSC</button>
+        <button type="button" class="quick-search-tag" data-quick-search="BSSC">BSSC</button>
+        <button type="button" class="quick-search-tag" data-quick-search="NEET">NEET UG</button>
+        <button type="button" class="quick-search-tag" data-quick-search="Bihar Board">Bihar Board</button>
+        <button type="button" class="quick-search-tag" data-quick-search="Admit Card">Admit Card</button>
+        <button type="button" class="quick-search-tag" data-quick-search="UP TET">UP TET</button>
+        <button type="button" class="quick-search-tag" data-quick-search="">Clear</button>
+      </div>
+
+      <p id="full-search-count" class="filter-count" aria-live="polite" style="margin-bottom:0.85rem;font-weight:600;"></p>
+      <ul id="full-search-results" class="updates-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <div class="brand-wrap">
+          <img src="assets/logo/logo.svg" alt="BiharResult.Live" width="40" height="40" loading="lazy">
+          <span class="brand-title" style="font-size: 1.15rem; color: #fff;">BiharResult.Live</span>
+        </div>
+        <p style="margin-top: 0.75rem; font-size: 0.88rem; line-height: 1.6; opacity: 0.9;">Independent Pan-India education and examination portal providing verified updates for Sarkari Results, Admit Cards, Jobs, and Admissions.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Exam Hubs</h3>
+        <ul>
+          <li><a href="latest-jobs.html">Latest Jobs</a></li>
+          <li><a href="latest-result.html">Latest Results</a></li>
+          <li><a href="admit-card.html">Admit Cards</a></li>
+          <li><a href="central-jobs.html">Central Exams</a></li>
+          <li><a href="entrance-exams.html">Entrance Exams</a></li>
+          <li><a href="state-exams.html">State Exams</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3>Trust &amp; Legal</h3>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="editorial-policy.html">Editorial Policy</a></li>
+          <li><a href="correction-policy.html">Correction Policy</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h3>Official Channels</h3>
+        <div class="social-btns">
+          <a href="https://t.me/biharresultlive" class="social-btn telegram" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a href="https://whatsapp.com/channel/biharresultlive" class="social-btn whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span class="current-year">2026</span> BiharResult.Live &mdash; Independent Pan-India Education &amp; Examination Portal.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">Top</button>
+  <script src="js/posts-data.js?v=20261130a" defer></script>
+  <script src="js/main.js?v=20261130a" defer></script>
+  <script src="analytics.js?v=20261130a" defer></script>
+</body>
+</html>
