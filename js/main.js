@@ -656,6 +656,81 @@ function setupArticleEnhancements() {
     sidebar.appendChild(relCard);
   }
 
+  if (currentIndex >= 0 && !article.querySelector(".important-links-table")) {
+    const p = currentPost;
+    const cat = String(p.category || "").toLowerCase();
+    const orgLabel = p.shortName || p.organization || "Official";
+    const officialUrl = p.officialWebsite || "https://biharresult.live/";
+    const noteText = p.badge || p.status || "";
+
+    let primaryLabel = "Apply Online";
+    let noticeLabel = "Download Official Notification";
+    if (cat.includes("admit card")) {
+      primaryLabel = "Download Admit Card";
+      noticeLabel = "Check Exam Notice / Schedule";
+    } else if (cat.includes("answer key")) {
+      primaryLabel = "Download Answer Key";
+      noticeLabel = "Raise Objection / Official Notice";
+    } else if (cat.includes("result") || cat.includes("merit")) {
+      primaryLabel = "Check Result / Merit List";
+      noticeLabel = "Official Result Notice";
+    } else if (cat.includes("admission")) {
+      primaryLabel = "Apply Online / Counselling";
+      noticeLabel = "Download Admission Notice";
+    } else if (cat.includes("syllabus")) {
+      primaryLabel = "Download Official Syllabus";
+      noticeLabel = "Check Exam Pattern & Notice";
+    } else if (cat.includes("university")) {
+      primaryLabel = "Check University Result / Notice";
+      noticeLabel = "Official Examination Portal";
+    }
+
+    const existingOfficialAnchors = Array.from(article.querySelectorAll('a[href^="http"]')).filter(
+      (a) => !a.href.includes("biharresult.live") && !a.href.includes("t.me/") && !a.href.includes("whatsapp.com/")
+    );
+    const primaryHref = (existingOfficialAnchors[0] && existingOfficialAnchors[0].href) || officialUrl;
+    const secondaryHref = (existingOfficialAnchors[1] && existingOfficialAnchors[1].href) || officialUrl;
+
+    const section = document.createElement("section");
+    section.className = "important-links-section";
+    section.setAttribute("aria-label", "Important Official Links");
+    section.innerHTML = `
+      <h2>Some Useful Important Links</h2>
+      <div class="table-wrap">
+        <table class="important-links-table">
+          <tbody>
+            <tr>
+              <th>${escapeHtml(primaryLabel)}</th>
+              <td>
+                <a class="imp-click-link" href="${escapeHtml(primaryHref)}" target="_blank" rel="nofollow noopener noreferrer">Click Here</a>
+                ${noteText ? `<span class="imp-link-note">${escapeHtml(noteText)}</span>` : ""}
+              </td>
+            </tr>
+            <tr>
+              <th>${escapeHtml(noticeLabel)}</th>
+              <td><a class="imp-click-link" href="${escapeHtml(secondaryHref)}" target="_blank" rel="nofollow noopener noreferrer">Click Here</a></td>
+            </tr>
+            <tr>
+              <th>Check Latest Sarkari Result</th>
+              <td><a class="imp-click-link" href="${escapeHtml(resolveSiteUrl("latest-result.html"))}">Click Here</a></td>
+            </tr>
+            <tr>
+              <th>${escapeHtml(orgLabel)} Official Website</th>
+              <td><a class="imp-click-link" href="${escapeHtml(officialUrl)}" target="_blank" rel="nofollow noopener noreferrer">Click Here</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    `;
+
+    const disclaimer = article.querySelector(".disclaimer-box");
+    if (disclaimer) {
+      article.insertBefore(section, disclaimer);
+    } else {
+      article.appendChild(section);
+    }
+  }
+
   if (currentIndex >= 0 && !article.querySelector(".post-prev-next")) {
     const prevPost = currentIndex > 0 ? posts[currentIndex - 1] : null;
     const nextPost = currentIndex < posts.length - 1 ? posts[currentIndex + 1] : null;

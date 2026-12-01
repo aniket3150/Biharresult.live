@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { REPO_ROOT, escapeHtml, todayIso } from "./utils.mjs";
 
-const VERSION = "20261130a";
+const VERSION = "20261201a";
 
 function renderTable(rows) {
   if (!Array.isArray(rows) || !rows.length) return "";
@@ -146,10 +146,34 @@ export function renderPostHtml(article, candidate, verification) {
     ${stepsHtml}
     <h2>Frequently Asked Questions</h2>
     ${faqsHtml}
-    <h2>Official Links</h2>
-    <ul>
-      <li><a href="${escapeHtml(verification.officialUrl)}" target="_blank" rel="nofollow noopener noreferrer">${escapeHtml(org)} — Official Portal</a></li>
-    </ul>
+    <section class="important-links-section" aria-label="Important Official Links">
+      <h2>Some Useful Important Links</h2>
+      <div class="table-wrap">
+        <table class="important-links-table">
+          <tbody>
+            <tr>
+              <th>${candidate.folder === "admit-card" ? "Download Admit Card" : candidate.folder === "results" ? "Check Result / Merit List" : candidate.folder === "answer-key" ? "Download Answer Key" : "Apply Online / Official Form"}</th>
+              <td>
+                <a class="imp-click-link" href="${escapeHtml(verification.officialUrl)}" target="_blank" rel="nofollow noopener noreferrer">Click Here</a>
+                <span class="imp-link-note">${escapeHtml(article.badge || article.status || "Official Update")}</span>
+              </td>
+            </tr>
+            <tr>
+              <th>Download Official Notification</th>
+              <td><a class="imp-click-link" href="${escapeHtml(verification.officialUrl)}" target="_blank" rel="nofollow noopener noreferrer">Click Here</a></td>
+            </tr>
+            <tr>
+              <th>Check Latest Sarkari Result</th>
+              <td><a class="imp-click-link" href="../../latest-result.html">Click Here</a></td>
+            </tr>
+            <tr>
+              <th>${escapeHtml(verification.authority.key)} Official Website</th>
+              <td><a class="imp-click-link" href="${escapeHtml(verification.officialUrl)}" target="_blank" rel="nofollow noopener noreferrer">Click Here</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
     <div class="disclaimer-box">BiharResult.Live is an independent educational portal. Always confirm final dates, eligibility, and fees on the official issuing authority website.</div>
   </article>
 </main>

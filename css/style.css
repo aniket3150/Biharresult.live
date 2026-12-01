@@ -1761,6 +1761,86 @@ footer a:hover {
   }
 }
 
+/* Post Important Links 2-Column Action Table (Sarkari-style clean yellow table) */
+.important-links-section {
+  margin: 1.5rem 0 1.25rem;
+}
+
+.important-links-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff3a6;
+  border: 2px solid #1e293b;
+  margin-top: 0.5rem;
+}
+
+.important-links-table tr {
+  border-bottom: 1.5px solid #1e293b;
+}
+
+.important-links-table tr:last-child {
+  border-bottom: 0;
+}
+
+.important-links-table th,
+.important-links-table td {
+  width: 50%;
+  padding: 0.85rem 0.9rem;
+  text-align: center;
+  vertical-align: middle;
+  border-right: 1.5px solid #1e293b;
+  background: #fff3a6;
+  color: #0f172a;
+}
+
+.important-links-table td:last-child,
+.important-links-table th:last-child {
+  border-right: 0;
+}
+
+.important-links-table th {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.important-links-table a.imp-click-link {
+  display: inline-block;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+.important-links-table a.imp-click-link:hover {
+  color: #0b2a52;
+  text-decoration: underline;
+}
+
+.important-links-table .imp-link-note {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #dc2626;
+}
+
+@media (max-width: 520px) {
+  .important-links-table th,
+  .important-links-table td {
+    padding: 0.7rem 0.5rem;
+    font-size: 0.92rem;
+  }
+
+  .important-links-table a.imp-click-link {
+    font-size: 0.95rem;
+  }
+
+  .important-links-table .imp-link-note {
+    font-size: 0.8rem;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
