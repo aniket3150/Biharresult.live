@@ -1766,10 +1766,17 @@ footer a:hover {
   margin: 1.5rem 0 1.25rem;
 }
 
+.important-links-table,
+.important-links-table tr,
+.important-links-table th,
+.important-links-table td {
+  background: #fff3a6 !important;
+  color: #0f172a;
+}
+
 .important-links-table {
   width: 100%;
   border-collapse: collapse;
-  background: #fff3a6;
   border: 2px solid #1e293b;
   margin-top: 0.5rem;
 }
@@ -1789,8 +1796,6 @@ footer a:hover {
   text-align: center;
   vertical-align: middle;
   border-right: 1.5px solid #1e293b;
-  background: #fff3a6;
-  color: #0f172a;
 }
 
 .important-links-table td:last-child,
@@ -1841,16 +1846,59 @@ footer a:hover {
   }
 }
 
-/* Premium UI/UX Polish Layer (Sticky Nav, Panel Gradients, Scannable Post Typography) */
+/* Premium UI/UX Polish Layer (Single-Row Sticky Nav, Modern Header, Panel Gradients, Scannable Typography) */
+.site-header {
+  background: linear-gradient(125deg, #071b36 0%, #0e3263 55%, #164e96 100%);
+  padding: 0.8rem 0;
+}
+
+.search-wrap input {
+  border-radius: 999px;
+  padding: 0.58rem 1.1rem;
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  transition: box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.search-wrap input:focus {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.28);
+}
+
 .main-nav {
   position: sticky;
   top: 0;
   z-index: 95;
-  box-shadow: 0 3px 12px rgba(7, 29, 58, 0.14);
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 12px rgba(7, 29, 58, 0.08);
+}
+
+@media (min-width: 900px) {
+  .main-nav ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 0.15rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 0.32rem 0;
+  }
+
+  .main-nav ul::-webkit-scrollbar {
+    display: none;
+  }
+
+  .main-nav a {
+    padding: 0.44rem 0.66rem;
+    font-size: 0.84rem;
+    white-space: nowrap;
+    border-radius: 999px;
+  }
 }
 
 .home-main-heading {
-  font-size: clamp(1.22rem, 2.2vw, 1.52rem);
+  font-size: clamp(1.2rem, 2vw, 1.48rem);
   font-weight: 800;
   letter-spacing: -0.02em;
   color: var(--brand-navy);
