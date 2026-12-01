@@ -1,7 +1,74 @@
 {
-  "lastRunAt": null,
-  "processedUrls": [],
-  "processedSlugs": [],
+  "lastRunAt": "2026-12-01T09:47:30.616Z",
+  "processedUrls": [
+    "https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/kaagaz_20260502_160639877178_bpsc-20260502-zjmn51.pdf",
+    "https://cuet.nta.nic.in"
+  ],
+  "processedSlugs": [
+    "important-notice-regarding-introduction-of-5th-answer-option-e-in-mcq-based-exam",
+    "common-university-entrance-test-ug-cuet-ug"
+  ],
   "processedAdvtNos": [],
-  "sourceStats": {}
+  "sourceStats": {
+    "biharhelp-wp-api": {
+      "lastChecked": "2026-12-01T09:46:51.139Z",
+      "lastSuccess": null,
+      "errorCount": 1,
+      "lastError": "HTTP 403"
+    },
+    "bpsc-notices": {
+      "lastChecked": "2026-12-01T09:46:52.735Z",
+      "lastSuccess": "2026-12-01T09:46:52.735Z",
+      "errorCount": 0,
+      "lastError": null
+    },
+    "ssc-official": {
+      "lastChecked": "2026-12-01T09:46:55.844Z",
+      "lastSuccess": "2026-12-01T09:46:55.844Z",
+      "errorCount": 0,
+      "lastError": null
+    },
+    "upsc-official": {
+      "lastChecked": "2026-12-01T09:46:58.631Z",
+      "lastSuccess": null,
+      "errorCount": 1,
+      "lastError": "HTTP 403"
+    },
+    "nta-official": {
+      "lastChecked": "2026-12-01T09:47:00.735Z",
+      "lastSuccess": "2026-12-01T09:47:00.735Z",
+      "errorCount": 0,
+      "lastError": null
+    },
+    "bssc-notices": {
+      "lastChecked": "2026-12-01T09:47:04.055Z",
+      "lastSuccess": null,
+      "errorCount": 1,
+      "lastError": "fetch failed"
+    },
+    "bpssc-notices": {
+      "lastChecked": "2026-12-01T09:47:12.556Z",
+      "lastSuccess": "2026-12-01T09:47:12.556Z",
+      "errorCount": 0,
+      "lastError": null
+    },
+    "csbc-notices": {
+      "lastChecked": "2026-12-01T09:47:15.584Z",
+      "lastSuccess": "2026-12-01T09:47:15.584Z",
+      "errorCount": 0,
+      "lastError": null
+    },
+    "bceceb-notices": {
+      "lastChecked": "2026-12-01T09:47:18.081Z",
+      "lastSuccess": "2026-12-01T09:47:18.081Z",
+      "errorCount": 0,
+      "lastError": null
+    },
+    "cbse-notices": {
+      "lastChecked": "2026-12-01T09:47:22.114Z",
+      "lastSuccess": null,
+      "errorCount": 1,
+      "lastError": "HTTP 403"
+    }
+  }
 }

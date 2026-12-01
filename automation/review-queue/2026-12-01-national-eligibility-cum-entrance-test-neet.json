@@ -1,0 +1,44 @@
+{
+  "candidate": {
+    "sourceId": "nta-official",
+    "sourceName": "NTA Official Portal",
+    "sourceUrl": "https://neet.nta.nic.in/",
+    "officialUrlHint": "https://neet.nta.nic.in/",
+    "title": "National Eligibility Cum Entrance Test (NEET)",
+    "slug": "national-eligibility-cum-entrance-test-neet",
+    "publishedDate": "2026-12-01",
+    "excerpt": "National Eligibility Cum Entrance Test (NEET)",
+    "advtNo": null,
+    "folder": "admission",
+    "category": "Admission",
+    "breadcrumbName": "Admissions",
+    "breadcrumbUrl": "admission.html"
+  },
+  "verification": {
+    "verified": false,
+    "httpStatus": 403,
+    "authority": {
+      "key": "NTA",
+      "name": "National Testing Agency (NTA)",
+      "state": "All India",
+      "url": "https://nta.ac.in/",
+      "keywords": [
+        "nta",
+        "neet",
+        "jee main",
+        "cuet",
+        "ugc net",
+        "csir net"
+      ]
+    },
+    "officialUrl": "https://neet.nta.nic.in/",
+    "verifiedAt": "2026-12-01T09:47:25.818Z",
+    "reasons": [
+      "Official portal returned HTTP 403"
+    ]
+  },
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 403"
+  ]
+}

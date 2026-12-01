@@ -1,5 +1,47 @@
 ﻿const postsData = [
   {
+    "id": 117,
+    "title": "Common University Entrance Test-UG (CUET-UG)",
+    "category": "Admission,NTA",
+    "status": "Admission Update",
+    "date": "2026-12-01",
+    "lastUpdated": "2026-12-01",
+    "organization": "National Testing Agency (NTA)",
+    "shortName": "NTA",
+    "state": "All India",
+    "url": "posts/admission/common-university-entrance-test-ug-cuet-ug.html",
+    "officialWebsite": "https://cuet.nta.nic.in/",
+    "badge": "NTA Official Update",
+    "priority": true,
+    "keywords": [
+      "Common University Entrance Test-UG (CUET-UG)",
+      "NTA 2026",
+      "Admission",
+      "All India Exams"
+    ]
+  },
+  {
+    "id": 116,
+    "title": "Important Notice: Regarding Introduction of 5th Answer Option ‘E’ in MCQ based examinations",
+    "category": "Latest Jobs,BPSC",
+    "status": "Active Update",
+    "date": "2026-12-01",
+    "lastUpdated": "2026-12-01",
+    "organization": "Bihar Public Service Commission (BPSC)",
+    "shortName": "BPSC",
+    "state": "Bihar",
+    "url": "posts/jobs/important-notice-regarding-introduction-of-5th-answer-option-e-in-mcq-based-exam.html",
+    "officialWebsite": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Kaagaz_20260502_160639877178_BPSC-20260502-zjmn51.pdf",
+    "badge": "BPSC Official Update",
+    "priority": true,
+    "keywords": [
+      "Important Notice: Regarding Introduction of 5th Answer Option ‘E’ in MCQ based examinations",
+      "BPSC 2026",
+      "Latest Jobs",
+      "Bihar Exams"
+    ]
+  },
+  {
     id: 115,
     title: "UPSC Annual Exam Calendar 2027: CSE Prelims, NDA I & II, CDS Official Schedule",
     category: "Latest Jobs,All India Jobs,UPSC",
