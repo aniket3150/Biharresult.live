@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "id": "1",
+  "slug": "bihar-board-12th-result-2026",
+  "title": "Bihar Board 12th Result 2026: Intermediate Result Declared",
+  "articleTitle": "Bihar Board 12th Result 2026: Intermediate Result Declared",
+  "summary": "BSEB declared the Intermediate Class 12 result on 23 March 2026. Check the official result portal with roll code and roll number.",
+  "primaryCategory": "latest-results",
+  "categories": [
+    "latest-results",
+    "bihar-board"
+  ],
+  "tags": [
+    "Bihar Board"
+  ],
+  "status": "Released",
+  "badge": "Result Declared",
+  "priority": true,
+  "publishedDate": "2026-03-23",
+  "updatedDate": "2026-11-30",
+  "organization": "Bihar School Examination Board",
+  "shortName": "BSEB",
+  "state": "Bihar",
+  "canonicalUrl": "https://biharresult.live/posts/results/bihar-board-12th-result-2026.html",
+  "relativeUrl": "posts/results/bihar-board-12th-result-2026.html",
+  "officialWebsite": "https://interbiharboard.com/",
+  "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
+  "keywords": [
+    "Bihar Board",
+    "BSEB",
+    "12th Result",
+    "Inter Result",
+    "Bihar Result"
+  ],
+  "sections": [
+    "Result Details",
+    "Frequently Asked Questions",
+    "Official Links"
+  ],
+  "quickActions": {
+    "downloadUrl": "https://interbiharboard.com/",
+    "downloadLabel": "BSEB Intermediate result portal",
+    "officialUrl": "https://biharboardonline.com/",
+    "officialLabel": "BSEB official website"
+  },
+  "links": [
+    {
+      "label": "BSEB Intermediate result portal",
+      "url": "https://interbiharboard.com/",
+      "type": "download",
+      "host": "interbiharboard.com"
+    },
+    {
+      "label": "BSEB official website",
+      "url": "https://biharboardonline.com/",
+      "type": "official",
+      "host": "biharboardonline.com"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Updated:",
+          "bold": true
+        },
+        {
+          "text": " 30 November 2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Bihar School Examination Board declared the Intermediate Annual Examination 2026 result on 23 March 2026. Students can check the archived result using the roll code and roll number printed on the admit card. Follow the board notice for scrutiny or later certificate instructions."
+        }
+      ]
+    },
+    {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "Result declared on 23 March 2026. This is an archived result page.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Result Details"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Examination"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Intermediate Annual Examination 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Result date"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "23 March 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Login details"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Roll code and roll number"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Current status"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Archived result cycle"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Use the official result portal and keep a copy of the downloaded marksheet. Check BSEB notices for scrutiny or certificate instructions."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "When was the Bihar Board Inter result 2026 declared?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "BSEB declared it on 23 March 2026."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What credentials do students need?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Use the roll code and roll number requested by the official result portal."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Where can students verify post-result instructions?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Read the current BSEB notice and official portal instructions."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Official Links"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "BSEB Intermediate result portal",
+            "href": "https://interbiharboard.com/"
+          }
+        ],
+        [
+          {
+            "text": "BSEB official website",
+            "href": "https://biharboardonline.com/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "disclaimer",
+      "runs": [
+        {
+          "text": "BiharResult.Live is an informational website. Confirm current details with the issuing authority."
+        }
+      ]
+    }
+  ],
+  "contentHash": "93a332cd18680b22"
+}

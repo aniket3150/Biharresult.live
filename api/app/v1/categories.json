@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "latest-jobs",
+      "name": "Latest Jobs",
+      "topic": "latest_jobs",
+      "postCount": 19
+    },
+    {
+      "id": "latest-results",
+      "name": "Latest Results",
+      "topic": "latest_results",
+      "postCount": 8
+    },
+    {
+      "id": "admit-cards",
+      "name": "Admit Cards",
+      "topic": "admit_cards",
+      "postCount": 16
+    },
+    {
+      "id": "bihar-board",
+      "name": "Bihar Board",
+      "topic": "bihar_board",
+      "postCount": 11
+    },
+    {
+      "id": "admissions",
+      "name": "Admissions",
+      "topic": "admissions",
+      "postCount": 4
+    },
+    {
+      "id": "university",
+      "name": "University",
+      "topic": "university",
+      "postCount": 3
+    },
+    {
+      "id": "answer-keys",
+      "name": "Answer Keys",
+      "topic": "answer_keys",
+      "postCount": 3
+    },
+    {
+      "id": "syllabus",
+      "name": "Syllabus",
+      "topic": "syllabus",
+      "postCount": 1
+    }
+  ]
+}

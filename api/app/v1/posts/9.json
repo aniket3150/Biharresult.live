@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "id": "9",
+  "slug": "patna-university-result-2026",
+  "title": "Patna University Result 2026: Official Results and Notices",
+  "articleTitle": "Patna University Result 2026: Official Results and Notices",
+  "summary": "Check Patna University Result 2026 for UG (BA, BSc, BCom), PG, and Semester exams online at pup.ac.in. Get step-by-step marksheet download steps, course-wise notices, and official links.",
+  "primaryCategory": "university",
+  "categories": [
+    "university"
+  ],
+  "tags": [
+    "University"
+  ],
+  "status": "University Results",
+  "badge": "Course-wise results and notices",
+  "priority": false,
+  "publishedDate": "2026-05-08",
+  "updatedDate": "2026-11-30",
+  "organization": "Patna University",
+  "shortName": "PU",
+  "state": "Bihar",
+  "canonicalUrl": "https://biharresult.live/posts/university/patna-university-result-2026.html",
+  "relativeUrl": "posts/university/patna-university-result-2026.html",
+  "officialWebsite": "https://pup.ac.in/",
+  "keywords": [
+    "Patna University",
+    "Result",
+    "UG",
+    "PG"
+  ],
+  "sections": [
+    "How to Check a Patna University Result",
+    "Frequently Asked Questions",
+    "Official Links"
+  ],
+  "quickActions": {
+    "officialUrl": "https://pup.ac.in/",
+    "officialLabel": "Patna University official website"
+  },
+  "links": [
+    {
+      "label": "Patna University official website",
+      "url": "https://pup.ac.in/",
+      "type": "official",
+      "host": "pup.ac.in"
+    },
+    {
+      "label": "Patna University UG self-finance entrance results",
+      "url": "https://pup.ac.in/RETAUSF.aspx",
+      "type": "other",
+      "host": "pup.ac.in"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Updated:",
+          "bold": true
+        },
+        {
+          "text": " 30 November 2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Patna University publishes examination results and notices separately by programme, semester, and session. Students should choose the correct course and session and confirm any follow-up instructions on the university site."
+        }
+      ]
+    },
+    {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "Result links are course- and session-specific. Check the official Patna University page for the latest update.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How to Check a Patna University Result"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Open the official university result or examination page."
+          }
+        ],
+        [
+          {
+            "text": "Select the result for your course, semester, and session."
+          }
+        ],
+        [
+          {
+            "text": "Enter the registration or roll details requested by the portal."
+          }
+        ],
+        [
+          {
+            "text": "Save the result and check the notice page for scrutiny or marksheet instructions."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Entrance-test merit lists, semester results, and annual results are separate notices. Check the title and session before using a result link."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Where are Patna University results published?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Use the Examination Results section linked from the official Patna University website."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Can I use one result link for every course?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "No. Select the notice for your course, examination, and session."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Where can I check admission entrance results?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Use the university admission portal and the relevant merit-list notice."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Official Links"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Patna University official website",
+            "href": "https://pup.ac.in/"
+          }
+        ],
+        [
+          {
+            "text": "Patna University UG self-finance entrance results",
+            "href": "https://pup.ac.in/RETAUSF.aspx"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "disclaimer",
+      "runs": [
+        {
+          "text": "BiharResult.Live is an informational website. Confirm current details with the issuing authority."
+        }
+      ]
+    }
+  ],
+  "contentHash": "e232abaf1877c82c"
+}

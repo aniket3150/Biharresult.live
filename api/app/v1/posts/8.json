@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "id": "8",
+  "slug": "bihar-graduation-admission-2026",
+  "title": "Bihar Graduation Admission 2026–30: University Portals and Notices",
+  "articleTitle": "Bihar Graduation Admission 2026–30: University Portals and Notices",
+  "summary": "Bihar UG admission dates and merit lists are published by individual universities. Use the official university portal for your course and session.",
+  "primaryCategory": "admissions",
+  "categories": [
+    "admissions"
+  ],
+  "tags": [
+    "Admission"
+  ],
+  "status": "University Portals",
+  "badge": "Dates vary by university",
+  "priority": true,
+  "publishedDate": "2026-05-09",
+  "updatedDate": "2026-11-30",
+  "organization": "Bihar University / Related Authority",
+  "shortName": "UG Admission",
+  "state": "Bihar",
+  "canonicalUrl": "https://biharresult.live/posts/admission/bihar-graduation-admission-2026.html",
+  "relativeUrl": "posts/admission/bihar-graduation-admission-2026.html",
+  "officialWebsite": "https://www.lnmu.ac.in/document-notice",
+  "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
+  "keywords": [
+    "Bihar Graduation",
+    "Admission",
+    "UG",
+    "Online Form"
+  ],
+  "sections": [
+    "How to Find the Right Admission Notice",
+    "Frequently Asked Questions",
+    "Official Links"
+  ],
+  "quickActions": {
+    "officialUrl": "https://www.lnmu.ac.in/document-notice",
+    "officialLabel": "LNMU official notices"
+  },
+  "links": [
+    {
+      "label": "LNMU official notices",
+      "url": "https://www.lnmu.ac.in/document-notice",
+      "type": "official",
+      "host": "www.lnmu.ac.in"
+    },
+    {
+      "label": "Patna University official website",
+      "url": "https://pup.ac.in/",
+      "type": "official",
+      "host": "pup.ac.in"
+    },
+    {
+      "label": "Patliputra University official notices",
+      "url": "https://ppup.ac.in/notice-board",
+      "type": "official",
+      "host": "ppup.ac.in"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Updated:",
+          "bold": true
+        },
+        {
+          "text": " 30 November 2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Undergraduate admission in Bihar is handled by the participating universities through their own admission portals and notices. Students should identify their university, course, and session before applying. A general “Bihar Graduation Admission” date cannot replace the official university notice."
+        }
+      ]
+    },
+    {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "There is no single statewide UG application calendar. Check the university and course-specific notice.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How to Find the Right Admission Notice"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Confirm the university and course you want."
+          }
+        ],
+        [
+          {
+            "text": "Open the official admission or notice page for that university."
+          }
+        ],
+        [
+          {
+            "text": "Check the session year, eligibility, application window, merit list, and fee in the notice."
+          }
+        ],
+        [
+          {
+            "text": "Keep the submitted form and payment receipt for later rounds."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Admission windows and merit rounds differ by university; use the latest notice for your institution."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Is there one common Bihar UG admission form for every university?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Admission processes and portals vary by university and course. Follow the university notice."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Where can I find current admission dates?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Check the official admission portal of the university you are applying to."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Are dates on this page a current deadline?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "No. This page is an admission information index; use the live university notice for a deadline."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Official Links"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "LNMU official notices",
+            "href": "https://www.lnmu.ac.in/document-notice"
+          }
+        ],
+        [
+          {
+            "text": "Patna University official website",
+            "href": "https://pup.ac.in/"
+          }
+        ],
+        [
+          {
+            "text": "Patliputra University official notices",
+            "href": "https://ppup.ac.in/notice-board"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "disclaimer",
+      "runs": [
+        {
+          "text": "BiharResult.Live is an informational website. Confirm current details with the issuing authority."
+        }
+      ]
+    }
+  ],
+  "contentHash": "b1ef4af42ddc3580"
+}
