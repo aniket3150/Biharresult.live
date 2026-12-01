@@ -1,7 +1,8 @@
 import { safeFetch, decodeHtml, sleep, extractAdvtNo, slugify } from "./utils.mjs";
 
-const EXCLUDE_PATTERN = /\b(loan|money earning|business|festival|biography|full form|kaise kamaye|dream11|ipl|horoscope|rashifal)\b/i;
-const EXAM_RELEVANT_PATTERN = /\b(recruitment|vacancy|result|admit card|answer key|admission|notification|exam date|merit list|cut off|scholarship|syllabus|hall ticket|bpsc|bssc|bpssc|csbc|bseb|ssc|upsc|rrb|ibps|sbi|nta|neet|jee|cuet|cbse|ctet|uppsc|upsssc|rpsc|jpsc|btsc|bcece)\b/i;
+const EXCLUDE_PATTERN = /\b(loan|money earning|business|festival|biography|full form|kaise kamaye|dream11|ipl|horoscope|rashifal|about us|contact us|privacy policy|disclaimer|home|archive|gallery|tender)\b/i;
+const EXAM_RELEVANT_PATTERN = /\b(recruitment|vacancy|result|admit card|answer key|admission|notification|exam date|merit list|cut off|scholarship|syllabus|hall ticket|date sheet|counselling|scorecard|corrigendum|shortlist|interview|advt)\b/i;
+const YEAR_OR_ACTION_PATTERN = /\b(2025|2026|2027|advt\.?|cen\s*\d+|notice|result|admit card|answer key|merit list|recruitment|vacancy|apply|date sheet|hall ticket)\b/i;
 
 function inferSection(title) {
   const t = title.toLowerCase();
@@ -69,8 +70,8 @@ export async function discoverUpdates(config, state) {
         let kept = 0;
         for (const m of links) {
           const text = decodeHtml(m[2]);
-          if (text.length < 20 || text.length > 180) continue;
-          if (!EXAM_RELEVANT_PATTERN.test(text) || EXCLUDE_PATTERN.test(text)) continue;
+          if (text.length < 28 || text.length > 180) continue;
+          if (!EXAM_RELEVANT_PATTERN.test(text) || !YEAR_OR_ACTION_PATTERN.test(text) || EXCLUDE_PATTERN.test(text)) continue;
           let href = m[1].trim();
           if (href.startsWith("javascript:") || href.startsWith("#")) continue;
           try { href = new URL(href, src.url).toString(); } catch { continue; }

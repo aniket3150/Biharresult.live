@@ -1,4 +1,4 @@
-// Manual Latest Updates List for Homepage (100% Internal BiharResult.Live URLs)
+﻿// Manual Latest Updates List for Homepage (100% Internal BiharResult.Live URLs)
 window.latestUpdatesManual = [
   {
     title: "UPSC Annual Exam Calendar 2027: CSE Prelims, NDA I (1 Dec) & CDS Schedule",
@@ -19,7 +19,7 @@ window.latestUpdatesManual = [
     date: "2026-11-30"
   },
   {
-    title: "BPSC AEDO Recruitment 2026: 935 Posts, Apply from 1 December",
+    title: "BPSC AEDO Apply Online Open (1–31 Dec): 935 Posts, Fee ₹100",
     url: "posts/jobs/bpsc-aedo-recruitment-2026.html",
     updated: "2026-11-30",
     date: "2026-11-26"

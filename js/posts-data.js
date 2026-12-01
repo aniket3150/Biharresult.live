@@ -221,7 +221,7 @@
     id: 104,
     title: "BPSC AEDO Recruitment 2026: 935 Assistant Education Development Officer Posts",
     category: "Latest Jobs,BPSC,Bihar Jobs",
-    status: "Opens 1 December",
+    status: "Applications Open",
     date: "2026-11-26",
     lastUpdated: "2026-11-30",
     organization: "Bihar Public Service Commission",
@@ -229,7 +229,7 @@
     state: "Bihar",
     url: "posts/jobs/bpsc-aedo-recruitment-2026.html",
     officialWebsite: "https://bpsc.bihar.gov.in/",
-    badge: "935 posts under Advt 16/2026",
+    badge: "Apply Open (1–31 Dec)",
     priority: true,
     keywords: ["BPSC AEDO Recruitment 2026", "935 AEDO posts", "BPSC Advt 16/2026", "Apply from 1 December 2026"]
   },
