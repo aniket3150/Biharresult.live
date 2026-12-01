@@ -656,6 +656,8 @@ function setupArticleEnhancements() {
     sidebar.appendChild(relCard);
   }
 
+  setupArticleAgeCalculator(article, currentPost);
+
   if (currentIndex >= 0 && !article.querySelector(".important-links-table")) {
     const p = currentPost;
     const cat = String(p.category || "").toLowerCase();
@@ -820,6 +822,199 @@ function setupBackToTop() {
   });
 }
 
+function computeExactAge(dobStr, asOnStr) {
+  const dob = new Date(`${dobStr}T00:00:00`);
+  const ref = new Date(`${asOnStr}T00:00:00`);
+  if (Number.isNaN(dob.getTime()) || Number.isNaN(ref.getTime()) || dob > ref) return null;
+
+  let years = ref.getFullYear() - dob.getFullYear();
+  let months = ref.getMonth() - dob.getMonth();
+  let days = ref.getDate() - dob.getDate();
+
+  if (days < 0) {
+    const prevMonthLastDay = new Date(ref.getFullYear(), ref.getMonth(), 0).getDate();
+    days += prevMonthLastDay;
+    months -= 1;
+  }
+  if (months < 0) {
+    months += 12;
+    years -= 1;
+  }
+  return { years, months, days };
+}
+
+function mountAgeCalculator(container, opts = {}) {
+  if (!container) return;
+  const minAge = Number(opts.minAge) || 18;
+  const maxAge = Number(opts.maxAge) || 37;
+  const defaultAsOn = opts.asOnDate || "2026-08-01";
+  const showFullLink = Boolean(opts.showFullLink);
+  const uid = `ac-${Math.random().toString(36).slice(2, 7)}`;
+
+  container.innerHTML = `
+    <div class="age-calc-head">
+      <h3>${escapeHtml(opts.heading || "Check Your Age Eligibility")}</h3>
+      <span class="age-calc-sub">${opts.hasRange ? `Range: ${minAge}–${maxAge} yrs (General)` : "Exact Years, Months & Days"}</span>
+    </div>
+    <div class="age-calc-grid">
+      <div class="age-calc-field">
+        <label for="${uid}-dob">Date of Birth</label>
+        <input id="${uid}-dob" type="date" max="2020-12-31">
+      </div>
+      <div class="age-calc-field">
+        <label for="${uid}-ason">Age As On Date</label>
+        <input id="${uid}-ason" type="date" value="${escapeHtml(defaultAsOn)}">
+      </div>
+      <div class="age-calc-field">
+        <label for="${uid}-cat">Category (Relaxation)</label>
+        <select id="${uid}-cat">
+          <option value="0">General / UR (+0 yrs)</option>
+          <option value="3">OBC / BC / EBC / Female (+3 yrs)</option>
+          <option value="5">SC / ST (+5 yrs)</option>
+          <option value="10">PwD (+10 yrs)</option>
+        </select>
+      </div>
+      <div class="age-calc-field">
+        <button type="button" class="age-calc-btn" id="${uid}-btn">Calculate Age</button>
+      </div>
+    </div>
+    <div id="${uid}-out" class="age-calc-output" aria-live="polite"></div>
+    ${showFullLink ? `<p style="margin:0.55rem 0 0;font-size:0.78rem;color:var(--text-muted);">Note: Verify exact cut-off date &amp; category relaxation in the official PDF. <a href="${escapeHtml(resolveSiteUrl("age-calculator.html"))}">Open Full Exam Age Calculator &rarr;</a></p>` : ""}
+  `;
+
+  const dobEl = container.querySelector(`#${uid}-dob`);
+  const asOnEl = container.querySelector(`#${uid}-ason`);
+  const catEl = container.querySelector(`#${uid}-cat`);
+  const btnEl = container.querySelector(`#${uid}-btn`);
+  const outEl = container.querySelector(`#${uid}-out`);
+
+  let curMin = minAge;
+  let curMax = maxAge;
+  let curHasRange = Boolean(opts.hasRange);
+
+  const runCalc = () => {
+    const res = computeExactAge(dobEl.value, asOnEl.value);
+    if (!res) {
+      outEl.className = "age-calc-output show no";
+      outEl.innerHTML = "<strong>Please enter a valid Date of Birth</strong> (must be earlier than the As On Date).";
+      return;
+    }
+
+    const relax = Number(catEl.value) || 0;
+    const effMax = curMax + relax;
+    const ageLine = `<strong>Your Exact Age:</strong> ${res.years} Years, ${res.months} Months, ${res.days} Days`;
+
+    if (!curHasRange) {
+      outEl.className = "age-calc-output show info";
+      outEl.innerHTML = `${ageLine} (as on ${escapeHtml(formatDate(asOnEl.value))}).`;
+      return;
+    }
+
+    const tooYoung = res.years < curMin;
+    const tooOld = res.years > effMax || (res.years === effMax && (res.months > 0 || res.days > 0));
+
+    if (!tooYoung && !tooOld) {
+      outEl.className = "age-calc-output show ok";
+      outEl.innerHTML = `${ageLine}<br><strong>Eligible</strong> for ${curMin}–${effMax} years range${relax ? ` (including +${relax} yrs relaxation)` : ""}. Confirm final rules in official notice.`;
+    } else if (tooYoung) {
+      outEl.className = "age-calc-output show no";
+      outEl.innerHTML = `${ageLine}<br><strong>Below Minimum Age (${curMin} yrs)</strong> as on ${escapeHtml(formatDate(asOnEl.value))}.`;
+    } else {
+      outEl.className = "age-calc-output show no";
+      outEl.innerHTML = `${ageLine}<br><strong>Above Upper Limit (${effMax} yrs)</strong> as on ${escapeHtml(formatDate(asOnEl.value))}. Check official notice for additional relaxation.`;
+    }
+  };
+
+  btnEl.addEventListener("click", runCalc);
+  dobEl.addEventListener("change", () => { if (dobEl.value) runCalc(); });
+  asOnEl.addEventListener("change", () => { if (dobEl.value) runCalc(); });
+  catEl.addEventListener("change", () => { if (dobEl.value) runCalc(); });
+
+  return {
+    setPreset(min, max, asOn, label) {
+      curMin = min;
+      curMax = max;
+      curHasRange = true;
+      if (asOn) asOnEl.value = asOn;
+      const sub = container.querySelector(".age-calc-sub");
+      if (sub) sub.textContent = `${label}: ${min}–${max} yrs (General)`;
+      if (dobEl.value) runCalc();
+    }
+  };
+}
+
+function setupArticleAgeCalculator(article, currentPost) {
+  if (!article || article.querySelector(".age-calc-card")) return;
+  const path = window.location.pathname.toLowerCase();
+  const isJobOrAdmission = path.includes("/posts/jobs/") || path.includes("/posts/admission/");
+  if (!isJobOrAdmission) return;
+
+  const headings = Array.from(article.querySelectorAll("h2, h3"));
+  const ageHeading = headings.find((h) => /age\s*limit|eligibility/i.test(h.textContent));
+
+  const bodyText = article.textContent || "";
+  const rangeMatch = bodyText.match(/\b(1[6-9]|2[0-5])\s*(?:to|–|-)\s*(2[5-9]|3[0-9]|4[0-5])\s*years/i);
+  const minMatch = bodyText.match(/minimum\s*age[^0-9]{0,20}(\d{2})/i);
+  const maxMatch = bodyText.match(/maximum\s*age[^0-9]{0,30}(\d{2})/i);
+
+  let minAge = 18;
+  let maxAge = 37;
+  let hasRange = false;
+  if (rangeMatch) {
+    minAge = Number(rangeMatch[1]);
+    maxAge = Number(rangeMatch[2]);
+    hasRange = true;
+  } else if (minMatch && maxMatch) {
+    minAge = Number(minMatch[1]);
+    maxAge = Number(maxMatch[2]);
+    hasRange = true;
+  }
+
+  const card = document.createElement("section");
+  card.className = "age-calc-card";
+  card.setAttribute("aria-label", "Age Eligibility Calculator");
+
+  if (ageHeading) {
+    let insertAfter = ageHeading;
+    while (insertAfter.nextElementSibling && !/^H[1-3]$/.test(insertAfter.nextElementSibling.tagName) && !insertAfter.nextElementSibling.classList.contains("important-links-section")) {
+      insertAfter = insertAfter.nextElementSibling;
+    }
+    insertAfter.parentNode.insertBefore(card, insertAfter.nextSibling);
+  } else {
+    const imp = article.querySelector(".important-links-section") || article.querySelector(".disclaimer-box");
+    if (imp) article.insertBefore(card, imp);
+    else article.appendChild(card);
+  }
+
+  mountAgeCalculator(card, {
+    heading: `Age Calculator — ${(currentPost && currentPost.shortName) || "Check Eligibility"}`,
+    minAge,
+    maxAge,
+    hasRange,
+    asOnDate: "2026-08-01",
+    showFullLink: true
+  });
+}
+
+function setupStandaloneAgeCalculator() {
+  const node = document.getElementById("standalone-age-calc");
+  if (!node) return;
+  const api = mountAgeCalculator(node, {
+    heading: "Calculate Your Exact Age & Exam Eligibility",
+    minAge: 18,
+    maxAge: 37,
+    hasRange: true,
+    asOnDate: "2026-08-01",
+    showFullLink: false
+  });
+  document.querySelectorAll("[data-age-preset]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const [min, max, asOn] = (btn.getAttribute("data-age-preset") || "18,37,2026-08-01").split(",");
+      api.setPreset(Number(min), Number(max), asOn, btn.textContent.trim());
+    });
+  });
+}
+
 function updateYear() {
   document.querySelectorAll(".current-year").forEach((node) => {
     node.textContent = String(new Date().getFullYear());
@@ -835,6 +1030,7 @@ document.addEventListener("DOMContentLoaded", () => {
   renderDynamicImportantLinks();
   setupSearch();
   setupFullSearchPage();
+  setupStandaloneAgeCalculator();
   setupArticleEnhancements();
   setupMenuToggle();
   setupBrandHomeNavigation();

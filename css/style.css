@@ -2005,6 +2005,135 @@ footer a:hover {
   }
 }
 
+/* Integrated Exam Age Eligibility Calculator */
+.age-calc-card {
+  margin: 1rem 0 1.25rem;
+  padding: 1rem 1.1rem;
+  border: 1.5px solid #bfdbfe;
+  border-left: 4px solid var(--brand-blue);
+  border-radius: var(--radius-md);
+  background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
+}
+
+.age-calc-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  margin-bottom: 0.7rem;
+}
+
+.age-calc-head h3 {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--brand-navy);
+}
+
+.age-calc-sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.age-calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  gap: 0.65rem;
+  align-items: end;
+}
+
+.age-calc-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--brand-navy);
+  margin-bottom: 0.25rem;
+}
+
+.age-calc-field input,
+.age-calc-field select {
+  width: 100%;
+  min-height: 42px;
+  padding: 0.45rem 0.65rem;
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+  color: var(--text-main);
+  font-size: 0.9rem;
+  font-family: inherit;
+}
+
+.age-calc-btn {
+  min-height: 42px;
+  padding: 0.5rem 1rem;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--brand-navy);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  width: 100%;
+}
+
+.age-calc-btn:hover {
+  background: var(--brand-blue);
+}
+
+.age-calc-output {
+  margin-top: 0.75rem;
+  padding: 0.7rem 0.85rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  display: none;
+}
+
+.age-calc-output.show {
+  display: block;
+}
+
+.age-calc-output.ok {
+  background: #ecfdf5;
+  border: 1px solid #86efac;
+  color: #14532d;
+}
+
+.age-calc-output.no {
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #7f1d1d;
+}
+
+.age-calc-output.info {
+  background: #eff6ff;
+  border: 1px solid #93c5fd;
+  color: #1e3a8a;
+}
+
+.age-preset-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.9rem;
+}
+
+.age-preset-btn {
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  color: var(--brand-navy);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.age-preset-btn:hover {
+  background: var(--brand-blue-soft);
+  border-color: var(--brand-blue);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

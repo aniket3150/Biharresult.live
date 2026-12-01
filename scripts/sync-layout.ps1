@@ -51,6 +51,7 @@ return @"
           <li><a href="${prefix}entrance-exams.html">Entrance Exams</a></li>
           <li><a href="${prefix}scholarships.html">Scholarships</a></li>
           <li><a href="${prefix}state-exams.html">State-Wise Exams</a></li>
+          <li><a href="${prefix}age-calculator.html">Age Calculator</a></li>
           <li><a href="${prefix}search.html">Smart Search</a></li>
         </ul>
       </div>
