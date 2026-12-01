@@ -2375,6 +2375,162 @@ body {
   margin-top: 0;
 }
 
+/* Mobile 2-Column Optimization (Row 1: Latest Updates + Latest Result; Priority Deadlines Tablet/Desktop Only) */
+.mobile-top-result-card {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .container {
+    width: 96%;
+  }
+
+  .desktop-tablet-only {
+    display: none !important;
+  }
+
+  .mobile-top-result-card {
+    display: block;
+    border-top: 4px solid #047857;
+  }
+
+  .home-latest-card {
+    border-top: 4px solid var(--brand-navy);
+  }
+
+  .home-top-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+    align-items: stretch;
+  }
+
+  .home-top-grid .section-card {
+    padding: 0.65rem 0.58rem;
+    margin-bottom: 0;
+  }
+
+  .home-top-grid .section-head {
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.42rem;
+  }
+
+  .home-top-grid .section-title {
+    font-size: 0.9rem;
+    margin: 0;
+  }
+
+  .home-top-grid .section-kicker {
+    display: none;
+  }
+
+  .home-top-grid .update-item-title,
+  .home-top-grid .category-panel-list a {
+    font-size: 0.78rem;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  .home-top-grid .updates-list li,
+  .home-top-grid .category-panel-list li {
+    padding: 0.45rem 0;
+    border-left: 0;
+  }
+
+  .home-top-grid .updates-list li:hover {
+    padding-left: 0;
+  }
+
+  .home-top-grid .meta-row {
+    font-size: 0.68rem;
+    gap: 0.25rem 0.4rem;
+    margin-top: 0.18rem;
+  }
+
+  .home-top-grid .update-detail-link {
+    display: none;
+  }
+
+  .home-top-grid .status-badge,
+  .home-top-grid .state-pill {
+    font-size: 0.64rem;
+    padding: 0.1rem 0.36rem;
+  }
+
+  /* 2-Column Compact Category Panels on Mobile */
+  .category-panels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+
+  .category-panel-head {
+    padding: 0.52rem 0.58rem;
+  }
+
+  .category-panel-head h3 {
+    font-size: 0.84rem;
+  }
+
+  .category-panel-list {
+    padding: 0.25rem 0.55rem 0.45rem;
+  }
+
+  .category-panel-list li {
+    padding: 0.4rem 0;
+  }
+
+  .category-panel-list a {
+    font-size: 0.77rem;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  .category-panel-list .meta-row {
+    font-size: 0.67rem;
+    gap: 0.25rem 0.35rem;
+  }
+
+  .category-panel-list .status-badge,
+  .category-panel-list .state-pill {
+    font-size: 0.62rem;
+    padding: 0.08rem 0.34rem;
+  }
+
+  .category-panel-foot {
+    padding: 0.45rem 0.55rem;
+  }
+
+  .category-panel-foot .inline-btn {
+    width: 100%;
+    text-align: center;
+    font-size: 0.76rem;
+    padding: 0.4rem 0.5rem;
+    min-height: 36px;
+  }
+
+  /* Hide duplicate Latest Results panel in Updates by Category on mobile since it's already Row 1 Col 2 */
+  #latest-results.category-panel {
+    display: none;
+  }
+
+  .pan-india-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+
+  .state-card {
+    padding: 0.68rem 0.65rem;
+  }
+
+  .state-card strong {
+    font-size: 0.84rem;
+  }
+
+  .state-card span {
+    font-size: 0.72rem;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
