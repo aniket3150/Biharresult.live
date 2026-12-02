@@ -1,0 +1,645 @@
+{
+  "schemaVersion": 1,
+  "id": "132",
+  "slug": "national-scholarship-portal-nsp-2026-27-otr-registration",
+  "title": "National Scholarship Portal (NSP) 2026–27: OTR Registration, Central & State Schemes",
+  "articleTitle": "National Scholarship Portal (NSP) 2026–27: OTR Registration, Central & State Schemes",
+  "summary": "Apply for Central Sector, Pre-Matric, Post-Matric, UGC & AICTE scholarships on scholarships.gov.in with One-Time Registration (OTR), eligibility & documents.",
+  "primaryCategory": "scholarships",
+  "categories": [
+    "scholarships"
+  ],
+  "tags": [
+    "Scholarships",
+    "NSP"
+  ],
+  "status": "Registration Active",
+  "badge": "NSP Official Portal",
+  "priority": true,
+  "publishedDate": "2026-12-02",
+  "updatedDate": "2026-12-02",
+  "organization": "National Scholarship Portal (Ministry of Electronics & IT, Govt. of India)",
+  "shortName": "NSP",
+  "state": "All India",
+  "canonicalUrl": "https://biharresult.live/posts/scholarships/national-scholarship-portal-nsp-2026-27-otr-registration.html",
+  "relativeUrl": "posts/scholarships/national-scholarship-portal-nsp-2026-27-otr-registration.html",
+  "officialWebsite": "https://scholarships.gov.in/",
+  "keywords": [
+    "NSP Scholarship 2026-27",
+    "National Scholarship Portal OTR",
+    "scholarships.gov.in",
+    "Central Sector Scholarship"
+  ],
+  "sections": [
+    "Important Highlights",
+    "Important Dates",
+    "Application Fee",
+    "Vacancy Details",
+    "Eligibility & Key Requirements",
+    "Selection Process",
+    "How to Apply / Check Official Update",
+    "Frequently Asked Questions",
+    "Some Useful Important Links"
+  ],
+  "quickActions": {
+    "applyUrl": "https://scholarships.gov.in/",
+    "applyLabel": "Apply Online / Official Form",
+    "notificationUrl": "https://scholarships.gov.in/",
+    "notificationLabel": "Download Official Notification",
+    "officialUrl": "https://scholarships.gov.in/",
+    "officialLabel": "NSP Official Website"
+  },
+  "links": [
+    {
+      "label": "Apply Online / Official Form",
+      "action": "Click Here",
+      "url": "https://scholarships.gov.in/",
+      "type": "apply",
+      "host": "scholarships.gov.in"
+    },
+    {
+      "label": "Download Official Notification",
+      "action": "Click Here",
+      "url": "https://scholarships.gov.in/",
+      "type": "notification",
+      "host": "scholarships.gov.in"
+    },
+    {
+      "label": "Check Latest Sarkari Result",
+      "action": "Click Here",
+      "url": "https://biharresult.live/latest-result.html",
+      "type": "internal"
+    },
+    {
+      "label": "NSP Official Website",
+      "action": "Click Here",
+      "url": "https://scholarships.gov.in/",
+      "type": "official",
+      "host": "scholarships.gov.in"
+    },
+    {
+      "label": "Click Here",
+      "url": "https://scholarships.gov.in/",
+      "type": "other",
+      "host": "scholarships.gov.in"
+    },
+    {
+      "label": "Click Here",
+      "url": "https://biharresult.live/latest-result.html",
+      "type": "internal"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Published:",
+          "bold": true
+        },
+        {
+          "text": " 2026-12-02 | "
+        },
+        {
+          "text": "Updated:",
+          "bold": true
+        },
+        {
+          "text": " 2026-12-02"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "The National Scholarship Portal (NSP) is the official Government of India single-window portal for Pre-Matric, Post-Matric, Merit-cum-Means, Central Sector, UGC, and AICTE scholarship schemes. Students across India must complete One-Time Registration (OTR) with Aadhaar face authentication before applying for individual schemes on scholarships.gov.in."
+        }
+      ]
+    },
+    {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "One-Time Registration (OTR) is mandatory on scholarships.gov.in for all new and renewal scholarship applications. Never share your OTP or pay unofficial agents.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Important Highlights"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Issuing Authority"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "National Scholarship Portal (MeitY, Government of India)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Category"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Scholarships (Central, UGC, AICTE & State Schemes)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Coverage"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "All India (including Bihar & all States/UTs)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Registration System"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Mandatory One-Time Registration (OTR) via Aadhaar"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Disbursal Mode"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Direct Benefit Transfer (DBT) to Aadhaar-seeded bank account"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Official Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "https://scholarships.gov.in/"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Important Dates"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "OTR Registration"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Open Year-Round on scholarships.gov.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Scheme-Wise Application & Renewal Deadlines"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Check exact closing dates per scheme on NSP portal"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Institute & District Verification"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "As per respective Ministry/Department schedule on NSP"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Application Fee"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Registration & Application Fee"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "₹0 (Completely Free on Official Portal)"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Vacancy Details"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Central Sector Scheme (CSSS)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "For Class 12th top percentile meritorious college/university students"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Pre-Matric & Post-Matric Schemes"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "For eligible SC, ST, OBC, EBC, Minority & PwD students"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "UGC & AICTE Scholarships"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Ishan Uday, Pragati (Girls), Saksham (PwD) & Swanath schemes"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "NMMS Scholarship"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "National Means-cum-Merit Scholarship for meritorious Class 9–12 students"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Eligibility & Key Requirements"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Applicant must be an Indian citizen enrolled in a recognized school, college, or university listed on NSP."
+          }
+        ],
+        [
+          {
+            "text": "Valid Aadhaar number (or EID for eligible minors) and an Aadhaar-seeded active bank account are required for DBT."
+          }
+        ],
+        [
+          {
+            "text": "Family annual income limits, minimum previous exam percentage, and category rules vary by scheme — verify exact scheme guidelines on scholarships.gov.in."
+          }
+        ],
+        [
+          {
+            "text": "Required Documents: Aadhaar Card, latest Income Certificate, Caste/Category Certificate (if applicable), Domicile Certificate, previous marksheet, Bonafide Student Certificate, and institutional fee receipt."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Selection Process"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Online OTR generation and scheme application submission on scholarships.gov.in."
+          }
+        ],
+        [
+          {
+            "text": "Level-1 verification by the Institute Nodal Officer (INO)."
+          }
+        ],
+        [
+          {
+            "text": "Level-2 verification by District / State / Ministry Nodal Officer and PFMS bank validation."
+          }
+        ],
+        [
+          {
+            "text": "Final merit selection (where applicable) and Direct Benefit Transfer (DBT) to the student's Aadhaar-linked bank account."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How to Apply / Check Official Update"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Visit the official National Scholarship Portal at https://scholarships.gov.in/."
+          }
+        ],
+        [
+          {
+            "text": "Click on 'Students' and complete One-Time Registration (OTR) using Aadhaar e-KYC / Face Authentication."
+          }
+        ],
+        [
+          {
+            "text": "Log in using your generated OTR ID and password, then select 'Apply for Scholarship'."
+          }
+        ],
+        [
+          {
+            "text": "Fill academic, demographic, and institution details accurately and upload required certificates."
+          }
+        ],
+        [
+          {
+            "text": "Submit the application and take a printout for Institute Nodal Officer verification."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What is OTR on National Scholarship Portal (NSP)?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "OTR (One-Time Registration) is a unique 14-digit student ID generated via Aadhaar on scholarships.gov.in that remains valid across your entire academic career."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Is there any fee to apply on scholarships.gov.in?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "No. Registration and application submission on the official National Scholarship Portal are completely free."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "How is the scholarship money transferred?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Approved scholarship amounts are sent directly via Direct Benefit Transfer (DBT) into the student's Aadhaar-seeded bank account through PFMS."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Apply Online / Official Form"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://scholarships.gov.in/"
+              },
+              {
+                "text": " NSP Official Portal"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Download Official Notification"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://scholarships.gov.in/"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "NSP Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://scholarships.gov.in/"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "disclaimer",
+      "runs": [
+        {
+          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+        }
+      ]
+    }
+  ],
+  "contentHash": "73ccf35ae6d229bd"
+}

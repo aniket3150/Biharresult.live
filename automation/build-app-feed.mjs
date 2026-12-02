@@ -18,7 +18,9 @@ export const APP_CATEGORIES = [
   { id: "admissions", name: "Admissions", topic: "admissions", folder: "admission" },
   { id: "university", name: "University", topic: "university", folder: "university" },
   { id: "answer-keys", name: "Answer Keys", topic: "answer_keys", folder: "answer-key" },
-  { id: "syllabus", name: "Syllabus", topic: "syllabus", folder: "syllabus" }
+  { id: "syllabus", name: "Syllabus", topic: "syllabus", folder: "syllabus" },
+  { id: "scholarships", name: "Scholarships", topic: "scholarships", folder: "scholarships" },
+  { id: "sarkari-yojana", name: "Sarkari Yojana", topic: "sarkari_yojana", folder: "sarkari-yojana" }
 ];
 
 const FOLDER_TO_CATEGORY = new Map(
@@ -90,6 +92,10 @@ function resolveCategories(post) {
       add("answer-keys");
     } else if (tag === "syllabus") {
       add("syllabus");
+    } else if (tag === "scholarship" || tag === "scholarships") {
+      add("scholarships");
+    } else if (tag === "sarkari yojana" || tag === "sarkari yojna" || tag === "yojana" || tag === "government scheme") {
+      add("sarkari-yojana");
     }
   }
 

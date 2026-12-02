@@ -9,6 +9,12 @@ function inferSection(title, wpCategoryIds = []) {
   const t = title.toLowerCase();
   const hasCat = (id) => Array.isArray(wpCategoryIds) && wpCategoryIds.includes(id);
 
+  if (t.includes("scholarship") || t.includes("kanya utthan") || t.includes("medhasoft") || hasCat(9)) {
+    return { folder: "scholarships", category: "Scholarships", breadcrumbName: "Scholarships", breadcrumbUrl: "scholarships.html" };
+  }
+  if (t.includes("yojana") || t.includes("yojna") || t.includes("pm kisan") || t.includes("ayushman") || hasCat(8)) {
+    return { folder: "sarkari-yojana", category: "Sarkari Yojana", breadcrumbName: "Scholarships", breadcrumbUrl: "scholarships.html" };
+  }
   if (t.includes("answer key") || hasCat(4)) {
     return { folder: "answer-key", category: "Answer Key", breadcrumbName: "Answer Key", breadcrumbUrl: "answer-key.html" };
   }

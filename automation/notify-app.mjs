@@ -18,7 +18,9 @@ const NOTIFICATION_TITLES = {
   "admissions": "New Admission Update!",
   "university": "University Update!",
   "answer-keys": "New Answer Key Released!",
-  "syllabus": "New Syllabus Update!"
+  "syllabus": "New Syllabus Update!",
+  "scholarships": "New Scholarship Update!",
+  "sarkari-yojana": "New Sarkari Yojana Update!"
 };
 
 function base64Url(input) {
