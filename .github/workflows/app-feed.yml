@@ -51,7 +51,7 @@ jobs:
       - name: Commit and push updated JSON feed
         run: |
           git config user.name "biharresult-automation[bot]"
-          git config user.email "official.biharresult@gmail.com"
+          git config user.email "support@biharresult.live"
           git add api/app/v1/ automation/state/app-notified.json
           if git diff --cached --quiet; then
             echo "Feed unchanged; nothing to commit."
@@ -88,7 +88,7 @@ jobs:
           git add automation/state/app-notified.json
           if ! git diff --cached --quiet; then
             git config user.name "biharresult-automation[bot]"
-            git config user.email "official.biharresult@gmail.com"
+            git config user.email "support@biharresult.live"
             git commit -m "chore(app-notify): update push notification ledger [skip ci]"
             git push origin main
           fi
