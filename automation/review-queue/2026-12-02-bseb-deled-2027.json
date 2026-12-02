@@ -1,0 +1,153 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/bseb-deled-2027/",
+    "officialUrlHint": "https://deledregistration.cbrt.co.in/register",
+    "title": "Bihar BSEB DElEd 2027 Online Form",
+    "slug": "bseb-deled-2027",
+    "publishedDate": "2026-12-01",
+    "modifiedDate": "2026-12-01",
+    "excerpt": "Bihar BSEB DElEd 2027 Online Form — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "01 December 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "10 December 2026"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "10 December 2026"
+        ],
+        [
+          "1st Dummy Admit Card",
+          "Notify Later"
+        ],
+        [
+          "1st Dummy Admit Card Correction Date",
+          "Notify Later"
+        ],
+        [
+          "2nd Dummy Admit Card",
+          "Notify Later"
+        ],
+        [
+          "2nd Dummy Admit Card Correction Date",
+          "Notify Later"
+        ],
+        [
+          "Exam Date",
+          "Notify Later"
+        ],
+        [
+          "Admit Card",
+          "Before Exam"
+        ],
+        [
+          "Result Date",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General, EBC, EWS, BC",
+          "₹ 960/-"
+        ],
+        [
+          "For SC / ST, Divyang",
+          "₹ 760/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "17 Years"
+        ],
+        [
+          "Maximum Age",
+          "NA Years"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "01 January 2027",
+      "totalVacancies": null,
+      "vacancyDetails": [],
+      "eligibility": [],
+      "selectionProcess": [
+        "Online Examination Written Examination"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://deledregistration.cbrt.co.in/register",
+        "notificationPdfUrl": null,
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "http://biharboardonline.bihar.gov.in/",
+        "allCandidates": [
+          {
+            "label": "Apply Online",
+            "url": "https://deledregistration.cbrt.co.in/register",
+            "isPdf": false
+          },
+          {
+            "label": "Apply Online",
+            "url": "https://deledregistration.cbrt.co.in/login",
+            "isPdf": false
+          },
+          {
+            "label": "Bihar BSEB Official Website",
+            "url": "http://biharboardonline.bihar.gov.in/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "folder": "admission",
+    "category": "Admission",
+    "breadcrumbName": "Admissions",
+    "breadcrumbUrl": "admission.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": {
+      "key": "BSEB",
+      "name": "Bihar School Examination Board (BSEB)",
+      "state": "Bihar",
+      "url": "https://biharboardonline.bihar.gov.in/",
+      "keywords": [
+        "bseb",
+        "bihar board",
+        "matric",
+        "inter",
+        "deled",
+        "stet",
+        "ofss"
+      ]
+    },
+    "officialUrl": "https://deledregistration.cbrt.co.in/register",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-02T06:41:54.791Z",
+    "reasons": [
+      "Official URL domain not on allowlist: https://deledregistration.cbrt.co.in/register"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official URL domain not on allowlist: https://deledregistration.cbrt.co.in/register"
+  ]
+}

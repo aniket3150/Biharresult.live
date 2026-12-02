@@ -1,0 +1,207 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/upsssc-health-worker-2026/",
+    "officialUrlHint": "https://upsssc.gov.in/ViewPdf.aspx?3Fpv4yEMpLXa+3rBWLEtNMOj+x7Hm3NKmCdRxVL4Qyo=",
+    "title": "UPSSSC Female Health Worker 2024 Final Result",
+    "slug": "upsssc-health-worker-2026",
+    "publishedDate": "2026-12-02",
+    "modifiedDate": "2026-12-02",
+    "excerpt": "UPSSSC Female Health Worker 2024 Final Result — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Application Start",
+          "28 October 2024"
+        ],
+        [
+          "Last Date for Apply Online",
+          "27 November 2024"
+        ],
+        [
+          "Last Date Pay Exam Fee",
+          "27 November 2024"
+        ],
+        [
+          "Last Date Correction",
+          "04 December 2024"
+        ],
+        [
+          "Exam Date",
+          "11 January 2026"
+        ],
+        [
+          "Exam City Details",
+          "01 January 2026"
+        ],
+        [
+          "Admit Card",
+          "07 January 2026"
+        ],
+        [
+          "Answer Key",
+          "16 April 2026"
+        ],
+        [
+          "Result Declared Date",
+          "24 August 2026"
+        ],
+        [
+          "DV Document Upload",
+          "27 August 2026"
+        ],
+        [
+          "Final Result",
+          "01 December 2026 Available Now"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General, OBC, EWS",
+          "₹ 25/-"
+        ],
+        [
+          "For SC, ST, PH",
+          "₹ 25/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "For Minimum Age",
+          "21 Years"
+        ],
+        [
+          "For Maximum Age",
+          "40 Years"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "01 July 2024",
+      "totalVacancies": "5272 Post",
+      "vacancyDetails": [],
+      "eligibility": [],
+      "selectionProcess": [
+        "Written Exam. Typing Test. Document Verification. Medical Examination."
+      ],
+      "officialLinks": {
+        "applyUrl": "https://upsssc.gov.in//AllNotifications.aspx",
+        "notificationPdfUrl": "https://upsssc.gov.in/ViewPdf.aspx?3Fpv4yEMpLXa+3rBWLEtNMOj+x7Hm3NKmCdRxVL4Qyo=",
+        "admitCardUrl": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
+        "resultUrl": "https://upsssc.gov.in/ViewPdf.aspx?0IfZYT5PbCRFqJkrftU+5wynnNv24dkbIDwh3zkJsj4=",
+        "answerKeyUrl": "https://upsssc.gov.in//ViewPdf.aspx?wmitehIaId11up5AvNh7t+h0IENwDGBTByhSMOVNjiU=",
+        "officialWebsiteUrl": "https://upsssc.gov.in/",
+        "allCandidates": [
+          {
+            "label": "Download Final Result",
+            "url": "https://upsssc.gov.in/ViewPdf.aspx?0IfZYT5PbCRFqJkrftU+5wynnNv24dkbIDwh3zkJsj4=",
+            "isPdf": false
+          },
+          {
+            "label": "Online DV Document Upload Link",
+            "url": "https://upsssc.gov.in/Modify/Applicant_Login_DocUploadForDV.aspx?ID=DV",
+            "isPdf": false
+          },
+          {
+            "label": "Check DV Document Upload Notice",
+            "url": "https://upsssc.gov.in/ViewPdf.aspx?3Fpv4yEMpLXa+3rBWLEtNMOj+x7Hm3NKmCdRxVL4Qyo=",
+            "isPdf": false
+          },
+          {
+            "label": "Download Result",
+            "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=159&Result_Type=M&Exam_Code=5&Advt_Code=565&Dept_Code=553&Post_Code=1&OnlyIntview=No",
+            "isPdf": false
+          },
+          {
+            "label": "Check Result Notice",
+            "url": "https://upsssc.gov.in/ViewPdf.aspx?2bFC6yrhmOlUe/POnKU6z0n4SiCiVWvcLhZTMhg9Ero=",
+            "isPdf": false
+          },
+          {
+            "label": "Download Revised Question Paper With Answer Key",
+            "url": "https://upsssc.gov.in//ViewPdf.aspx?wmitehIaId11up5AvNh7t+h0IENwDGBTByhSMOVNjiU=",
+            "isPdf": false
+          },
+          {
+            "label": "Online Objection Link",
+            "url": "https://examqp.com/upssscHealthWorkFv01/last_QP.aspx",
+            "isPdf": false
+          },
+          {
+            "label": "Download Admit Card",
+            "url": "https://upsssc.gov.in/upssscadmitcard/admitCard.aspx?ID=MAIN",
+            "isPdf": false
+          },
+          {
+            "label": "Download Exam City Details",
+            "url": "https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=MAIN&L=ac",
+            "isPdf": false
+          },
+          {
+            "label": "Check Exam City Notice",
+            "url": "https://upsssc.gov.in//ViewPdf.aspx?ZngbXAC83fOTkrd+EYS4JQdw9G71H83jXzD0skBltG4=",
+            "isPdf": false
+          },
+          {
+            "label": "Check Exam Date Notice",
+            "url": "https://upsssc.gov.in//ViewPdf.aspx?UX33xFszzGSdptykZo83fwRuqIf5zjMWWONVJ2VGjzQ=",
+            "isPdf": false
+          },
+          {
+            "label": "Apply Online",
+            "url": "https://upsssc.gov.in//AllNotifications.aspx",
+            "isPdf": false
+          },
+          {
+            "label": "Official Website",
+            "url": "https://upsssc.gov.in/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "folder": "results",
+    "category": "Result",
+    "breadcrumbName": "Latest Result",
+    "breadcrumbUrl": "latest-result.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": {
+      "key": "SSC",
+      "name": "Staff Selection Commission (SSC)",
+      "state": "All India",
+      "url": "https://ssc.gov.in/",
+      "keywords": [
+        "ssc",
+        "cgl",
+        "chsl",
+        "mts",
+        "gd constable",
+        "cpo",
+        "ssc je"
+      ]
+    },
+    "officialUrl": "https://upsssc.gov.in/ViewPdf.aspx?3Fpv4yEMpLXa+3rBWLEtNMOj+x7Hm3NKmCdRxVL4Qyo=",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-02T06:40:10.441Z",
+    "reasons": [
+      "Official portal unreachable (fetch failed)"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (fetch failed)"
+  ]
+}

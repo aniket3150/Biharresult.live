@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 2,
+  "id": "31",
+  "slug": "bihar-board-10th-12th-2nd-dummy-admit-card-2027",
+  "title": "Bihar Board 2027 Second Dummy Admit Card: Official Check",
+  "articleTitle": "Bihar Board 2027 Second Dummy Admit Card: Official Check",
+  "summary": "BSEB dummy admit cards are for checking candidate details before final issue. Verify access and correction dates on the official 2027 exam portal.",
+  "primaryCategory": "admit-cards",
+  "categories": [
+    "admit-cards",
+    "bihar-board"
+  ],
+  "tags": [
+    "Admit Card",
+    "Bihar Board"
+  ],
+  "status": "School Verification",
+  "lifecycleStatus": "ADMIT_CARD_RELEASED",
+  "badge": "Check with school / BSEB",
+  "priority": true,
+  "publishedDate": "2026-11-26",
+  "updatedDate": "2026-11-30",
+  "organization": "Bihar School Examination Board",
+  "shortName": "BSEB",
+  "state": "Bihar",
+  "sector": "Board Exams",
+  "qualification": "Check Official Notice",
+  "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-2nd-dummy-admit-card-2027.html",
+  "relativeUrl": "posts/admit-card/bihar-board-10th-12th-2nd-dummy-admit-card-2027.html",
+  "officialWebsite": "https://biharboardonline.bihar.gov.in/",
+  "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
+  "keywords": [
+    "Bihar Board 2nd Dummy Admit Card 2027",
+    "BSEB 10th Dummy Admit Card",
+    "BSEB 12th Dummy Admit Card",
+    "Bihar Board Class 10 Dummy Admit Card",
+    "Bihar Board Class 12 Dummy Admit Card",
+    "BSEB Dummy Registration Card 2027"
+  ],
+  "sections": [
+    "What Students Should Do",
+    "Frequently Asked Questions",
+    "Official Links"
+  ],
+  "quickActions": {
+    "officialUrl": "https://exam.biharboardonline.org/",
+    "officialLabel": "BSEB 2027 examination portal"
+  },
+  "links": [
+    {
+      "label": "BSEB 2027 examination portal",
+      "url": "https://exam.biharboardonline.org/",
+      "type": "official",
+      "host": "exam.biharboardonline.org"
+    },
+    {
+      "label": "BSEB official website",
+      "url": "https://biharboardonline.com/",
+      "type": "official",
+      "host": "biharboardonline.com"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Updated:",
+          "bold": true
+        },
+        {
+          "text": " 30 November 2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Bihar School Examination Board uses dummy admit cards so students and schools can check examination details and request corrections before final admit cards are issued. This page does not reproduce an unverified correction deadline. Students should confirm the current 2027 notice and school instructions on the official portal."
+        }
+      ]
+    },
+    {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "Use the BSEB portal or school login for the current dummy-card notice and correction instructions.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "What Students Should Do"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Open the official BSEB examination portal or contact the school that registered you."
+          }
+        ],
+        [
+          {
+            "text": "Check spelling, date of birth, photograph, subjects, and other printed details."
+          }
+        ],
+        [
+          {
+            "text": "Report any correction to the school or board using the deadline in the official notice."
+          }
+        ],
+        [
+          {
+            "text": "Do not treat a dummy card as the final examination admit card."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Dates and access steps can change by notice. Use the 2027 session notice for the current process."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Is a dummy admit card the final Bihar Board exam admit card?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "No. It is used to check details before the final admit card."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "How do I correct a mistake?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Follow the correction process and deadline in the current BSEB notice, usually through the school."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Where should I check the 2027 status?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Use the official BSEB exam portal or contact your registered school."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Official Links"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "BSEB 2027 examination portal",
+            "href": "https://exam.biharboardonline.org/"
+          }
+        ],
+        [
+          {
+            "text": "BSEB official website",
+            "href": "https://biharboardonline.com/"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "disclaimer",
+      "runs": [
+        {
+          "text": "BiharResult.Live is an informational website. Confirm current details with the issuing authority."
+        }
+      ]
+    }
+  ],
+  "contentHash": "83b9e91dac59be60"
+}

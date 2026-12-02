@@ -1,0 +1,136 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/railway-rrc-nr-apprentice-2026/",
+    "officialUrlHint": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
+    "title": "Railway RRC NR Apprentice Online Form 2026 (4651 Posts)",
+    "slug": "railway-rrc-nr-apprentice-2026",
+    "publishedDate": "2026-12-02",
+    "modifiedDate": "2026-12-02",
+    "excerpt": "Railway RRC NR Apprentice Online Form 2026 (4651 Posts) — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "11 November 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "11 December 2026"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "11 December 2026"
+        ],
+        [
+          "Result / Score Card",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General/ OBC/ EWS",
+          "₹ 100/-"
+        ],
+        [
+          "For SC/ ST/ PH Female",
+          "₹ 00/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "15 Year"
+        ],
+        [
+          "Maximum Age",
+          "24 Year"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "11 December 2026",
+      "totalVacancies": "4651 Posts",
+      "vacancyDetails": [
+        [
+          "RRC NR Apprentice",
+          "4651 Posts"
+        ]
+      ],
+      "eligibility": [],
+      "selectionProcess": [
+        "Based On Merit List"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://app.rrcnr.org/",
+        "notificationPdfUrl": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://rrcnr.org/",
+        "allCandidates": [
+          {
+            "label": "Apply Online Link",
+            "url": "https://app.rrcnr.org/",
+            "isPdf": false
+          },
+          {
+            "label": "Check Official Notification",
+            "url": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Railway RRC NR Official Website",
+            "url": "https://rrcnr.org/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": {
+      "key": "RRB",
+      "name": "Railway Recruitment Boards / Cells (RRB / RRC)",
+      "state": "All India",
+      "url": "https://indianrailways.gov.in/",
+      "keywords": [
+        "rrb",
+        "rrc",
+        "railway",
+        "ntpc",
+        "alp",
+        "group d",
+        "rpf",
+        "cen ",
+        "apprentice"
+      ]
+    },
+    "officialUrl": "https://rrcnr.org/downloads/Notification_Act_Appretice_2026.pdf",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-02T06:41:29.611Z",
+    "reasons": [
+      "Official portal returned HTTP 403"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 403"
+  ]
+}

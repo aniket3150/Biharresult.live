@@ -1,0 +1,127 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/exim-bank-mt-manager-2026/",
+    "officialUrlHint": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026.pdf",
+    "title": "Exim Bank Management Trainee, Manager Online Form 2026",
+    "slug": "exim-bank-mt-manager-2026",
+    "publishedDate": "2026-12-02",
+    "modifiedDate": "2026-12-02",
+    "excerpt": "Exim Bank Management Trainee, Manager Online Form 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "27 November 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "11 December 2026"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "11 December 2026"
+        ],
+        [
+          "Exam Date",
+          "Notify Later"
+        ],
+        [
+          "Admit Card",
+          "Before Exam"
+        ],
+        [
+          "Result Date",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General/ OBC",
+          "₹ 600/-"
+        ],
+        [
+          "For SC/ ST/ PwBD/ EWS",
+          "₹ 100/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [],
+      "ageAsOn": null,
+      "totalVacancies": "120 Posts",
+      "vacancyDetails": [
+        [
+          "Management Trainee (MT)",
+          "90"
+        ],
+        [
+          "Manager",
+          "30"
+        ],
+        [
+          "Management Trainee (MT)",
+          "Candidates must have secured minimum 60% aggregate marks or equivalent CGPA in Graduation, which should be a full-time course of at least 3 years duration."
+        ]
+      ],
+      "eligibility": [
+        "Management Trainee (MT): Candidates must have secured minimum 60% aggregate marks or equivalent CGPA in Graduation, which should be a full-time course of at least 3 years duration."
+      ],
+      "selectionProcess": [
+        "Written Exam Interview"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://ibpsreg.ibps.in/iebmtmnov26/",
+        "notificationPdfUrl": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026.pdf",
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://www.eximbankindia.in/",
+        "allCandidates": [
+          {
+            "label": "Apply Online Link",
+            "url": "https://ibpsreg.ibps.in/iebmtmnov26/",
+            "isPdf": false
+          },
+          {
+            "label": "Download Official Notification",
+            "url": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Exim Bank Official Website",
+            "url": "https://www.eximbankindia.in/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": null,
+    "officialUrl": "https://ibpsreg.ibps.in/iebmtmnov26/",
+    "verifiedLinks": {
+      "applyUrl": "https://ibpsreg.ibps.in/iebmtmnov26/"
+    },
+    "verifiedAt": "2026-12-02T06:41:30.050Z",
+    "reasons": [
+      "Discovered via secondary source without recognized authority directory match (routed for human review)"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Discovered via secondary source without recognized authority directory match (routed for human review)"
+  ]
+}

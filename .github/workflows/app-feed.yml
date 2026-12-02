@@ -1,0 +1,94 @@
+name: Build Android App Feed & Push Notifications
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "posts/**"
+      - "js/posts-data.js"
+      - "*.html"
+      - "automation/build-app-feed.mjs"
+      - "automation/lib/app-feed-parse.mjs"
+  workflow_run:
+    workflows: ["Daily Content Automation & Hostinger Deploy"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      dry_run_notify:
+        description: "Preview push notifications without sending"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-app-feed
+  cancel-in-progress: false
+
+jobs:
+  build-and-notify:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Build Android app JSON feed from website content
+        run: node automation/build-app-feed.mjs
+
+      - name: Commit and push updated JSON feed
+        run: |
+          git config user.name "biharresult-automation[bot]"
+          git config user.email "support@biharresult.live"
+          git add api/app/v1/ automation/state/app-notified.json
+          if git diff --cached --quiet; then
+            echo "Feed unchanged; nothing to commit."
+            echo "FEED_PUSHED=false" >> "$GITHUB_ENV"
+          else
+            git commit -m "chore(app-feed): sync Android JSON feed [skip ci]"
+            git push origin main
+            echo "FEED_PUSHED=true" >> "$GITHUB_ENV"
+          fi
+
+      - name: Wait for Hostinger deploy to serve updated manifest
+        if: ${{ env.FEED_PUSHED == 'true' }}
+        run: |
+          EXPECTED_HASH=$(node -e 'const m=require("./api/app/v1/manifest.json"); console.log(m.indexHash);')
+          for i in $(seq 1 12); do
+            LIVE_HASH=$(curl -fsSL "https://biharresult.live/api/app/v1/manifest.json?t=$(date +%s)" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{console.log(JSON.parse(s).indexHash||"")}catch{console.log("")}})')
+            echo "Attempt $i: expected=$EXPECTED_HASH live=$LIVE_HASH"
+            if [ "$LIVE_HASH" = "$EXPECTED_HASH" ]; then
+              echo "Live feed verified!"
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "::warning::Hostinger CDN had not yet updated manifest after 180s; proceeding cautiously."
+
+      - name: Send FCM push notifications for genuinely new posts
+        env:
+          FCM_SERVICE_ACCOUNT_JSON: ${{ secrets.FCM_SERVICE_ACCOUNT_JSON }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run_notify || false }}
+        run: node automation/notify-app.mjs
+
+      - name: Persist notification ledger
+        run: |
+          git add automation/state/app-notified.json
+          if ! git diff --cached --quiet; then
+            git config user.name "biharresult-automation[bot]"
+            git config user.email "support@biharresult.live"
+            git commit -m "chore(app-notify): update push notification ledger [skip ci]"
+            git push origin main
+          fi

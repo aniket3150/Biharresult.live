@@ -1,0 +1,187 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/upsc-13-2026-various-posts-2026/",
+    "officialUrlHint": "https://www.upsc.gov.in/sites/default/files/AdvtNo-13-2026-Engl-131126_0.pdf",
+    "title": "UPSC 13/2026 Various Posts Online Form 2026",
+    "slug": "upsc-13-2026-various-posts-2026",
+    "publishedDate": "2026-12-02",
+    "modifiedDate": "2026-12-02",
+    "excerpt": "UPSC 13/2026 Various Posts Online Form 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": "13/2026",
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "14 November 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "04 December 2026"
+        ],
+        [
+          "Fee Payment Last Date",
+          "04 December 2026"
+        ],
+        [
+          "Exam Date",
+          "Notify Later"
+        ],
+        [
+          "Admit Card",
+          "Before Exam"
+        ],
+        [
+          "Result Date",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General / OBC / EWS",
+          "₹ 25/-"
+        ],
+        [
+          "For SC / ST / All Female",
+          "₹ 00/-"
+        ],
+        [
+          "For PH",
+          "₹ 00/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "Post Wise"
+        ],
+        [
+          "Maximum Age",
+          "Post Wise Check Notification…Click Here"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "02 October 2026",
+      "totalVacancies": "13 Posts",
+      "vacancyDetails": [
+        [
+          "Dental Surgeon",
+          "05"
+        ],
+        [
+          "Ayurveda Physician",
+          "02"
+        ],
+        [
+          "Homeopathic Physician",
+          "01"
+        ],
+        [
+          "Scientist B",
+          "05"
+        ],
+        [
+          "Dental Surgeon",
+          "Candidates must possess a recognized Bachelor of Dental Surgery (BDS) degree or an eligible dental qualification under the Dentists Act, 1948. Candidates with foreign dental qualifications must meet the prescribed eligibility conditions, including passing the Screening Test Examination, wherever applicable. They must also be registered with any State Dental Council or Tribunal in India and complete the Compulsory Rotating Internship (CRI) before appointment."
+        ],
+        [
+          "Ayurveda Physician",
+          "Candidates must possess a Degree in Ayurveda from a recognized university or institution approved under the Indian Medicine Central Council Act, 1970. They must also be enrolled in the Central or State Register for Indian Medicine."
+        ],
+        [
+          "Homeopathic Physician",
+          "Degree in Homoeopathy of a Recognised University/Statutory State Board /Council or equivalent recognised under the Homoeopathic Central Council Act, 1973 (59 of 1973). Enrolment on the Central Register of Homoeopathy or State Register of Homoeopathy."
+        ],
+        [
+          "Scientist B",
+          "Master’s Degree in Botany or Horticulture or Chemistry (Organic) from a recognised University or Institute. DESIRABLE QUALIFICATIONS : Doctorate in Botany or Horticulture or Chemistry (Organic) from a recognized University or Institute."
+        ]
+      ],
+      "eligibility": [
+        "Ayurveda Physician: Candidates must possess a Degree in Ayurveda from a recognized university or institution approved under the Indian Medicine Central Council Act, 1970. They must also be enrolled in the Central or State Register for Indian Medicine.",
+        "Homeopathic Physician: Degree in Homoeopathy of a Recognised University/Statutory State Board /Council or equivalent recognised under the Homoeopathic Central Council Act, 1973 (59 of 1973). Enrolment on the Central Register of Homoeopathy or State Register of Homoeopathy.",
+        "Scientist B: Master’s Degree in Botany or Horticulture or Chemistry (Organic) from a recognised University or Institute. DESIRABLE QUALIFICATIONS : Doctorate in Botany or Horticulture or Chemistry (Organic) from a recognized University or Institute."
+      ],
+      "selectionProcess": [
+        "Written Exam Interview Document Verification Medical Examination"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://upsconline.nic.in/candidate/realms/candidate-portal/login-actions/authenticate?client_id=account&tab_id=X1Xa5OxHdxo&client_data=eyJydSI6Imh0dHBzOi8vdXBzY29ubGluZS5uaWMuaW4vY2FuZGlkYXRlL3JlYWxtcy9jYW5kaWRhdGUtcG9ydGFsL2FjY291bnQvbG9naW4tcmVkaXJlY3QiLCJydCI6ImNvZGUiLCJzdCI6IjAvMTdiNzg1YzQtODUzNy0zMzI2LTIyZTUtNmRkNmRmNGE2MDk5In0",
+        "notificationPdfUrl": "https://www.upsc.gov.in/sites/default/files/AdvtNo-13-2026-Engl-131126_0.pdf",
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://upsc.gov.in/",
+        "allCandidates": [
+          {
+            "label": "Apply Online Link",
+            "url": "https://upsconline.nic.in/candidate/realms/candidate-portal/login-actions/authenticate?client_id=account&tab_id=X1Xa5OxHdxo&client_data=eyJydSI6Imh0dHBzOi8vdXBzY29ubGluZS5uaWMuaW4vY2FuZGlkYXRlL3JlYWxtcy9jYW5kaWRhdGUtcG9ydGFsL2FjY291bnQvbG9naW4tcmVkaXJlY3QiLCJydCI6ImNvZGUiLCJzdCI6IjAvMTdiNzg1YzQtODUzNy0zMzI2LTIyZTUtNmRkNmRmNGE2MDk5In0",
+            "isPdf": false
+          },
+          {
+            "label": "Check Official Notification",
+            "url": "https://www.upsc.gov.in/sites/default/files/AdvtNo-13-2026-Engl-131126_0.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "UPSC Official Website",
+            "url": "https://upsc.gov.in/",
+            "isPdf": false
+          },
+          {
+            "label": "Click Here",
+            "url": "https://www.upsc.gov.in/sites/default/files/AdvtNo-11-2026-Engl-100926.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "04 December 2026.",
+            "url": "https://www.upsc.gov.in/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": "13/2026"
+    },
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": {
+      "key": "UPSC",
+      "name": "Union Public Service Commission (UPSC)",
+      "state": "All India",
+      "url": "https://www.upsc.gov.in/",
+      "keywords": [
+        "upsc",
+        "cse",
+        "nda",
+        "cds",
+        "capf",
+        "ies"
+      ]
+    },
+    "officialUrl": "https://www.upsc.gov.in/sites/default/files/AdvtNo-13-2026-Engl-131126_0.pdf",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-02T06:41:32.766Z",
+    "reasons": [
+      "Official portal returned HTTP 403"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 403"
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 2,
+  "id": "27",
+  "slug": "up-tet-2026-online-application-form",
+  "title": "UP TET 2026 Notification: Apply by 23 December, Exam in February 2027",
+  "articleTitle": "UP TET 2026 Notification: Apply by 23 December, Exam in February 2027",
+  "summary": "UP TET 2026 Online Application Form (UPESSC Advt. 10/2026) is open now. Apply online by 23 December 2026 for Paper I & Paper II. Check eligibility, fees, OTR steps & 26–27 Feb 2027 exam dates.",
+  "primaryCategory": "latest-jobs",
+  "categories": [
+    "latest-jobs"
+  ],
+  "tags": [
+    "Latest Jobs"
+  ],
+  "status": "Applications Open",
+  "lifecycleStatus": "ACTIVE",
+  "badge": "Apply by 23 December",
+  "priority": true,
+  "publishedDate": "2026-11-24",
+  "updatedDate": "2026-11-30",
+  "organization": "Uttar Pradesh Education Service Selection Commission",
+  "shortName": "UPESSC",
+  "state": "Uttar Pradesh",
+  "sector": "Teaching",
+  "qualification": "B.Ed / TET",
+  "canonicalUrl": "https://biharresult.live/posts/jobs/up-tet-2026-online-application-form.html",
+  "relativeUrl": "posts/jobs/up-tet-2026-online-application-form.html",
+  "officialWebsite": "https://apply.upessc.org/",
+  "keywords": [
+    "UP TET 2026",
+    "UPTET Advertisement 10/2026",
+    "UPTET application deadline",
+    "UP TET February 2027 exam",
+    "UPESSC OTR"
+  ],
+  "sections": [
+    "UPTET 2026 Important Dates",
+    "Test Papers",
+    "How to Apply",
+    "Frequently Asked Questions",
+    "Official Links"
+  ],
+  "quickActions": {
+    "applyUrl": "https://apply.upessc.org/",
+    "applyLabel": "Apply / OTR",
+    "officialUrl": "https://uptet.upessc.org/otr/info",
+    "officialLabel": "UPTET details"
+  },
+  "links": [
+    {
+      "label": "Apply / OTR",
+      "action": "Open UPESSC Candidate Portal",
+      "url": "https://apply.upessc.org/",
+      "type": "apply",
+      "host": "apply.upessc.org"
+    },
+    {
+      "label": "UPTET details",
+      "action": "Open UPTET Portal",
+      "url": "https://uptet.upessc.org/otr/info",
+      "type": "official",
+      "host": "uptet.upessc.org"
+    },
+    {
+      "label": "UPESSC website",
+      "action": "Visit UPESSC",
+      "url": "https://upessc.up.gov.in/",
+      "type": "official",
+      "host": "upessc.up.gov.in"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Updated:",
+          "bold": true
+        },
+        {
+          "text": " 30 November 2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "The Uttar Pradesh Education Service Selection Commission (UPESSC) has opened a new UPTET 2026 application under Advertisement No. 10/2026. It covers Paper I for Classes 1–5 and Paper II for Classes 6–8. The official candidate portal lists applications from 24 November to 23 December 2026 and examinations on 26–27 February 2027."
+        }
+      ]
+    },
+    {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "Applications open:",
+          "bold": true
+        },
+        {
+          "text": " Create or use your One Time Registration (OTR) on the official UPESSC portal. Each paper is a separate application with its own fee. Read Advertisement 10/2026 for fees, eligibility, required documents, and paper-specific instructions."
+        }
+      ]
+    },
+    {
+      "type": "badge",
+      "text": "Applications Open"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "UPTET 2026 Important Dates"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Advertisement"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "10/2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Application / OTR start"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "24 November 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Last date to pay the application fee and apply"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "23 December 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Examination"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "26 and 27 February 2027"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Test Papers"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Paper I:",
+            "bold": true
+          },
+          {
+            "text": " Primary level, Classes 1 to 5."
+          }
+        ],
+        [
+          {
+            "text": "Paper II:",
+            "bold": true
+          },
+          {
+            "text": " Upper primary level, Classes 6 to 8."
+          }
+        ],
+        [
+          {
+            "text": "The official portal says each paper requires a separate application and fee. Candidates applying for both levels should follow the portal instructions for each paper."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How to Apply"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Open the official UPESSC candidate portal and create or sign in to your OTR profile."
+          }
+        ],
+        [
+          {
+            "text": "Select UPTET 2026, Advertisement 10/2026, and the paper for which you are applying."
+          }
+        ],
+        [
+          {
+            "text": "Read the detailed notification and confirm your eligibility, fee, and required documents."
+          }
+        ],
+        [
+          {
+            "text": "Submit each application and payment by 23 December 2026. Save the submitted form and receipt."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Which UPTET 2026 notification is currently open?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Advertisement No. 10/2026 for Paper I (Classes 1 to 5) and Paper II (Classes 6 to 8)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What is the application deadline?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "The official portal lists 23 December 2026 as the final date to complete the online application and fee payment."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "When is the UPTET exam?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "The examination is scheduled for 26 and 27 February 2027."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Where can I apply and read the detailed notice?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Use the official "
+        },
+        {
+          "text": "UPESSC candidate portal",
+          "href": "https://apply.upessc.org/"
+        },
+        {
+          "text": ". The commission site is "
+        },
+        {
+          "text": "upessc.up.gov.in",
+          "href": "https://upessc.up.gov.in/"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Official Links"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Apply / OTR"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Open UPESSC Candidate Portal",
+                "href": "https://apply.upessc.org/"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "UPTET details"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Open UPTET Portal",
+                "href": "https://uptet.upessc.org/otr/info"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "UPESSC website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Visit UPESSC",
+                "href": "https://upessc.up.gov.in/"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "disclaimer",
+      "runs": [
+        {
+          "text": "BiharResult.Live is an informational website, not a government website. Read the current UPESSC advertisement before submitting an application."
+        }
+      ]
+    }
+  ],
+  "contentHash": "a30dae0321436367"
+}

@@ -1,0 +1,152 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/upsc-nda-na-i-2027/",
+    "officialUrlHint": "https://upsc.gov.in/",
+    "title": "UPSC NDA / NA-I Online Form 2027",
+    "slug": "upsc-nda-na-i-2027",
+    "publishedDate": "2026-12-02",
+    "modifiedDate": "2026-12-02",
+    "excerpt": "UPSC NDA / NA-I Online Form 2027 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": "01/2027",
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "02 December 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "22 December 2026"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "22 December 2026"
+        ],
+        [
+          "Exam Date",
+          "Notify Later"
+        ],
+        [
+          "Admit Card",
+          "Before Exam"
+        ],
+        [
+          "Result",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General, OBC",
+          "₹ 100/-"
+        ],
+        [
+          "For SC / ST",
+          "₹ 0/-"
+        ],
+        [
+          "For All Female Category",
+          "₹ 0/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Age Between",
+          "02/07/2007 to 01/07/2010"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": null,
+      "totalVacancies": null,
+      "vacancyDetails": [
+        [
+          "Army",
+          "Candidates must have passed Class 12 (Intermediate) from a recognized board."
+        ],
+        [
+          "Navy",
+          "Candidates must have Passed in 10+2 (Class 12) with Physics and Mathematics as subjects from any recognized board."
+        ]
+      ],
+      "eligibility": [
+        "Army: Candidates must have passed Class 12 (Intermediate) from a recognized board.",
+        "Navy: Candidates must have Passed in 10+2 (Class 12) with Physics and Mathematics as subjects from any recognized board."
+      ],
+      "selectionProcess": [
+        "Written Exam Interview Medical Examination Physical Examination"
+      ],
+      "officialLinks": {
+        "applyUrl": null,
+        "notificationPdfUrl": null,
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://upsc.gov.in/",
+        "allCandidates": [
+          {
+            "label": "UPSC Official Website",
+            "url": "https://upsc.gov.in/",
+            "isPdf": false
+          },
+          {
+            "label": "Union Public Service Commission UPSC",
+            "url": "https://upsc.gov.in/whats-new",
+            "isPdf": false
+          },
+          {
+            "label": "22 December 2026",
+            "url": "https://www.upsc.gov.in/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": "01/2027"
+    },
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": {
+      "key": "UPSC",
+      "name": "Union Public Service Commission (UPSC)",
+      "state": "All India",
+      "url": "https://www.upsc.gov.in/",
+      "keywords": [
+        "upsc",
+        "cse",
+        "nda",
+        "cds",
+        "capf",
+        "ies"
+      ]
+    },
+    "officialUrl": "https://upsc.gov.in/",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-02T06:40:20.310Z",
+    "reasons": [
+      "Official portal returned HTTP 403"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 403"
+  ]
+}

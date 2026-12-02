@@ -1,0 +1,175 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/assam-rifles-technical-tradesman-2026/",
+    "officialUrlHint": "https://www.assamrifles.gov.in/onlineapp/Default.aspx",
+    "title": "Assam Rifles Technical / Tradesman Online Form 2026",
+    "slug": "assam-rifles-technical-tradesman-2026",
+    "publishedDate": "2026-12-02",
+    "modifiedDate": "2026-12-02",
+    "excerpt": "Assam Rifles Technical / Tradesman Online Form 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "15 November 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "14 December 2026"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "14 December 2026"
+        ],
+        [
+          "Rally Date",
+          "Notify Later"
+        ],
+        [
+          "Admit Card",
+          "Before Exam"
+        ],
+        [
+          "Result Date",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For All Candidates Candidates",
+          "₹ 100/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "18 Years"
+        ],
+        [
+          "Maximum Age",
+          "30 Years"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": null,
+      "totalVacancies": "354 Posts",
+      "vacancyDetails": [
+        [
+          "Warrant Officer (Cipher)",
+          "124"
+        ],
+        [
+          "Rifleman (Lineman Field)",
+          "21"
+        ],
+        [
+          "Rifleman (Engineer Equipment Mechanic)",
+          "10"
+        ],
+        [
+          "Rifleman (Electrician Motor Vehicle)",
+          "22"
+        ],
+        [
+          "Rifleman (Metalsmith)",
+          "19"
+        ],
+        [
+          "Rifleman Store Keeper Technical (EME)",
+          "16"
+        ],
+        [
+          "Rifleman (Welder)",
+          "02"
+        ],
+        [
+          "Warrant Officer (Operation Theatre Technician)",
+          "01"
+        ],
+        [
+          "Rifleman (Mason)",
+          "29"
+        ],
+        [
+          "Rifleman (Electrical Fitter Signal)",
+          "32"
+        ],
+        [
+          "Rifleman (Armorer)",
+          "29"
+        ],
+        [
+          "Rifleman (Recovery Vehicle Mechanic)",
+          "13"
+        ],
+        [
+          "Havildar (Instrument Mechanic)",
+          "06"
+        ],
+        [
+          "Rifleman (Upholster)",
+          "03"
+        ],
+        [
+          "Rifleman (Vehicle Mechanic)",
+          "23"
+        ]
+      ],
+      "eligibility": [],
+      "selectionProcess": [
+        "Written Test Skill Test Physical Test Medical Test Merit List"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://www.assamrifles.gov.in/onlineapp/Default.aspx",
+        "notificationPdfUrl": null,
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://www.assamrifles.gov.in/",
+        "allCandidates": [
+          {
+            "label": "Apply Online Link",
+            "url": "https://www.assamrifles.gov.in/onlineapp/Default.aspx",
+            "isPdf": false
+          },
+          {
+            "label": "Assam Rifles Official Website",
+            "url": "https://www.assamrifles.gov.in/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": null,
+    "officialUrl": "https://www.assamrifles.gov.in/onlineapp/Default.aspx",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-02T06:41:27.233Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)"
+  ]
+}

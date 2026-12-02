@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 2,
+  "id": "18",
+  "slug": "bpssc-asi-operation-rejection-list-2026-download-pdf",
+  "title": "BPSSC ASI Operation 2026: Invalid Applications and Prelims Result",
+  "articleTitle": "BPSSC ASI Operation 2026: Invalid Applications and Prelims Result",
+  "summary": "BPSSC issued the ASI Operation invalid application list on 15 May and published the preliminary result for Advertisement 04/2026 on 12 August.",
+  "primaryCategory": "admit-cards",
+  "categories": [
+    "admit-cards"
+  ],
+  "tags": [
+    "Admit Card"
+  ],
+  "status": "Prelims Result",
+  "lifecycleStatus": "ADMIT_CARD_RELEASED",
+  "badge": "Result published",
+  "priority": true,
+  "publishedDate": "2026-05-15",
+  "updatedDate": "2026-11-30",
+  "organization": "Bihar Police Subordinate Services Commission",
+  "shortName": "BPSSC",
+  "state": "Bihar",
+  "sector": "Police",
+  "qualification": "Check Official Notice",
+  "canonicalUrl": "https://biharresult.live/posts/admit-card/bpssc-asi-operation-rejection-list-2026-download-pdf.html",
+  "relativeUrl": "posts/admit-card/bpssc-asi-operation-rejection-list-2026-download-pdf.html",
+  "officialWebsite": "https://bpssc.bihar.gov.in",
+  "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
+  "keywords": [
+    "BPSSC ASI Operation Rejection List 2026",
+    "BPSSC ASI Operation 462 vacancy",
+    "BPSSC rejection list PDF",
+    "Bihar Police Radio ASI Operation",
+    "bpssc.bihar.gov.in"
+  ],
+  "sections": [
+    "Notice Timeline",
+    "Frequently Asked Questions",
+    "Official Links"
+  ],
+  "quickActions": {
+    "officialUrl": "https://bpssc.bihar.gov.in/",
+    "officialLabel": "BPSSC official notices"
+  },
+  "links": [
+    {
+      "label": "BPSSC official notices",
+      "url": "https://bpssc.bihar.gov.in/",
+      "type": "official",
+      "host": "bpssc.bihar.gov.in"
+    },
+    {
+      "label": "BPSSC notices archive",
+      "url": "https://bpssc.bihar.gov.in/Notices.htm",
+      "type": "other",
+      "host": "bpssc.bihar.gov.in"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Updated:",
+          "bold": true
+        },
+        {
+          "text": " 30 November 2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "BPSSC Advertisement 04/2026 is for Assistant Sub-Inspector (Operation) in Bihar Police Radio (Wireless). The commission published an invalid application list with reasons on 15 May 2026 and the preliminary written examination result on 12 August 2026."
+        }
+      ]
+    },
+    {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "The invalid application list is historical. The preliminary written result was published on 12 August 2026.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Notice Timeline"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Advertisement"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "04/2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Invalid application list"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "15 May 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Preliminary exam result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "12 August 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Current action"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Check BPSSC notices for subsequent selection-stage updates"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Use the official commission notice to verify a candidate record or download the result list. Later stage dates should come from a newer BPSSC notice."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "When was the ASI Operation rejection list released?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "BPSSC lists the invalid application notice on 15 May 2026."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Is the preliminary result available?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "BPSSC lists the preliminary written examination result on 12 August 2026."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Where can I find later notices?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Use BPSSC and open the notice for Advertisement 04/2026."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Official Links"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "BPSSC official notices",
+            "href": "https://bpssc.bihar.gov.in/"
+          }
+        ],
+        [
+          {
+            "text": "BPSSC notices archive",
+            "href": "https://bpssc.bihar.gov.in/Notices.htm"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "disclaimer",
+      "runs": [
+        {
+          "text": "BiharResult.Live is an informational website. Confirm current details with the issuing authority."
+        }
+      ]
+    }
+  ],
+  "contentHash": "9418899d4162e6fb"
+}

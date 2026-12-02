@@ -1,0 +1,15 @@
+# Scoped strictly to /api/ — does not alter root .htaccess or website caching.
+AddType application/json .json
+AddCharset UTF-8 .json
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType application/json "access plus 0 seconds"
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header set Cache-Control "no-cache, must-revalidate"
+  Header set X-Robots-Tag "noindex, nofollow"
+  Header set Access-Control-Allow-Origin "*"
+  Header set Access-Control-Allow-Methods "GET, HEAD, OPTIONS"
+</IfModule>

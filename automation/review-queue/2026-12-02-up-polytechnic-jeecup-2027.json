@@ -1,0 +1,137 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/up-polytechnic-jeecup-2027/",
+    "officialUrlHint": "https://cdnbbsr.s3waas.gov.in/s325db67c5657914454081c6a18e93d6dd/uploads/2026/11/20261130479036053.pdf",
+    "title": "UP Polytechnic JEECUP 2027 Online Form",
+    "slug": "up-polytechnic-jeecup-2027",
+    "publishedDate": "2026-12-02",
+    "modifiedDate": "2026-12-02",
+    "excerpt": "UP Polytechnic JEECUP 2027 Online Form — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "01 December 2026"
+        ],
+        [
+          "Last Date for Apply Online",
+          "20 April 2027"
+        ],
+        [
+          "Last Date Online Payment",
+          "20 April 2027"
+        ],
+        [
+          "Correction Date",
+          "16 – 20 April 2027"
+        ],
+        [
+          "Exam Date",
+          "07 – 15 May 2027"
+        ],
+        [
+          "Admit Card",
+          "01 May 2027"
+        ],
+        [
+          "Result Declared",
+          "24 May 2027"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General/ OBC/ EWS",
+          "₹ 300/-"
+        ],
+        [
+          "For SC/ ST",
+          "₹ 200/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "14 Years"
+        ],
+        [
+          "Maximum Age",
+          "NA"
+        ]
+      ],
+      "ageAsOn": "01 July 2027",
+      "totalVacancies": null,
+      "vacancyDetails": [],
+      "eligibility": [],
+      "selectionProcess": [
+        "CBT Mode"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
+        "notificationPdfUrl": "https://cdnbbsr.s3waas.gov.in/s325db67c5657914454081c6a18e93d6dd/uploads/2026/11/20261130479036053.pdf",
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://jeecup.admissions.nic.in/",
+        "allCandidates": [
+          {
+            "label": "Apply Online (UPJEE Polytechnic)",
+            "url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
+            "isPdf": false
+          },
+          {
+            "label": "Apply Online (UPJEE Diploma)",
+            "url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqKIo79ZXGCVhE/sU1C5qU+A==",
+            "isPdf": false
+          },
+          {
+            "label": "Apply Online (UPJEE Working Professional)",
+            "url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqveEWqq7Zxf7167fQmv8UyQ==",
+            "isPdf": false
+          },
+          {
+            "label": "Check Official Notification",
+            "url": "https://cdnbbsr.s3waas.gov.in/s325db67c5657914454081c6a18e93d6dd/uploads/2026/11/20261130479036053.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "JEECUP Official Website",
+            "url": "https://jeecup.admissions.nic.in/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "folder": "admission",
+    "category": "Admission",
+    "breadcrumbName": "Admissions",
+    "breadcrumbUrl": "admission.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": null,
+    "officialUrl": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
+    "verifiedLinks": {
+      "applyUrl": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
+      "notificationPdfUrl": "https://cdnbbsr.s3waas.gov.in/s325db67c5657914454081c6a18e93d6dd/uploads/2026/11/20261130479036053.pdf",
+      "officialWebsiteUrl": "https://jeecup.admissions.nic.in/"
+    },
+    "verifiedAt": "2026-12-02T06:40:22.346Z",
+    "reasons": [
+      "Discovered via secondary source without recognized authority directory match (routed for human review)"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Discovered via secondary source without recognized authority directory match (routed for human review)"
+  ]
+}

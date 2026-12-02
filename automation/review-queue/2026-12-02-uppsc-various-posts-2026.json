@@ -1,0 +1,171 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/uppsc-various-posts-2026/",
+    "officialUrlHint": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=751&flag=E&FID=950",
+    "title": "UPPSC Various Posts Online Form 2026",
+    "slug": "uppsc-various-posts-2026",
+    "publishedDate": "2026-12-02",
+    "modifiedDate": "2026-12-02",
+    "excerpt": "UPPSC Various Posts Online Form 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "04 November 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "04 December 2026"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "04 December 2026"
+        ],
+        [
+          "Correction Last Date",
+          "11 December 2026"
+        ],
+        [
+          "Pre Exam Date",
+          "Notify Later"
+        ],
+        [
+          "Admit Card",
+          "Before Exam"
+        ],
+        [
+          "Result Date",
+          "Will be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General / OBC / EWS",
+          "₹ 225/-"
+        ],
+        [
+          "For SC / ST",
+          "₹ 105/-"
+        ],
+        [
+          "For PH",
+          "₹ 25/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "21 Years"
+        ],
+        [
+          "Maximum Age",
+          "40 Years"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "01 July 2026",
+      "totalVacancies": "25 Posts",
+      "vacancyDetails": [
+        [
+          "Assistant Architect Planner",
+          "08 posts"
+        ],
+        [
+          "Sports Officer",
+          "16 Posts"
+        ],
+        [
+          "Programmer Grade-2",
+          "02 Posts"
+        ],
+        [
+          "Assistant Architect Planner",
+          "Candidates must have proper knowledge of Hindi written in Devanagari script. They must possess a Degree in Architecture along with a Degree/Diploma in Town and Country Planning or Housing, or have 3 years of relevant experience in Architecture, Town Planning, or Housing. Alternatively, candidates with a 1-year Postgraduate Diploma in Housing and 1 year of relevant experience are also eligible. Additional desirable qualification includes experience in Housing, supported by an experience certificate issued by the Head of the Institution."
+        ],
+        [
+          "Sports Officer",
+          "Candidates must have a Bachelor’s Degree from a recognized university, along with a Diploma in Coaching in the relevant sport from a recognized institute such as NSNIS or its equivalent (including National Sports University, Imphal). They must also have at least 2 years of coaching experience. Preference will be given to candidates having 1 year of experience in organizing sports competitions, a Diploma/Certificate in Physical Education, 2 years of Territorial Army service, or an NCC ‘B’ Certificate."
+        ],
+        [
+          "Programmer Grade-2",
+          "Candidates must have a Bachelor’s Degree from a recognized university, along with a Postgraduate Diploma in Computer Science or an ‘A’ Level Certificate from DOE, Government of India. They must have good knowledge of software development, database management, networking operating systems, office automation packages, and the Internet."
+        ]
+      ],
+      "eligibility": [],
+      "selectionProcess": [
+        "Pre Exam Mains Exam Interview (Viva-Voce) Document Verification"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+        "notificationPdfUrl": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=751&flag=E&FID=950",
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://uppsc.up.nic.in/",
+        "allCandidates": [
+          {
+            "label": "Apply Online",
+            "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+            "isPdf": false
+          },
+          {
+            "label": "Check Official Notification",
+            "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=751&flag=E&FID=950",
+            "isPdf": false
+          },
+          {
+            "label": "UPPSC Official Website",
+            "url": "https://uppsc.up.nic.in/",
+            "isPdf": false
+          },
+          {
+            "label": "Uttar Pradesh Public Service Commission (UPPSC)",
+            "url": "https://uppsc.up.nic.in/Default.aspx",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "folder": "syllabus",
+    "category": "Syllabus",
+    "breadcrumbName": "Syllabus",
+    "breadcrumbUrl": "syllabus.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": {
+      "key": "UPPSC",
+      "name": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "state": "Uttar Pradesh",
+      "url": "https://uppsc.up.nic.in/",
+      "keywords": [
+        "uppsc",
+        "uppcs",
+        "up ro aro"
+      ]
+    },
+    "officialUrl": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=751&flag=E&FID=950",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-02T06:41:31.456Z",
+    "reasons": [
+      "Official portal returned HTTP 404"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 404"
+  ]
+}
