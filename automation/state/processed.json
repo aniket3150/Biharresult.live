@@ -1,73 +1,80 @@
 {
-  "lastRunAt": "2026-12-01T09:47:30.616Z",
+  "lastRunAt": "2026-12-02T16:38:44.462Z",
   "processedUrls": [
     "https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/kaagaz_20260502_160639877178_bpsc-20260502-zjmn51.pdf",
-    "https://cuet.nta.nic.in"
+    "https://cuet.nta.nic.in",
+    "https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/final-results-382025-district-statistical-officer-assistant-director_bpsc-20261123-il0j5w.pdf",
+    "https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/results-132026-prosecution-officer-preliminary-examination_bpsc-20261119-d637of.pdf"
   ],
   "processedSlugs": [
     "important-notice-regarding-introduction-of-5th-answer-option-e-in-mcq-based-exam",
-    "common-university-entrance-test-ug-cuet-ug"
+    "common-university-entrance-test-ug-cuet-ug",
+    "final-results-district-statistical-officer-assistant-director-competitive-examin",
+    "results-prosecution-officer-preliminary-competitive-examination-advt-no-13-2026"
   ],
-  "processedAdvtNos": [],
+  "processedAdvtNos": [
+    "38/2025",
+    "13/2026"
+  ],
   "sourceStats": {
     "biharhelp-wp-api": {
-      "lastChecked": "2026-12-01T09:46:51.139Z",
+      "lastChecked": "2026-12-02T16:38:06.985Z",
       "lastSuccess": null,
-      "errorCount": 1,
+      "errorCount": 2,
       "lastError": "HTTP 403"
     },
     "bpsc-notices": {
-      "lastChecked": "2026-12-01T09:46:52.735Z",
-      "lastSuccess": "2026-12-01T09:46:52.735Z",
+      "lastChecked": "2026-12-02T16:38:08.635Z",
+      "lastSuccess": "2026-12-02T16:38:08.635Z",
       "errorCount": 0,
       "lastError": null
     },
     "ssc-official": {
-      "lastChecked": "2026-12-01T09:46:55.844Z",
-      "lastSuccess": "2026-12-01T09:46:55.844Z",
+      "lastChecked": "2026-12-02T16:38:11.942Z",
+      "lastSuccess": "2026-12-02T16:38:11.942Z",
       "errorCount": 0,
       "lastError": null
     },
     "upsc-official": {
-      "lastChecked": "2026-12-01T09:46:58.631Z",
+      "lastChecked": "2026-12-02T16:38:14.976Z",
       "lastSuccess": null,
-      "errorCount": 1,
+      "errorCount": 2,
       "lastError": "HTTP 403"
     },
     "nta-official": {
-      "lastChecked": "2026-12-01T09:47:00.735Z",
-      "lastSuccess": "2026-12-01T09:47:00.735Z",
+      "lastChecked": "2026-12-02T16:38:17.047Z",
+      "lastSuccess": "2026-12-02T16:38:17.047Z",
       "errorCount": 0,
       "lastError": null
     },
     "bssc-notices": {
-      "lastChecked": "2026-12-01T09:47:04.055Z",
+      "lastChecked": "2026-12-02T16:38:22.796Z",
       "lastSuccess": null,
-      "errorCount": 1,
+      "errorCount": 2,
       "lastError": "fetch failed"
     },
     "bpssc-notices": {
-      "lastChecked": "2026-12-01T09:47:12.556Z",
-      "lastSuccess": "2026-12-01T09:47:12.556Z",
+      "lastChecked": "2026-12-02T16:38:30.873Z",
+      "lastSuccess": "2026-12-02T16:38:30.873Z",
       "errorCount": 0,
       "lastError": null
     },
     "csbc-notices": {
-      "lastChecked": "2026-12-01T09:47:15.584Z",
-      "lastSuccess": "2026-12-01T09:47:15.584Z",
+      "lastChecked": "2026-12-02T16:38:33.857Z",
+      "lastSuccess": "2026-12-02T16:38:33.857Z",
       "errorCount": 0,
       "lastError": null
     },
     "bceceb-notices": {
-      "lastChecked": "2026-12-01T09:47:18.081Z",
-      "lastSuccess": "2026-12-01T09:47:18.081Z",
+      "lastChecked": "2026-12-02T16:38:36.355Z",
+      "lastSuccess": "2026-12-02T16:38:36.355Z",
       "errorCount": 0,
       "lastError": null
     },
     "cbse-notices": {
-      "lastChecked": "2026-12-01T09:47:22.114Z",
+      "lastChecked": "2026-12-02T16:38:40.317Z",
       "lastSuccess": null,
-      "errorCount": 1,
+      "errorCount": 2,
       "lastError": "HTTP 403"
     }
   }

@@ -1,5 +1,47 @@
 ﻿const postsData = [
   {
+    "id": 119,
+    "title": "Results : Prosecution Officer (Preliminary) Competitive Examination. (Advt. No. 13/2026)",
+    "category": "Result,OFFICIAL",
+    "status": "Result Update",
+    "date": "2026-12-02",
+    "lastUpdated": "2026-12-02",
+    "organization": "Official Authority",
+    "shortName": "OFFICIAL",
+    "state": "All India",
+    "url": "posts/results/results-prosecution-officer-preliminary-competitive-examination-advt-no-13-2026.html",
+    "officialWebsite": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf",
+    "badge": "OFFICIAL Official Update",
+    "priority": true,
+    "keywords": [
+      "Results : Prosecution Officer (Preliminary) Competitive Examination. (Advt. No. 13/2026)",
+      "OFFICIAL 2026",
+      "Result",
+      "All India Exams"
+    ]
+  },
+  {
+    "id": 118,
+    "title": "Final Results : District Statistical Officer/Assistant Director Competitive Examination.",
+    "category": "Result,OFFICIAL",
+    "status": "Result Update",
+    "date": "2026-12-02",
+    "lastUpdated": "2026-12-02",
+    "organization": "Official Authority",
+    "shortName": "OFFICIAL",
+    "state": "All India",
+    "url": "posts/results/final-results-district-statistical-officer-assistant-director-competitive-examin.html",
+    "officialWebsite": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Final-Results-382025-District-Statistical-Officer-Assistant-Director_BPSC-20261123-il0j5w.pdf",
+    "badge": "OFFICIAL Official Update",
+    "priority": true,
+    "keywords": [
+      "Final Results : District Statistical Officer/Assistant Director Competitive Examination.",
+      "OFFICIAL 2026",
+      "Result",
+      "All India Exams"
+    ]
+  },
+  {
     "id": 117,
     "title": "Common University Entrance Test-UG (CUET-UG)",
     "category": "Admission,NTA",
