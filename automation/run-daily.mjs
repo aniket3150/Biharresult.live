@@ -50,6 +50,12 @@ report.discoveredCount = candidates.length;
 for (const candidate of candidates) {
   if (report.published.length + report.updated.length >= MAX_POSTS) break;
 
+  const excluded = (config.excludeTitlePatterns || []).find((p) => new RegExp(p, "i").test(candidate.title));
+  if (excluded) {
+    report.duplicatesSkipped.push({ title: candidate.title, reason: `excluded-by-config:${excluded}` });
+    continue;
+  }
+
   const classification = classifyCandidate(candidate, state, existingPosts);
   if (classification.action === "SKIP_DUPLICATE") {
     report.duplicatesSkipped.push({ title: candidate.title, reason: classification.reason });

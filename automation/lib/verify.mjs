@@ -136,9 +136,22 @@ export function isDuplicateCandidate(candidate, state, existingPosts) {
 }
 
 export function matchAuthority(candidate, config) {
-  const hay = `${candidate.title} ${candidate.excerpt || ""} ${candidate.officialUrlHint || ""}`.toLowerCase();
+  const titleHay = String(candidate.title || "");
+  const fullHay = `${titleHay} ${candidate.excerpt || ""} ${candidate.officialUrlHint || ""}`;
+  const matchesKw = (text, kw) => {
+    const escaped = String(kw).trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    if (!escaped) return false;
+    return new RegExp(`\\b${escaped}\\b`, "i").test(text);
+  };
+  // Pass 1: Match strictly against the post title first (most accurate)
   for (const auth of config.authorityDirectory) {
-    if (auth.keywords.some((kw) => hay.includes(kw))) {
+    if (auth.keywords.some((kw) => matchesKw(titleHay, kw))) {
+      return auth;
+    }
+  }
+  // Pass 2: Fallback to full text (excerpt + officialUrlHint)
+  for (const auth of config.authorityDirectory) {
+    if (auth.keywords.some((kw) => matchesKw(fullHay, kw))) {
       return auth;
     }
   }
@@ -160,19 +173,33 @@ async function checkUrlReachable(url) {
   return { reachable: httpStatus >= 200 && httpStatus < 400, httpStatus };
 }
 
+function sanitizeOfficialUrl(raw) {
+  if (!raw) return null;
+  try {
+    const u = new URL(raw);
+    // Strip ephemeral OIDC/SSO session tokens (e.g., upsconline.nic.in/candidate/realms/.../auth?state=...)
+    if (/openid-connect\/auth|saml|oauth2\/authorize/i.test(u.pathname) || u.searchParams.has("state")) {
+      return `${u.origin}/`;
+    }
+    return raw;
+  } catch {
+    return raw;
+  }
+}
+
 export async function verifyCandidate(candidate, config) {
   const authority = matchAuthority(candidate, config);
   const extractedLinks = candidate.extractedFacts?.officialLinks || {};
   const reasons = [];
 
-  // Collect candidate official links in priority order
+  // Collect candidate official links in priority order (sanitizing ephemeral OIDC session URLs)
   const rawLinks = {
-    applyUrl: extractedLinks.applyUrl || null,
-    notificationPdfUrl: extractedLinks.notificationPdfUrl || null,
-    admitCardUrl: extractedLinks.admitCardUrl || null,
-    resultUrl: extractedLinks.resultUrl || null,
-    answerKeyUrl: extractedLinks.answerKeyUrl || null,
-    officialWebsiteUrl: extractedLinks.officialWebsiteUrl || (authority ? authority.url : null)
+    applyUrl: sanitizeOfficialUrl(extractedLinks.applyUrl),
+    notificationPdfUrl: sanitizeOfficialUrl(extractedLinks.notificationPdfUrl),
+    admitCardUrl: sanitizeOfficialUrl(extractedLinks.admitCardUrl),
+    resultUrl: sanitizeOfficialUrl(extractedLinks.resultUrl),
+    answerKeyUrl: sanitizeOfficialUrl(extractedLinks.answerKeyUrl),
+    officialWebsiteUrl: sanitizeOfficialUrl(extractedLinks.officialWebsiteUrl) || (authority ? authority.url : null)
   };
 
   // Validate every extracted link against officialDomainAllowlist
@@ -197,7 +224,7 @@ export async function verifyCandidate(candidate, config) {
 
   // Fallback to candidate.officialUrlHint or matched authority URL
   if (!primaryOfficialUrl) {
-    const fallbackUrl = candidate.officialUrlHint || (authority ? authority.url : null);
+    const fallbackUrl = sanitizeOfficialUrl(candidate.officialUrlHint) || (authority ? authority.url : null);
     if (!authority && !fallbackUrl) {
       reasons.push("No official Indian examination authority matched");
       return {
