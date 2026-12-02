@@ -14,11 +14,11 @@
     "BPSC",
     "Bihar Jobs"
   ],
-  "status": "Applications Open",
+  "status": "Active Update",
   "badge": "Apply Open (1–31 Dec)",
   "priority": true,
   "publishedDate": "2026-11-26",
-  "updatedDate": "2026-11-30",
+  "updatedDate": "2026-12-02",
   "organization": "Bihar Public Service Commission",
   "shortName": "BPSC",
   "state": "Bihar",
@@ -130,6 +130,18 @@
   ],
   "blocks": [
     {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "Latest Verified Update (2026-12-02):",
+          "bold": true
+        },
+        {
+          "text": " Official source verified (https://bpsconline.bihar.gov.in/candidate/login). Always confirm final dates, fees, and eligibility directly on the official BPSC portal."
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "runs": [
         {
@@ -137,7 +149,7 @@
           "bold": true
         },
         {
-          "text": " 30 November 2026"
+          "text": " 2026-12-02"
         }
       ]
     },
@@ -897,5 +909,5 @@
       ]
     }
   ],
-  "contentHash": "25f47ec0163c8ea4"
+  "contentHash": "b0065aa75f96fcc1"
 }

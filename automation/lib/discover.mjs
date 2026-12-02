@@ -58,14 +58,18 @@ export async function discoverUpdates(config, state) {
         }
       }
 
-      const res = await safeFetch(src.url);
+      const fetchUrl =
+        src.type === "sarkariresult-wp" && process.env.WP_PER_PAGE
+          ? src.url.replace(/per_page=\d+/, `per_page=${Number(process.env.WP_PER_PAGE)}`)
+          : src.url;
+      const res = await safeFetch(fetchUrl);
       const restriction = detectAccessRestriction(res);
       if (restriction) throw new Error(restriction);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
 
       if (src.type === "sarkariresult-wp") {
         const items = await res.json();
-        const maxDetails = Number(src.maxDetailFetches || 6);
+        const maxDetails = Number(process.env.MAX_DETAIL_FETCHES || src.maxDetailFetches || 6);
         let kept = 0;
         let detailFetches = 0;
 

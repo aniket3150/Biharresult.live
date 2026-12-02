@@ -1,0 +1,136 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/pspcl-lineman-apprentice-2026/",
+    "officialUrlHint": "https://pspcl.in/Recruitment",
+    "title": "PSPCL Lineman Apprentice Online Form 2026",
+    "slug": "pspcl-lineman-apprentice-2026",
+    "publishedDate": "2026-12-02",
+    "modifiedDate": "2026-12-02",
+    "excerpt": "PSPCL Lineman Apprentice Online Form 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "01 December 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "29 December 2026"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "31 December 2026"
+        ],
+        [
+          "Exam Date",
+          "Notify Later"
+        ],
+        [
+          "Admit Card",
+          "Before Exam"
+        ],
+        [
+          "Result Date",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For Gen/ OBC/ EWS",
+          "₹ 1416/-"
+        ],
+        [
+          "For SC/ ST/ PWD",
+          "₹ 708/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "18 Years"
+        ],
+        [
+          "Maximum Age",
+          "37 Years"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": null,
+      "totalVacancies": "2500 Posts",
+      "vacancyDetails": [
+        [
+          "Lineman Apprentice",
+          "Candidates must have ITI (Industrial Training Institute) certificate in wireman or electrician trade from recognized institute / university."
+        ]
+      ],
+      "eligibility": [
+        "Lineman Apprentice: Candidates must have ITI (Industrial Training Institute) certificate in wireman or electrician trade from recognized institute / university."
+      ],
+      "selectionProcess": [
+        "CBT Exam Merit List"
+      ],
+      "officialLinks": {
+        "applyUrl": null,
+        "notificationPdfUrl": null,
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://pspcl.in/Recruitment",
+        "allCandidates": [
+          {
+            "label": "PSPCL Official Website",
+            "url": "https://pspcl.in/Recruitment",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": {
+      "key": "RRB",
+      "name": "Railway Recruitment Boards / Cells (RRB / RRC)",
+      "state": "All India",
+      "url": "https://indianrailways.gov.in/",
+      "keywords": [
+        "rrb",
+        "rrc",
+        "railway",
+        "ntpc",
+        "alp",
+        "group d",
+        "rpf",
+        "cen ",
+        "apprentice"
+      ]
+    },
+    "officialUrl": "https://pspcl.in/Recruitment",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-02T06:40:16.278Z",
+    "reasons": [
+      "Official portal returned HTTP 404"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 404"
+  ]
+}

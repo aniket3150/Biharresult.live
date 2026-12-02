@@ -5,7 +5,7 @@
       "id": "latest-jobs",
       "name": "Latest Jobs",
       "topic": "latest_jobs",
-      "postCount": 19
+      "postCount": 23
     },
     {
       "id": "latest-results",
@@ -17,7 +17,7 @@
       "id": "admit-cards",
       "name": "Admit Cards",
       "topic": "admit_cards",
-      "postCount": 16
+      "postCount": 25
     },
     {
       "id": "bihar-board",
@@ -47,7 +47,7 @@
       "id": "syllabus",
       "name": "Syllabus",
       "topic": "syllabus",
-      "postCount": 1
+      "postCount": 2
     }
   ]
 }

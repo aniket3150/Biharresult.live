@@ -1,0 +1,186 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/uppsc-pre-2026/",
+    "officialUrlHint": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rm15eZOwztsU",
+    "title": "UPPSC Pre Admit Card 2026",
+    "slug": "uppsc-pre-2026",
+    "publishedDate": "2026-12-02",
+    "modifiedDate": "2026-12-02",
+    "excerpt": "UPPSC Pre Admit Card 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "25 June 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "03 August 2026 Extended"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "03 August 2026"
+        ],
+        [
+          "Correction Last Date",
+          "10 August 2026"
+        ],
+        [
+          "Pre Exam Date",
+          "06 December 2026"
+        ],
+        [
+          "Exam City Details",
+          "27 November 2026"
+        ],
+        [
+          "Admit Card",
+          "01 December 2026 Available Now"
+        ],
+        [
+          "Result Date",
+          "Will be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General / OBC / EWS",
+          "₹ 125/-"
+        ],
+        [
+          "For SC / ST",
+          "₹ 65/-"
+        ],
+        [
+          "For PH",
+          "₹ 25/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "21 Years"
+        ],
+        [
+          "Maximum Age",
+          "40 Years"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "01 July 2026",
+      "totalVacancies": "500 Posts",
+      "vacancyDetails": [
+        [
+          "Combined Upper Subordinate Services UPPSC Pre",
+          "500 posts"
+        ],
+        [
+          "Combined Upper Subordinate Services UPPSC Pre",
+          "Candidates must possess a Bachelor’s Degree in any stream from any recognized University in India. For more details candidates are advised to read the official notification carefully before applying."
+        ]
+      ],
+      "eligibility": [
+        "Combined Upper Subordinate Services UPPSC Pre: Candidates must possess a Bachelor’s Degree in any stream from any recognized University in India. For more details candidates are advised to read the official notification carefully before applying."
+      ],
+      "selectionProcess": [
+        "Mains Exam Interview (Viva-Voce) Document Verification"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+        "notificationPdfUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rm15eZOwztsU",
+        "admitCardUrl": "https://uppsc.up.nic.in/CandidatePages/AdmitCard/AdmitCard_New.aspx?/8bFzGHgwwQ8F/jHUXSoZ1h1dFXDe5nWjD/UxtJh9lT/BW0XsMJp/EnUrf0TvpZ3TERlWfgA9mWF66iPBCfxqpodD5kS5Cc2+UNSoiTotqoyGpVCKCjbOLjF2AoEk1VOpGv3uSb3j6Jxic2Mw8z0Ng==",
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://uppsc.up.nic.in/",
+        "allCandidates": [
+          {
+            "label": "Download Admit Card",
+            "url": "https://uppsc.up.nic.in/CandidatePages/AdmitCard/AdmitCard_New.aspx?/8bFzGHgwwQ8F/jHUXSoZ1h1dFXDe5nWjD/UxtJh9lT/BW0XsMJp/EnUrf0TvpZ3TERlWfgA9mWF66iPBCfxqpodD5kS5Cc2+UNSoiTotqoyGpVCKCjbOLjF2AoEk1VOpGv3uSb3j6Jxic2Mw8z0Ng==",
+            "isPdf": false
+          },
+          {
+            "label": "Download Exam City Details",
+            "url": "https://uppsc.up.nic.in/CandidatePages/ExmCityDetails/ExamDistrict_InputPage.aspx?/8bFzGHgwwQ8F/jHUXSoZ1h1dFXDe5nWjD/UxtJh9lT/BW0XsMJp/EnUrf0TvpZ3TERlWfgA9mWF66iPBCfxqpodD5kS5Cc2+UNSoiTotqpwzYf/pADI5qU/WHwUo87UyeCxVHzBsZm1/eeXO/hN44aGSgCnjkQmKB31OGa058YbYP9U4dRz2UdQaE5Dc27z8MODJHJRksQ=",
+            "isPdf": false
+          },
+          {
+            "label": "Check Exam City / Admit Card Date Notice",
+            "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rm15eZOwztsU",
+            "isPdf": false
+          },
+          {
+            "label": "Apply Online",
+            "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+            "isPdf": false
+          },
+          {
+            "label": "Check Date Extend Notice",
+            "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBaglP18XMjN55aPiFarTmH6Gt",
+            "isPdf": false
+          },
+          {
+            "label": "Check Official Notification",
+            "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=114&flag=H&FID=928",
+            "isPdf": false
+          },
+          {
+            "label": "Check Official Notification",
+            "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=114&flag=E&FID=929",
+            "isPdf": false
+          },
+          {
+            "label": "UPPSC Official Website",
+            "url": "https://uppsc.up.nic.in/",
+            "isPdf": false
+          },
+          {
+            "label": "Uttar Pradesh Public Service Commission (UPPSC)",
+            "url": "https://uppsc.up.nic.in/Default.aspx",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "folder": "admit-card",
+    "category": "Admit Card",
+    "breadcrumbName": "Admit Card",
+    "breadcrumbUrl": "admit-card.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": {
+      "key": "UPPSC",
+      "name": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "state": "Uttar Pradesh",
+      "url": "https://uppsc.up.nic.in/",
+      "keywords": [
+        "uppsc",
+        "uppcs",
+        "up ro aro"
+      ]
+    },
+    "officialUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rm15eZOwztsU",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-02T06:40:13.585Z",
+    "reasons": [
+      "Official portal returned HTTP 404"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 404"
+  ]
+}
