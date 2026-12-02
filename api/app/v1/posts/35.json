@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "35",
   "slug": "lalit-narayan-mithila-university-notice-2026",
   "title": "LNMU Notices and Results 2026: Official University Updates",
@@ -13,6 +13,7 @@
     "University"
   ],
   "status": "University Notices",
+  "lifecycleStatus": "ACTIVE",
   "badge": "Official notices and results",
   "priority": false,
   "publishedDate": "2026-05-03",
@@ -20,6 +21,8 @@
   "organization": "Lalit Narayan Mithila University",
   "shortName": "LNMU",
   "state": "Bihar",
+  "sector": "University & Entrance",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/university/lalit-narayan-mithila-university-notice-2026.html",
   "relativeUrl": "posts/university/lalit-narayan-mithila-university-notice-2026.html",
   "officialWebsite": "https://www.lnmu.ac.in/document-notice",
@@ -206,5 +209,5 @@
       ]
     }
   ],
-  "contentHash": "2569f2def663856b"
+  "contentHash": "6159ef2e80ce5083"
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "138",
   "slug": "pm-kisan-samman-nidhi-yojana-2026-ekyc-beneficiary-status",
   "title": "PM-KISAN Samman Nidhi Yojana 2026: ₹6,000 Annual Benefit, e-KYC, Registration & Status Check",
@@ -14,6 +14,7 @@
     "PM-KISAN"
   ],
   "status": "Portal Active",
+  "lifecycleStatus": "ACTIVE",
   "badge": "₹6,000/Year Farmer Aid",
   "priority": true,
   "publishedDate": "2026-12-02",
@@ -21,6 +22,8 @@
   "organization": "Ministry of Agriculture & Farmers Welfare, Government of India",
   "shortName": "PM-KISAN",
   "state": "All India",
+  "sector": "Welfare & Schemes",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/sarkari-yojana/pm-kisan-samman-nidhi-yojana-2026-ekyc-beneficiary-status.html",
   "relativeUrl": "posts/sarkari-yojana/pm-kisan-samman-nidhi-yojana-2026-ekyc-beneficiary-status.html",
   "officialWebsite": "https://pmkisan.gov.in/",
@@ -42,10 +45,8 @@
   "quickActions": {
     "applyUrl": "https://pmkisan.gov.in/",
     "applyLabel": "Apply Online / Official Form",
-    "notificationUrl": "https://pmkisan.gov.in/",
-    "notificationLabel": "Download Official Notification",
     "officialUrl": "https://pmkisan.gov.in/",
-    "officialLabel": "PM-KISAN Official Website"
+    "officialLabel": "Apply Online / Official Form"
   },
   "links": [
     {
@@ -56,33 +57,8 @@
       "host": "pmkisan.gov.in"
     },
     {
-      "label": "Download Official Notification",
-      "action": "Click Here",
-      "url": "https://pmkisan.gov.in/",
-      "type": "notification",
-      "host": "pmkisan.gov.in"
-    },
-    {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "PM-KISAN Official Website",
-      "action": "Click Here",
-      "url": "https://pmkisan.gov.in/",
-      "type": "official",
-      "host": "pmkisan.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://pmkisan.gov.in/",
-      "type": "other",
-      "host": "pmkisan.gov.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -427,24 +403,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://pmkisan.gov.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -455,24 +413,6 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "PM-KISAN Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://pmkisan.gov.in/"
               }
             ]
           }
@@ -489,5 +429,5 @@
       ]
     }
   ],
-  "contentHash": "0d1f7b9888efbd62"
+  "contentHash": "df4e5a5f6339a206"
 }

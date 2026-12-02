@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "104",
   "slug": "bpsc-aedo-recruitment-2026",
   "title": "BPSC AEDO Recruitment 2026: 935 Assistant Education Development Officer Posts",
@@ -15,13 +15,17 @@
     "Bihar Jobs"
   ],
   "status": "Active Update",
+  "lifecycleStatus": "ACTIVE",
   "badge": "Apply Open (1–31 Dec)",
   "priority": true,
   "publishedDate": "2026-11-26",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2026-12-31",
   "organization": "Bihar Public Service Commission",
   "shortName": "BPSC",
   "state": "Bihar",
+  "sector": "Teaching",
+  "qualification": "Graduate",
   "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html",
   "relativeUrl": "posts/jobs/bpsc-aedo-recruitment-2026.html",
   "officialWebsite": "https://bpsc.bihar.gov.in/",
@@ -74,30 +78,6 @@
     {
       "label": "BPSC website",
       "action": "Visit BPSC",
-      "url": "https://bpsc.bihar.gov.in/",
-      "type": "official",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "Read Official Notice",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf",
-      "type": "notification",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "View BPSC Schedule",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice_BPSC-20261126-zjoft8.pdf",
-      "type": "notification",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "Open Application Portal",
-      "url": "https://bpsconline.bihar.gov.in/",
-      "type": "apply",
-      "host": "bpsconline.bihar.gov.in"
-    },
-    {
-      "label": "Visit BPSC",
       "url": "https://bpsc.bihar.gov.in/",
       "type": "official",
       "host": "bpsc.bihar.gov.in"
@@ -909,5 +889,5 @@
       ]
     }
   ],
-  "contentHash": "b0065aa75f96fcc1"
+  "contentHash": "7285a05632a561ac"
 }

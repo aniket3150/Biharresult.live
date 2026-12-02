@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "106",
   "slug": "bihar-deled-admission-2026",
   "title": "Bihar D.El.Ed Admission 2026–28: Eligibility, Fees, Dates & Entrance Guide",
@@ -15,13 +15,17 @@
     "Bihar Board"
   ],
   "status": "Cycle Complete",
+  "lifecycleStatus": "CLOSED",
   "badge": "~30,000 D.El.Ed seats",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-01-09",
   "updatedDate": "2026-11-30",
+  "applicationDeadline": "2026-01-24",
   "organization": "Bihar School Examination Board (BSEB)",
   "shortName": "BSEB",
   "state": "Bihar",
+  "sector": "Board Exams",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/admission/bihar-deled-admission-2026.html",
   "relativeUrl": "posts/admission/bihar-deled-admission-2026.html",
   "officialWebsite": "https://form.bsebdled.com/",
@@ -537,5 +541,5 @@
       ]
     }
   ],
-  "contentHash": "bf3094015d0cea87"
+  "contentHash": "e985da2b90cb25e0"
 }

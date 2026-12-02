@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "144",
   "slug": "nta-niftee-2027",
   "title": "NTA NIFTEE Online Form 2027",
@@ -14,13 +14,17 @@
     "NTA"
   ],
   "status": "Admission Update",
+  "lifecycleStatus": "CLOSED",
   "badge": "NTA Official Update",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-11-23",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2026-11-24",
   "organization": "National Testing Agency (NTA)",
   "shortName": "NTA",
   "state": "All India",
+  "sector": "University & Entrance",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/admission/nta-niftee-2027.html",
   "relativeUrl": "posts/admission/nta-niftee-2027.html",
   "officialWebsite": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf",
@@ -43,8 +47,6 @@
   "quickActions": {
     "applyUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf",
     "applyLabel": "Apply Online / Official Form",
-    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf",
-    "notificationLabel": "Download Official Notification PDF",
     "officialUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf",
     "officialLabel": "Apply Online / Official Form"
   },
@@ -57,33 +59,8 @@
       "host": "cdnbbsr.s3waas.gov.in"
     },
     {
-      "label": "Download Official Notification PDF",
-      "action": "Click Here",
-      "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf",
-      "type": "notification",
-      "host": "cdnbbsr.s3waas.gov.in"
-    },
-    {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "NTA Official Website",
-      "action": "Click Here",
-      "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf",
-      "type": "notification",
-      "host": "cdnbbsr.s3waas.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf",
-      "type": "notification",
-      "host": "cdnbbsr.s3waas.gov.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -112,7 +89,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "National Testing Agency (NTA) (NTA) has issued an official notification for NTA NIFTEE Online Form 2027. Eligible candidates from across India can review the verified factual summary below and visit the official NTA portal to read the official notification and submit the application form."
+          "text": "Admission and entrance examination details for NTA NIFTEE Online Form 2027 have been released by National Testing Agency (NTA) for candidates across India. The notified application closing date is 24 November 2026 (with no late fee). Examination schedule: 10 January 2027. Review verified eligibility rules, fee details, and official links below."
         }
       ]
     },
@@ -145,7 +122,7 @@
           {
             "runs": [
               {
-                "text": "National Testing Agency (NTA) (NTA)"
+                "text": "National Testing Agency (NTA)"
               }
             ]
           }
@@ -647,7 +624,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by National Testing Agency (NTA) (NTA) for eligible candidates (All India)."
+          "text": "This update is issued by National Testing Agency (NTA) for eligible candidates (All India)."
         }
       ]
     },
@@ -697,27 +674,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification PDF"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf"
-              },
-              {
-                "text": " Official PDF"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -728,24 +684,6 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "NTA Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/20261114479976305.pdf"
               }
             ]
           }
@@ -762,5 +700,5 @@
       ]
     }
   ],
-  "contentHash": "8b7af2b6b0341f01"
+  "contentHash": "db607035f80a7151"
 }

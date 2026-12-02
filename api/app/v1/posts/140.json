@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "140",
   "slug": "pm-vishwakarma-yojana-2026-18-trades-toolkit-loan-apply",
   "title": "PM Vishwakarma Yojana 2026: 18 Traditional Trades, ₹15,000 Toolkit Incentive & ₹3 Lakh Loan",
@@ -14,6 +14,7 @@
     "MSME India"
   ],
   "status": "Registration Active",
+  "lifecycleStatus": "ACTIVE",
   "badge": "₹15k Toolkit + ₹3L Loan",
   "priority": true,
   "publishedDate": "2026-12-01",
@@ -21,6 +22,8 @@
   "organization": "Ministry of Micro, Small & Medium Enterprises (MoMSME), Govt. of India",
   "shortName": "MSME India",
   "state": "All India",
+  "sector": "Welfare & Schemes",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/sarkari-yojana/pm-vishwakarma-yojana-2026-18-trades-toolkit-loan-apply.html",
   "relativeUrl": "posts/sarkari-yojana/pm-vishwakarma-yojana-2026-18-trades-toolkit-loan-apply.html",
   "officialWebsite": "https://pmvishwakarma.gov.in/",
@@ -43,10 +46,8 @@
   "quickActions": {
     "applyUrl": "https://pmvishwakarma.gov.in/",
     "applyLabel": "Apply Online / Official Form",
-    "notificationUrl": "https://pmvishwakarma.gov.in/",
-    "notificationLabel": "Download Official Notification",
     "officialUrl": "https://pmvishwakarma.gov.in/",
-    "officialLabel": "MSME India Official Website"
+    "officialLabel": "Apply Online / Official Form"
   },
   "links": [
     {
@@ -57,33 +58,8 @@
       "host": "pmvishwakarma.gov.in"
     },
     {
-      "label": "Download Official Notification",
-      "action": "Click Here",
-      "url": "https://pmvishwakarma.gov.in/",
-      "type": "notification",
-      "host": "pmvishwakarma.gov.in"
-    },
-    {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "MSME India Official Website",
-      "action": "Click Here",
-      "url": "https://pmvishwakarma.gov.in/",
-      "type": "official",
-      "host": "pmvishwakarma.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://pmvishwakarma.gov.in/",
-      "type": "other",
-      "host": "pmvishwakarma.gov.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -438,24 +414,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://pmvishwakarma.gov.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -466,24 +424,6 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "MSME India Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://pmvishwakarma.gov.in/"
               }
             ]
           }
@@ -500,5 +440,5 @@
       ]
     }
   ],
-  "contentHash": "1b927bc129fb9878"
+  "contentHash": "76744a86af6eb3fd"
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "siteUrl": "https://biharresult.live",
   "postCount": 89,
   "posts": [
@@ -7,19 +7,23 @@
       "id": "151",
       "slug": "railway-rrb-station-master-2026",
       "title": "Railway RRB Station Master Correction / Edit Form 2026",
-      "summary": "Railway RRB Station Master Correction / Edit Form 2026 — Verified RRB (All India) update with official links, dates, eligibility, and notification details on",
+      "summary": "Railway RRB Station Master Correction / Edit Form 2026 — Verified RRB (All India) update with official links, dates, eligibility, and notification details on BiharResult.Live.",
       "primaryCategory": "latest-jobs",
       "categories": [
         "latest-jobs"
       ],
       "status": "Active Update",
+      "lifecycleStatus": "CLOSED",
       "badge": "RRB Official Update",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-12-02",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-11-25",
       "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
       "shortName": "RRB",
       "state": "All India",
+      "sector": "Railway",
+      "qualification": "Graduate",
       "canonicalUrl": "https://biharresult.live/posts/jobs/railway-rrb-station-master-2026.html",
       "relativeUrl": "posts/jobs/railway-rrb-station-master-2026.html",
       "keywords": [
@@ -28,7 +32,7 @@
         "Latest Jobs",
         "All India Exams"
       ],
-      "contentHash": "f9503cf9c0dab767"
+      "contentHash": "354dec2b52e2fad5"
     },
     {
       "id": "139",
@@ -40,6 +44,7 @@
         "sarkari-yojana"
       ],
       "status": "Portal Active",
+      "lifecycleStatus": "ACTIVE",
       "badge": "₹5 Lakh Health Cover",
       "priority": true,
       "publishedDate": "2026-12-02",
@@ -47,6 +52,8 @@
       "organization": "National Health Authority (NHA), Ministry of Health & Family Welfare",
       "shortName": "NHA PM-JAY",
       "state": "All India",
+      "sector": "Medical & Nursing",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/sarkari-yojana/ayushman-bharat-pmjay-card-2026-5-lakh-health-cover-apply.html",
       "relativeUrl": "posts/sarkari-yojana/ayushman-bharat-pmjay-card-2026-5-lakh-health-cover-apply.html",
       "keywords": [
@@ -55,7 +62,7 @@
         "beneficiary.nha.gov.in",
         "70 Plus Ayushman Card"
       ],
-      "contentHash": "dc9ed0bfeb75b4db"
+      "contentHash": "73466651ff1747e3"
     },
     {
       "id": "138",
@@ -67,6 +74,7 @@
         "sarkari-yojana"
       ],
       "status": "Portal Active",
+      "lifecycleStatus": "ACTIVE",
       "badge": "₹6,000/Year Farmer Aid",
       "priority": true,
       "publishedDate": "2026-12-02",
@@ -74,6 +82,8 @@
       "organization": "Ministry of Agriculture & Farmers Welfare, Government of India",
       "shortName": "PM-KISAN",
       "state": "All India",
+      "sector": "Welfare & Schemes",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/sarkari-yojana/pm-kisan-samman-nidhi-yojana-2026-ekyc-beneficiary-status.html",
       "relativeUrl": "posts/sarkari-yojana/pm-kisan-samman-nidhi-yojana-2026-ekyc-beneficiary-status.html",
       "keywords": [
@@ -82,7 +92,7 @@
         "PM Kisan Beneficiary Status",
         "PM Kisan eKYC"
       ],
-      "contentHash": "0d1f7b9888efbd62"
+      "contentHash": "df4e5a5f6339a206"
     },
     {
       "id": "137",
@@ -94,6 +104,7 @@
         "sarkari-yojana"
       ],
       "status": "Official Scheme Guide",
+      "lifecycleStatus": "ACTIVE",
       "badge": "₹10 Lakh Business Aid",
       "priority": true,
       "publishedDate": "2026-12-02",
@@ -101,6 +112,8 @@
       "organization": "Department of Industries, Government of Bihar",
       "shortName": "Industries Bihar",
       "state": "Bihar",
+      "sector": "Welfare & Schemes",
+      "qualification": "ITI / Diploma / Engg",
       "canonicalUrl": "https://biharresult.live/posts/sarkari-yojana/mukhyamantri-udyami-yojana-bihar-2026-10-lakh-subsidy-loan.html",
       "relativeUrl": "posts/sarkari-yojana/mukhyamantri-udyami-yojana-bihar-2026-10-lakh-subsidy-loan.html",
       "keywords": [
@@ -109,7 +122,7 @@
         "Bihar 10 Lakh Business Loan",
         "MMUY Bihar"
       ],
-      "contentHash": "a87cf0308259374f"
+      "contentHash": "6ba9e7b4d713fabc"
     },
     {
       "id": "136",
@@ -122,6 +135,7 @@
         "bihar-board"
       ],
       "status": "Scheme Active",
+      "lifecycleStatus": "ACTIVE",
       "badge": "Up to ₹4 Lakh Loan",
       "priority": true,
       "publishedDate": "2026-12-02",
@@ -129,6 +143,8 @@
       "organization": "Education Department / Bihar State Education Finance Corporation (BSEFC)",
       "shortName": "7 Nishchay Bihar",
       "state": "Bihar",
+      "sector": "Teaching",
+      "qualification": "Medical / Nursing",
       "canonicalUrl": "https://biharresult.live/posts/sarkari-yojana/bihar-student-credit-card-yojana-2026-online-apply-4-lakh-loan.html",
       "relativeUrl": "posts/sarkari-yojana/bihar-student-credit-card-yojana-2026-online-apply-4-lakh-loan.html",
       "keywords": [
@@ -137,7 +153,7 @@
         "Bihar 4 Lakh Education Loan",
         "BSCC Apply Online"
       ],
-      "contentHash": "2f90846dd2f60441"
+      "contentHash": "1f1e3ac486fe1f34"
     },
     {
       "id": "134",
@@ -150,6 +166,7 @@
         "bihar-board"
       ],
       "status": "Portal Active",
+      "lifecycleStatus": "ACTIVE",
       "badge": "₹10k / ₹25k / ₹50k Incentive",
       "priority": true,
       "publishedDate": "2026-12-02",
@@ -157,6 +174,8 @@
       "organization": "Education Department, Government of Bihar (MedhaSoft)",
       "shortName": "MedhaSoft BSEB",
       "state": "Bihar",
+      "sector": "Teaching",
+      "qualification": "Graduate",
       "canonicalUrl": "https://biharresult.live/posts/scholarships/bihar-mukhyamantri-kanya-utthan-medhasoft-scholarship-2026.html",
       "relativeUrl": "posts/scholarships/bihar-mukhyamantri-kanya-utthan-medhasoft-scholarship-2026.html",
       "keywords": [
@@ -165,7 +184,7 @@
         "Bihar Board 10th 12th Scholarship",
         "medhasoft.bihar.gov.in"
       ],
-      "contentHash": "7f1bc4a8024ce0fc"
+      "contentHash": "b6d11a63e7ea566f"
     },
     {
       "id": "133",
@@ -178,6 +197,7 @@
         "bihar-board"
       ],
       "status": "Official Portal Active",
+      "lifecycleStatus": "ACTIVE",
       "badge": "Bihar SC/ST/BC/EBC",
       "priority": true,
       "publishedDate": "2026-12-02",
@@ -185,6 +205,8 @@
       "organization": "Education Department, Government of Bihar (PMS)",
       "shortName": "PMS Bihar",
       "state": "Bihar",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
       "canonicalUrl": "https://biharresult.live/posts/scholarships/bihar-post-matric-scholarship-pms-2026-27-online-apply.html",
       "relativeUrl": "posts/scholarships/bihar-post-matric-scholarship-pms-2026-27-online-apply.html",
       "keywords": [
@@ -193,7 +215,7 @@
         "pmsonline.bihar.gov.in",
         "SC ST BC EBC Bihar Scholarship"
       ],
-      "contentHash": "b6cde5204ad5832f"
+      "contentHash": "47bbf66459cb57a5"
     },
     {
       "id": "132",
@@ -205,6 +227,7 @@
         "scholarships"
       ],
       "status": "Registration Active",
+      "lifecycleStatus": "ACTIVE",
       "badge": "NSP Official Portal",
       "priority": true,
       "publishedDate": "2026-12-02",
@@ -212,6 +235,8 @@
       "organization": "National Scholarship Portal (Ministry of Electronics & IT, Govt. of India)",
       "shortName": "NSP",
       "state": "All India",
+      "sector": "Welfare & Schemes",
+      "qualification": "12th Pass",
       "canonicalUrl": "https://biharresult.live/posts/scholarships/national-scholarship-portal-nsp-2026-27-otr-registration.html",
       "relativeUrl": "posts/scholarships/national-scholarship-portal-nsp-2026-27-otr-registration.html",
       "keywords": [
@@ -220,7 +245,7 @@
         "scholarships.gov.in",
         "Central Sector Scholarship"
       ],
-      "contentHash": "73ccf35ae6d229bd"
+      "contentHash": "38844be5eb71de46"
     },
     {
       "id": "125",
@@ -232,13 +257,17 @@
         "latest-jobs"
       ],
       "status": "Active Update",
+      "lifecycleStatus": "ACTIVE",
       "badge": "BPSC Official Update",
       "priority": true,
       "publishedDate": "2026-12-02",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2027-01-14",
       "organization": "Bihar Public Service Commission (BPSC)",
       "shortName": "BPSC",
       "state": "Bihar",
+      "sector": "State Govt",
+      "qualification": "Post Graduate / Law",
       "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-ageqd-2026.html",
       "relativeUrl": "posts/jobs/bpsc-ageqd-2026.html",
       "keywords": [
@@ -247,7 +276,7 @@
         "Latest Jobs",
         "Bihar Exams"
       ],
-      "contentHash": "34356965824f6e76"
+      "contentHash": "e30c185471033edf"
     },
     {
       "id": "124",
@@ -259,13 +288,17 @@
         "syllabus"
       ],
       "status": "Active Update",
+      "lifecycleStatus": "CLOSING_SOON",
       "badge": "UPSC Official Update",
       "priority": true,
       "publishedDate": "2026-12-02",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-12-04",
       "organization": "Union Public Service Commission (UPSC)",
       "shortName": "UPSC",
       "state": "All India",
+      "sector": "Railway",
+      "qualification": "Graduate",
       "canonicalUrl": "https://biharresult.live/posts/syllabus/rrb-isolated-categories-2026.html",
       "relativeUrl": "posts/syllabus/rrb-isolated-categories-2026.html",
       "keywords": [
@@ -274,7 +307,7 @@
         "Syllabus",
         "All India Exams"
       ],
-      "contentHash": "d26338c2609355e3"
+      "contentHash": "92e6d3b8babf3cf1"
     },
     {
       "id": "123",
@@ -286,13 +319,17 @@
         "latest-jobs"
       ],
       "status": "Active Update",
+      "lifecycleStatus": "ACTIVE",
       "badge": "SSC Official Update",
       "priority": true,
       "publishedDate": "2026-12-02",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-12-23",
       "organization": "Staff Selection Commission (SSC)",
       "shortName": "SSC",
-      "state": "All India",
+      "state": "Uttar Pradesh",
+      "sector": "SSC",
+      "qualification": "B.Ed / TET",
       "canonicalUrl": "https://biharresult.live/posts/jobs/uptet-2027-feb-exam.html",
       "relativeUrl": "posts/jobs/uptet-2027-feb-exam.html",
       "keywords": [
@@ -301,7 +338,7 @@
         "Latest Jobs",
         "All India Exams"
       ],
-      "contentHash": "daacafbd6438af80"
+      "contentHash": "8ab47d861410db8c"
     },
     {
       "id": "122",
@@ -313,13 +350,17 @@
         "latest-jobs"
       ],
       "status": "Active Update",
+      "lifecycleStatus": "ACTIVE",
       "badge": "RBI Official Update",
       "priority": true,
       "publishedDate": "2026-12-02",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-12-24",
       "organization": "Reserve Bank of India (RBI)",
       "shortName": "RBI",
       "state": "All India",
+      "sector": "Banking",
+      "qualification": "Graduate",
       "canonicalUrl": "https://biharresult.live/posts/jobs/rbi-officer-grade-a-2026.html",
       "relativeUrl": "posts/jobs/rbi-officer-grade-a-2026.html",
       "keywords": [
@@ -328,7 +369,7 @@
         "Latest Jobs",
         "All India Exams"
       ],
-      "contentHash": "97c48908534f9e6c"
+      "contentHash": "ec554ce578c8a917"
     },
     {
       "id": "121",
@@ -340,13 +381,17 @@
         "latest-jobs"
       ],
       "status": "Active Update",
+      "lifecycleStatus": "CLOSING_SOON",
       "badge": "RRB Official Update",
       "priority": true,
       "publishedDate": "2026-12-02",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-12-02",
       "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
       "shortName": "RRB",
       "state": "All India",
+      "sector": "Railway",
+      "qualification": "ITI / Diploma / Engg",
       "canonicalUrl": "https://biharresult.live/posts/jobs/rrc-cr-apprentice-2026.html",
       "relativeUrl": "posts/jobs/rrc-cr-apprentice-2026.html",
       "keywords": [
@@ -355,7 +400,7 @@
         "Latest Jobs",
         "All India Exams"
       ],
-      "contentHash": "3c3b984fdac1cbab"
+      "contentHash": "2a042a7f497a790b"
     },
     {
       "id": "120",
@@ -367,13 +412,17 @@
         "admit-cards"
       ],
       "status": "Admit Card Update",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
       "badge": "SSC Official Update",
       "priority": true,
       "publishedDate": "2026-12-02",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-11-04",
       "organization": "Staff Selection Commission (SSC)",
       "shortName": "SSC",
-      "state": "All India",
+      "state": "Uttar Pradesh",
+      "sector": "SSC",
+      "qualification": "B.Ed / TET",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/upessc-prt-assistant-teacher-2026.html",
       "relativeUrl": "posts/admit-card/upessc-prt-assistant-teacher-2026.html",
       "keywords": [
@@ -382,7 +431,7 @@
         "Admit Card",
         "All India Exams"
       ],
-      "contentHash": "5b4bbfd875611d25"
+      "contentHash": "8631ffc704b842d6"
     },
     {
       "id": "119",
@@ -394,13 +443,17 @@
         "admit-cards"
       ],
       "status": "Admit Card Update",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
       "badge": "SSC Official Update",
       "priority": true,
       "publishedDate": "2026-12-02",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-10-07",
       "organization": "Staff Selection Commission (SSC)",
       "shortName": "SSC",
       "state": "All India",
+      "sector": "SSC",
+      "qualification": "12th Pass",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/ssc-chsl-sep-2026.html",
       "relativeUrl": "posts/admit-card/ssc-chsl-sep-2026.html",
       "keywords": [
@@ -409,7 +462,7 @@
         "Admit Card",
         "All India Exams"
       ],
-      "contentHash": "8d11787e4686b669"
+      "contentHash": "4e72ec21d275d8ed"
     },
     {
       "id": "118",
@@ -421,13 +474,17 @@
         "admit-cards"
       ],
       "status": "Admit Card Update",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
       "badge": "SSB Official Update",
       "priority": true,
       "publishedDate": "2026-12-02",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2021-08-22",
       "organization": "Sashastra Seema Bal (SSB)",
       "shortName": "SSB",
       "state": "All India",
+      "sector": "Defence",
+      "qualification": "12th Pass",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/ssb-hc-ministerial-2026.html",
       "relativeUrl": "posts/admit-card/ssb-hc-ministerial-2026.html",
       "keywords": [
@@ -436,7 +493,7 @@
         "Admit Card",
         "All India Exams"
       ],
-      "contentHash": "0efdd7b76e256010"
+      "contentHash": "5cf40b7c47a15439"
     },
     {
       "id": "153",
@@ -448,13 +505,17 @@
         "latest-jobs"
       ],
       "status": "Active Update",
+      "lifecycleStatus": "ACTIVE",
       "badge": "SBI Official Update",
       "priority": true,
       "publishedDate": "2026-12-01",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-12-20",
       "organization": "State Bank of India (SBI)",
       "shortName": "SBI",
       "state": "All India",
+      "sector": "Banking",
+      "qualification": "Post Graduate / Law",
       "canonicalUrl": "https://biharresult.live/posts/jobs/sbi-sco-rajbhasha-adhikari-2026.html",
       "relativeUrl": "posts/jobs/sbi-sco-rajbhasha-adhikari-2026.html",
       "keywords": [
@@ -463,7 +524,7 @@
         "Latest Jobs",
         "All India Exams"
       ],
-      "contentHash": "5f0399b9171fcf2f"
+      "contentHash": "aad4908e6e8d43d6"
     },
     {
       "id": "152",
@@ -475,13 +536,17 @@
         "latest-jobs"
       ],
       "status": "Active Update",
+      "lifecycleStatus": "ACTIVE",
       "badge": "SSC Official Update",
       "priority": true,
       "publishedDate": "2026-12-01",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2027-01-07",
       "organization": "Staff Selection Commission (SSC)",
       "shortName": "SSC",
-      "state": "All India",
+      "state": "Uttarakhand",
+      "sector": "SSC",
+      "qualification": "ITI / Diploma / Engg",
       "canonicalUrl": "https://biharresult.live/posts/jobs/uksssc-draughtsman-other-post-2026.html",
       "relativeUrl": "posts/jobs/uksssc-draughtsman-other-post-2026.html",
       "keywords": [
@@ -490,7 +555,7 @@
         "Latest Jobs",
         "All India Exams"
       ],
-      "contentHash": "eda3c7efdf0e440f"
+      "contentHash": "c4ed918056cd7bd8"
     },
     {
       "id": "141",
@@ -502,6 +567,7 @@
         "sarkari-yojana"
       ],
       "status": "Portals Active",
+      "lifecycleStatus": "ACTIVE",
       "badge": "Housing & Worker Welfare",
       "priority": true,
       "publishedDate": "2026-12-01",
@@ -509,6 +575,8 @@
       "organization": "Government of India (PM Awas Yojana & e-Shram Portal)",
       "shortName": "MoHUA / MoLE",
       "state": "All India",
+      "sector": "Welfare & Schemes",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/sarkari-yojana/pm-awas-yojana-eshram-card-2026-official-portals-guide.html",
       "relativeUrl": "posts/sarkari-yojana/pm-awas-yojana-eshram-card-2026-official-portals-guide.html",
       "keywords": [
@@ -517,7 +585,7 @@
         "pmaymis.gov.in",
         "eshram.gov.in"
       ],
-      "contentHash": "26c9742c73cd7588"
+      "contentHash": "15ce18eac398d04d"
     },
     {
       "id": "140",
@@ -529,6 +597,7 @@
         "sarkari-yojana"
       ],
       "status": "Registration Active",
+      "lifecycleStatus": "ACTIVE",
       "badge": "₹15k Toolkit + ₹3L Loan",
       "priority": true,
       "publishedDate": "2026-12-01",
@@ -536,6 +605,8 @@
       "organization": "Ministry of Micro, Small & Medium Enterprises (MoMSME), Govt. of India",
       "shortName": "MSME India",
       "state": "All India",
+      "sector": "Welfare & Schemes",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/sarkari-yojana/pm-vishwakarma-yojana-2026-18-trades-toolkit-loan-apply.html",
       "relativeUrl": "posts/sarkari-yojana/pm-vishwakarma-yojana-2026-18-trades-toolkit-loan-apply.html",
       "keywords": [
@@ -544,7 +615,7 @@
         "PM Vishwakarma 18 Trades",
         "Toolkit Incentive 15000"
       ],
-      "contentHash": "1b927bc129fb9878"
+      "contentHash": "76744a86af6eb3fd"
     },
     {
       "id": "135",
@@ -556,6 +627,7 @@
         "scholarships"
       ],
       "status": "Official Portal Live",
+      "lifecycleStatus": "ACTIVE",
       "badge": "UP Govt Scholarship",
       "priority": true,
       "publishedDate": "2026-12-01",
@@ -563,6 +635,8 @@
       "organization": "Social Welfare Department, Government of Uttar Pradesh",
       "shortName": "UP Scholarship",
       "state": "Uttar Pradesh",
+      "sector": "Welfare & Schemes",
+      "qualification": "ITI / Diploma / Engg",
       "canonicalUrl": "https://biharresult.live/posts/scholarships/up-scholarship-2026-27-pre-post-matric-online-form.html",
       "relativeUrl": "posts/scholarships/up-scholarship-2026-27-pre-post-matric-online-form.html",
       "keywords": [
@@ -571,7 +645,7 @@
         "UP Pre Matric Post Matric Scholarship",
         "UP Scholarship Status"
       ],
-      "contentHash": "77d8ff80b65598c4"
+      "contentHash": "3ad01bea0108a1c7"
     },
     {
       "id": "131",
@@ -583,13 +657,16 @@
         "admit-cards"
       ],
       "status": "Admit Card Update",
+      "lifecycleStatus": "UPCOMING",
       "badge": "SSC Official Update",
       "priority": true,
       "publishedDate": "2026-12-01",
       "updatedDate": "2026-12-02",
       "organization": "Staff Selection Commission (SSC)",
       "shortName": "SSC",
-      "state": "All India",
+      "state": "Uttar Pradesh",
+      "sector": "SSC",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/upsssc-leo-2026.html",
       "relativeUrl": "posts/admit-card/upsssc-leo-2026.html",
       "keywords": [
@@ -598,7 +675,7 @@
         "Admit Card",
         "All India Exams"
       ],
-      "contentHash": "6933dd6b3b4b24ce"
+      "contentHash": "655b7138d42d7456"
     },
     {
       "id": "130",
@@ -610,13 +687,16 @@
         "admit-cards"
       ],
       "status": "Admit Card Update",
+      "lifecycleStatus": "UPCOMING",
       "badge": "SSC Official Update",
       "priority": true,
       "publishedDate": "2026-12-01",
       "updatedDate": "2026-12-02",
       "organization": "Staff Selection Commission (SSC)",
       "shortName": "SSC",
-      "state": "All India",
+      "state": "Uttar Pradesh",
+      "sector": "SSC",
+      "qualification": "Medical / Nursing",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/upsssc-veterinary-pharmacist-2026.html",
       "relativeUrl": "posts/admit-card/upsssc-veterinary-pharmacist-2026.html",
       "keywords": [
@@ -625,7 +705,7 @@
         "Admit Card",
         "All India Exams"
       ],
-      "contentHash": "e2afbf51ab07a8d1"
+      "contentHash": "e9ad2d405d3325bf"
     },
     {
       "id": "129",
@@ -637,13 +717,16 @@
         "admit-cards"
       ],
       "status": "Admit Card Update",
+      "lifecycleStatus": "UPCOMING",
       "badge": "SSC Official Update",
       "priority": true,
       "publishedDate": "2026-12-01",
       "updatedDate": "2026-12-02",
       "organization": "Staff Selection Commission (SSC)",
       "shortName": "SSC",
-      "state": "All India",
+      "state": "Uttar Pradesh",
+      "sector": "SSC",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/upsssc-vidhan-bhawan-guard-fire-guard-2026.html",
       "relativeUrl": "posts/admit-card/upsssc-vidhan-bhawan-guard-fire-guard-2026.html",
       "keywords": [
@@ -652,7 +735,7 @@
         "Admit Card",
         "All India Exams"
       ],
-      "contentHash": "5ba84d36039906d3"
+      "contentHash": "3cb79bb27039455f"
     },
     {
       "id": "128",
@@ -664,13 +747,16 @@
         "admit-cards"
       ],
       "status": "Admit Card Update",
+      "lifecycleStatus": "UPCOMING",
       "badge": "SSC Official Update",
       "priority": true,
       "publishedDate": "2026-12-01",
       "updatedDate": "2026-12-02",
       "organization": "Staff Selection Commission (SSC)",
       "shortName": "SSC",
-      "state": "All India",
+      "state": "Uttar Pradesh",
+      "sector": "SSC",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/upsssc-auditor-assistant-accountant-2026.html",
       "relativeUrl": "posts/admit-card/upsssc-auditor-assistant-accountant-2026.html",
       "keywords": [
@@ -679,7 +765,7 @@
         "Admit Card",
         "All India Exams"
       ],
-      "contentHash": "bb662e4bad46ae0f"
+      "contentHash": "eebccd489f1f16d6"
     },
     {
       "id": "127",
@@ -691,6 +777,7 @@
         "admit-cards"
       ],
       "status": "Admit Card Update",
+      "lifecycleStatus": "UPCOMING",
       "badge": "RRB Official Update",
       "priority": true,
       "publishedDate": "2026-12-01",
@@ -698,6 +785,8 @@
       "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
       "shortName": "RRB",
       "state": "All India",
+      "sector": "Railway",
+      "qualification": "12th Pass",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/rrb-ntpc-inter-level-07-2026.html",
       "relativeUrl": "posts/admit-card/rrb-ntpc-inter-level-07-2026.html",
       "keywords": [
@@ -706,7 +795,7 @@
         "Admit Card",
         "All India Exams"
       ],
-      "contentHash": "63f6e33026e61b12"
+      "contentHash": "f09b00fca015fc40"
     },
     {
       "id": "126",
@@ -718,13 +807,17 @@
         "admit-cards"
       ],
       "status": "Admit Card Update",
+      "lifecycleStatus": "UPCOMING",
       "badge": "RRB Official Update",
       "priority": true,
       "publishedDate": "2026-12-01",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-11-08",
       "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
       "shortName": "RRB",
       "state": "All India",
+      "sector": "Railway",
+      "qualification": "Graduate",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
       "relativeUrl": "posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
       "keywords": [
@@ -733,7 +826,7 @@
         "Admit Card",
         "All India Exams"
       ],
-      "contentHash": "e39b38e0a54c79ac"
+      "contentHash": "b56eecc0560d52ca"
     },
     {
       "id": "117",
@@ -745,6 +838,7 @@
         "admissions"
       ],
       "status": "Admission Update",
+      "lifecycleStatus": "ACTIVE",
       "badge": "NTA Official Update",
       "priority": true,
       "publishedDate": "2026-12-01",
@@ -752,6 +846,8 @@
       "organization": "National Testing Agency (NTA)",
       "shortName": "NTA",
       "state": "All India",
+      "sector": "University & Entrance",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/admission/common-university-entrance-test-ug-cuet-ug.html",
       "relativeUrl": "posts/admission/common-university-entrance-test-ug-cuet-ug.html",
       "keywords": [
@@ -760,7 +856,7 @@
         "Admission",
         "All India Exams"
       ],
-      "contentHash": "ff653db46ec80649"
+      "contentHash": "bbd55b49261dcdf1"
     },
     {
       "id": "116",
@@ -772,6 +868,7 @@
         "latest-jobs"
       ],
       "status": "Active Update",
+      "lifecycleStatus": "ACTIVE",
       "badge": "BPSC Official Update",
       "priority": true,
       "publishedDate": "2026-12-01",
@@ -779,6 +876,8 @@
       "organization": "Bihar Public Service Commission (BPSC)",
       "shortName": "BPSC",
       "state": "Bihar",
+      "sector": "State Govt",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/jobs/important-notice-regarding-introduction-of-5th-answer-option-e-in-mcq-based-exam.html",
       "relativeUrl": "posts/jobs/important-notice-regarding-introduction-of-5th-answer-option-e-in-mcq-based-exam.html",
       "keywords": [
@@ -787,7 +886,7 @@
         "Latest Jobs",
         "Bihar Exams"
       ],
-      "contentHash": "d3ece9eaec820f7c"
+      "contentHash": "8c5ecc9d8ab8b7b2"
     },
     {
       "id": "115",
@@ -799,6 +898,7 @@
         "latest-jobs"
       ],
       "status": "Calendar Released",
+      "lifecycleStatus": "UPCOMING",
       "badge": "NDA I opens 1 Dec 2026",
       "priority": true,
       "publishedDate": "2026-11-30",
@@ -806,6 +906,8 @@
       "organization": "Union Public Service Commission (UPSC)",
       "shortName": "UPSC",
       "state": "All India",
+      "sector": "UPSC",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/jobs/upsc-annual-exam-calendar-2027.html",
       "relativeUrl": "posts/jobs/upsc-annual-exam-calendar-2027.html",
       "keywords": [
@@ -815,7 +917,7 @@
         "UPSC CDS 1 2027",
         "upsc.gov.in"
       ],
-      "contentHash": "3c5ef8d3d02d76a1"
+      "contentHash": "d41715fb09dd1207"
     },
     {
       "id": "113",
@@ -827,6 +929,7 @@
         "latest-jobs"
       ],
       "status": "Exams Dec 2026",
+      "lifecycleStatus": "UPCOMING",
       "badge": "RRB & Clerk Mains Dec 2026",
       "priority": true,
       "publishedDate": "2026-11-30",
@@ -834,6 +937,8 @@
       "organization": "Institute of Banking Personnel Selection (IBPS)",
       "shortName": "IBPS",
       "state": "All India",
+      "sector": "Railway",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/jobs/ibps-exam-calendar-2026-27-po-clerk-rrb.html",
       "relativeUrl": "posts/jobs/ibps-exam-calendar-2026-27-po-clerk-rrb.html",
       "keywords": [
@@ -843,7 +948,7 @@
         "IBPS PO 2026",
         "ibps.in"
       ],
-      "contentHash": "d6f4d95357b4c491"
+      "contentHash": "ee7c89e91c326d56"
     },
     {
       "id": "112",
@@ -855,6 +960,7 @@
         "admissions"
       ],
       "status": "Exam Jan 2027",
+      "lifecycleStatus": "ACTIVE",
       "badge": "CBT in Late Jan 2027",
       "priority": true,
       "publishedDate": "2026-11-30",
@@ -862,6 +968,8 @@
       "organization": "National Testing Agency (NTA)",
       "shortName": "NTA JEE",
       "state": "All India",
+      "sector": "Engineering",
+      "qualification": "ITI / Diploma / Engg",
       "canonicalUrl": "https://biharresult.live/posts/admission/jee-main-2027-session-1-exam-dates.html",
       "relativeUrl": "posts/admission/jee-main-2027-session-1-exam-dates.html",
       "keywords": [
@@ -870,7 +978,7 @@
         "jeemain.nta.nic.in",
         "JEE Main Admit Card 2027"
       ],
-      "contentHash": "b8d327ac5a315b9b"
+      "contentHash": "77d57af6f9fee6c3"
     },
     {
       "id": "148",
@@ -882,13 +990,17 @@
         "latest-results"
       ],
       "status": "Result Update",
+      "lifecycleStatus": "RESULT_DECLARED",
       "badge": "ARMY Official Update",
       "priority": true,
       "publishedDate": "2026-11-28",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-04-10",
       "organization": "Indian Army / Defence Forces",
       "shortName": "ARMY",
       "state": "All India",
+      "sector": "Defence",
+      "qualification": "Medical / Nursing",
       "canonicalUrl": "https://biharresult.live/posts/results/indian-army-agniveer-cee-2026.html",
       "relativeUrl": "posts/results/indian-army-agniveer-cee-2026.html",
       "keywords": [
@@ -897,7 +1009,7 @@
         "Result",
         "All India Exams"
       ],
-      "contentHash": "3864dbb6ff0eee98"
+      "contentHash": "e0e02cab872c6eb5"
     },
     {
       "id": "147",
@@ -909,13 +1021,17 @@
         "latest-results"
       ],
       "status": "Result Update",
+      "lifecycleStatus": "RESULT_DECLARED",
       "badge": "SSC Official Update",
       "priority": true,
       "publishedDate": "2026-11-28",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-10-04",
       "organization": "Staff Selection Commission (SSC)",
       "shortName": "SSC",
-      "state": "All India",
+      "state": "Uttar Pradesh",
+      "sector": "SSC",
+      "qualification": "B.Ed / TET",
       "canonicalUrl": "https://biharresult.live/posts/results/up-special-tet-2026.html",
       "relativeUrl": "posts/results/up-special-tet-2026.html",
       "keywords": [
@@ -924,7 +1040,7 @@
         "Result",
         "All India Exams"
       ],
-      "contentHash": "ea2bc5fc4947c6d2"
+      "contentHash": "ca6a816442c506f8"
     },
     {
       "id": "146",
@@ -936,13 +1052,17 @@
         "latest-results"
       ],
       "status": "Result Update",
+      "lifecycleStatus": "RESULT_DECLARED",
       "badge": "IBPS Official Update",
       "priority": true,
       "publishedDate": "2026-11-28",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-05-15",
       "organization": "Institute of Banking Personnel Selection (IBPS)",
       "shortName": "IBPS",
-      "state": "All India",
+      "state": "Uttar Pradesh",
+      "sector": "Banking",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/results/upcisb-cooperative-bank-2026.html",
       "relativeUrl": "posts/results/upcisb-cooperative-bank-2026.html",
       "keywords": [
@@ -951,7 +1071,7 @@
         "Result",
         "All India Exams"
       ],
-      "contentHash": "5e8fe9d7fc7d58df"
+      "contentHash": "776df5ee87903343"
     },
     {
       "id": "142",
@@ -963,13 +1083,17 @@
         "admissions"
       ],
       "status": "Admission Update",
+      "lifecycleStatus": "CLOSED",
       "badge": "NTA Official Update",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-11-28",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-11-22",
       "organization": "National Testing Agency (NTA)",
       "shortName": "NTA",
       "state": "All India",
+      "sector": "Engineering",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/admission/nta-jee-mains-session-i-2027.html",
       "relativeUrl": "posts/admission/nta-jee-mains-session-i-2027.html",
       "keywords": [
@@ -978,7 +1102,7 @@
         "Admission",
         "All India Exams"
       ],
-      "contentHash": "f62bb807e252728c"
+      "contentHash": "fe17a19313b47865"
     },
     {
       "id": "100",
@@ -990,13 +1114,17 @@
         "latest-jobs"
       ],
       "status": "Opens 15 December",
+      "lifecycleStatus": "ACTIVE",
       "badge": "Applications open 15 December",
       "priority": true,
       "publishedDate": "2026-11-28",
       "updatedDate": "2026-11-30",
+      "applicationDeadline": "2027-01-12",
       "organization": "Bihar Public Service Commission",
       "shortName": "BPSC",
       "state": "Bihar",
+      "sector": "State Govt",
+      "qualification": "Graduate",
       "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
       "relativeUrl": "posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1007,7 +1135,7 @@
         "Assistant Controller Weights Measures",
         "BPSC jobs 2026"
       ],
-      "contentHash": "1fb511f43441fde4"
+      "contentHash": "701b6ebd9273168c"
     },
     {
       "id": "149",
@@ -1019,13 +1147,17 @@
         "latest-results"
       ],
       "status": "Result Update",
+      "lifecycleStatus": "RESULT_DECLARED",
       "badge": "IBPS Official Update",
       "priority": true,
       "publishedDate": "2026-11-27",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-07-26",
       "organization": "Institute of Banking Personnel Selection (IBPS)",
       "shortName": "IBPS",
       "state": "All India",
+      "sector": "Banking",
+      "qualification": "Graduate",
       "canonicalUrl": "https://biharresult.live/posts/results/ibps-po-mt-xvi-2026.html",
       "relativeUrl": "posts/results/ibps-po-mt-xvi-2026.html",
       "keywords": [
@@ -1034,7 +1166,7 @@
         "Result",
         "All India Exams"
       ],
-      "contentHash": "5516fbdff2557fb1"
+      "contentHash": "8b3664b32a60ab93"
     },
     {
       "id": "114",
@@ -1046,6 +1178,7 @@
         "admit-cards"
       ],
       "status": "City Slip Released",
+      "lifecycleStatus": "UPCOMING",
       "badge": "Exam on 12–13 Dec 2026",
       "priority": true,
       "publishedDate": "2026-11-27",
@@ -1053,6 +1186,8 @@
       "organization": "Central Board of Secondary Education (CBSE)",
       "shortName": "CTET",
       "state": "All India",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/ctet-december-2026-exam-city-admit-card.html",
       "relativeUrl": "posts/admit-card/ctet-december-2026-exam-city-admit-card.html",
       "keywords": [
@@ -1061,7 +1196,7 @@
         "CTET Admit Card 2026",
         "ctet.nic.in"
       ],
-      "contentHash": "1e5f5fd67782d975"
+      "contentHash": "a456dfbe7370db93"
     },
     {
       "id": "104",
@@ -1073,13 +1208,17 @@
         "latest-jobs"
       ],
       "status": "Active Update",
+      "lifecycleStatus": "ACTIVE",
       "badge": "Apply Open (1–31 Dec)",
       "priority": true,
       "publishedDate": "2026-11-26",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-12-31",
       "organization": "Bihar Public Service Commission",
       "shortName": "BPSC",
       "state": "Bihar",
+      "sector": "Teaching",
+      "qualification": "Graduate",
       "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html",
       "relativeUrl": "posts/jobs/bpsc-aedo-recruitment-2026.html",
       "keywords": [
@@ -1088,7 +1227,7 @@
         "BPSC Advt 16/2026",
         "Apply from 1 December 2026"
       ],
-      "contentHash": "b0065aa75f96fcc1"
+      "contentHash": "7285a05632a561ac"
     },
     {
       "id": "31",
@@ -1101,6 +1240,7 @@
         "bihar-board"
       ],
       "status": "School Verification",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
       "badge": "Check with school / BSEB",
       "priority": true,
       "publishedDate": "2026-11-26",
@@ -1108,6 +1248,8 @@
       "organization": "Bihar School Examination Board",
       "shortName": "BSEB",
       "state": "Bihar",
+      "sector": "Board Exams",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-2nd-dummy-admit-card-2027.html",
       "relativeUrl": "posts/admit-card/bihar-board-10th-12th-2nd-dummy-admit-card-2027.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1119,7 +1261,7 @@
         "Bihar Board Class 12 Dummy Admit Card",
         "BSEB Dummy Registration Card 2027"
       ],
-      "contentHash": "4cd68a3d858083be"
+      "contentHash": "83b9e91dac59be60"
     },
     {
       "id": "103",
@@ -1131,13 +1273,17 @@
         "latest-jobs"
       ],
       "status": "Applications Open",
+      "lifecycleStatus": "ACTIVE",
       "badge": "Apply by 14 December",
       "priority": true,
       "publishedDate": "2026-11-25",
       "updatedDate": "2026-11-30",
+      "applicationDeadline": "2026-12-14",
       "organization": "Bihar Police Building Construction Corporation",
       "shortName": "BPBCC",
       "state": "Bihar",
+      "sector": "Police",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/jobs/bpbcc-lower-division-clerk-recruitment-2026.html",
       "relativeUrl": "posts/jobs/bpbcc-lower-division-clerk-recruitment-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1148,7 +1294,7 @@
         "BPBCC contractual LDC",
         "INR 28,000 monthly remuneration"
       ],
-      "contentHash": "6e2d8008ed1af208"
+      "contentHash": "d2859cd872adb3bc"
     },
     {
       "id": "143",
@@ -1160,13 +1306,17 @@
         "admissions"
       ],
       "status": "Admission Update",
+      "lifecycleStatus": "ACTIVE",
       "badge": "NTA Official Update",
       "priority": true,
       "publishedDate": "2026-11-24",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-12-20",
       "organization": "National Testing Agency (NTA)",
       "shortName": "NTA",
       "state": "All India",
+      "sector": "University & Entrance",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/admission/nta-cmat-2027.html",
       "relativeUrl": "posts/admission/nta-cmat-2027.html",
       "keywords": [
@@ -1175,7 +1325,7 @@
         "Admission",
         "All India Exams"
       ],
-      "contentHash": "4557bd7fef118d81"
+      "contentHash": "6dc3cdf60f474ed4"
     },
     {
       "id": "102",
@@ -1187,13 +1337,16 @@
         "latest-jobs"
       ],
       "status": "Closed",
+      "lifecycleStatus": "ARCHIVED",
       "badge": "Walk-in dates passed",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-11-24",
       "updatedDate": "2026-11-30",
       "organization": "East Central Railway, DDU Division",
       "shortName": "ECR",
       "state": "All India",
+      "sector": "Railway",
+      "qualification": "B.Ed / TET",
       "canonicalUrl": "https://biharresult.live/posts/jobs/bihar-ecr-teacher-recruitment-2026.html",
       "relativeUrl": "posts/jobs/bihar-ecr-teacher-recruitment-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1203,7 +1356,7 @@
         "DDU teacher vacancies",
         "November 2026 interview dates"
       ],
-      "contentHash": "de884f7f76aae37f"
+      "contentHash": "f059bf8bf15672f2"
     },
     {
       "id": "27",
@@ -1215,6 +1368,7 @@
         "latest-jobs"
       ],
       "status": "Applications Open",
+      "lifecycleStatus": "ACTIVE",
       "badge": "Apply by 23 December",
       "priority": true,
       "publishedDate": "2026-11-24",
@@ -1222,6 +1376,8 @@
       "organization": "Uttar Pradesh Education Service Selection Commission",
       "shortName": "UPESSC",
       "state": "Uttar Pradesh",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
       "canonicalUrl": "https://biharresult.live/posts/jobs/up-tet-2026-online-application-form.html",
       "relativeUrl": "posts/jobs/up-tet-2026-online-application-form.html",
       "keywords": [
@@ -1231,7 +1387,7 @@
         "UP TET February 2027 exam",
         "UPESSC OTR"
       ],
-      "contentHash": "790592f8b06344b0"
+      "contentHash": "a30dae0321436367"
     },
     {
       "id": "150",
@@ -1243,13 +1399,17 @@
         "answer-keys"
       ],
       "status": "Answer Key Update",
+      "lifecycleStatus": "ANSWER_KEY_RELEASED",
       "badge": "BPSSC Official Update",
       "priority": true,
       "publishedDate": "2026-11-23",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-10-08",
       "organization": "Bihar Police Subordinate Services Commission (BPSSC)",
       "shortName": "BPSSC",
-      "state": "Bihar",
+      "state": "Madhya Pradesh",
+      "sector": "Police",
+      "qualification": "ITI / Diploma / Engg",
       "canonicalUrl": "https://biharresult.live/posts/answer-key/mpesb-subedar-steno-asi-2026.html",
       "relativeUrl": "posts/answer-key/mpesb-subedar-steno-asi-2026.html",
       "keywords": [
@@ -1258,7 +1418,7 @@
         "Answer Key",
         "Bihar Exams"
       ],
-      "contentHash": "01a2a2801c4bdb06"
+      "contentHash": "89202565a2e60f75"
     },
     {
       "id": "145",
@@ -1270,13 +1430,17 @@
         "admissions"
       ],
       "status": "Admission Update",
+      "lifecycleStatus": "CLOSING_SOON",
       "badge": "NTA Official Update",
       "priority": true,
       "publishedDate": "2026-11-23",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-12-02",
       "organization": "National Testing Agency (NTA)",
       "shortName": "NTA",
       "state": "All India",
+      "sector": "University & Entrance",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/admission/nta-aissee-2027.html",
       "relativeUrl": "posts/admission/nta-aissee-2027.html",
       "keywords": [
@@ -1285,7 +1449,7 @@
         "Admission",
         "All India Exams"
       ],
-      "contentHash": "b3454fb4045d7210"
+      "contentHash": "36e891e0c60136e5"
     },
     {
       "id": "144",
@@ -1297,13 +1461,17 @@
         "admissions"
       ],
       "status": "Admission Update",
+      "lifecycleStatus": "CLOSED",
       "badge": "NTA Official Update",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-11-23",
       "updatedDate": "2026-12-02",
+      "applicationDeadline": "2026-11-24",
       "organization": "National Testing Agency (NTA)",
       "shortName": "NTA",
       "state": "All India",
+      "sector": "University & Entrance",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/admission/nta-niftee-2027.html",
       "relativeUrl": "posts/admission/nta-niftee-2027.html",
       "keywords": [
@@ -1312,7 +1480,7 @@
         "Admission",
         "All India Exams"
       ],
-      "contentHash": "8b7af2b6b0341f01"
+      "contentHash": "db607035f80a7151"
     },
     {
       "id": "101",
@@ -1324,6 +1492,7 @@
         "latest-jobs"
       ],
       "status": "Applications Open",
+      "lifecycleStatus": "ACTIVE",
       "badge": "Apply by 6 December",
       "priority": true,
       "publishedDate": "2026-11-09",
@@ -1331,6 +1500,8 @@
       "organization": "Bihar Vidhan Sabha Secretariat",
       "shortName": "BVS",
       "state": "Bihar",
+      "sector": "State Govt",
+      "qualification": "12th Pass",
       "canonicalUrl": "https://biharresult.live/posts/jobs/bihar-vidhan-sabha-recruitment-2026.html",
       "relativeUrl": "posts/jobs/bihar-vidhan-sabha-recruitment-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1340,7 +1511,7 @@
         "Bihar Secretariat Jobs",
         "JSA Vacancy 2026"
       ],
-      "contentHash": "ec6d033227e64d95"
+      "contentHash": "a24024c7811afbf3"
     },
     {
       "id": "111",
@@ -1352,13 +1523,17 @@
         "latest-results"
       ],
       "status": "Date Sheet Out",
+      "lifecycleStatus": "UPCOMING",
       "badge": "Starts 16 Feb 2027",
       "priority": true,
       "publishedDate": "2026-11-06",
       "updatedDate": "2026-11-30",
+      "applicationDeadline": "2027-03-09",
       "organization": "Central Board of Secondary Education (CBSE)",
       "shortName": "CBSE",
       "state": "All India",
+      "sector": "Teaching",
+      "qualification": "12th Pass",
       "canonicalUrl": "https://biharresult.live/posts/results/cbse-class-10-12-date-sheet-2027.html",
       "relativeUrl": "posts/results/cbse-class-10-12-date-sheet-2027.html",
       "keywords": [
@@ -1367,7 +1542,7 @@
         "CBSE Class 12 Exam Date 2027",
         "cbse.gov.in"
       ],
-      "contentHash": "f6515b03d883726a"
+      "contentHash": "917cb88219dce8ba"
     },
     {
       "id": "105",
@@ -1379,13 +1554,17 @@
         "latest-jobs"
       ],
       "status": "Applications Open",
+      "lifecycleStatus": "ACTIVE",
       "badge": "Online deadline 20 December",
       "priority": true,
       "publishedDate": "2026-10-22",
       "updatedDate": "2026-11-30",
+      "applicationDeadline": "2026-12-20",
       "organization": "Central University of Rajasthan",
       "shortName": "CURAJ",
       "state": "Rajasthan",
+      "sector": "University & Entrance",
+      "qualification": "Post Graduate / Law",
       "canonicalUrl": "https://biharresult.live/posts/jobs/curaj-ldc-recruitment-2026.html",
       "relativeUrl": "posts/jobs/curaj-ldc-recruitment-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1396,7 +1575,7 @@
         "Online deadline 20 December",
         "Hard copy deadline 15 December"
       ],
-      "contentHash": "547a5b9dffbdf563"
+      "contentHash": "ba9ef5714f563b72"
     },
     {
       "id": "110",
@@ -1408,13 +1587,16 @@
         "answer-keys"
       ],
       "status": "Objection Closed",
+      "lifecycleStatus": "ARCHIVED",
       "badge": "119 Level-6 posts",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-10-17",
       "updatedDate": "2026-11-30",
       "organization": "Railway Recruitment Boards (RRBs)",
       "shortName": "RRB",
       "state": "All India",
+      "sector": "Railway",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/answer-key/rrb-section-controller-03-2026-answer-key.html",
       "relativeUrl": "posts/answer-key/rrb-section-controller-03-2026-answer-key.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1424,7 +1606,7 @@
         "RRB Response Sheet 2026",
         "Railway Section Controller 119 posts"
       ],
-      "contentHash": "77ce492d65cc6af9"
+      "contentHash": "b7d304adac4cdaf3"
     },
     {
       "id": "109",
@@ -1436,13 +1618,17 @@
         "admit-cards"
       ],
       "status": "Tier-II Dec 2026",
+      "lifecycleStatus": "UPCOMING",
       "badge": "12,256 vacancies",
       "priority": true,
       "publishedDate": "2026-10-05",
       "updatedDate": "2026-11-30",
+      "applicationDeadline": "2026-06-25",
       "organization": "Staff Selection Commission (SSC)",
       "shortName": "SSC",
       "state": "All India",
+      "sector": "SSC",
+      "qualification": "Graduate",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/ssc-cgl-admit-card-2026.html",
       "relativeUrl": "posts/admit-card/ssc-cgl-admit-card-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1452,7 +1638,7 @@
         "SSC CGL Exam City Slip",
         "ssc.gov.in admit card"
       ],
-      "contentHash": "9908f32b00a7ccdf"
+      "contentHash": "11a2f2c890bbb9ea"
     },
     {
       "id": "108",
@@ -1464,13 +1650,17 @@
         "latest-jobs"
       ],
       "status": "Applications Closed",
+      "lifecycleStatus": "ARCHIVED",
       "badge": "33,320 teacher posts",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-09-22",
       "updatedDate": "2026-11-30",
+      "applicationDeadline": "2026-11-03",
       "organization": "Bihar Public Service Commission",
       "shortName": "BPSC",
       "state": "Bihar",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
       "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-tre-4-recruitment-2026-notification.html",
       "relativeUrl": "posts/jobs/bpsc-tre-4-recruitment-2026-notification.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1480,7 +1670,7 @@
         "BPSC Advertisement 15/2026",
         "TRE 4.0 vacancy"
       ],
-      "contentHash": "2aca1fdede21e805"
+      "contentHash": "5ae1b84b94001afd"
     },
     {
       "id": "30",
@@ -1492,13 +1682,17 @@
         "admit-cards"
       ],
       "status": "Exam Completed",
+      "lifecycleStatus": "ARCHIVED",
       "badge": "June 2026 TEE archive",
       "priority": false,
       "publishedDate": "2026-05-19",
       "updatedDate": "2026-11-30",
+      "applicationDeadline": "2026-07-21",
       "organization": "Indira Gandhi National Open University",
       "shortName": "IGNOU",
       "state": "All India",
+      "sector": "University & Entrance",
+      "qualification": "ITI / Diploma / Engg",
       "canonicalUrl": "https://biharresult.live/ignou-hall-ticket-june-2026-download-admit-card-link.html",
       "relativeUrl": "ignou-hall-ticket-june-2026-download-admit-card-link.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1510,7 +1704,7 @@
         "ignou.samarth.edu.in",
         "IGNOU Date Sheet June 2026"
       ],
-      "contentHash": "af879703db0352c6"
+      "contentHash": "2f94d2843269d9c5"
     },
     {
       "id": "29",
@@ -1523,13 +1717,17 @@
         "bihar-board"
       ],
       "status": "Archive",
+      "lifecycleStatus": "ARCHIVED",
       "badge": "2026 cycle archive",
       "priority": false,
       "publishedDate": "2026-05-19",
       "updatedDate": "2026-11-30",
+      "applicationDeadline": "2026-04-07",
       "organization": "Bihar School Examination Board",
       "shortName": "BSEB",
       "state": "Bihar",
+      "sector": "Board Exams",
+      "qualification": "12th Pass",
       "canonicalUrl": "https://biharresult.live/bihar-board-scrutiny-result-2026-class-10th-12th-download.html",
       "relativeUrl": "bihar-board-scrutiny-result-2026-class-10th-12th-download.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1541,7 +1739,7 @@
         "Matric Scrutiny Result 2026",
         "Intermediate Scrutiny Result 2026"
       ],
-      "contentHash": "f30d8b2ec509cc3e"
+      "contentHash": "4c711edaf98403c7"
     },
     {
       "id": "28",
@@ -1554,13 +1752,16 @@
         "bihar-board"
       ],
       "status": "Exam Completed",
+      "lifecycleStatus": "ARCHIVED",
       "badge": "Entrance exam archive",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-05-19",
       "updatedDate": "2026-11-30",
       "organization": "Bihar School Examination Board",
       "shortName": "BSEB",
       "state": "Bihar",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-deled-admit-card-2026-download-link-date.html",
       "relativeUrl": "posts/admit-card/bihar-deled-admit-card-2026-download-link-date.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1571,7 +1772,7 @@
         "Bihar DElEd Exam Date",
         "form.bsebdled.com login"
       ],
-      "contentHash": "b3940fe6fd457236"
+      "contentHash": "df572cd73fff06a1"
     },
     {
       "id": "26",
@@ -1583,13 +1784,16 @@
         "admit-cards"
       ],
       "status": "Exam Archive",
+      "lifecycleStatus": "ARCHIVED",
       "badge": "2026 admit card archive",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-05-18",
       "updatedDate": "2026-11-30",
       "organization": "Join Indian Army",
       "shortName": "Indian Army",
       "state": "All India",
+      "sector": "Defence",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/indian-army-agniveer-admit-card-2026-download-out.html",
       "relativeUrl": "posts/admit-card/indian-army-agniveer-admit-card-2026-download-out.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1600,7 +1804,7 @@
         "Join Indian Army Admit Card",
         "Agniveer Exam Date 2026"
       ],
-      "contentHash": "2f0c91d0cd085d83"
+      "contentHash": "3f7e2bdb37b24539"
     },
     {
       "id": "25",
@@ -1612,13 +1816,16 @@
         "latest-jobs"
       ],
       "status": "Applications Closed",
+      "lifecycleStatus": "ARCHIVED",
       "badge": "CEN 01/2026",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-05-18",
       "updatedDate": "2026-11-30",
       "organization": "Railway Recruitment Board",
       "shortName": "RRB",
       "state": "All India",
+      "sector": "Railway",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/jobs/rrb-alp-recruitment-2026-apply-online-syllabus-pdf.html",
       "relativeUrl": "posts/jobs/rrb-alp-recruitment-2026-apply-online-syllabus-pdf.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1629,7 +1836,7 @@
         "RRB ALP Vacancy 11127",
         "RRB ALP Syllabus PDF 2026"
       ],
-      "contentHash": "914dd156d9d0038d"
+      "contentHash": "9b0a7ec981f358fc"
     },
     {
       "id": "24",
@@ -1641,6 +1848,7 @@
         "latest-results"
       ],
       "status": "Provisional List",
+      "lifecycleStatus": "RESULT_DECLARED",
       "badge": "Dentistry list published",
       "priority": true,
       "publishedDate": "2026-05-17",
@@ -1648,6 +1856,8 @@
       "organization": "BCECEB / Related Authority",
       "shortName": "BCECE",
       "state": "Bihar",
+      "sector": "Medical & Nursing",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/results/bcece-senior-resident-tutor-provisional-list-2026.html",
       "relativeUrl": "posts/results/bcece-senior-resident-tutor-provisional-list-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1658,7 +1868,7 @@
         "BCECEB Senior Resident Tutor Recruitment 2026",
         "Bihar Senior Resident Tutor Apply Online"
       ],
-      "contentHash": "ac61d10a2bb532b7"
+      "contentHash": "aa265a2a8cd8c844"
     },
     {
       "id": "23",
@@ -1671,6 +1881,7 @@
         "bihar-board"
       ],
       "status": "Admission Rounds",
+      "lifecycleStatus": "RESULT_DECLARED",
       "badge": "Later rounds and spot notices",
       "priority": true,
       "publishedDate": "2026-05-17",
@@ -1678,6 +1889,8 @@
       "organization": "Online Facilitation System For Students (OFSS), BSEB",
       "shortName": "OFSS Bihar",
       "state": "Bihar",
+      "sector": "Board Exams",
+      "qualification": "12th Pass",
       "canonicalUrl": "https://biharresult.live/posts/results/ofss-bihar-11th-merit-list-2026-download.html",
       "relativeUrl": "posts/results/ofss-bihar-11th-merit-list-2026-download.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1688,7 +1901,7 @@
         "OFSS Bihar 1st Cut Off 2026",
         "ofssbihar.net 11th Merit List"
       ],
-      "contentHash": "3fe8ece2c7fa1ed7"
+      "contentHash": "27f27885970fb966"
     },
     {
       "id": "19",
@@ -1701,6 +1914,7 @@
         "admit-cards"
       ],
       "status": "Schedule Postponed",
+      "lifecycleStatus": "ACTIVE",
       "badge": "Revised schedule awaited",
       "priority": true,
       "publishedDate": "2026-05-17",
@@ -1708,6 +1922,8 @@
       "organization": "Patliputra University (PPU), Patna",
       "shortName": "PPU",
       "state": "Bihar",
+      "sector": "University & Entrance",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/university/ppu-semester-2-admit-card-2026-download-session-2025-29.html",
       "relativeUrl": "posts/university/ppu-semester-2-admit-card-2026-download-session-2025-29.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1718,7 +1934,7 @@
         "PPU Admit Card 2026 Download",
         "PPU Semester 2 Exam Date 2026"
       ],
-      "contentHash": "74b17339395d72d3"
+      "contentHash": "39310873599d95ef"
     },
     {
       "id": "17",
@@ -1730,13 +1946,16 @@
         "latest-jobs"
       ],
       "status": "PET Update",
+      "lifecycleStatus": "ACTIVE",
       "badge": "PET schedule awaited",
       "priority": true,
       "publishedDate": "2026-05-17",
       "updatedDate": "2026-11-30",
       "organization": "Bihar Police Subordinate Services Commission",
       "shortName": "BPSSC",
-      "state": "All India",
+      "state": "Bihar",
+      "sector": "Police",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/jobs/bpssc-bihar-havildar-instructor-vacancy-2026-online-form.html",
       "relativeUrl": "posts/jobs/bpssc-bihar-havildar-instructor-vacancy-2026-online-form.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1747,7 +1966,7 @@
         "PET postponed",
         "BPSSC Home Guard notices"
       ],
-      "contentHash": "00925f66ccad58d0"
+      "contentHash": "2f178f8351f813e8"
     },
     {
       "id": "32",
@@ -1760,6 +1979,7 @@
         "bihar-board"
       ],
       "status": "Archive",
+      "lifecycleStatus": "ARCHIVED",
       "badge": "2026 admit card archive",
       "priority": false,
       "publishedDate": "2026-05-16",
@@ -1767,6 +1987,8 @@
       "organization": "Bihar School Examination Board",
       "shortName": "BSEB",
       "state": "Bihar",
+      "sector": "Board Exams",
+      "qualification": "10th Pass",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-board-matric-admit-card-2026.html",
       "relativeUrl": "posts/admit-card/bihar-board-matric-admit-card-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1775,7 +1997,7 @@
         "BSEB 10th Admit Card 2026",
         "Bihar Board Admit Card"
       ],
-      "contentHash": "4a7303f20a433410"
+      "contentHash": "1f335f880694d974"
     },
     {
       "id": "16",
@@ -1787,6 +2009,7 @@
         "admit-cards"
       ],
       "status": "Exam Completed",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
       "badge": "2026 exam cycle complete",
       "priority": true,
       "publishedDate": "2026-05-16",
@@ -1794,6 +2017,8 @@
       "organization": "Bihar Combined Entrance Competitive Examination Board",
       "shortName": "BCECEB",
       "state": "Bihar",
+      "sector": "Engineering",
+      "qualification": "Medical / Nursing",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/dcece-bihar-polytechnic-admit-card-2026-download-out.html",
       "relativeUrl": "posts/admit-card/dcece-bihar-polytechnic-admit-card-2026-download-out.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1803,7 +2028,7 @@
         "DCECE 2026 exam status",
         "BCECEB counselling notices"
       ],
-      "contentHash": "c84344d941352444"
+      "contentHash": "6ced5a5194ecc9ad"
     },
     {
       "id": "15",
@@ -1816,6 +2041,7 @@
         "bihar-board"
       ],
       "status": "Results Declared",
+      "lifecycleStatus": "ANSWER_KEY_RELEASED",
       "badge": "Compartment results published",
       "priority": true,
       "publishedDate": "2026-05-16",
@@ -1823,6 +2049,8 @@
       "organization": "Bihar School Examination Board",
       "shortName": "BSEB",
       "state": "Bihar",
+      "sector": "Board Exams",
+      "qualification": "12th Pass",
       "canonicalUrl": "https://biharresult.live/posts/answer-key/bihar-board-class-10th-12th-compartmental-result-2026.html",
       "relativeUrl": "posts/answer-key/bihar-board-class-10th-12th-compartmental-result-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1833,7 +2061,7 @@
         "biharboardonline.com",
         "BSEB special examination 2026"
       ],
-      "contentHash": "4487f98636b26466"
+      "contentHash": "764d1fdd3eb71cda"
     },
     {
       "id": "14",
@@ -1845,13 +2073,16 @@
         "latest-jobs"
       ],
       "status": "Exam Postponed",
+      "lifecycleStatus": "ARCHIVED",
       "badge": "Revised schedule awaited",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-05-16",
       "updatedDate": "2026-11-30",
       "organization": "Bihar Police Subordinate Services Commission",
       "shortName": "BPSSC",
-      "state": "All India",
+      "state": "Bihar",
+      "sector": "Police",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/jobs/bpssc-bihar-asi-technical-vacancy-2026-online-form-22-posts.html",
       "relativeUrl": "posts/jobs/bpssc-bihar-asi-technical-vacancy-2026-online-form-22-posts.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1862,7 +2093,7 @@
         "Bihar Police Radio Wireless Recruitment",
         "bpssc.bihar.gov.in"
       ],
-      "contentHash": "c65caa5e90ee3fb8"
+      "contentHash": "e6ee58a080d6e6d3"
     },
     {
       "id": "22",
@@ -1874,13 +2105,16 @@
         "latest-results"
       ],
       "status": "List Published",
+      "lifecycleStatus": "RESULT_DECLARED",
       "badge": "Not eligible list published",
       "priority": true,
       "publishedDate": "2026-05-15",
       "updatedDate": "2026-11-30",
       "organization": "Bihar Staff Selection Commission",
       "shortName": "BSSC",
-      "state": "All India",
+      "state": "Bihar",
+      "sector": "SSC",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/results/bssc-block-sub-statistical-officer-not-eligible-list-2026.html",
       "relativeUrl": "posts/results/bssc-block-sub-statistical-officer-not-eligible-list-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1891,7 +2125,7 @@
         "BSSC Statistical Officer Vacancy 2025",
         "BSSC Bihar Not Eligible List PDF"
       ],
-      "contentHash": "6f588d50e90d029c"
+      "contentHash": "7be0daced8511261"
     },
     {
       "id": "21",
@@ -1903,13 +2137,16 @@
         "admit-cards"
       ],
       "status": "Exam Completed",
+      "lifecycleStatus": "ARCHIVED",
       "badge": "21 June exam held",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-05-15",
       "updatedDate": "2026-11-30",
       "organization": "National Testing Agency (NTA)",
       "shortName": "NEET UG",
       "state": "All India",
+      "sector": "Medical & Nursing",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/nta-neet-ug-re-exam-date-2026-out.html",
       "relativeUrl": "posts/admit-card/nta-neet-ug-re-exam-date-2026-out.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1920,7 +2157,7 @@
         "NEET UG 2026 Apply Online",
         "NEET UG Admit Card 2026"
       ],
-      "contentHash": "c73d675c7db60bd5"
+      "contentHash": "79745708861233b9"
     },
     {
       "id": "20",
@@ -1932,13 +2169,16 @@
         "admit-cards"
       ],
       "status": "Prelims Result",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
       "badge": "Result published",
       "priority": true,
       "publishedDate": "2026-05-15",
       "updatedDate": "2026-11-30",
       "organization": "Bihar Police Subordinate Services Commission",
       "shortName": "BPSSC",
-      "state": "All India",
+      "state": "Bihar",
+      "sector": "Police",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/bpssc-si-prohibition-rejection-list-2026-download-pdf.html",
       "relativeUrl": "posts/admit-card/bpssc-si-prohibition-rejection-list-2026-download-pdf.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1949,7 +2189,7 @@
         "Bihar Police SI Prohibition Recruitment 2026",
         "BPSSC Prohibition SI Apply Online"
       ],
-      "contentHash": "fdebfb0f4afdbe1c"
+      "contentHash": "3fa0447669e0a8d5"
     },
     {
       "id": "18",
@@ -1961,13 +2201,16 @@
         "admit-cards"
       ],
       "status": "Prelims Result",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
       "badge": "Result published",
       "priority": true,
       "publishedDate": "2026-05-15",
       "updatedDate": "2026-11-30",
       "organization": "Bihar Police Subordinate Services Commission",
       "shortName": "BPSSC",
-      "state": "All India",
+      "state": "Bihar",
+      "sector": "Police",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/bpssc-asi-operation-rejection-list-2026-download-pdf.html",
       "relativeUrl": "posts/admit-card/bpssc-asi-operation-rejection-list-2026-download-pdf.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -1978,7 +2221,7 @@
         "Bihar Police Radio ASI Operation",
         "bpssc.bihar.gov.in"
       ],
-      "contentHash": "47fd373b614fa70b"
+      "contentHash": "9418899d4162e6fb"
     },
     {
       "id": "4",
@@ -1990,6 +2233,7 @@
         "admit-cards"
       ],
       "status": "Stage Updates",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
       "badge": "Current CSBC notices",
       "priority": true,
       "publishedDate": "2026-05-13",
@@ -1997,6 +2241,8 @@
       "organization": "Central Selection Board of Constable",
       "shortName": "CSBC",
       "state": "Bihar",
+      "sector": "Police",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-police-constable-admit-card-2026.html",
       "relativeUrl": "posts/admit-card/bihar-police-constable-admit-card-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -2006,7 +2252,7 @@
         "Admit Card",
         "CSBC"
       ],
-      "contentHash": "23c55be76a5ad39e"
+      "contentHash": "0d4e7dffc4507c2d"
     },
     {
       "id": "5",
@@ -2018,13 +2264,16 @@
         "admit-cards"
       ],
       "status": "Archive",
+      "lifecycleStatus": "ARCHIVED",
       "badge": "Download window closed",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-05-12",
       "updatedDate": "2026-11-30",
       "organization": "Bihar Staff Selection Commission",
       "shortName": "BSSC",
-      "state": "All India",
+      "state": "Bihar",
+      "sector": "SSC",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/bssc-office-attendant-main-admit-card-2026.html",
       "relativeUrl": "posts/admit-card/bssc-office-attendant-main-admit-card-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -2034,7 +2283,7 @@
         "Main Admit Card",
         "Bihar Admit Card"
       ],
-      "contentHash": "a32d26b922728787"
+      "contentHash": "e6453c74569a3bb3"
     },
     {
       "id": "6",
@@ -2046,13 +2295,16 @@
         "admit-cards"
       ],
       "status": "Exam Completed",
+      "lifecycleStatus": "ARCHIVED",
       "badge": "Exam cycle complete",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-05-11",
       "updatedDate": "2026-11-30",
       "organization": "Bihar Combined Entrance Competitive Examination Board",
       "shortName": "BCECEB",
       "state": "Bihar",
+      "sector": "Medical & Nursing",
+      "qualification": "Medical / Nursing",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-paramedical-admit-card-2026.html",
       "relativeUrl": "posts/admit-card/bihar-paramedical-admit-card-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -2062,7 +2314,7 @@
         "BCECEB",
         "PM/PMM"
       ],
-      "contentHash": "bca15076866419d5"
+      "contentHash": "ba534256379def13"
     },
     {
       "id": "7",
@@ -2074,13 +2326,16 @@
         "admit-cards"
       ],
       "status": "PET Update",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
       "badge": "PET notice awaited",
       "priority": true,
       "publishedDate": "2026-05-10",
       "updatedDate": "2026-11-30",
       "organization": "Bihar Police Subordinate Services Commission",
       "shortName": "BPSSC",
-      "state": "All India",
+      "state": "Bihar",
+      "sector": "Police",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/admit-card/bpssc-si-mains-admit-card-2026.html",
       "relativeUrl": "posts/admit-card/bpssc-si-mains-admit-card-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -2090,7 +2345,7 @@
         "Admit Card",
         "Bihar Police"
       ],
-      "contentHash": "ee9d0c47d9fa41e6"
+      "contentHash": "cfa04cb7d08d1ab1"
     },
     {
       "id": "8",
@@ -2102,6 +2357,7 @@
         "admissions"
       ],
       "status": "University Portals",
+      "lifecycleStatus": "ACTIVE",
       "badge": "Dates vary by university",
       "priority": true,
       "publishedDate": "2026-05-09",
@@ -2109,6 +2365,8 @@
       "organization": "Bihar University / Related Authority",
       "shortName": "UG Admission",
       "state": "Bihar",
+      "sector": "University & Entrance",
+      "qualification": "Graduate",
       "canonicalUrl": "https://biharresult.live/posts/admission/bihar-graduation-admission-2026.html",
       "relativeUrl": "posts/admission/bihar-graduation-admission-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -2118,7 +2376,7 @@
         "UG",
         "Online Form"
       ],
-      "contentHash": "b1ef4af42ddc3580"
+      "contentHash": "5c84559bd558b42e"
     },
     {
       "id": "9",
@@ -2130,6 +2388,7 @@
         "university"
       ],
       "status": "University Results",
+      "lifecycleStatus": "ACTIVE",
       "badge": "Course-wise results and notices",
       "priority": false,
       "publishedDate": "2026-05-08",
@@ -2137,6 +2396,8 @@
       "organization": "Patna University",
       "shortName": "PU",
       "state": "Bihar",
+      "sector": "University & Entrance",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/university/patna-university-result-2026.html",
       "relativeUrl": "posts/university/patna-university-result-2026.html",
       "keywords": [
@@ -2145,7 +2406,7 @@
         "UG",
         "PG"
       ],
-      "contentHash": "e232abaf1877c82c"
+      "contentHash": "3427f17555409c7e"
     },
     {
       "id": "11",
@@ -2157,6 +2418,7 @@
         "latest-jobs"
       ],
       "status": "Prelims Jan 2027",
+      "lifecycleStatus": "ACTIVE",
       "badge": "Prelims scheduled Jan 2027",
       "priority": true,
       "publishedDate": "2026-05-07",
@@ -2164,6 +2426,8 @@
       "organization": "Bihar Public Service Commission (BPSC)",
       "shortName": "BPSC",
       "state": "Bihar",
+      "sector": "State Govt",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-72nd-pre-recruitment-2026.html",
       "relativeUrl": "posts/jobs/bpsc-72nd-pre-recruitment-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -2174,7 +2438,7 @@
         "Apply Online Bihar Job",
         "Bihar Latest Jobs 2026"
       ],
-      "contentHash": "a39e6120b65e2979"
+      "contentHash": "4a7c92318604d6d6"
     },
     {
       "id": "33",
@@ -2187,6 +2451,7 @@
         "bihar-board"
       ],
       "status": "Portal Status",
+      "lifecycleStatus": "ANSWER_KEY_RELEASED",
       "badge": "Check official DElEd portal",
       "priority": false,
       "publishedDate": "2026-05-05",
@@ -2194,6 +2459,8 @@
       "organization": "Bihar School Examination Board",
       "shortName": "BSEB",
       "state": "Bihar",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
       "canonicalUrl": "https://biharresult.live/posts/answer-key/bihar-deled-answer-key-2026.html",
       "relativeUrl": "posts/answer-key/bihar-deled-answer-key-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -2202,7 +2469,7 @@
         "BSEB DElEd Answer Key",
         "DElEd Objection Process"
       ],
-      "contentHash": "5e4b10c30129133f"
+      "contentHash": "442d2fc88e613f2b"
     },
     {
       "id": "34",
@@ -2214,6 +2481,7 @@
         "syllabus"
       ],
       "status": "Historical Reference",
+      "lifecycleStatus": "ARCHIVED",
       "badge": "Current syllabus on BPSC site",
       "priority": false,
       "publishedDate": "2026-05-04",
@@ -2221,6 +2489,8 @@
       "organization": "Bihar Public Service Commission",
       "shortName": "BPSC",
       "state": "Bihar",
+      "sector": "State Govt",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/syllabus/bpsc-67th-syllabus-2026.html",
       "relativeUrl": "posts/syllabus/bpsc-67th-syllabus-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -2229,7 +2499,7 @@
         "BPSC Pre Mains Syllabus",
         "BPSC Exam Pattern"
       ],
-      "contentHash": "0d4cb80c11dbe97f"
+      "contentHash": "ac8f5083cd3856f6"
     },
     {
       "id": "35",
@@ -2241,6 +2511,7 @@
         "university"
       ],
       "status": "University Notices",
+      "lifecycleStatus": "ACTIVE",
       "badge": "Official notices and results",
       "priority": false,
       "publishedDate": "2026-05-03",
@@ -2248,6 +2519,8 @@
       "organization": "Lalit Narayan Mithila University",
       "shortName": "LNMU",
       "state": "Bihar",
+      "sector": "University & Entrance",
+      "qualification": "Check Official Notice",
       "canonicalUrl": "https://biharresult.live/posts/university/lalit-narayan-mithila-university-notice-2026.html",
       "relativeUrl": "posts/university/lalit-narayan-mithila-university-notice-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -2256,7 +2529,7 @@
         "Lalit Narayan Mithila University",
         "LNMU Exam Form Result"
       ],
-      "contentHash": "2569f2def663856b"
+      "contentHash": "6159ef2e80ce5083"
     },
     {
       "id": "2",
@@ -2269,6 +2542,7 @@
         "bihar-board"
       ],
       "status": "Released",
+      "lifecycleStatus": "RESULT_DECLARED",
       "badge": "Result Declared",
       "priority": true,
       "publishedDate": "2026-03-29",
@@ -2276,6 +2550,8 @@
       "organization": "Bihar School Examination Board",
       "shortName": "BSEB",
       "state": "Bihar",
+      "sector": "Board Exams",
+      "qualification": "10th Pass",
       "canonicalUrl": "https://biharresult.live/posts/results/bihar-board-10th-result-2026.html",
       "relativeUrl": "posts/results/bihar-board-10th-result-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -2285,7 +2561,7 @@
         "Matric Result",
         "BSEB"
       ],
-      "contentHash": "c58acf9f65fce460"
+      "contentHash": "9a584f01c3fe0182"
     },
     {
       "id": "13",
@@ -2297,13 +2573,16 @@
         "latest-jobs"
       ],
       "status": "Applications Closed",
+      "lifecycleStatus": "ARCHIVED",
       "badge": "Application closed",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-03-28",
       "updatedDate": "2026-11-30",
       "organization": "Bihar Public Service Commission (BPSC)",
       "shortName": "BPSC",
       "state": "Bihar",
+      "sector": "Teaching",
+      "qualification": "Post Graduate / Law",
       "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-physics-chemistry-professor-vacancy-2026.html",
       "relativeUrl": "posts/jobs/bpsc-physics-chemistry-professor-vacancy-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -2314,7 +2593,7 @@
         "13 Professor posts",
         "Applications closed 6 March 2026"
       ],
-      "contentHash": "0db9a3e993581618"
+      "contentHash": "0ad85903b339b0ba"
     },
     {
       "id": "1",
@@ -2327,6 +2606,7 @@
         "bihar-board"
       ],
       "status": "Released",
+      "lifecycleStatus": "RESULT_DECLARED",
       "badge": "Result Declared",
       "priority": true,
       "publishedDate": "2026-03-23",
@@ -2334,6 +2614,8 @@
       "organization": "Bihar School Examination Board",
       "shortName": "BSEB",
       "state": "Bihar",
+      "sector": "Board Exams",
+      "qualification": "12th Pass",
       "canonicalUrl": "https://biharresult.live/posts/results/bihar-board-12th-result-2026.html",
       "relativeUrl": "posts/results/bihar-board-12th-result-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -2344,7 +2626,7 @@
         "Inter Result",
         "Bihar Result"
       ],
-      "contentHash": "93a332cd18680b22"
+      "contentHash": "3491810bbff2fa44"
     },
     {
       "id": "12",
@@ -2356,6 +2638,7 @@
         "latest-jobs"
       ],
       "status": "Schedule Awaited",
+      "lifecycleStatus": "ACTIVE",
       "badge": "Fresh direction awaited",
       "priority": true,
       "publishedDate": "2026-02-24",
@@ -2363,6 +2646,8 @@
       "organization": "Bihar Public Service Commission (BPSC)",
       "shortName": "BPSC",
       "state": "Bihar",
+      "sector": "State Govt",
+      "qualification": "Post Graduate / Law",
       "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-33rd-judicial-service-civil-judge-recruitment-2026.html",
       "relativeUrl": "posts/jobs/bpsc-33rd-judicial-service-civil-judge-recruitment-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -2373,7 +2658,7 @@
         "Bihar Sarkari Naukri",
         "BPSC 72nd CCE 2026"
       ],
-      "contentHash": "ab961f3e83a8d510"
+      "contentHash": "f47268c45feee183"
     },
     {
       "id": "10",
@@ -2386,6 +2671,7 @@
         "bihar-board"
       ],
       "status": "Result Link",
+      "lifecycleStatus": "RESULT_DECLARED",
       "badge": "Official BSEB result portal",
       "priority": false,
       "publishedDate": "2026-02-18",
@@ -2393,6 +2679,8 @@
       "organization": "Bihar School Examination Board",
       "shortName": "STET",
       "state": "Bihar",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
       "canonicalUrl": "https://biharresult.live/posts/results/bihar-stet-result-2026.html",
       "relativeUrl": "posts/results/bihar-stet-result-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -2402,7 +2690,7 @@
         "Secondary Teacher Eligibility Test result",
         "bsebstet.org"
       ],
-      "contentHash": "5b3e72db3011c017"
+      "contentHash": "4974b6a7e337195c"
     },
     {
       "id": "3",
@@ -2414,6 +2702,7 @@
         "latest-jobs"
       ],
       "status": "Calendar Update",
+      "lifecycleStatus": "UPCOMING",
       "badge": "33,320 vacancies listed",
       "priority": true,
       "publishedDate": "2026-02-18",
@@ -2421,6 +2710,8 @@
       "organization": "Bihar Public Service Commission",
       "shortName": "BPSC",
       "state": "Bihar",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
       "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-tre-4-vacancy-2026.html",
       "relativeUrl": "posts/jobs/bpsc-tre-4-vacancy-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -2431,7 +2722,7 @@
         "TRE 4.0 exam calendar",
         "BPSC exam calendar 2026"
       ],
-      "contentHash": "41cf7ca82dc373d7"
+      "contentHash": "7d7fcb8b073fa9c2"
     },
     {
       "id": "107",
@@ -2443,13 +2734,17 @@
         "latest-jobs"
       ],
       "status": "Prelims Awaited",
+      "lifecycleStatus": "CLOSED",
       "badge": "Advt. 02/23(A) — 24,492+ posts",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-02-16",
       "updatedDate": "2026-11-30",
+      "applicationDeadline": "2026-02-16",
       "organization": "Bihar Staff Selection Commission",
       "shortName": "BSSC",
-      "state": "All India",
+      "state": "Bihar",
+      "sector": "SSC",
+      "qualification": "B.Ed / TET",
       "canonicalUrl": "https://biharresult.live/posts/jobs/bssc-2nd-inter-level-combined-exam-2026.html",
       "relativeUrl": "posts/jobs/bssc-2nd-inter-level-combined-exam-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -2460,7 +2755,7 @@
         "Panchayat Secretary Recruitment",
         "BSSC Advt 02/23A"
       ],
-      "contentHash": "9d2930afa30fb067"
+      "contentHash": "f8708164f2b45d80"
     },
     {
       "id": "106",
@@ -2473,13 +2768,17 @@
         "bihar-board"
       ],
       "status": "Cycle Complete",
+      "lifecycleStatus": "CLOSED",
       "badge": "~30,000 D.El.Ed seats",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-01-09",
       "updatedDate": "2026-11-30",
+      "applicationDeadline": "2026-01-24",
       "organization": "Bihar School Examination Board (BSEB)",
       "shortName": "BSEB",
       "state": "Bihar",
+      "sector": "Board Exams",
+      "qualification": "B.Ed / TET",
       "canonicalUrl": "https://biharresult.live/posts/admission/bihar-deled-admission-2026.html",
       "relativeUrl": "posts/admission/bihar-deled-admission-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
@@ -2489,7 +2788,7 @@
         "Bihar DElEd Online Form",
         "bsebdeled.com"
       ],
-      "contentHash": "bf3094015d0cea87"
+      "contentHash": "e985da2b90cb25e0"
     }
   ]
 }

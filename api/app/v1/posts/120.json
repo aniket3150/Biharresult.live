@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "120",
   "slug": "upessc-prt-assistant-teacher-2026",
   "title": "UPESSC UP Primary Teacher Admit Card 2026",
@@ -14,13 +14,17 @@
     "SSC"
   ],
   "status": "Admit Card Update",
+  "lifecycleStatus": "ADMIT_CARD_RELEASED",
   "badge": "SSC Official Update",
   "priority": true,
   "publishedDate": "2026-12-02",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2026-11-04",
   "organization": "Staff Selection Commission (SSC)",
   "shortName": "SSC",
-  "state": "All India",
+  "state": "Uttar Pradesh",
+  "sector": "SSC",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/upessc-prt-assistant-teacher-2026.html",
   "relativeUrl": "posts/admit-card/upessc-prt-assistant-teacher-2026.html",
   "officialWebsite": "https://upessc.up.gov.in/",
@@ -77,29 +81,6 @@
       "url": "https://upessc.up.gov.in/",
       "type": "official",
       "host": "upessc.up.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://apply.upessc.org/login",
-      "type": "other",
-      "host": "apply.upessc.org"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://www.upessc.up.gov.in/Notice/4f0d-a2f4-44cb-732a-e70f.pdf",
-      "type": "notification",
-      "host": "www.upessc.up.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://upessc.up.gov.in/",
-      "type": "other",
-      "host": "upessc.up.gov.in"
     }
   ],
   "blocks": [
@@ -126,7 +107,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Staff Selection Commission (SSC) (SSC) has issued an official notification for UPESSC UP Primary Teacher Admit Card 2026 covering 12,405 Posts. Eligible candidates from across India can review the verified factual summary below and visit the official SSC portal to download the official admit card and verify exam centre details."
+          "text": "Staff Selection Commission (SSC) has notified hall ticket and examination details for UPESSC UP Primary Teacher Admit Card 2026 (Ref: 05/2026). The scheduled examination window is 03 – 04 December 2026. Admit card status: 30 November 2026 Available Now. Registered candidates across India can verify key dates, reporting requirements, and direct official download links below."
         }
       ]
     },
@@ -159,7 +140,7 @@
           {
             "runs": [
               {
-                "text": "Staff Selection Commission (SSC) (SSC)"
+                "text": "Staff Selection Commission (SSC)"
               }
             ]
           }
@@ -704,7 +685,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Staff Selection Commission (SSC) (SSC) for eligible candidates (All India)."
+          "text": "This update is issued by Staff Selection Commission (SSC) for eligible candidates (All India)."
         }
       ]
     },
@@ -832,5 +813,5 @@
       ]
     }
   ],
-  "contentHash": "5b4bbfd875611d25"
+  "contentHash": "8631ffc704b842d6"
 }

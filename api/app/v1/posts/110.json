@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "110",
   "slug": "rrb-section-controller-03-2026-answer-key",
   "title": "RRB Section Controller CEN 03/2026 Answer Key: Response Sheet & Objection Details",
@@ -15,13 +15,16 @@
     "Railway"
   ],
   "status": "Objection Closed",
+  "lifecycleStatus": "ARCHIVED",
   "badge": "119 Level-6 posts",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-10-17",
   "updatedDate": "2026-11-30",
   "organization": "Railway Recruitment Boards (RRBs)",
   "shortName": "RRB",
   "state": "All India",
+  "sector": "Railway",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/answer-key/rrb-section-controller-03-2026-answer-key.html",
   "relativeUrl": "posts/answer-key/rrb-section-controller-03-2026-answer-key.html",
   "officialWebsite": "https://indianrailways.gov.in/",
@@ -47,21 +50,15 @@
   },
   "links": [
     {
-      "label": "indianrailways.gov.in",
+      "label": "Indian Railways / RRB Official Portal",
       "url": "https://indianrailways.gov.in/",
-      "type": "other",
+      "type": "official",
       "host": "indianrailways.gov.in"
     },
     {
       "label": "RRB ALP CEN 01/2026: 11,127 Posts",
       "url": "https://biharresult.live/posts/jobs/rrb-alp-recruitment-2026-apply-online-syllabus-pdf.html",
       "type": "internal"
-    },
-    {
-      "label": "Indian Railways / RRB Official Portal",
-      "url": "https://indianrailways.gov.in/",
-      "type": "official",
-      "host": "indianrailways.gov.in"
     }
   ],
   "blocks": [
@@ -450,5 +447,5 @@
       ]
     }
   ],
-  "contentHash": "77ce492d65cc6af9"
+  "contentHash": "b7d304adac4cdaf3"
 }

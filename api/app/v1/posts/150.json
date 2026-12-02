@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "150",
   "slug": "mpesb-subedar-steno-asi-2026",
   "title": "MPESB Subedar Steno, ASI Answer Key 2026",
@@ -14,13 +14,17 @@
     "BPSSC"
   ],
   "status": "Answer Key Update",
+  "lifecycleStatus": "ANSWER_KEY_RELEASED",
   "badge": "BPSSC Official Update",
   "priority": true,
   "publishedDate": "2026-11-23",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2026-10-08",
   "organization": "Bihar Police Subordinate Services Commission (BPSSC)",
   "shortName": "BPSSC",
-  "state": "Bihar",
+  "state": "Madhya Pradesh",
+  "sector": "Police",
+  "qualification": "ITI / Diploma / Engg",
   "canonicalUrl": "https://biharresult.live/posts/answer-key/mpesb-subedar-steno-asi-2026.html",
   "relativeUrl": "posts/answer-key/mpesb-subedar-steno-asi-2026.html",
   "officialWebsite": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
@@ -43,12 +47,10 @@
     "Some Useful Important Links"
   ],
   "quickActions": {
-    "notificationUrl": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
-    "notificationLabel": "Download Official Notification",
     "downloadUrl": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
     "downloadLabel": "Download Answer Key",
     "officialUrl": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
-    "officialLabel": "BPSSC Official Website"
+    "officialLabel": "Download Answer Key"
   },
   "links": [
     {
@@ -59,33 +61,8 @@
       "host": "esb.mponline.gov.in"
     },
     {
-      "label": "Download Official Notification",
-      "action": "Click Here",
-      "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
-      "type": "notification",
-      "host": "esb.mponline.gov.in"
-    },
-    {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "BPSSC Official Website",
-      "action": "Click Here",
-      "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
-      "type": "official",
-      "host": "esb.mponline.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
-      "type": "other",
-      "host": "esb.mponline.gov.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -114,7 +91,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Bihar Police Subordinate Services Commission (BPSSC) (BPSSC) has issued an official notification for MPESB Subedar Steno, ASI Answer Key 2026 covering 655 Posts. Eligible candidates from Bihar can review the verified factual summary below and visit the official BPSSC portal to download the official answer key and response sheet."
+          "text": "Bihar Police Subordinate Services Commission (BPSSC) has issued the official answer key notice for MPESB Subedar Steno, ASI Answer Key 2026 covering 655 Posts. Appeared candidates can verify provisional answers, review objection timelines, and download the response sheet through the official portal below."
         }
       ]
     },
@@ -147,7 +124,7 @@
           {
             "runs": [
               {
-                "text": "Bihar Police Subordinate Services Commission (BPSSC) (BPSSC)"
+                "text": "Bihar Police Subordinate Services Commission (BPSSC)"
               }
             ]
           }
@@ -675,7 +652,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Bihar Police Subordinate Services Commission (BPSSC) (BPSSC) for eligible candidates (Bihar)."
+          "text": "This update is issued by Bihar Police Subordinate Services Commission (BPSSC) for eligible candidates (Bihar)."
         }
       ]
     },
@@ -738,24 +715,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -766,24 +725,6 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "BPSSC Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx"
               }
             ]
           }
@@ -800,5 +741,5 @@
       ]
     }
   ],
-  "contentHash": "01a2a2801c4bdb06"
+  "contentHash": "89202565a2e60f75"
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "103",
   "slug": "bpbcc-lower-division-clerk-recruitment-2026",
   "title": "BPBCC Lower Division Clerk Recruitment 2026: 12 Contract Posts",
@@ -14,13 +14,17 @@
     "Bihar Jobs"
   ],
   "status": "Applications Open",
+  "lifecycleStatus": "ACTIVE",
   "badge": "Apply by 14 December",
   "priority": true,
   "publishedDate": "2026-11-25",
   "updatedDate": "2026-11-30",
+  "applicationDeadline": "2026-12-14",
   "organization": "Bihar Police Building Construction Corporation",
   "shortName": "BPBCC",
   "state": "Bihar",
+  "sector": "Police",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/jobs/bpbcc-lower-division-clerk-recruitment-2026.html",
   "relativeUrl": "posts/jobs/bpbcc-lower-division-clerk-recruitment-2026.html",
   "officialWebsite": "https://bpbcc.bihar.gov.in/Home/Careers",
@@ -47,8 +51,6 @@
     "applyLabel": "Prescribed application form",
     "notificationUrl": "https://bpbcc.bihar.gov.in/PageContents/Notifications/19112026180801_0.pdf",
     "notificationLabel": "Advertisement",
-    "downloadUrl": "https://bpbcc.bihar.gov.in/PageContents/Careers/19112026180820_0.pdf",
-    "downloadLabel": "Download Form",
     "officialUrl": "https://bpbcc.bihar.gov.in/Home/Careers",
     "officialLabel": "Official careers page"
   },
@@ -72,42 +74,6 @@
       "action": "Download Form",
       "url": "https://bpbcc.bihar.gov.in/PageContents/Careers/19112026180820_0.pdf",
       "type": "apply",
-      "host": "bpbcc.bihar.gov.in"
-    },
-    {
-      "label": "Careers page",
-      "url": "https://bpbcc.bihar.gov.in/Home/Careers",
-      "type": "other",
-      "host": "bpbcc.bihar.gov.in"
-    },
-    {
-      "label": "official advertisement",
-      "url": "https://bpbcc.bihar.gov.in/PageContents/Notifications/19112026180801_0.pdf",
-      "type": "notification",
-      "host": "bpbcc.bihar.gov.in"
-    },
-    {
-      "label": "application form",
-      "url": "https://bpbcc.bihar.gov.in/PageContents/Careers/19112026180820_0.pdf",
-      "type": "apply",
-      "host": "bpbcc.bihar.gov.in"
-    },
-    {
-      "label": "Visit BPBCC Careers",
-      "url": "https://bpbcc.bihar.gov.in/Home/Careers",
-      "type": "official",
-      "host": "bpbcc.bihar.gov.in"
-    },
-    {
-      "label": "Read Official Notice",
-      "url": "https://bpbcc.bihar.gov.in/PageContents/Notifications/19112026180801_0.pdf",
-      "type": "notification",
-      "host": "bpbcc.bihar.gov.in"
-    },
-    {
-      "label": "Download Form",
-      "url": "https://bpbcc.bihar.gov.in/PageContents/Careers/19112026180820_0.pdf",
-      "type": "download",
       "host": "bpbcc.bihar.gov.in"
     },
     {
@@ -678,5 +644,5 @@
       ]
     }
   ],
-  "contentHash": "6e2d8008ed1af208"
+  "contentHash": "d2859cd872adb3bc"
 }

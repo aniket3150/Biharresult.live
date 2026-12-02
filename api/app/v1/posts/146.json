@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "146",
   "slug": "upcisb-cooperative-bank-2026",
   "title": "UPCISB UP Cooperative Bank Various Post Mains Result 2026",
@@ -14,13 +14,17 @@
     "IBPS"
   ],
   "status": "Result Update",
+  "lifecycleStatus": "RESULT_DECLARED",
   "badge": "IBPS Official Update",
   "priority": true,
   "publishedDate": "2026-11-28",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2026-05-15",
   "organization": "Institute of Banking Personnel Selection (IBPS)",
   "shortName": "IBPS",
-  "state": "All India",
+  "state": "Uttar Pradesh",
+  "sector": "Banking",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/results/upcisb-cooperative-bank-2026.html",
   "relativeUrl": "posts/results/upcisb-cooperative-bank-2026.html",
   "officialWebsite": "https://upcisb.upsdc.gov.in/",
@@ -43,12 +47,10 @@
     "Some Useful Important Links"
   ],
   "quickActions": {
-    "notificationUrl": "https://upcisb.upsdc.gov.in/",
-    "notificationLabel": "Download Official Notification",
     "downloadUrl": "https://upcisb.upsdc.gov.in/",
     "downloadLabel": "Check Result / Merit List",
     "officialUrl": "https://upcisb.upsdc.gov.in/",
-    "officialLabel": "IBPS Official Website"
+    "officialLabel": "Check Result / Merit List"
   },
   "links": [
     {
@@ -59,33 +61,8 @@
       "host": "upcisb.upsdc.gov.in"
     },
     {
-      "label": "Download Official Notification",
-      "action": "Click Here",
-      "url": "https://upcisb.upsdc.gov.in/",
-      "type": "notification",
-      "host": "upcisb.upsdc.gov.in"
-    },
-    {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "IBPS Official Website",
-      "action": "Click Here",
-      "url": "https://upcisb.upsdc.gov.in/",
-      "type": "official",
-      "host": "upcisb.upsdc.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://upcisb.upsdc.gov.in/",
-      "type": "other",
-      "host": "upcisb.upsdc.gov.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -114,7 +91,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Institute of Banking Personnel Selection (IBPS) (IBPS) has issued an official notification for UPCISB UP Cooperative Bank Various Post Mains Result 2026 covering 2085 Posts. Eligible candidates from across India can review the verified factual summary below and visit the official IBPS portal to check the official result and merit list."
+          "text": "Institute of Banking Personnel Selection (IBPS) has published the official result update for UPCISB UP Cooperative Bank Various Post Mains Result 2026 covering 2085 Posts. Result update date: 28 November 2026 Available Now. Candidates who appeared in this examination can review verified highlights and access the direct official result link below."
         }
       ]
     },
@@ -147,7 +124,7 @@
           {
             "runs": [
               {
-                "text": "Institute of Banking Personnel Selection (IBPS) (IBPS)"
+                "text": "Institute of Banking Personnel Selection (IBPS)"
               }
             ]
           }
@@ -879,7 +856,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Institute of Banking Personnel Selection (IBPS) (IBPS) for eligible candidates (All India)."
+          "text": "This update is issued by Institute of Banking Personnel Selection (IBPS) for eligible candidates (All India)."
         }
       ]
     },
@@ -942,24 +919,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://upcisb.upsdc.gov.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -970,24 +929,6 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "IBPS Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://upcisb.upsdc.gov.in/"
               }
             ]
           }
@@ -1004,5 +945,5 @@
       ]
     }
   ],
-  "contentHash": "5e8fe9d7fc7d58df"
+  "contentHash": "776df5ee87903343"
 }

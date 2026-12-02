@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "23",
   "slug": "ofss-bihar-11th-merit-list-2026-download",
   "title": "OFSS Bihar 11th Admission 2026–28: Merit Lists and Spot Notices",
@@ -17,6 +17,7 @@
     "OFSS"
   ],
   "status": "Admission Rounds",
+  "lifecycleStatus": "RESULT_DECLARED",
   "badge": "Later rounds and spot notices",
   "priority": true,
   "publishedDate": "2026-05-17",
@@ -24,6 +25,8 @@
   "organization": "Online Facilitation System For Students (OFSS), BSEB",
   "shortName": "OFSS Bihar",
   "state": "Bihar",
+  "sector": "Board Exams",
+  "qualification": "12th Pass",
   "canonicalUrl": "https://biharresult.live/posts/results/ofss-bihar-11th-merit-list-2026-download.html",
   "relativeUrl": "posts/results/ofss-bihar-11th-merit-list-2026-download.html",
   "officialWebsite": "https://www.ofssbihar.net/Higher-Education/initiatives.aspx",
@@ -250,5 +253,5 @@
       ]
     }
   ],
-  "contentHash": "3fe8ece2c7fa1ed7"
+  "contentHash": "27f27885970fb966"
 }

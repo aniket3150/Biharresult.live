@@ -16,24 +16,31 @@ function buildImportantLinksRows(article, candidate, verification) {
   const fallback = verification.officialUrl;
   const rows = [];
 
+  const usedUrls = new Set();
+  const pushRow = (label, href, note, internal = false) => {
+    if (!href) return;
+    const norm = href.trim().replace(/\/+$/, "");
+    if (!internal && usedUrls.has(norm)) return;
+    if (!internal) usedUrls.add(norm);
+    rows.push([label, href, note, internal]);
+  };
+
   if (candidate.folder === "admit-card" && (vl.admitCardUrl || fallback)) {
-    rows.push(["Download Admit Card", vl.admitCardUrl || fallback, article.badge || article.status || "Official Link"]);
+    pushRow("Download Admit Card", vl.admitCardUrl || fallback, article.badge || article.status || "Official Link");
   } else if (candidate.folder === "results" && (vl.resultUrl || fallback)) {
-    rows.push(["Check Result / Merit List", vl.resultUrl || fallback, article.badge || article.status || "Official Link"]);
+    pushRow("Check Result / Merit List", vl.resultUrl || fallback, article.badge || article.status || "Official Link");
   } else if (candidate.folder === "answer-key" && (vl.answerKeyUrl || fallback)) {
-    rows.push(["Download Answer Key", vl.answerKeyUrl || fallback, article.badge || article.status || "Official Link"]);
+    pushRow("Download Answer Key", vl.answerKeyUrl || fallback, article.badge || article.status || "Official Link");
   } else if (vl.applyUrl || fallback) {
-    rows.push(["Apply Online / Official Form", vl.applyUrl || fallback, article.badge || article.status || "Official Link"]);
+    pushRow("Apply Online / Official Form", vl.applyUrl || fallback, article.badge || article.status || "Official Link");
   }
 
   if (vl.notificationPdfUrl) {
-    rows.push(["Download Official Notification PDF", vl.notificationPdfUrl, "Official PDF"]);
-  } else if (fallback) {
-    rows.push(["Download Official Notification", fallback, null]);
+    pushRow("Download Official Notification PDF", vl.notificationPdfUrl, "Official PDF");
   }
 
-  rows.push(["Check Latest Sarkari Result", "../../latest-result.html", null, true]);
-  rows.push([`${verification.authority.key} Official Website`, vl.officialWebsiteUrl || fallback, null]);
+  pushRow(`${verification.authority.key} Official Website`, vl.officialWebsiteUrl || fallback, null);
+  pushRow("Check Latest Sarkari Result", "../../latest-result.html", null, true);
 
   return rows
     .map(([label, href, note, internal]) => {

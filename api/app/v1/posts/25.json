@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "25",
   "slug": "rrb-alp-recruitment-2026-apply-online-syllabus-pdf",
   "title": "RRB ALP CEN 01/2026: 11,127 Posts, Applications Closed",
@@ -15,13 +15,16 @@
     "Railway"
   ],
   "status": "Applications Closed",
+  "lifecycleStatus": "ARCHIVED",
   "badge": "CEN 01/2026",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-05-18",
   "updatedDate": "2026-11-30",
   "organization": "Railway Recruitment Board",
   "shortName": "RRB",
   "state": "All India",
+  "sector": "Railway",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/jobs/rrb-alp-recruitment-2026-apply-online-syllabus-pdf.html",
   "relativeUrl": "posts/jobs/rrb-alp-recruitment-2026-apply-online-syllabus-pdf.html",
   "officialWebsite": "https://www.rrbcdg.gov.in/2026-01-alp.php",
@@ -298,5 +301,5 @@
       ]
     }
   ],
-  "contentHash": "914dd156d9d0038d"
+  "contentHash": "9b0a7ec981f358fc"
 }

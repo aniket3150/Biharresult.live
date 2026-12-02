@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "27",
   "slug": "up-tet-2026-online-application-form",
   "title": "UP TET 2026 Notification: Apply by 23 December, Exam in February 2027",
@@ -13,6 +13,7 @@
     "Latest Jobs"
   ],
   "status": "Applications Open",
+  "lifecycleStatus": "ACTIVE",
   "badge": "Apply by 23 December",
   "priority": true,
   "publishedDate": "2026-11-24",
@@ -20,6 +21,8 @@
   "organization": "Uttar Pradesh Education Service Selection Commission",
   "shortName": "UPESSC",
   "state": "Uttar Pradesh",
+  "sector": "Teaching",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/jobs/up-tet-2026-online-application-form.html",
   "relativeUrl": "posts/jobs/up-tet-2026-online-application-form.html",
   "officialWebsite": "https://apply.upessc.org/",
@@ -61,36 +64,6 @@
     {
       "label": "UPESSC website",
       "action": "Visit UPESSC",
-      "url": "https://upessc.up.gov.in/",
-      "type": "official",
-      "host": "upessc.up.gov.in"
-    },
-    {
-      "label": "UPESSC candidate portal",
-      "url": "https://apply.upessc.org/",
-      "type": "official",
-      "host": "apply.upessc.org"
-    },
-    {
-      "label": "upessc.up.gov.in",
-      "url": "https://upessc.up.gov.in/",
-      "type": "other",
-      "host": "upessc.up.gov.in"
-    },
-    {
-      "label": "Open UPESSC Candidate Portal",
-      "url": "https://apply.upessc.org/",
-      "type": "official",
-      "host": "apply.upessc.org"
-    },
-    {
-      "label": "Open UPTET Portal",
-      "url": "https://uptet.upessc.org/otr/info",
-      "type": "official",
-      "host": "uptet.upessc.org"
-    },
-    {
-      "label": "Visit UPESSC",
       "url": "https://upessc.up.gov.in/",
       "type": "official",
       "host": "upessc.up.gov.in"
@@ -421,5 +394,5 @@
       ]
     }
   ],
-  "contentHash": "790592f8b06344b0"
+  "contentHash": "a30dae0321436367"
 }

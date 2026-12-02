@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "133",
   "slug": "bihar-post-matric-scholarship-pms-2026-27-online-apply",
   "title": "Bihar Post Matric Scholarship (PMS) 2026–27: SC, ST, BC & EBC Online Apply & Documents",
@@ -16,6 +16,7 @@
     "PMS Bihar"
   ],
   "status": "Official Portal Active",
+  "lifecycleStatus": "ACTIVE",
   "badge": "Bihar SC/ST/BC/EBC",
   "priority": true,
   "publishedDate": "2026-12-02",
@@ -23,6 +24,8 @@
   "organization": "Education Department, Government of Bihar (PMS)",
   "shortName": "PMS Bihar",
   "state": "Bihar",
+  "sector": "Teaching",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/scholarships/bihar-post-matric-scholarship-pms-2026-27-online-apply.html",
   "relativeUrl": "posts/scholarships/bihar-post-matric-scholarship-pms-2026-27-online-apply.html",
   "officialWebsite": "https://pmsonline.bihar.gov.in/",
@@ -45,10 +48,8 @@
   "quickActions": {
     "applyUrl": "https://pmsonline.bihar.gov.in/",
     "applyLabel": "Apply Online / Official Form",
-    "notificationUrl": "https://pmsonline.bihar.gov.in/",
-    "notificationLabel": "Download Official Notification",
     "officialUrl": "https://pmsonline.bihar.gov.in/",
-    "officialLabel": "PMS Bihar Official Website"
+    "officialLabel": "Apply Online / Official Form"
   },
   "links": [
     {
@@ -59,33 +60,8 @@
       "host": "pmsonline.bihar.gov.in"
     },
     {
-      "label": "Download Official Notification",
-      "action": "Click Here",
-      "url": "https://pmsonline.bihar.gov.in/",
-      "type": "notification",
-      "host": "pmsonline.bihar.gov.in"
-    },
-    {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "PMS Bihar Official Website",
-      "action": "Click Here",
-      "url": "https://pmsonline.bihar.gov.in/",
-      "type": "official",
-      "host": "pmsonline.bihar.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://pmsonline.bihar.gov.in/",
-      "type": "other",
-      "host": "pmsonline.bihar.gov.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -507,24 +483,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://pmsonline.bihar.gov.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -535,24 +493,6 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "PMS Bihar Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://pmsonline.bihar.gov.in/"
               }
             ]
           }
@@ -569,5 +509,5 @@
       ]
     }
   ],
-  "contentHash": "b6cde5204ad5832f"
+  "contentHash": "47bbf66459cb57a5"
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "24",
   "slug": "bcece-senior-resident-tutor-provisional-list-2026",
   "title": "BCECEB Senior Resident / Tutor 2026: Dentistry Provisional List",
@@ -13,6 +13,7 @@
     "Result"
   ],
   "status": "Provisional List",
+  "lifecycleStatus": "RESULT_DECLARED",
   "badge": "Dentistry list published",
   "priority": true,
   "publishedDate": "2026-05-17",
@@ -20,6 +21,8 @@
   "organization": "BCECEB / Related Authority",
   "shortName": "BCECE",
   "state": "Bihar",
+  "sector": "Medical & Nursing",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/results/bcece-senior-resident-tutor-provisional-list-2026.html",
   "relativeUrl": "posts/results/bcece-senior-resident-tutor-provisional-list-2026.html",
   "officialWebsite": "https://bceceboard.bihar.gov.in/HSRIndex.php",
@@ -277,5 +280,5 @@
       ]
     }
   ],
-  "contentHash": "ac61d10a2bb532b7"
+  "contentHash": "aa265a2a8cd8c844"
 }

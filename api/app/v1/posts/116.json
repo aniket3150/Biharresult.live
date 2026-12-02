@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "116",
   "slug": "important-notice-regarding-introduction-of-5th-answer-option-e-in-mcq-based-exam",
   "title": "Important Notice: Regarding Introduction of 5th Answer Option ‘E’ in MCQ based examinations",
@@ -14,6 +14,7 @@
     "BPSC"
   ],
   "status": "Active Update",
+  "lifecycleStatus": "ACTIVE",
   "badge": "BPSC Official Update",
   "priority": true,
   "publishedDate": "2026-12-01",
@@ -21,6 +22,8 @@
   "organization": "Bihar Public Service Commission (BPSC)",
   "shortName": "BPSC",
   "state": "Bihar",
+  "sector": "State Govt",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/jobs/important-notice-regarding-introduction-of-5th-answer-option-e-in-mcq-based-exam.html",
   "relativeUrl": "posts/jobs/important-notice-regarding-introduction-of-5th-answer-option-e-in-mcq-based-exam.html",
   "officialWebsite": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Kaagaz_20260502_160639877178_BPSC-20260502-zjmn51.pdf",
@@ -345,5 +348,5 @@
       ]
     }
   ],
-  "contentHash": "d3ece9eaec820f7c"
+  "contentHash": "8c5ecc9d8ab8b7b2"
 }

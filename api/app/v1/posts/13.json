@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "13",
   "slug": "bpsc-physics-chemistry-professor-vacancy-2026",
   "title": "BPSC Professor Physics and Chemistry Recruitment 2026: 13 Posts",
@@ -13,13 +13,16 @@
     "BPSC"
   ],
   "status": "Applications Closed",
+  "lifecycleStatus": "ARCHIVED",
   "badge": "Application closed",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-03-28",
   "updatedDate": "2026-11-30",
   "organization": "Bihar Public Service Commission (BPSC)",
   "shortName": "BPSC",
   "state": "Bihar",
+  "sector": "Teaching",
+  "qualification": "Post Graduate / Law",
   "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-physics-chemistry-professor-vacancy-2026.html",
   "relativeUrl": "posts/jobs/bpsc-physics-chemistry-professor-vacancy-2026.html",
   "officialWebsite": "https://bpsc.bihar.gov.in/",
@@ -64,24 +67,6 @@
     {
       "label": "BPSC website",
       "action": "Visit BPSC",
-      "url": "https://bpsc.bihar.gov.in/",
-      "type": "official",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "Read Official Advertisement",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-102026-Professor-Physics-112026-Professor-Chemistry-EC-ScT_BPSC-20260130-5kgdyr.pdf",
-      "type": "notification",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "Read Dates Notice",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-102026-Professor-Physics-112026-Professor-Chemistry-EC-ScT_BPSC-20260130-thcswd.pdf",
-      "type": "notification",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "Visit BPSC",
       "url": "https://bpsc.bihar.gov.in/",
       "type": "official",
       "host": "bpsc.bihar.gov.in"
@@ -397,5 +382,5 @@
       ]
     }
   ],
-  "contentHash": "0db9a3e993581618"
+  "contentHash": "0ad85903b339b0ba"
 }

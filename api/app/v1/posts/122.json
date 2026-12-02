@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "122",
   "slug": "rbi-officer-grade-a-2026",
   "title": "RBI Bank Officer Grade-A Online Form 2026",
@@ -14,13 +14,17 @@
     "RBI"
   ],
   "status": "Active Update",
+  "lifecycleStatus": "ACTIVE",
   "badge": "RBI Official Update",
   "priority": true,
   "publishedDate": "2026-12-02",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2026-12-24",
   "organization": "Reserve Bank of India (RBI)",
   "shortName": "RBI",
   "state": "All India",
+  "sector": "Banking",
+  "qualification": "Graduate",
   "canonicalUrl": "https://biharresult.live/posts/jobs/rbi-officer-grade-a-2026.html",
   "relativeUrl": "posts/jobs/rbi-officer-grade-a-2026.html",
   "officialWebsite": "https://www.rbi.org.in/",
@@ -45,10 +49,8 @@
   "quickActions": {
     "applyUrl": "https://www.rbi.org.in/",
     "applyLabel": "Apply Online / Official Form",
-    "notificationUrl": "https://www.rbi.org.in/",
-    "notificationLabel": "Download Official Notification",
     "officialUrl": "https://www.rbi.org.in/",
-    "officialLabel": "RBI Official Website"
+    "officialLabel": "Apply Online / Official Form"
   },
   "links": [
     {
@@ -59,33 +61,8 @@
       "host": "www.rbi.org.in"
     },
     {
-      "label": "Download Official Notification",
-      "action": "Click Here",
-      "url": "https://www.rbi.org.in/",
-      "type": "notification",
-      "host": "www.rbi.org.in"
-    },
-    {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "RBI Official Website",
-      "action": "Click Here",
-      "url": "https://www.rbi.org.in/",
-      "type": "official",
-      "host": "www.rbi.org.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://www.rbi.org.in/",
-      "type": "other",
-      "host": "www.rbi.org.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -114,7 +91,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Reserve Bank of India (RBI) (RBI) has issued an official notification for RBI Bank Officer Grade-A Online Form 2026 covering 40 Posts. Eligible candidates from across India can review the verified factual summary below and visit the official RBI portal to read the official notification and submit the application form."
+          "text": "Reserve Bank of India (RBI) has invited applications for RBI Bank Officer Grade-A Online Form 2026 covering 40 Posts for candidates across India. Applications close on 24 December 2026. Check verified dates, category-wise fees, age criteria, and official notification links below before applying."
         }
       ]
     },
@@ -147,7 +124,7 @@
           {
             "runs": [
               {
-                "text": "Reserve Bank of India (RBI) (RBI)"
+                "text": "Reserve Bank of India (RBI)"
               }
             ]
           }
@@ -607,7 +584,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Reserve Bank of India (RBI) (RBI) for eligible candidates (All India)."
+          "text": "This update is issued by Reserve Bank of India (RBI) for eligible candidates (All India)."
         }
       ]
     },
@@ -670,24 +647,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.rbi.org.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -698,24 +657,6 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "RBI Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.rbi.org.in/"
               }
             ]
           }
@@ -732,5 +673,5 @@
       ]
     }
   ],
-  "contentHash": "97c48908534f9e6c"
+  "contentHash": "ec554ce578c8a917"
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "139",
   "slug": "ayushman-bharat-pmjay-card-2026-5-lakh-health-cover-apply",
   "title": "Ayushman Bharat PM-JAY Card 2026: ₹5 Lakh Cashless Health Cover & Senior Citizen (70+) Card",
@@ -14,6 +14,7 @@
     "NHA PM-JAY"
   ],
   "status": "Portal Active",
+  "lifecycleStatus": "ACTIVE",
   "badge": "₹5 Lakh Health Cover",
   "priority": true,
   "publishedDate": "2026-12-02",
@@ -21,6 +22,8 @@
   "organization": "National Health Authority (NHA), Ministry of Health & Family Welfare",
   "shortName": "NHA PM-JAY",
   "state": "All India",
+  "sector": "Medical & Nursing",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/sarkari-yojana/ayushman-bharat-pmjay-card-2026-5-lakh-health-cover-apply.html",
   "relativeUrl": "posts/sarkari-yojana/ayushman-bharat-pmjay-card-2026-5-lakh-health-cover-apply.html",
   "officialWebsite": "https://beneficiary.nha.gov.in/",
@@ -42,10 +45,8 @@
   "quickActions": {
     "applyUrl": "https://beneficiary.nha.gov.in/",
     "applyLabel": "Apply Online / Official Form",
-    "notificationUrl": "https://beneficiary.nha.gov.in/",
-    "notificationLabel": "Download Official Notification",
     "officialUrl": "https://beneficiary.nha.gov.in/",
-    "officialLabel": "NHA PM-JAY Official Website"
+    "officialLabel": "Apply Online / Official Form"
   },
   "links": [
     {
@@ -56,33 +57,8 @@
       "host": "beneficiary.nha.gov.in"
     },
     {
-      "label": "Download Official Notification",
-      "action": "Click Here",
-      "url": "https://beneficiary.nha.gov.in/",
-      "type": "notification",
-      "host": "beneficiary.nha.gov.in"
-    },
-    {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "NHA PM-JAY Official Website",
-      "action": "Click Here",
-      "url": "https://beneficiary.nha.gov.in/",
-      "type": "official",
-      "host": "beneficiary.nha.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://beneficiary.nha.gov.in/",
-      "type": "other",
-      "host": "beneficiary.nha.gov.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -410,24 +386,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://beneficiary.nha.gov.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -438,24 +396,6 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "NHA PM-JAY Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://beneficiary.nha.gov.in/"
               }
             ]
           }
@@ -472,5 +412,5 @@
       ]
     }
   ],
-  "contentHash": "dc9ed0bfeb75b4db"
+  "contentHash": "73466651ff1747e3"
 }

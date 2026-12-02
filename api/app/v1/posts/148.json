@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "148",
   "slug": "indian-army-agniveer-cee-2026",
   "title": "Indian Army Agniveer CEE Final Result 2026 – Out",
@@ -14,13 +14,17 @@
     "ARMY"
   ],
   "status": "Result Update",
+  "lifecycleStatus": "RESULT_DECLARED",
   "badge": "ARMY Official Update",
   "priority": true,
   "publishedDate": "2026-11-28",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2026-04-10",
   "organization": "Indian Army / Defence Forces",
   "shortName": "ARMY",
   "state": "All India",
+  "sector": "Defence",
+  "qualification": "Medical / Nursing",
   "canonicalUrl": "https://biharresult.live/posts/results/indian-army-agniveer-cee-2026.html",
   "relativeUrl": "posts/results/indian-army-agniveer-cee-2026.html",
   "officialWebsite": "https://joinindianarmy.nic.in/",
@@ -77,29 +81,6 @@
       "url": "https://joinindianarmy.nic.in/",
       "type": "official",
       "host": "joinindianarmy.nic.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://joinindianarmy.nic.in/final-result.htm",
-      "type": "other",
-      "host": "joinindianarmy.nic.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://joinindianarmy.nic.in/latest-rally-agniveer-or.htm",
-      "type": "other",
-      "host": "joinindianarmy.nic.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://joinindianarmy.nic.in/",
-      "type": "other",
-      "host": "joinindianarmy.nic.in"
     }
   ],
   "blocks": [
@@ -126,7 +107,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Indian Army / Defence Forces (ARMY) has issued an official notification for Indian Army Agniveer CEE Final Result 2026 – Out. Eligible candidates from across India can review the verified factual summary below and visit the official ARMY portal to check the official result and merit list."
+          "text": "Indian Army / Defence Forces (ARMY) has published the official result update for Indian Army Agniveer CEE Final Result 2026 – Out. Result update date: 12 July 2026. Candidates who appeared in this examination can review verified highlights and access the direct official result link below."
         }
       ]
     },
@@ -887,5 +868,5 @@
       ]
     }
   ],
-  "contentHash": "3864dbb6ff0eee98"
+  "contentHash": "e0e02cab872c6eb5"
 }

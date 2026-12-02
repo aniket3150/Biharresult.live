@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "127",
   "slug": "rrb-ntpc-inter-level-07-2026",
   "title": "RRB NTPC 10+2 UG Exam Date 2026",
@@ -14,6 +14,7 @@
     "RRB"
   ],
   "status": "Admit Card Update",
+  "lifecycleStatus": "UPCOMING",
   "badge": "RRB Official Update",
   "priority": true,
   "publishedDate": "2026-12-01",
@@ -21,6 +22,8 @@
   "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
   "shortName": "RRB",
   "state": "All India",
+  "sector": "Railway",
+  "qualification": "12th Pass",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/rrb-ntpc-inter-level-07-2026.html",
   "relativeUrl": "posts/admit-card/rrb-ntpc-inter-level-07-2026.html",
   "officialWebsite": "https://indianrailways.gov.in/",
@@ -39,12 +42,10 @@
     "Some Useful Important Links"
   ],
   "quickActions": {
-    "notificationUrl": "https://indianrailways.gov.in/",
-    "notificationLabel": "Download Official Notification",
     "downloadUrl": "https://indianrailways.gov.in/",
     "downloadLabel": "Download Admit Card",
     "officialUrl": "https://indianrailways.gov.in/",
-    "officialLabel": "RRB Official Website"
+    "officialLabel": "Download Admit Card"
   },
   "links": [
     {
@@ -55,33 +56,8 @@
       "host": "indianrailways.gov.in"
     },
     {
-      "label": "Download Official Notification",
-      "action": "Click Here",
-      "url": "https://indianrailways.gov.in/",
-      "type": "notification",
-      "host": "indianrailways.gov.in"
-    },
-    {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "RRB Official Website",
-      "action": "Click Here",
-      "url": "https://indianrailways.gov.in/",
-      "type": "official",
-      "host": "indianrailways.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://indianrailways.gov.in/",
-      "type": "other",
-      "host": "indianrailways.gov.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -110,7 +86,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Railway Recruitment Boards / Cells (RRB / RRC) (RRB) has issued an official notification for RRB NTPC 10+2 UG Exam Date 2026. Eligible candidates from across India can review the verified factual summary below and visit the official RRB portal to download the official admit card and verify exam centre details."
+          "text": "Railway Recruitment Boards / Cells (RRB / RRC) has notified hall ticket and examination details for RRB NTPC 10+2 UG Exam Date 2026. Registered candidates across India can verify key dates, reporting requirements, and direct official download links below."
         }
       ]
     },
@@ -143,7 +119,7 @@
           {
             "runs": [
               {
-                "text": "Railway Recruitment Boards / Cells (RRB / RRC) (RRB)"
+                "text": "Railway Recruitment Boards / Cells (RRB / RRC)"
               }
             ]
           }
@@ -336,7 +312,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Railway Recruitment Boards / Cells (RRB / RRC) (RRB) for eligible candidates (All India)."
+          "text": "This update is issued by Railway Recruitment Boards / Cells (RRB / RRC) for eligible candidates (All India)."
         }
       ]
     },
@@ -386,24 +362,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://indianrailways.gov.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -414,24 +372,6 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "RRB Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://indianrailways.gov.in/"
               }
             ]
           }
@@ -448,5 +388,5 @@
       ]
     }
   ],
-  "contentHash": "63f6e33026e61b12"
+  "contentHash": "f09b00fca015fc40"
 }

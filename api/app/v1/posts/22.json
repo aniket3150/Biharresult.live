@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "22",
   "slug": "bssc-block-sub-statistical-officer-not-eligible-list-2026",
   "title": "BSSC SSO / BSO Not Eligible List: Advertisement 01/25",
@@ -14,13 +14,16 @@
     "BSSC"
   ],
   "status": "List Published",
+  "lifecycleStatus": "RESULT_DECLARED",
   "badge": "Not eligible list published",
   "priority": true,
   "publishedDate": "2026-05-15",
   "updatedDate": "2026-11-30",
   "organization": "Bihar Staff Selection Commission",
   "shortName": "BSSC",
-  "state": "All India",
+  "state": "Bihar",
+  "sector": "SSC",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/results/bssc-block-sub-statistical-officer-not-eligible-list-2026.html",
   "relativeUrl": "posts/results/bssc-block-sub-statistical-officer-not-eligible-list-2026.html",
   "officialWebsite": "https://bssc.bihar.gov.in/",
@@ -266,5 +269,5 @@
       ]
     }
   ],
-  "contentHash": "6f588d50e90d029c"
+  "contentHash": "7be0daced8511261"
 }

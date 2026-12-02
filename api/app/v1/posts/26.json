@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "26",
   "slug": "indian-army-agniveer-admit-card-2026-download-out",
   "title": "Indian Army Agniveer CEE Admit Card 2026: Exam Archive",
@@ -13,13 +13,16 @@
     "Admit Card"
   ],
   "status": "Exam Archive",
+  "lifecycleStatus": "ARCHIVED",
   "badge": "2026 admit card archive",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-05-18",
   "updatedDate": "2026-11-30",
   "organization": "Join Indian Army",
   "shortName": "Indian Army",
   "state": "All India",
+  "sector": "Defence",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/indian-army-agniveer-admit-card-2026-download-out.html",
   "relativeUrl": "posts/admit-card/indian-army-agniveer-admit-card-2026-download-out.html",
   "officialWebsite": "https://joinindianarmy.nic.in/",
@@ -182,5 +185,5 @@
       ]
     }
   ],
-  "contentHash": "2f0c91d0cd085d83"
+  "contentHash": "3f7e2bdb37b24539"
 }

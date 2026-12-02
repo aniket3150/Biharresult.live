@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "102",
   "slug": "bihar-ecr-teacher-recruitment-2026",
   "title": "East Central Railway PGT and TGT Teacher Walk-in Interviews 2026",
@@ -14,13 +14,16 @@
     "Bihar Jobs"
   ],
   "status": "Closed",
+  "lifecycleStatus": "ARCHIVED",
   "badge": "Walk-in dates passed",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-11-24",
   "updatedDate": "2026-11-30",
   "organization": "East Central Railway, DDU Division",
   "shortName": "ECR",
   "state": "All India",
+  "sector": "Railway",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/jobs/bihar-ecr-teacher-recruitment-2026.html",
   "relativeUrl": "posts/jobs/bihar-ecr-teacher-recruitment-2026.html",
   "officialWebsite": "https://ecr.indianrailways.gov.in/",
@@ -54,12 +57,6 @@
       "url": "https://forms.gle/tSySqwxTXujYEB058",
       "type": "other",
       "host": "forms.gle"
-    },
-    {
-      "label": "Visit ECR",
-      "url": "https://ecr.indianrailways.gov.in/",
-      "type": "official",
-      "host": "ecr.indianrailways.gov.in"
     },
     {
       "label": "BPSC Agriculture Department Recruitment 2026: 147 Posts",
@@ -395,5 +392,5 @@
       ]
     }
   ],
-  "contentHash": "de884f7f76aae37f"
+  "contentHash": "f059bf8bf15672f2"
 }

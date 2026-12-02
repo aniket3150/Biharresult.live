@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "9",
   "slug": "patna-university-result-2026",
   "title": "Patna University Result 2026: Official Results and Notices",
@@ -13,6 +13,7 @@
     "University"
   ],
   "status": "University Results",
+  "lifecycleStatus": "ACTIVE",
   "badge": "Course-wise results and notices",
   "priority": false,
   "publishedDate": "2026-05-08",
@@ -20,6 +21,8 @@
   "organization": "Patna University",
   "shortName": "PU",
   "state": "Bihar",
+  "sector": "University & Entrance",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/university/patna-university-result-2026.html",
   "relativeUrl": "posts/university/patna-university-result-2026.html",
   "officialWebsite": "https://pup.ac.in/",
@@ -197,5 +200,5 @@
       ]
     }
   ],
-  "contentHash": "e232abaf1877c82c"
+  "contentHash": "3427f17555409c7e"
 }

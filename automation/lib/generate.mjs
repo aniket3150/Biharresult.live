@@ -71,6 +71,9 @@ function parseJsonFromModel(text) {
 function buildDeterministicArticle(candidate, verification) {
   const org = verification.authority.name;
   const shortName = verification.authority.key;
+  const orgDisplay = org.toLowerCase().includes(`(${shortName.toLowerCase()})`) || org.toLowerCase() === shortName.toLowerCase()
+    ? org
+    : `${org} (${shortName})`;
   const state = verification.authority.state || "All India";
   const facts = candidate.extractedFacts || {};
 
@@ -109,11 +112,26 @@ function buildDeterministicArticle(candidate, verification) {
         ? "download the official answer key and response sheet"
         : "read the official notification and submit the application form";
 
-  const vacancyClause = facts.totalVacancies ? ` covering ${facts.totalVacancies}` : "";
-  const intro = `${org} (${shortName}) has issued an official notification for ${cleanTitle}${vacancyClause}. Eligible candidates from ${state === "All India" ? "across India" : state} can review the verified factual summary below and visit the official ${shortName} portal to ${actionVerb}.`;
+  const vacancyClause = facts.totalVacancies ? ` for ${facts.totalVacancies}` : "";
+  const deadlineRow = (facts.importantDates || []).find(([k]) => /last date|deadline|closing/i.test(k));
+  const deadlineClause = deadlineRow ? ` The notified closing date is ${deadlineRow[1]}.` : "";
+  const eligSnippet =
+    Array.isArray(facts.eligibility) && facts.eligibility.length
+      ? ` Applicants should check the prescribed qualification (${facts.eligibility[0].slice(0, 110)}) before applying.`
+      : "";
+
+  const intro = isResult
+    ? `${orgDisplay} has published the official result update for ${cleanTitle}. Candidates who appeared in this ${state === "All India" ? "all-India" : state} examination can review the verified status, download steps, and direct official result portal link below.`
+    : isAdmit
+      ? `Hall ticket and examination schedule details for ${cleanTitle} have been notified by ${orgDisplay}. Registered candidates across ${state === "All India" ? "India" : state} can verify exam dates, reporting instructions, and the official download portal below.`
+      : isAnswer
+        ? `${orgDisplay} has released the official answer key update for ${cleanTitle}. Candidates can verify provisional responses, calculate expected scores, and check objection window instructions through the official link below.`
+        : isAdmission
+          ? `Admission and entrance examination details for ${cleanTitle} are now available from ${orgDisplay}. Prospective applicants can check verified schedule highlights, eligibility criteria, and the official portal link below.${deadlineClause}`
+          : `${orgDisplay} has invited applications under ${cleanTitle}${vacancyClause} for eligible candidates in ${state === "All India" ? "all Indian states" : state}.${deadlineClause}${eligSnippet}`;
 
   const highlights = [
-    ["Issuing Authority", `${org} (${shortName})`],
+    ["Issuing Authority", orgDisplay],
     ["Category", candidate.category],
     ["Region / Coverage", state],
     ...(facts.totalVacancies ? [["Total Vacancies", facts.totalVacancies]] : []),

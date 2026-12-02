@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "1",
   "slug": "bihar-board-12th-result-2026",
   "title": "Bihar Board 12th Result 2026: Intermediate Result Declared",
@@ -14,6 +14,7 @@
     "Bihar Board"
   ],
   "status": "Released",
+  "lifecycleStatus": "RESULT_DECLARED",
   "badge": "Result Declared",
   "priority": true,
   "publishedDate": "2026-03-23",
@@ -21,6 +22,8 @@
   "organization": "Bihar School Examination Board",
   "shortName": "BSEB",
   "state": "Bihar",
+  "sector": "Board Exams",
+  "qualification": "12th Pass",
   "canonicalUrl": "https://biharresult.live/posts/results/bihar-board-12th-result-2026.html",
   "relativeUrl": "posts/results/bihar-board-12th-result-2026.html",
   "officialWebsite": "https://interbiharboard.com/",
@@ -249,5 +252,5 @@
       ]
     }
   ],
-  "contentHash": "93a332cd18680b22"
+  "contentHash": "3491810bbff2fa44"
 }

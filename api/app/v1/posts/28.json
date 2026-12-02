@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "28",
   "slug": "bihar-deled-admit-card-2026-download-link-date",
   "title": "Bihar DElEd Admit Card 2026: Entrance Exam Archive",
@@ -15,13 +15,16 @@
     "Bihar Board"
   ],
   "status": "Exam Completed",
+  "lifecycleStatus": "ARCHIVED",
   "badge": "Entrance exam archive",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-05-19",
   "updatedDate": "2026-11-30",
   "organization": "Bihar School Examination Board",
   "shortName": "BSEB",
   "state": "Bihar",
+  "sector": "Teaching",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-deled-admit-card-2026-download-link-date.html",
   "relativeUrl": "posts/admit-card/bihar-deled-admit-card-2026-download-link-date.html",
   "officialWebsite": "https://form.bsebdled.com/login",
@@ -248,5 +251,5 @@
       ]
     }
   ],
-  "contentHash": "b3940fe6fd457236"
+  "contentHash": "df572cd73fff06a1"
 }

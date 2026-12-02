@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "21",
   "slug": "nta-neet-ug-re-exam-date-2026-out",
   "title": "NEET UG 2026 Re-Examination: 21 June Exam, Notice Archive",
@@ -13,13 +13,16 @@
     "Admit Card"
   ],
   "status": "Exam Completed",
+  "lifecycleStatus": "ARCHIVED",
   "badge": "21 June exam held",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-05-15",
   "updatedDate": "2026-11-30",
   "organization": "National Testing Agency (NTA)",
   "shortName": "NEET UG",
   "state": "All India",
+  "sector": "Medical & Nursing",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/nta-neet-ug-re-exam-date-2026-out.html",
   "relativeUrl": "posts/admit-card/nta-neet-ug-re-exam-date-2026-out.html",
   "officialWebsite": "https://neet.nta.nic.in/",
@@ -260,5 +263,5 @@
       ]
     }
   ],
-  "contentHash": "c73d675c7db60bd5"
+  "contentHash": "79745708861233b9"
 }

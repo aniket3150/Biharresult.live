@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "107",
   "slug": "bssc-2nd-inter-level-combined-exam-2026",
   "title": "BSSC 2nd Inter Level Combined Exam 2026: 24,492+ Posts",
@@ -15,13 +15,17 @@
     "Bihar Jobs"
   ],
   "status": "Prelims Awaited",
+  "lifecycleStatus": "CLOSED",
   "badge": "Advt. 02/23(A) — 24,492+ posts",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-02-16",
   "updatedDate": "2026-11-30",
+  "applicationDeadline": "2026-02-16",
   "organization": "Bihar Staff Selection Commission",
   "shortName": "BSSC",
-  "state": "All India",
+  "state": "Bihar",
+  "sector": "SSC",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/jobs/bssc-2nd-inter-level-combined-exam-2026.html",
   "relativeUrl": "posts/jobs/bssc-2nd-inter-level-combined-exam-2026.html",
   "officialWebsite": "https://bssc.bihar.gov.in/",
@@ -53,9 +57,9 @@
   },
   "links": [
     {
-      "label": "bssc.bihar.gov.in",
+      "label": "BSSC Homepage",
       "url": "https://bssc.bihar.gov.in/",
-      "type": "other",
+      "type": "official",
       "host": "bssc.bihar.gov.in"
     },
     {
@@ -77,12 +81,6 @@
       "label": "BSSC Official Notice Board",
       "url": "https://bssc.bihar.gov.in/NoticeBoard.htm",
       "type": "notification",
-      "host": "bssc.bihar.gov.in"
-    },
-    {
-      "label": "BSSC Homepage",
-      "url": "https://bssc.bihar.gov.in/",
-      "type": "official",
       "host": "bssc.bihar.gov.in"
     }
   ],
@@ -771,5 +769,5 @@
       ]
     }
   ],
-  "contentHash": "9d2930afa30fb067"
+  "contentHash": "f8708164f2b45d80"
 }

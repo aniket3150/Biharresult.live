@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "20",
   "slug": "bpssc-si-prohibition-rejection-list-2026-download-pdf",
   "title": "BPSSC SI Prohibition 2026: Invalid Application List and Prelims Result",
@@ -14,13 +14,16 @@
     "Bihar Police"
   ],
   "status": "Prelims Result",
+  "lifecycleStatus": "ADMIT_CARD_RELEASED",
   "badge": "Result published",
   "priority": true,
   "publishedDate": "2026-05-15",
   "updatedDate": "2026-11-30",
   "organization": "Bihar Police Subordinate Services Commission",
   "shortName": "BPSSC",
-  "state": "All India",
+  "state": "Bihar",
+  "sector": "Police",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/bpssc-si-prohibition-rejection-list-2026-download-pdf.html",
   "relativeUrl": "posts/admit-card/bpssc-si-prohibition-rejection-list-2026-download-pdf.html",
   "officialWebsite": "https://bpssc.bihar.gov.in/",
@@ -247,5 +250,5 @@
       ]
     }
   ],
-  "contentHash": "fdebfb0f4afdbe1c"
+  "contentHash": "3fa0447669e0a8d5"
 }

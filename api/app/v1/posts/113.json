@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "113",
   "slug": "ibps-exam-calendar-2026-27-po-clerk-rrb",
   "title": "IBPS Exam Calendar 2026–27: PO, Clerk (CSA), SO & RRB Official Schedule",
@@ -15,6 +15,7 @@
     "Banking"
   ],
   "status": "Exams Dec 2026",
+  "lifecycleStatus": "UPCOMING",
   "badge": "RRB & Clerk Mains Dec 2026",
   "priority": true,
   "publishedDate": "2026-11-30",
@@ -22,6 +23,8 @@
   "organization": "Institute of Banking Personnel Selection (IBPS)",
   "shortName": "IBPS",
   "state": "All India",
+  "sector": "Railway",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/jobs/ibps-exam-calendar-2026-27-po-clerk-rrb.html",
   "relativeUrl": "posts/jobs/ibps-exam-calendar-2026-27-po-clerk-rrb.html",
   "officialWebsite": "https://www.ibps.in/",
@@ -392,5 +395,5 @@
       ]
     }
   ],
-  "contentHash": "d6f4d95357b4c491"
+  "contentHash": "ee7c89e91c326d56"
 }

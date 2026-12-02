@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "108",
   "slug": "bpsc-tre-4-recruitment-2026-notification",
   "title": "BPSC TRE 4.0 Recruitment 2026: 33,320 Teacher Posts (Advt. 15/2026)",
@@ -15,13 +15,17 @@
     "Bihar Jobs"
   ],
   "status": "Applications Closed",
+  "lifecycleStatus": "ARCHIVED",
   "badge": "33,320 teacher posts",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-09-22",
   "updatedDate": "2026-11-30",
+  "applicationDeadline": "2026-11-03",
   "organization": "Bihar Public Service Commission",
   "shortName": "BPSC",
   "state": "Bihar",
+  "sector": "Teaching",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-tre-4-recruitment-2026-notification.html",
   "relativeUrl": "posts/jobs/bpsc-tre-4-recruitment-2026-notification.html",
   "officialWebsite": "https://bpsc.bihar.gov.in/",
@@ -53,9 +57,9 @@
   },
   "links": [
     {
-      "label": "bpsc.bihar.gov.in",
+      "label": "BPSC Official Website — Notices and Advertisements",
       "url": "https://bpsc.bihar.gov.in/",
-      "type": "other",
+      "type": "official",
       "host": "bpsc.bihar.gov.in"
     },
     {
@@ -77,12 +81,6 @@
       "label": "Bihar STET 2025 Result",
       "url": "https://biharresult.live/posts/results/bihar-stet-result-2026.html",
       "type": "internal"
-    },
-    {
-      "label": "BPSC Official Website — Notices and Advertisements",
-      "url": "https://bpsc.bihar.gov.in/",
-      "type": "official",
-      "host": "bpsc.bihar.gov.in"
     },
     {
       "label": "BPSC Exam Calendar",
@@ -972,5 +970,5 @@
       ]
     }
   ],
-  "contentHash": "2aca1fdede21e805"
+  "contentHash": "5ae1b84b94001afd"
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "132",
   "slug": "national-scholarship-portal-nsp-2026-27-otr-registration",
   "title": "National Scholarship Portal (NSP) 2026–27: OTR Registration, Central & State Schemes",
@@ -14,6 +14,7 @@
     "NSP"
   ],
   "status": "Registration Active",
+  "lifecycleStatus": "ACTIVE",
   "badge": "NSP Official Portal",
   "priority": true,
   "publishedDate": "2026-12-02",
@@ -21,6 +22,8 @@
   "organization": "National Scholarship Portal (Ministry of Electronics & IT, Govt. of India)",
   "shortName": "NSP",
   "state": "All India",
+  "sector": "Welfare & Schemes",
+  "qualification": "12th Pass",
   "canonicalUrl": "https://biharresult.live/posts/scholarships/national-scholarship-portal-nsp-2026-27-otr-registration.html",
   "relativeUrl": "posts/scholarships/national-scholarship-portal-nsp-2026-27-otr-registration.html",
   "officialWebsite": "https://scholarships.gov.in/",
@@ -44,10 +47,8 @@
   "quickActions": {
     "applyUrl": "https://scholarships.gov.in/",
     "applyLabel": "Apply Online / Official Form",
-    "notificationUrl": "https://scholarships.gov.in/",
-    "notificationLabel": "Download Official Notification",
     "officialUrl": "https://scholarships.gov.in/",
-    "officialLabel": "NSP Official Website"
+    "officialLabel": "Apply Online / Official Form"
   },
   "links": [
     {
@@ -58,33 +59,8 @@
       "host": "scholarships.gov.in"
     },
     {
-      "label": "Download Official Notification",
-      "action": "Click Here",
-      "url": "https://scholarships.gov.in/",
-      "type": "notification",
-      "host": "scholarships.gov.in"
-    },
-    {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "NSP Official Website",
-      "action": "Click Here",
-      "url": "https://scholarships.gov.in/",
-      "type": "official",
-      "host": "scholarships.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://scholarships.gov.in/",
-      "type": "other",
-      "host": "scholarships.gov.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -579,24 +555,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://scholarships.gov.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -607,24 +565,6 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "NSP Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://scholarships.gov.in/"
               }
             ]
           }
@@ -641,5 +581,5 @@
       ]
     }
   ],
-  "contentHash": "73ccf35ae6d229bd"
+  "contentHash": "38844be5eb71de46"
 }

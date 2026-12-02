@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "7",
   "slug": "bpssc-si-mains-admit-card-2026",
   "title": "BPSSC Bihar Police SI Mains 2026: Result Published, PET Update",
@@ -13,13 +13,16 @@
     "Bihar Police"
   ],
   "status": "PET Update",
+  "lifecycleStatus": "ADMIT_CARD_RELEASED",
   "badge": "PET notice awaited",
   "priority": true,
   "publishedDate": "2026-05-10",
   "updatedDate": "2026-11-30",
   "organization": "Bihar Police Subordinate Services Commission",
   "shortName": "BPSSC",
-  "state": "All India",
+  "state": "Bihar",
+  "sector": "Police",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/bpssc-si-mains-admit-card-2026.html",
   "relativeUrl": "posts/admit-card/bpssc-si-mains-admit-card-2026.html",
   "officialWebsite": "https://bpssc.bihar.gov.in",
@@ -245,5 +248,5 @@
       ]
     }
   ],
-  "contentHash": "ee9d0c47d9fa41e6"
+  "contentHash": "cfa04cb7d08d1ab1"
 }

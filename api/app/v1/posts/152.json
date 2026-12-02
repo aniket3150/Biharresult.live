@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "152",
   "slug": "uksssc-draughtsman-other-post-2026",
   "title": "UKSSSC Draughtsman & Other Post Online Form 2026",
@@ -14,13 +14,17 @@
     "SSC"
   ],
   "status": "Active Update",
+  "lifecycleStatus": "ACTIVE",
   "badge": "SSC Official Update",
   "priority": true,
   "publishedDate": "2026-12-01",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2027-01-07",
   "organization": "Staff Selection Commission (SSC)",
   "shortName": "SSC",
-  "state": "All India",
+  "state": "Uttarakhand",
+  "sector": "SSC",
+  "qualification": "ITI / Diploma / Engg",
   "canonicalUrl": "https://biharresult.live/posts/jobs/uksssc-draughtsman-other-post-2026.html",
   "relativeUrl": "posts/jobs/uksssc-draughtsman-other-post-2026.html",
   "officialWebsite": "https://sssc.uk.gov.in/",
@@ -45,8 +49,6 @@
   "quickActions": {
     "applyUrl": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf",
     "applyLabel": "Apply Online / Official Form",
-    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf",
-    "notificationLabel": "Download Official Notification PDF",
     "officialUrl": "https://sssc.uk.gov.in/",
     "officialLabel": "SSC Official Website"
   },
@@ -56,13 +58,6 @@
       "action": "Click Here",
       "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf",
       "type": "apply",
-      "host": "cdnbbsr.s3waas.gov.in"
-    },
-    {
-      "label": "Download Official Notification PDF",
-      "action": "Click Here",
-      "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf",
-      "type": "notification",
       "host": "cdnbbsr.s3waas.gov.in"
     },
     {
@@ -76,23 +71,6 @@
       "action": "Click Here",
       "url": "https://sssc.uk.gov.in/",
       "type": "official",
-      "host": "sssc.uk.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf",
-      "type": "notification",
-      "host": "cdnbbsr.s3waas.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://sssc.uk.gov.in/",
-      "type": "other",
       "host": "sssc.uk.gov.in"
     }
   ],
@@ -120,7 +98,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Staff Selection Commission (SSC) (SSC) has issued an official notification for UKSSSC Draughtsman & Other Post Online Form 2026 covering 186 Posts. Eligible candidates from across India can review the verified factual summary below and visit the official SSC portal to read the official notification and submit the application form."
+          "text": "Staff Selection Commission (SSC) has invited applications for UKSSSC Draughtsman &amp; Other Post Online Form 2026 covering 186 Posts for candidates across India. Applications close on 07 January 2027. Check verified dates, category-wise fees, age criteria, and official notification links below before applying."
         }
       ]
     },
@@ -153,7 +131,7 @@
           {
             "runs": [
               {
-                "text": "Staff Selection Commission (SSC) (SSC)"
+                "text": "Staff Selection Commission (SSC)"
               }
             ]
           }
@@ -871,7 +849,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Staff Selection Commission (SSC) (SSC) for eligible candidates (All India)."
+          "text": "This update is issued by Staff Selection Commission (SSC) for eligible candidates (All India)."
         }
       ]
     },
@@ -934,27 +912,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification PDF"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf"
-              },
-              {
-                "text": " Official PDF"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -999,5 +956,5 @@
       ]
     }
   ],
-  "contentHash": "eda3c7efdf0e440f"
+  "contentHash": "c4ed918056cd7bd8"
 }

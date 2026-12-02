@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "147",
   "slug": "up-special-tet-2026",
   "title": "UP Special TET E-Certificate 2026 – Out",
@@ -14,13 +14,17 @@
     "SSC"
   ],
   "status": "Result Update",
+  "lifecycleStatus": "RESULT_DECLARED",
   "badge": "SSC Official Update",
   "priority": true,
   "publishedDate": "2026-11-28",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2026-10-04",
   "organization": "Staff Selection Commission (SSC)",
   "shortName": "SSC",
-  "state": "All India",
+  "state": "Uttar Pradesh",
+  "sector": "SSC",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/results/up-special-tet-2026.html",
   "relativeUrl": "posts/results/up-special-tet-2026.html",
   "officialWebsite": "https://www.upessc.up.gov.in/",
@@ -76,29 +80,6 @@
       "url": "https://www.upessc.up.gov.in/",
       "type": "official",
       "host": "www.upessc.up.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://apply.upessc.org/",
-      "type": "other",
-      "host": "apply.upessc.org"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://www.upessc.up.gov.in/Notice/fb6e-2112-4a1d-b1d7-22f8.pdf",
-      "type": "notification",
-      "host": "www.upessc.up.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://www.upessc.up.gov.in/",
-      "type": "other",
-      "host": "www.upessc.up.gov.in"
     }
   ],
   "blocks": [
@@ -125,7 +106,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Staff Selection Commission (SSC) (SSC) has issued an official notification for UP Special TET E-Certificate 2026 – Out. Eligible candidates from across India can review the verified factual summary below and visit the official SSC portal to check the official result and merit list."
+          "text": "Staff Selection Commission (SSC) has published the official result update for UP Special TET E-Certificate 2026 – Out. Result update date: 20 November 2026 Available Now. Candidates who appeared in this examination can review verified highlights and access the direct official result link below."
         }
       ]
     },
@@ -158,7 +139,7 @@
           {
             "runs": [
               {
-                "text": "Staff Selection Commission (SSC) (SSC)"
+                "text": "Staff Selection Commission (SSC)"
               }
             ]
           }
@@ -625,7 +606,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Staff Selection Commission (SSC) (SSC) for eligible candidates (All India)."
+          "text": "This update is issued by Staff Selection Commission (SSC) for eligible candidates (All India)."
         }
       ]
     },
@@ -740,5 +721,5 @@
       ]
     }
   ],
-  "contentHash": "ea2bc5fc4947c6d2"
+  "contentHash": "ca6a816442c506f8"
 }

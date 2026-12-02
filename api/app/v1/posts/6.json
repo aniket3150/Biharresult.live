@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "6",
   "slug": "bihar-paramedical-admit-card-2026",
   "title": "Bihar Paramedical Admit Card 2026: BCECEB Exam Archive",
@@ -13,13 +13,16 @@
     "BCECEB"
   ],
   "status": "Exam Completed",
+  "lifecycleStatus": "ARCHIVED",
   "badge": "Exam cycle complete",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-05-11",
   "updatedDate": "2026-11-30",
   "organization": "Bihar Combined Entrance Competitive Examination Board",
   "shortName": "BCECEB",
   "state": "Bihar",
+  "sector": "Medical & Nursing",
+  "qualification": "Medical / Nursing",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-paramedical-admit-card-2026.html",
   "relativeUrl": "posts/admit-card/bihar-paramedical-admit-card-2026.html",
   "officialWebsite": "https://bceceboard.bihar.gov.in",
@@ -245,5 +248,5 @@
       ]
     }
   ],
-  "contentHash": "bca15076866419d5"
+  "contentHash": "ba534256379def13"
 }

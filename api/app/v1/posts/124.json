@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "124",
   "slug": "rrb-isolated-categories-2026",
   "title": "Railway RRB Isolated Categories Online Form 2026",
@@ -14,13 +14,17 @@
     "UPSC"
   ],
   "status": "Active Update",
+  "lifecycleStatus": "CLOSING_SOON",
   "badge": "UPSC Official Update",
   "priority": true,
   "publishedDate": "2026-12-02",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2026-12-04",
   "organization": "Union Public Service Commission (UPSC)",
   "shortName": "UPSC",
   "state": "All India",
+  "sector": "Railway",
+  "qualification": "Graduate",
   "canonicalUrl": "https://biharresult.live/posts/syllabus/rrb-isolated-categories-2026.html",
   "relativeUrl": "posts/syllabus/rrb-isolated-categories-2026.html",
   "officialWebsite": "https://rrb.indianrailways.gov.in/",
@@ -77,29 +81,6 @@
       "url": "https://rrb.indianrailways.gov.in/",
       "type": "official",
       "host": "rrb.indianrailways.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://www.rrbapply.gov.in/",
-      "type": "other",
-      "host": "www.rrbapply.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://www.rrbapply.gov.in/assets/forms/CEN_09_2026_IsolatedCategory.pdf",
-      "type": "notification",
-      "host": "www.rrbapply.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://rrb.indianrailways.gov.in/",
-      "type": "other",
-      "host": "rrb.indianrailways.gov.in"
     }
   ],
   "blocks": [
@@ -126,7 +107,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Union Public Service Commission (UPSC) (UPSC) has issued an official notification for Railway RRB Isolated Categories Online Form 2026 covering 191 Posts. Eligible candidates from across India can review the verified factual summary below and visit the official UPSC portal to read the official notification and submit the application form."
+          "text": "Exam pattern and official syllabus guidelines for Railway RRB Isolated Categories Online Form 2026 covering 191 Posts have been notified by Union Public Service Commission (UPSC). Candidates preparing for this recruitment can check subject structure, selection stages, and the official PDF portal below."
         }
       ]
     },
@@ -159,7 +140,7 @@
           {
             "runs": [
               {
-                "text": "Union Public Service Commission (UPSC) (UPSC)"
+                "text": "Union Public Service Commission (UPSC)"
               }
             ]
           }
@@ -670,7 +651,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Union Public Service Commission (UPSC) (UPSC) for eligible candidates (All India)."
+          "text": "This update is issued by Union Public Service Commission (UPSC) for eligible candidates (All India)."
         }
       ]
     },
@@ -798,5 +779,5 @@
       ]
     }
   ],
-  "contentHash": "d26338c2609355e3"
+  "contentHash": "92e6d3b8babf3cf1"
 }

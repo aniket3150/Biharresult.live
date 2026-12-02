@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "11",
   "slug": "bpsc-72nd-pre-recruitment-2026",
   "title": "BPSC 72nd CCE 2026: 1,189 Posts, Prelims in January 2027",
@@ -13,6 +13,7 @@
     "BPSC"
   ],
   "status": "Prelims Jan 2027",
+  "lifecycleStatus": "ACTIVE",
   "badge": "Prelims scheduled Jan 2027",
   "priority": true,
   "publishedDate": "2026-05-07",
@@ -20,6 +21,8 @@
   "organization": "Bihar Public Service Commission (BPSC)",
   "shortName": "BPSC",
   "state": "Bihar",
+  "sector": "State Govt",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-72nd-pre-recruitment-2026.html",
   "relativeUrl": "posts/jobs/bpsc-72nd-pre-recruitment-2026.html",
   "officialWebsite": "https://bpsc.bihar.gov.in/exam-calendar/",
@@ -248,5 +251,5 @@
       ]
     }
   ],
-  "contentHash": "a39e6120b65e2979"
+  "contentHash": "4a7c92318604d6d6"
 }

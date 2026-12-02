@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "112",
   "slug": "jee-main-2027-session-1-exam-dates",
   "title": "JEE Main 2027 Session 1: Exam Window, Shift Timings & Admit Card Guide",
@@ -15,6 +15,7 @@
     "NTA"
   ],
   "status": "Exam Jan 2027",
+  "lifecycleStatus": "ACTIVE",
   "badge": "CBT in Late Jan 2027",
   "priority": true,
   "publishedDate": "2026-11-30",
@@ -22,6 +23,8 @@
   "organization": "National Testing Agency (NTA)",
   "shortName": "NTA JEE",
   "state": "All India",
+  "sector": "Engineering",
+  "qualification": "ITI / Diploma / Engg",
   "canonicalUrl": "https://biharresult.live/posts/admission/jee-main-2027-session-1-exam-dates.html",
   "relativeUrl": "posts/admission/jee-main-2027-session-1-exam-dates.html",
   "officialWebsite": "https://jeemain.nta.nic.in/",
@@ -42,12 +45,6 @@
     "officialLabel": "NTA JEE Main Official Portal (jeemain.nta.nic.in)"
   },
   "links": [
-    {
-      "label": "jeemain.nta.nic.in",
-      "url": "https://jeemain.nta.nic.in/",
-      "type": "other",
-      "host": "jeemain.nta.nic.in"
-    },
     {
       "label": "NTA JEE Main Official Portal (jeemain.nta.nic.in)",
       "url": "https://jeemain.nta.nic.in/",
@@ -345,5 +342,5 @@
       ]
     }
   ],
-  "contentHash": "b8d327ac5a315b9b"
+  "contentHash": "77d57af6f9fee6c3"
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "17",
   "slug": "bpssc-bihar-havildar-instructor-vacancy-2026-online-form",
   "title": "BPSSC Havildar Instructor 2026: Written Result and PET Status",
@@ -14,13 +14,16 @@
     "Latest Jobs"
   ],
   "status": "PET Update",
+  "lifecycleStatus": "ACTIVE",
   "badge": "PET schedule awaited",
   "priority": true,
   "publishedDate": "2026-05-17",
   "updatedDate": "2026-11-30",
   "organization": "Bihar Police Subordinate Services Commission",
   "shortName": "BPSSC",
-  "state": "All India",
+  "state": "Bihar",
+  "sector": "Police",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/jobs/bpssc-bihar-havildar-instructor-vacancy-2026-online-form.html",
   "relativeUrl": "posts/jobs/bpssc-bihar-havildar-instructor-vacancy-2026-online-form.html",
   "officialWebsite": "https://bpssc.bihar.gov.in/A-HG.htm",
@@ -47,18 +50,6 @@
     {
       "label": "BPSSC Home Guard notices",
       "action": "Open Official Notices",
-      "url": "https://bpssc.bihar.gov.in/A-HG.htm",
-      "type": "official",
-      "host": "bpssc.bihar.gov.in"
-    },
-    {
-      "label": "BPSSC Home Guard notices page",
-      "url": "https://bpssc.bihar.gov.in/A-HG.htm",
-      "type": "other",
-      "host": "bpssc.bihar.gov.in"
-    },
-    {
-      "label": "Open Official Notices",
       "url": "https://bpssc.bihar.gov.in/A-HG.htm",
       "type": "official",
       "host": "bpssc.bihar.gov.in"
@@ -423,5 +414,5 @@
       ]
     }
   ],
-  "contentHash": "00925f66ccad58d0"
+  "contentHash": "2f178f8351f813e8"
 }

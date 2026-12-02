@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "117",
   "slug": "common-university-entrance-test-ug-cuet-ug",
   "title": "Common University Entrance Test-UG (CUET-UG)",
@@ -14,6 +14,7 @@
     "NTA"
   ],
   "status": "Admission Update",
+  "lifecycleStatus": "ACTIVE",
   "badge": "NTA Official Update",
   "priority": true,
   "publishedDate": "2026-12-01",
@@ -21,6 +22,8 @@
   "organization": "National Testing Agency (NTA)",
   "shortName": "NTA",
   "state": "All India",
+  "sector": "University & Entrance",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/admission/common-university-entrance-test-ug-cuet-ug.html",
   "relativeUrl": "posts/admission/common-university-entrance-test-ug-cuet-ug.html",
   "officialWebsite": "https://cuet.nta.nic.in/",
@@ -343,5 +346,5 @@
       ]
     }
   ],
-  "contentHash": "ff653db46ec80649"
+  "contentHash": "bbd55b49261dcdf1"
 }

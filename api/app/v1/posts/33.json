@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "33",
   "slug": "bihar-deled-answer-key-2026",
   "title": "Bihar DElEd Answer Key 2026: Official Portal and Status",
@@ -15,6 +15,7 @@
     "Bihar Board"
   ],
   "status": "Portal Status",
+  "lifecycleStatus": "ANSWER_KEY_RELEASED",
   "badge": "Check official DElEd portal",
   "priority": false,
   "publishedDate": "2026-05-05",
@@ -22,6 +23,8 @@
   "organization": "Bihar School Examination Board",
   "shortName": "BSEB",
   "state": "Bihar",
+  "sector": "Teaching",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/answer-key/bihar-deled-answer-key-2026.html",
   "relativeUrl": "posts/answer-key/bihar-deled-answer-key-2026.html",
   "officialWebsite": "https://form.bsebdled.com/",
@@ -194,5 +197,5 @@
       ]
     }
   ],
-  "contentHash": "5e4b10c30129133f"
+  "contentHash": "442d2fc88e613f2b"
 }

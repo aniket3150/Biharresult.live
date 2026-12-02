@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "15",
   "slug": "bihar-board-class-10th-12th-compartmental-result-2026",
   "title": "Bihar Board Compartment Result 2026: Matric and Inter Results",
@@ -15,6 +15,7 @@
     "Bihar Board"
   ],
   "status": "Results Declared",
+  "lifecycleStatus": "ANSWER_KEY_RELEASED",
   "badge": "Compartment results published",
   "priority": true,
   "publishedDate": "2026-05-16",
@@ -22,6 +23,8 @@
   "organization": "Bihar School Examination Board",
   "shortName": "BSEB",
   "state": "Bihar",
+  "sector": "Board Exams",
+  "qualification": "12th Pass",
   "canonicalUrl": "https://biharresult.live/posts/answer-key/bihar-board-class-10th-12th-compartmental-result-2026.html",
   "relativeUrl": "posts/answer-key/bihar-board-class-10th-12th-compartmental-result-2026.html",
   "officialWebsite": "https://compartment.biharboardonline.org/",
@@ -279,5 +282,5 @@
       ]
     }
   ],
-  "contentHash": "4487f98636b26466"
+  "contentHash": "764d1fdd3eb71cda"
 }

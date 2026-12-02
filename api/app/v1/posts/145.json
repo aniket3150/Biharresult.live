@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "145",
   "slug": "nta-aissee-2027",
   "title": "NTA AISSEE 2027 Online Form",
@@ -14,13 +14,17 @@
     "NTA"
   ],
   "status": "Admission Update",
+  "lifecycleStatus": "CLOSING_SOON",
   "badge": "NTA Official Update",
   "priority": true,
   "publishedDate": "2026-11-23",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2026-12-02",
   "organization": "National Testing Agency (NTA)",
   "shortName": "NTA",
   "state": "All India",
+  "sector": "University & Entrance",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/admission/nta-aissee-2027.html",
   "relativeUrl": "posts/admission/nta-aissee-2027.html",
   "officialWebsite": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFW8P1Xap7O/lqTK2sIa/rRALVvvLMEYCALOMg/Z5nuRz",
@@ -47,7 +51,7 @@
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611031403322790.pdf",
     "notificationLabel": "Download Official Notification PDF",
     "officialUrl": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFW8P1Xap7O/lqTK2sIa/rRALVvvLMEYCALOMg/Z5nuRz",
-    "officialLabel": "NTA Official Website"
+    "officialLabel": "Apply Online / Official Form"
   },
   "links": [
     {
@@ -67,30 +71,6 @@
     {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "NTA Official Website",
-      "action": "Click Here",
-      "url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFW8P1Xap7O/lqTK2sIa/rRALVvvLMEYCALOMg/Z5nuRz",
-      "type": "official",
-      "host": "examinationservices.nic.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFW8P1Xap7O/lqTK2sIa/rRALVvvLMEYCALOMg/Z5nuRz",
-      "type": "other",
-      "host": "examinationservices.nic.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611031403322790.pdf",
-      "type": "notification",
-      "host": "cdnbbsr.s3waas.gov.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -119,7 +99,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "National Testing Agency (NTA) (NTA) has issued an official notification for NTA AISSEE 2027 Online Form. Eligible candidates from across India can review the verified factual summary below and visit the official NTA portal to read the official notification and submit the application form."
+          "text": "Admission and entrance examination details for NTA AISSEE 2027 Online Form have been released by National Testing Agency (NTA) for candidates across India. The notified application closing date is 02 December 2026. Examination schedule: 31 January 2027. Review verified eligibility rules, fee details, and official links below."
         }
       ]
     },
@@ -152,7 +132,7 @@
           {
             "runs": [
               {
-                "text": "National Testing Agency (NTA) (NTA)"
+                "text": "National Testing Agency (NTA)"
               }
             ]
           }
@@ -619,7 +599,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by National Testing Agency (NTA) (NTA) for eligible candidates (All India)."
+          "text": "This update is issued by National Testing Agency (NTA) for eligible candidates (All India)."
         }
       ]
     },
@@ -703,24 +683,6 @@
               }
             ]
           }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "NTA Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFW8P1Xap7O/lqTK2sIa/rRALVvvLMEYCALOMg/Z5nuRz"
-              }
-            ]
-          }
         ]
       ],
       "links": true
@@ -734,5 +696,5 @@
       ]
     }
   ],
-  "contentHash": "b3454fb4045d7210"
+  "contentHash": "36e891e0c60136e5"
 }

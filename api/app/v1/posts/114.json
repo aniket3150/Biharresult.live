@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "114",
   "slug": "ctet-december-2026-exam-city-admit-card",
   "title": "CTET December 2026 Exam City Slip Out: 12–13 Dec Exam & Admit Card Guide",
@@ -15,6 +15,7 @@
     "Teaching"
   ],
   "status": "City Slip Released",
+  "lifecycleStatus": "UPCOMING",
   "badge": "Exam on 12–13 Dec 2026",
   "priority": true,
   "publishedDate": "2026-11-27",
@@ -22,6 +23,8 @@
   "organization": "Central Board of Secondary Education (CBSE)",
   "shortName": "CTET",
   "state": "All India",
+  "sector": "Teaching",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/ctet-december-2026-exam-city-admit-card.html",
   "relativeUrl": "posts/admit-card/ctet-december-2026-exam-city-admit-card.html",
   "officialWebsite": "https://ctet.nic.in/",
@@ -42,12 +45,6 @@
     "officialLabel": "CBSE CTET Official Portal (ctet.nic.in)"
   },
   "links": [
-    {
-      "label": "ctet.nic.in",
-      "url": "https://ctet.nic.in/",
-      "type": "other",
-      "host": "ctet.nic.in"
-    },
     {
       "label": "CBSE CTET Official Portal (ctet.nic.in)",
       "url": "https://ctet.nic.in/",
@@ -353,5 +350,5 @@
       ]
     }
   ],
-  "contentHash": "1e5f5fd67782d975"
+  "contentHash": "a456dfbe7370db93"
 }

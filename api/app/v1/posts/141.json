@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "141",
   "slug": "pm-awas-yojana-eshram-card-2026-official-portals-guide",
   "title": "PM Awas Yojana (PMAY) & e-Shram Card 2026: Official Portals, Eligibility & Status Check",
@@ -14,6 +14,7 @@
     "MoHUA / MoLE"
   ],
   "status": "Portals Active",
+  "lifecycleStatus": "ACTIVE",
   "badge": "Housing & Worker Welfare",
   "priority": true,
   "publishedDate": "2026-12-01",
@@ -21,6 +22,8 @@
   "organization": "Government of India (PM Awas Yojana & e-Shram Portal)",
   "shortName": "MoHUA / MoLE",
   "state": "All India",
+  "sector": "Welfare & Schemes",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/sarkari-yojana/pm-awas-yojana-eshram-card-2026-official-portals-guide.html",
   "relativeUrl": "posts/sarkari-yojana/pm-awas-yojana-eshram-card-2026-official-portals-guide.html",
   "officialWebsite": "https://pmaymis.gov.in/",
@@ -44,8 +47,8 @@
     "applyLabel": "Apply Online / Official Form",
     "notificationUrl": "https://pmaymis.gov.in/",
     "notificationLabel": "Download Official Notification",
-    "officialUrl": "https://pmaymis.gov.in/",
-    "officialLabel": "MoHUA / MoLE Official Website"
+    "officialUrl": "https://eshram.gov.in/",
+    "officialLabel": "Apply Online / Official Form"
   },
   "links": [
     {
@@ -65,30 +68,6 @@
     {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "MoHUA / MoLE Official Website",
-      "action": "Click Here",
-      "url": "https://pmaymis.gov.in/",
-      "type": "official",
-      "host": "pmaymis.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://eshram.gov.in/",
-      "type": "other",
-      "host": "eshram.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://pmaymis.gov.in/",
-      "type": "other",
-      "host": "pmaymis.gov.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -432,24 +411,6 @@
               }
             ]
           }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "MoHUA / MoLE Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://pmaymis.gov.in/"
-              }
-            ]
-          }
         ]
       ],
       "links": true
@@ -463,5 +424,5 @@
       ]
     }
   ],
-  "contentHash": "26c9742c73cd7588"
+  "contentHash": "15ce18eac398d04d"
 }

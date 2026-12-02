@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "119",
   "slug": "ssc-chsl-sep-2026",
   "title": "SSC CHSL 10+2 Tier-I Admit Card 2026",
@@ -14,13 +14,17 @@
     "SSC"
   ],
   "status": "Admit Card Update",
+  "lifecycleStatus": "ADMIT_CARD_RELEASED",
   "badge": "SSC Official Update",
   "priority": true,
   "publishedDate": "2026-12-02",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2026-10-07",
   "organization": "Staff Selection Commission (SSC)",
   "shortName": "SSC",
   "state": "All India",
+  "sector": "SSC",
+  "qualification": "12th Pass",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/ssc-chsl-sep-2026.html",
   "relativeUrl": "posts/admit-card/ssc-chsl-sep-2026.html",
   "officialWebsite": "https://ssc.gov.in/",
@@ -77,29 +81,6 @@
       "url": "https://ssc.gov.in/",
       "type": "official",
       "host": "ssc.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://ssc.gov.in/login",
-      "type": "other",
-      "host": "ssc.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf",
-      "type": "notification",
-      "host": "ssc.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://ssc.gov.in/",
-      "type": "other",
-      "host": "ssc.gov.in"
     }
   ],
   "blocks": [
@@ -126,7 +107,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Staff Selection Commission (SSC) (SSC) has issued an official notification for SSC CHSL 10+2 Tier-I Admit Card 2026 covering 2536 Posts. Eligible candidates from across India can review the verified factual summary below and visit the official SSC portal to download the official admit card and verify exam centre details."
+          "text": "Staff Selection Commission (SSC) has notified hall ticket and examination details for SSC CHSL 10+2 Tier-I Admit Card 2026. The scheduled examination window is 30 November – 31 December 2026. Admit card status: 26 November 2026 Available Now. Registered candidates across India can verify key dates, reporting requirements, and direct official download links below."
         }
       ]
     },
@@ -159,7 +140,7 @@
           {
             "runs": [
               {
-                "text": "Staff Selection Commission (SSC) (SSC)"
+                "text": "Staff Selection Commission (SSC)"
               }
             ]
           }
@@ -692,7 +673,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Staff Selection Commission (SSC) (SSC) for eligible candidates (All India)."
+          "text": "This update is issued by Staff Selection Commission (SSC) for eligible candidates (All India)."
         }
       ]
     },
@@ -820,5 +801,5 @@
       ]
     }
   ],
-  "contentHash": "8d11787e4686b669"
+  "contentHash": "4e72ec21d275d8ed"
 }

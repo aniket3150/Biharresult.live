@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "31",
   "slug": "bihar-board-10th-12th-2nd-dummy-admit-card-2027",
   "title": "Bihar Board 2027 Second Dummy Admit Card: Official Check",
@@ -15,6 +15,7 @@
     "Bihar Board"
   ],
   "status": "School Verification",
+  "lifecycleStatus": "ADMIT_CARD_RELEASED",
   "badge": "Check with school / BSEB",
   "priority": true,
   "publishedDate": "2026-11-26",
@@ -22,6 +23,8 @@
   "organization": "Bihar School Examination Board",
   "shortName": "BSEB",
   "state": "Bihar",
+  "sector": "Board Exams",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-2nd-dummy-admit-card-2027.html",
   "relativeUrl": "posts/admit-card/bihar-board-10th-12th-2nd-dummy-admit-card-2027.html",
   "officialWebsite": "https://biharboardonline.bihar.gov.in/",
@@ -202,5 +205,5 @@
       ]
     }
   ],
-  "contentHash": "4cd68a3d858083be"
+  "contentHash": "83b9e91dac59be60"
 }

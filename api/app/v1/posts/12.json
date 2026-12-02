@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "12",
   "slug": "bpsc-33rd-judicial-service-civil-judge-recruitment-2026",
   "title": "BPSC 33rd Judicial Services 2026: 173 Posts and Exam Status",
@@ -13,6 +13,7 @@
     "BPSC"
   ],
   "status": "Schedule Awaited",
+  "lifecycleStatus": "ACTIVE",
   "badge": "Fresh direction awaited",
   "priority": true,
   "publishedDate": "2026-02-24",
@@ -20,6 +21,8 @@
   "organization": "Bihar Public Service Commission (BPSC)",
   "shortName": "BPSC",
   "state": "Bihar",
+  "sector": "State Govt",
+  "qualification": "Post Graduate / Law",
   "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-33rd-judicial-service-civil-judge-recruitment-2026.html",
   "relativeUrl": "posts/jobs/bpsc-33rd-judicial-service-civil-judge-recruitment-2026.html",
   "officialWebsite": "https://bpsc.bihar.gov.in/",
@@ -68,30 +71,6 @@
       "label": "BPSC exam calendar",
       "url": "https://bpsc.bihar.gov.in/exam-calendar/",
       "type": "notification",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "BPSC notices page",
-      "url": "https://bpsc.bihar.gov.in/",
-      "type": "other",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "Open 20 November Calendar",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/04/exam-calender-date-20-11-26.pdf",
-      "type": "notification",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "Read Official Advertisement",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-122026-33rd-BJSE_BPSC-20260223-82eskn.pdf",
-      "type": "notification",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "Visit BPSC",
-      "url": "https://bpsc.bihar.gov.in/",
-      "type": "official",
       "host": "bpsc.bihar.gov.in"
     }
   ],
@@ -419,5 +398,5 @@
       ]
     }
   ],
-  "contentHash": "ab961f3e83a8d510"
+  "contentHash": "f47268c45feee183"
 }

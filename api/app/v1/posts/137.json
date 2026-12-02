@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "137",
   "slug": "mukhyamantri-udyami-yojana-bihar-2026-10-lakh-subsidy-loan",
   "title": "Mukhyamantri Udyami Yojana Bihar 2026: ₹10 Lakh Financial Aid (₹5 Lakh Subsidy + ₹5 Lakh Loan)",
@@ -14,6 +14,7 @@
     "Industries Bihar"
   ],
   "status": "Official Scheme Guide",
+  "lifecycleStatus": "ACTIVE",
   "badge": "₹10 Lakh Business Aid",
   "priority": true,
   "publishedDate": "2026-12-02",
@@ -21,6 +22,8 @@
   "organization": "Department of Industries, Government of Bihar",
   "shortName": "Industries Bihar",
   "state": "Bihar",
+  "sector": "Welfare & Schemes",
+  "qualification": "ITI / Diploma / Engg",
   "canonicalUrl": "https://biharresult.live/posts/sarkari-yojana/mukhyamantri-udyami-yojana-bihar-2026-10-lakh-subsidy-loan.html",
   "relativeUrl": "posts/sarkari-yojana/mukhyamantri-udyami-yojana-bihar-2026-10-lakh-subsidy-loan.html",
   "officialWebsite": "https://udyami.bihar.gov.in/",
@@ -43,10 +46,8 @@
   "quickActions": {
     "applyUrl": "https://udyami.bihar.gov.in/",
     "applyLabel": "Apply Online / Official Form",
-    "notificationUrl": "https://udyami.bihar.gov.in/",
-    "notificationLabel": "Download Official Notification",
     "officialUrl": "https://udyami.bihar.gov.in/",
-    "officialLabel": "Industries Bihar Official Website"
+    "officialLabel": "Apply Online / Official Form"
   },
   "links": [
     {
@@ -57,33 +58,8 @@
       "host": "udyami.bihar.gov.in"
     },
     {
-      "label": "Download Official Notification",
-      "action": "Click Here",
-      "url": "https://udyami.bihar.gov.in/",
-      "type": "notification",
-      "host": "udyami.bihar.gov.in"
-    },
-    {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "Industries Bihar Official Website",
-      "action": "Click Here",
-      "url": "https://udyami.bihar.gov.in/",
-      "type": "official",
-      "host": "udyami.bihar.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://udyami.bihar.gov.in/",
-      "type": "other",
-      "host": "udyami.bihar.gov.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -492,24 +468,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://udyami.bihar.gov.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -520,24 +478,6 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Industries Bihar Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://udyami.bihar.gov.in/"
               }
             ]
           }
@@ -554,5 +494,5 @@
       ]
     }
   ],
-  "contentHash": "a87cf0308259374f"
+  "contentHash": "6ba9e7b4d713fabc"
 }

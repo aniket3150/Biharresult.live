@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "134",
   "slug": "bihar-mukhyamantri-kanya-utthan-medhasoft-scholarship-2026",
   "title": "Bihar Mukhyamantri Kanya Utthan & MedhaSoft Scholarship 2026: 10th (₹10,000), 12th (₹25,000) & Graduation (₹50,000)",
@@ -16,6 +16,7 @@
     "MedhaSoft BSEB"
   ],
   "status": "Portal Active",
+  "lifecycleStatus": "ACTIVE",
   "badge": "₹10k / ₹25k / ₹50k Incentive",
   "priority": true,
   "publishedDate": "2026-12-02",
@@ -23,6 +24,8 @@
   "organization": "Education Department, Government of Bihar (MedhaSoft)",
   "shortName": "MedhaSoft BSEB",
   "state": "Bihar",
+  "sector": "Teaching",
+  "qualification": "Graduate",
   "canonicalUrl": "https://biharresult.live/posts/scholarships/bihar-mukhyamantri-kanya-utthan-medhasoft-scholarship-2026.html",
   "relativeUrl": "posts/scholarships/bihar-mukhyamantri-kanya-utthan-medhasoft-scholarship-2026.html",
   "officialWebsite": "https://medhasoft.bihar.gov.in/",
@@ -45,10 +48,8 @@
   "quickActions": {
     "applyUrl": "https://medhasoft.bihar.gov.in/",
     "applyLabel": "Apply Online / Official Form",
-    "notificationUrl": "https://medhasoft.bihar.gov.in/",
-    "notificationLabel": "Download Official Notification",
     "officialUrl": "https://medhasoft.bihar.gov.in/",
-    "officialLabel": "MedhaSoft BSEB Official Website"
+    "officialLabel": "Apply Online / Official Form"
   },
   "links": [
     {
@@ -59,33 +60,8 @@
       "host": "medhasoft.bihar.gov.in"
     },
     {
-      "label": "Download Official Notification",
-      "action": "Click Here",
-      "url": "https://medhasoft.bihar.gov.in/",
-      "type": "notification",
-      "host": "medhasoft.bihar.gov.in"
-    },
-    {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "MedhaSoft BSEB Official Website",
-      "action": "Click Here",
-      "url": "https://medhasoft.bihar.gov.in/",
-      "type": "official",
-      "host": "medhasoft.bihar.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://medhasoft.bihar.gov.in/",
-      "type": "other",
-      "host": "medhasoft.bihar.gov.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -524,24 +500,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://medhasoft.bihar.gov.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -552,24 +510,6 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "MedhaSoft BSEB Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://medhasoft.bihar.gov.in/"
               }
             ]
           }
@@ -586,5 +526,5 @@
       ]
     }
   ],
-  "contentHash": "7f1bc4a8024ce0fc"
+  "contentHash": "b6d11a63e7ea566f"
 }

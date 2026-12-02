@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "8",
   "slug": "bihar-graduation-admission-2026",
   "title": "Bihar Graduation Admission 2026–30: University Portals and Notices",
@@ -13,6 +13,7 @@
     "Admission"
   ],
   "status": "University Portals",
+  "lifecycleStatus": "ACTIVE",
   "badge": "Dates vary by university",
   "priority": true,
   "publishedDate": "2026-05-09",
@@ -20,6 +21,8 @@
   "organization": "Bihar University / Related Authority",
   "shortName": "UG Admission",
   "state": "Bihar",
+  "sector": "University & Entrance",
+  "qualification": "Graduate",
   "canonicalUrl": "https://biharresult.live/posts/admission/bihar-graduation-admission-2026.html",
   "relativeUrl": "posts/admission/bihar-graduation-admission-2026.html",
   "officialWebsite": "https://www.lnmu.ac.in/document-notice",
@@ -210,5 +213,5 @@
       ]
     }
   ],
-  "contentHash": "b1ef4af42ddc3580"
+  "contentHash": "5c84559bd558b42e"
 }

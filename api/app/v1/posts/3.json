@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "3",
   "slug": "bpsc-tre-4-vacancy-2026",
   "title": "BPSC TRE 4.0 Recruitment 2026: 33,320 Posts in Latest Calendar",
@@ -13,6 +13,7 @@
     "BPSC"
   ],
   "status": "Calendar Update",
+  "lifecycleStatus": "UPCOMING",
   "badge": "33,320 vacancies listed",
   "priority": true,
   "publishedDate": "2026-02-18",
@@ -20,6 +21,8 @@
   "organization": "Bihar Public Service Commission",
   "shortName": "BPSC",
   "state": "Bihar",
+  "sector": "Teaching",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-tre-4-vacancy-2026.html",
   "relativeUrl": "posts/jobs/bpsc-tre-4-vacancy-2026.html",
   "officialWebsite": "https://bpsc.bihar.gov.in/exam-calendar/",
@@ -76,42 +79,6 @@
     {
       "label": "BPSC Exam Calendar",
       "action": "Open Link",
-      "url": "https://bpsc.bihar.gov.in/exam-calendar/",
-      "type": "notification",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "Open Link",
-      "url": "https://bpsc.bihar.gov.in/",
-      "type": "other",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "Open Link",
-      "url": "https://bpsconline.bihar.gov.in/",
-      "type": "other",
-      "host": "bpsconline.bihar.gov.in"
-    },
-    {
-      "label": "Open Link",
-      "url": "https://bpsc.bihar.gov.in/whats-new/",
-      "type": "other",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "Open Link",
-      "url": "https://bpsc.bihar.gov.in/exam-calendar/",
-      "type": "other",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "BPSC What's New Page",
-      "url": "https://bpsc.bihar.gov.in/whats-new/",
-      "type": "other",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "BPSC Exam Calendar (latest listing: 20 November 2026)",
       "url": "https://bpsc.bihar.gov.in/exam-calendar/",
       "type": "notification",
       "host": "bpsc.bihar.gov.in"
@@ -915,5 +882,5 @@
       ]
     }
   ],
-  "contentHash": "41cf7ca82dc373d7"
+  "contentHash": "7d7fcb8b073fa9c2"
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "10",
   "slug": "bihar-stet-result-2026",
   "title": "Bihar STET 2025 Result: Official BSEB Result Link",
@@ -14,6 +14,7 @@
     "Result"
   ],
   "status": "Result Link",
+  "lifecycleStatus": "RESULT_DECLARED",
   "badge": "Official BSEB result portal",
   "priority": false,
   "publishedDate": "2026-02-18",
@@ -21,6 +22,8 @@
   "organization": "Bihar School Examination Board",
   "shortName": "STET",
   "state": "Bihar",
+  "sector": "Teaching",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/results/bihar-stet-result-2026.html",
   "relativeUrl": "posts/results/bihar-stet-result-2026.html",
   "officialWebsite": "https://bsebstet.org/",
@@ -43,7 +46,7 @@
     "downloadUrl": "https://bsebstet.org/",
     "downloadLabel": "BSEB STET portal and result link",
     "officialUrl": "https://bsebstet.org/",
-    "officialLabel": "Open Official STET Portal"
+    "officialLabel": "BSEB STET portal and result link"
   },
   "links": [
     {
@@ -51,12 +54,6 @@
       "action": "Open Official STET Portal",
       "url": "https://bsebstet.org/",
       "type": "download",
-      "host": "bsebstet.org"
-    },
-    {
-      "label": "Open Official STET Portal",
-      "url": "https://bsebstet.org/",
-      "type": "official",
       "host": "bsebstet.org"
     },
     {
@@ -390,5 +387,5 @@
       ]
     }
   ],
-  "contentHash": "5b3e72db3011c017"
+  "contentHash": "4974b6a7e337195c"
 }

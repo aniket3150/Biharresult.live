@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "121",
   "slug": "rrc-cr-apprentice-2026",
   "title": "Railway RRC CR Apprentice Online Form 2026 (2861 Posts)",
@@ -14,13 +14,17 @@
     "RRB"
   ],
   "status": "Active Update",
+  "lifecycleStatus": "CLOSING_SOON",
   "badge": "RRB Official Update",
   "priority": true,
   "publishedDate": "2026-12-02",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2026-12-02",
   "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
   "shortName": "RRB",
   "state": "All India",
+  "sector": "Railway",
+  "qualification": "ITI / Diploma / Engg",
   "canonicalUrl": "https://biharresult.live/posts/jobs/rrc-cr-apprentice-2026.html",
   "relativeUrl": "posts/jobs/rrc-cr-apprentice-2026.html",
   "officialWebsite": "http://www.rrccr.com/Home/Home",
@@ -77,29 +81,6 @@
       "url": "http://www.rrccr.com/Home/Home",
       "type": "official",
       "host": "www.rrccr.com"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://rrccr.com/TradeApp/login/Index",
-      "type": "other",
-      "host": "rrccr.com"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://rrccr.com/rrwc/Files/89178478-8bc4-43c2-b1a2-384d4c8fda73.pdf",
-      "type": "notification",
-      "host": "rrccr.com"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "Click Here",
-      "url": "http://www.rrccr.com/Home/Home",
-      "type": "other",
-      "host": "www.rrccr.com"
     }
   ],
   "blocks": [
@@ -126,7 +107,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Railway Recruitment Boards / Cells (RRB / RRC) (RRB) has issued an official notification for Railway RRC CR Apprentice Online Form 2026 (2861 Posts) covering 2861 Posts. Eligible candidates from across India can review the verified factual summary below and visit the official RRB portal to read the official notification and submit the application form."
+          "text": "Railway Recruitment Boards / Cells (RRB / RRC) has invited applications for Railway RRC CR Apprentice Online Form 2026 (2861 Posts) covering 2861 Posts for candidates across India. Applications close on 02 December 2026. Check verified dates, category-wise fees, age criteria, and official notification links below before applying."
         }
       ]
     },
@@ -159,7 +140,7 @@
           {
             "runs": [
               {
-                "text": "Railway Recruitment Boards / Cells (RRB / RRC) (RRB)"
+                "text": "Railway Recruitment Boards / Cells (RRB / RRC)"
               }
             ]
           }
@@ -568,7 +549,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Railway Recruitment Boards / Cells (RRB / RRC) (RRB) for eligible candidates (All India)."
+          "text": "This update is issued by Railway Recruitment Boards / Cells (RRB / RRC) for eligible candidates (All India)."
         }
       ]
     },
@@ -696,5 +677,5 @@
       ]
     }
   ],
-  "contentHash": "3c3b984fdac1cbab"
+  "contentHash": "2a042a7f497a790b"
 }

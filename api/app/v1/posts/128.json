@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "128",
   "slug": "upsssc-auditor-assistant-accountant-2026",
   "title": "UPSSSC Auditor / Assistant Accountant Mains Exam Fee Payment 2026",
@@ -14,13 +14,16 @@
     "SSC"
   ],
   "status": "Admit Card Update",
+  "lifecycleStatus": "UPCOMING",
   "badge": "SSC Official Update",
   "priority": true,
   "publishedDate": "2026-12-01",
   "updatedDate": "2026-12-02",
   "organization": "Staff Selection Commission (SSC)",
   "shortName": "SSC",
-  "state": "All India",
+  "state": "Uttar Pradesh",
+  "sector": "SSC",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/upsssc-auditor-assistant-accountant-2026.html",
   "relativeUrl": "posts/admit-card/upsssc-auditor-assistant-accountant-2026.html",
   "officialWebsite": "https://ssc.gov.in/",
@@ -39,12 +42,10 @@
     "Some Useful Important Links"
   ],
   "quickActions": {
-    "notificationUrl": "https://ssc.gov.in/",
-    "notificationLabel": "Download Official Notification",
     "downloadUrl": "https://ssc.gov.in/",
     "downloadLabel": "Download Admit Card",
     "officialUrl": "https://ssc.gov.in/",
-    "officialLabel": "SSC Official Website"
+    "officialLabel": "Download Admit Card"
   },
   "links": [
     {
@@ -55,33 +56,8 @@
       "host": "ssc.gov.in"
     },
     {
-      "label": "Download Official Notification",
-      "action": "Click Here",
-      "url": "https://ssc.gov.in/",
-      "type": "notification",
-      "host": "ssc.gov.in"
-    },
-    {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "SSC Official Website",
-      "action": "Click Here",
-      "url": "https://ssc.gov.in/",
-      "type": "official",
-      "host": "ssc.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://ssc.gov.in/",
-      "type": "other",
-      "host": "ssc.gov.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -110,7 +86,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Staff Selection Commission (SSC) (SSC) has issued an official notification for UPSSSC Auditor / Assistant Accountant Mains Exam Fee Payment 2026. Eligible candidates from across India can review the verified factual summary below and visit the official SSC portal to download the official admit card and verify exam centre details."
+          "text": "Staff Selection Commission (SSC) has notified hall ticket and examination details for UPSSSC Auditor / Assistant Accountant Mains Exam Fee Payment 2026. Registered candidates across India can verify key dates, reporting requirements, and direct official download links below."
         }
       ]
     },
@@ -143,7 +119,7 @@
           {
             "runs": [
               {
-                "text": "Staff Selection Commission (SSC) (SSC)"
+                "text": "Staff Selection Commission (SSC)"
               }
             ]
           }
@@ -336,7 +312,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Staff Selection Commission (SSC) (SSC) for eligible candidates (All India)."
+          "text": "This update is issued by Staff Selection Commission (SSC) for eligible candidates (All India)."
         }
       ]
     },
@@ -386,24 +362,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ssc.gov.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -414,24 +372,6 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "SSC Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ssc.gov.in/"
               }
             ]
           }
@@ -448,5 +388,5 @@
       ]
     }
   ],
-  "contentHash": "bb662e4bad46ae0f"
+  "contentHash": "eebccd489f1f16d6"
 }

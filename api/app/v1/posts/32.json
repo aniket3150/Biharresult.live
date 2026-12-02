@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "32",
   "slug": "bihar-board-matric-admit-card-2026",
   "title": "Bihar Board Matric Admit Card 2026: School Download Archive",
@@ -15,6 +15,7 @@
     "Bihar Board"
   ],
   "status": "Archive",
+  "lifecycleStatus": "ARCHIVED",
   "badge": "2026 admit card archive",
   "priority": false,
   "publishedDate": "2026-05-16",
@@ -22,6 +23,8 @@
   "organization": "Bihar School Examination Board",
   "shortName": "BSEB",
   "state": "Bihar",
+  "sector": "Board Exams",
+  "qualification": "10th Pass",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-board-matric-admit-card-2026.html",
   "relativeUrl": "posts/admit-card/bihar-board-matric-admit-card-2026.html",
   "officialWebsite": "https://biharboardonline.bihar.gov.in/",
@@ -246,5 +249,5 @@
       ]
     }
   ],
-  "contentHash": "4a7303f20a433410"
+  "contentHash": "1f335f880694d974"
 }

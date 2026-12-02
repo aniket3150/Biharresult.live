@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "16",
   "slug": "dcece-bihar-polytechnic-admit-card-2026-download-out",
   "title": "DCECE Bihar Polytechnic Admit Card 2026: Download and Exam Status",
@@ -13,6 +13,7 @@
     "Admit Card"
   ],
   "status": "Exam Completed",
+  "lifecycleStatus": "ADMIT_CARD_RELEASED",
   "badge": "2026 exam cycle complete",
   "priority": true,
   "publishedDate": "2026-05-16",
@@ -20,6 +21,8 @@
   "organization": "Bihar Combined Entrance Competitive Examination Board",
   "shortName": "BCECEB",
   "state": "Bihar",
+  "sector": "Engineering",
+  "qualification": "Medical / Nursing",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/dcece-bihar-polytechnic-admit-card-2026-download-out.html",
   "relativeUrl": "posts/admit-card/dcece-bihar-polytechnic-admit-card-2026-download-out.html",
   "officialWebsite": "https://bceceboard.bihar.gov.in",
@@ -63,24 +66,6 @@
     {
       "label": "DCECE 2026 prospectus",
       "action": "Read Prospectus",
-      "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_DCECE26_01.pdf",
-      "type": "notification",
-      "host": "bceceboard.bihar.gov.in"
-    },
-    {
-      "label": "View Current Notices",
-      "url": "https://www.bceceboard.bihar.gov.in/DCECEIndex.php",
-      "type": "other",
-      "host": "www.bceceboard.bihar.gov.in"
-    },
-    {
-      "label": "Read Official Notice",
-      "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_DCECE26_04.pdf",
-      "type": "notification",
-      "host": "bceceboard.bihar.gov.in"
-    },
-    {
-      "label": "Read Prospectus",
       "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_DCECE26_01.pdf",
       "type": "notification",
       "host": "bceceboard.bihar.gov.in"
@@ -1127,5 +1112,5 @@
       ]
     }
   ],
-  "contentHash": "c84344d941352444"
+  "contentHash": "6ced5a5194ecc9ad"
 }

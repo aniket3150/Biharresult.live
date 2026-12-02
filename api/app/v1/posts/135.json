@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "135",
   "slug": "up-scholarship-2026-27-pre-post-matric-online-form",
   "title": "UP Scholarship 2026–27: Pre-Matric, Post-Matric & Dashmottar Online Registration & Status",
@@ -14,6 +14,7 @@
     "UP Scholarship"
   ],
   "status": "Official Portal Live",
+  "lifecycleStatus": "ACTIVE",
   "badge": "UP Govt Scholarship",
   "priority": true,
   "publishedDate": "2026-12-01",
@@ -21,6 +22,8 @@
   "organization": "Social Welfare Department, Government of Uttar Pradesh",
   "shortName": "UP Scholarship",
   "state": "Uttar Pradesh",
+  "sector": "Welfare & Schemes",
+  "qualification": "ITI / Diploma / Engg",
   "canonicalUrl": "https://biharresult.live/posts/scholarships/up-scholarship-2026-27-pre-post-matric-online-form.html",
   "relativeUrl": "posts/scholarships/up-scholarship-2026-27-pre-post-matric-online-form.html",
   "officialWebsite": "https://scholarship.up.gov.in/",
@@ -43,10 +46,8 @@
   "quickActions": {
     "applyUrl": "https://scholarship.up.gov.in/",
     "applyLabel": "Apply Online / Official Form",
-    "notificationUrl": "https://scholarship.up.gov.in/",
-    "notificationLabel": "Download Official Notification",
     "officialUrl": "https://scholarship.up.gov.in/",
-    "officialLabel": "UP Scholarship Official Website"
+    "officialLabel": "Apply Online / Official Form"
   },
   "links": [
     {
@@ -57,33 +58,8 @@
       "host": "scholarship.up.gov.in"
     },
     {
-      "label": "Download Official Notification",
-      "action": "Click Here",
-      "url": "https://scholarship.up.gov.in/",
-      "type": "notification",
-      "host": "scholarship.up.gov.in"
-    },
-    {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "UP Scholarship Official Website",
-      "action": "Click Here",
-      "url": "https://scholarship.up.gov.in/",
-      "type": "official",
-      "host": "scholarship.up.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://scholarship.up.gov.in/",
-      "type": "other",
-      "host": "scholarship.up.gov.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -438,24 +414,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://scholarship.up.gov.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -466,24 +424,6 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "UP Scholarship Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://scholarship.up.gov.in/"
               }
             ]
           }
@@ -500,5 +440,5 @@
       ]
     }
   ],
-  "contentHash": "77d8ff80b65598c4"
+  "contentHash": "3ad01bea0108a1c7"
 }

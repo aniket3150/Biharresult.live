@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "115",
   "slug": "upsc-annual-exam-calendar-2027",
   "title": "UPSC Annual Exam Calendar 2027: CSE Prelims, NDA I & II, CDS Official Schedule",
@@ -15,6 +15,7 @@
     "UPSC"
   ],
   "status": "Calendar Released",
+  "lifecycleStatus": "UPCOMING",
   "badge": "NDA I opens 1 Dec 2026",
   "priority": true,
   "publishedDate": "2026-11-30",
@@ -22,6 +23,8 @@
   "organization": "Union Public Service Commission (UPSC)",
   "shortName": "UPSC",
   "state": "All India",
+  "sector": "UPSC",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/jobs/upsc-annual-exam-calendar-2027.html",
   "relativeUrl": "posts/jobs/upsc-annual-exam-calendar-2027.html",
   "officialWebsite": "https://www.upsc.gov.in/examinations/exam-calendar",
@@ -437,5 +440,5 @@
       ]
     }
   ],
-  "contentHash": "3c5ef8d3d02d76a1"
+  "contentHash": "d41715fb09dd1207"
 }

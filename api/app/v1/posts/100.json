@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "100",
   "slug": "bpsc-agriculture-department-recruitment-2026",
   "title": "BPSC Agriculture Department Recruitment 2026: Notification Out for 147 Assistant Director & Assistant Controller Posts",
@@ -14,13 +14,17 @@
     "BPSC"
   ],
   "status": "Opens 15 December",
+  "lifecycleStatus": "ACTIVE",
   "badge": "Applications open 15 December",
   "priority": true,
   "publishedDate": "2026-11-28",
   "updatedDate": "2026-11-30",
+  "applicationDeadline": "2027-01-12",
   "organization": "Bihar Public Service Commission",
   "shortName": "BPSC",
   "state": "Bihar",
+  "sector": "State Govt",
+  "qualification": "Graduate",
   "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
   "relativeUrl": "posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
   "officialWebsite": "https://bpsc.bihar.gov.in/",
@@ -80,30 +84,6 @@
     {
       "label": "BPSC website",
       "action": "Visit BPSC",
-      "url": "https://bpsc.bihar.gov.in/",
-      "type": "official",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "Read Official Advertisement",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Agriculture-Advt-No.-17-to-21-2026_BPSC-20261126-mj9cbs.pdf",
-      "type": "notification",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "Read Dates Notice",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice_BPSC-20261126-8n7etp.pdf",
-      "type": "notification",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "BPSC Online Portal",
-      "url": "https://bpsconline.bihar.gov.in/",
-      "type": "official",
-      "host": "bpsconline.bihar.gov.in"
-    },
-    {
-      "label": "Visit BPSC",
       "url": "https://bpsc.bihar.gov.in/",
       "type": "official",
       "host": "bpsc.bihar.gov.in"
@@ -1155,5 +1135,5 @@
       ]
     }
   ],
-  "contentHash": "1fb511f43441fde4"
+  "contentHash": "701b6ebd9273168c"
 }

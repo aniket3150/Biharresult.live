@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "19",
   "slug": "ppu-semester-2-admit-card-2026-download-session-2025-29",
   "title": "PPU UG Semester 2 Admit Card 2026: Postponement Notice",
@@ -15,6 +15,7 @@
     "University"
   ],
   "status": "Schedule Postponed",
+  "lifecycleStatus": "ACTIVE",
   "badge": "Revised schedule awaited",
   "priority": true,
   "publishedDate": "2026-05-17",
@@ -22,6 +23,8 @@
   "organization": "Patliputra University (PPU), Patna",
   "shortName": "PPU",
   "state": "Bihar",
+  "sector": "University & Entrance",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/university/ppu-semester-2-admit-card-2026-download-session-2025-29.html",
   "relativeUrl": "posts/university/ppu-semester-2-admit-card-2026-download-session-2025-29.html",
   "officialWebsite": "https://ppup.ac.in/examination-notice",
@@ -262,5 +265,5 @@
       ]
     }
   ],
-  "contentHash": "74b17339395d72d3"
+  "contentHash": "39310873599d95ef"
 }

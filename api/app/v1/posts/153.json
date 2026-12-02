@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "153",
   "slug": "sbi-sco-rajbhasha-adhikari-2026",
   "title": "SBI SCO Rajbhasha Adhikari Online Form 2026",
@@ -14,13 +14,17 @@
     "SBI"
   ],
   "status": "Active Update",
+  "lifecycleStatus": "ACTIVE",
   "badge": "SBI Official Update",
   "priority": true,
   "publishedDate": "2026-12-01",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2026-12-20",
   "organization": "State Bank of India (SBI)",
   "shortName": "SBI",
   "state": "All India",
+  "sector": "Banking",
+  "qualification": "Post Graduate / Law",
   "canonicalUrl": "https://biharresult.live/posts/jobs/sbi-sco-rajbhasha-adhikari-2026.html",
   "relativeUrl": "posts/jobs/sbi-sco-rajbhasha-adhikari-2026.html",
   "officialWebsite": "https://ibpsreg.ibps.in/sbirajmoct26/",
@@ -45,10 +49,8 @@
   "quickActions": {
     "applyUrl": "https://ibpsreg.ibps.in/sbirajmoct26/",
     "applyLabel": "Apply Online / Official Form",
-    "notificationUrl": "https://ibpsreg.ibps.in/sbirajmoct26/",
-    "notificationLabel": "Download Official Notification",
     "officialUrl": "https://ibpsreg.ibps.in/sbirajmoct26/",
-    "officialLabel": "SBI Official Website"
+    "officialLabel": "Apply Online / Official Form"
   },
   "links": [
     {
@@ -59,33 +61,8 @@
       "host": "ibpsreg.ibps.in"
     },
     {
-      "label": "Download Official Notification",
-      "action": "Click Here",
-      "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
-      "type": "notification",
-      "host": "ibpsreg.ibps.in"
-    },
-    {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "SBI Official Website",
-      "action": "Click Here",
-      "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
-      "type": "official",
-      "host": "ibpsreg.ibps.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
-      "type": "other",
-      "host": "ibpsreg.ibps.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -114,7 +91,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "State Bank of India (SBI) (SBI) has issued an official notification for SBI SCO Rajbhasha Adhikari Online Form 2026 covering 21 Posts. Eligible candidates from across India can review the verified factual summary below and visit the official SBI portal to read the official notification and submit the application form."
+          "text": "State Bank of India (SBI) has invited applications for SBI SCO Rajbhasha Adhikari Online Form 2026 covering 21 Posts for candidates across India. Applications close on 20 December 2026. Check verified dates, category-wise fees, age criteria, and official notification links below before applying."
         }
       ]
     },
@@ -147,7 +124,7 @@
           {
             "runs": [
               {
-                "text": "State Bank of India (SBI) (SBI)"
+                "text": "State Bank of India (SBI)"
               }
             ]
           }
@@ -607,7 +584,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by State Bank of India (SBI) (SBI) for eligible candidates (All India)."
+          "text": "This update is issued by State Bank of India (SBI) for eligible candidates (All India)."
         }
       ]
     },
@@ -670,24 +647,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ibpsreg.ibps.in/sbirajmoct26/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -698,24 +657,6 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "SBI Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ibpsreg.ibps.in/sbirajmoct26/"
               }
             ]
           }
@@ -732,5 +673,5 @@
       ]
     }
   ],
-  "contentHash": "5f0399b9171fcf2f"
+  "contentHash": "aad4908e6e8d43d6"
 }

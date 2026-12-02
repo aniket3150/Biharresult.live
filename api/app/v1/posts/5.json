@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "5",
   "slug": "bssc-office-attendant-main-admit-card-2026",
   "title": "BSSC Office Attendant Main Admit Card 2026: Download Window Closed",
@@ -13,13 +13,16 @@
     "BSSC"
   ],
   "status": "Archive",
+  "lifecycleStatus": "ARCHIVED",
   "badge": "Download window closed",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-05-12",
   "updatedDate": "2026-11-30",
   "organization": "Bihar Staff Selection Commission",
   "shortName": "BSSC",
-  "state": "All India",
+  "state": "Bihar",
+  "sector": "SSC",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/bssc-office-attendant-main-admit-card-2026.html",
   "relativeUrl": "posts/admit-card/bssc-office-attendant-main-admit-card-2026.html",
   "officialWebsite": "https://bssc.bihar.gov.in/NoticeBoard.htm",
@@ -247,5 +250,5 @@
       ]
     }
   ],
-  "contentHash": "a32d26b922728787"
+  "contentHash": "e6453c74569a3bb3"
 }

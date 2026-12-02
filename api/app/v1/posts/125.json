@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "125",
   "slug": "bpsc-ageqd-2026",
   "title": "BPSC AGEQD Online Form 2026",
@@ -14,13 +14,17 @@
     "BPSC"
   ],
   "status": "Active Update",
+  "lifecycleStatus": "ACTIVE",
   "badge": "BPSC Official Update",
   "priority": true,
   "publishedDate": "2026-12-02",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2027-01-14",
   "organization": "Bihar Public Service Commission (BPSC)",
   "shortName": "BPSC",
   "state": "Bihar",
+  "sector": "State Govt",
+  "qualification": "Post Graduate / Law",
   "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-ageqd-2026.html",
   "relativeUrl": "posts/jobs/bpsc-ageqd-2026.html",
   "officialWebsite": "https://bpsc.bihar.gov.in/",
@@ -45,8 +49,6 @@
   "quickActions": {
     "applyUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-bz1fj2.pdf",
     "applyLabel": "Apply Online / Official Form",
-    "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-bz1fj2.pdf",
-    "notificationLabel": "Download Official Notification PDF",
     "officialUrl": "https://bpsc.bihar.gov.in/",
     "officialLabel": "BPSC Official Website"
   },
@@ -56,13 +58,6 @@
       "action": "Click Here",
       "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-bz1fj2.pdf",
       "type": "apply",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "Download Official Notification PDF",
-      "action": "Click Here",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-bz1fj2.pdf",
-      "type": "notification",
       "host": "bpsc.bihar.gov.in"
     },
     {
@@ -76,23 +71,6 @@
       "action": "Click Here",
       "url": "https://bpsc.bihar.gov.in/",
       "type": "official",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-bz1fj2.pdf",
-      "type": "notification",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://bpsc.bihar.gov.in/",
-      "type": "other",
       "host": "bpsc.bihar.gov.in"
     }
   ],
@@ -120,7 +98,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Bihar Public Service Commission (BPSC) (BPSC) has issued an official notification for BPSC AGEQD Online Form 2026 covering 06 Posts. Eligible candidates from Bihar can review the verified factual summary below and visit the official BPSC portal to read the official notification and submit the application form."
+          "text": "Bihar Public Service Commission (BPSC) has invited applications for BPSC AGEQD Online Form 2026 covering 06 Posts (Ref: 22/2026) for eligible candidates in Bihar. Applications close on 14 January 2027. Check verified dates, category-wise fees, age criteria, and official notification links below before applying."
         }
       ]
     },
@@ -153,7 +131,7 @@
           {
             "runs": [
               {
-                "text": "Bihar Public Service Commission (BPSC) (BPSC)"
+                "text": "Bihar Public Service Commission (BPSC)"
               }
             ]
           }
@@ -647,7 +625,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Bihar Public Service Commission (BPSC) (BPSC) for eligible candidates (Bihar)."
+          "text": "This update is issued by Bihar Public Service Commission (BPSC) for eligible candidates (Bihar)."
         }
       ]
     },
@@ -710,27 +688,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification PDF"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-bz1fj2.pdf"
-              },
-              {
-                "text": " Official PDF"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -775,5 +732,5 @@
       ]
     }
   ],
-  "contentHash": "34356965824f6e76"
+  "contentHash": "e30c185471033edf"
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "34",
   "slug": "bpsc-67th-syllabus-2026",
   "title": "BPSC 67th CCE Syllabus: Historical Reference and Current Syllabus",
@@ -14,6 +14,7 @@
     "BPSC"
   ],
   "status": "Historical Reference",
+  "lifecycleStatus": "ARCHIVED",
   "badge": "Current syllabus on BPSC site",
   "priority": false,
   "publishedDate": "2026-05-04",
@@ -21,6 +22,8 @@
   "organization": "Bihar Public Service Commission",
   "shortName": "BPSC",
   "state": "Bihar",
+  "sector": "State Govt",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/syllabus/bpsc-67th-syllabus-2026.html",
   "relativeUrl": "posts/syllabus/bpsc-67th-syllabus-2026.html",
   "officialWebsite": "https://bpsc.bihar.gov.in/",
@@ -194,5 +197,5 @@
       ]
     }
   ],
-  "contentHash": "0d4cb80c11dbe97f"
+  "contentHash": "ac8f5083cd3856f6"
 }

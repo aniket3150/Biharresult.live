@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "123",
   "slug": "uptet-2027-feb-exam",
   "title": "UPTET Exam 2027 Online Form",
@@ -14,13 +14,17 @@
     "SSC"
   ],
   "status": "Active Update",
+  "lifecycleStatus": "ACTIVE",
   "badge": "SSC Official Update",
   "priority": true,
   "publishedDate": "2026-12-02",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2026-12-23",
   "organization": "Staff Selection Commission (SSC)",
   "shortName": "SSC",
-  "state": "All India",
+  "state": "Uttar Pradesh",
+  "sector": "SSC",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/jobs/uptet-2027-feb-exam.html",
   "relativeUrl": "posts/jobs/uptet-2027-feb-exam.html",
   "officialWebsite": "https://www.upessc.up.gov.in/",
@@ -76,29 +80,6 @@
       "url": "https://www.upessc.up.gov.in/",
       "type": "official",
       "host": "www.upessc.up.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://apply.upessc.org/register",
-      "type": "other",
-      "host": "apply.upessc.org"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://www.upessc.up.gov.in/Notice/58a4-ee39-4750-9f09-cc44.pdf",
-      "type": "notification",
-      "host": "www.upessc.up.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://www.upessc.up.gov.in/",
-      "type": "other",
-      "host": "www.upessc.up.gov.in"
     }
   ],
   "blocks": [
@@ -125,7 +106,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Staff Selection Commission (SSC) (SSC) has issued an official notification for UPTET Exam 2027 Online Form. Eligible candidates from across India can review the verified factual summary below and visit the official SSC portal to read the official notification and submit the application form."
+          "text": "Staff Selection Commission (SSC) has invited applications for UPTET Exam 2027 Online Form for candidates across India. Applications close on 23 December 2026. Check verified dates, category-wise fees, age criteria, and official notification links below before applying."
         }
       ]
     },
@@ -158,7 +139,7 @@
           {
             "runs": [
               {
-                "text": "Staff Selection Commission (SSC) (SSC)"
+                "text": "Staff Selection Commission (SSC)"
               }
             ]
           }
@@ -591,7 +572,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Staff Selection Commission (SSC) (SSC) for eligible candidates (All India)."
+          "text": "This update is issued by Staff Selection Commission (SSC) for eligible candidates (All India)."
         }
       ]
     },
@@ -706,5 +687,5 @@
       ]
     }
   ],
-  "contentHash": "daacafbd6438af80"
+  "contentHash": "8ab47d861410db8c"
 }

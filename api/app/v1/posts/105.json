@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "105",
   "slug": "curaj-ldc-recruitment-2026",
   "title": "Central University of Rajasthan LDC Recruitment 2026: 2 Posts",
@@ -14,13 +14,17 @@
     "All India Jobs"
   ],
   "status": "Applications Open",
+  "lifecycleStatus": "ACTIVE",
   "badge": "Online deadline 20 December",
   "priority": true,
   "publishedDate": "2026-10-22",
   "updatedDate": "2026-11-30",
+  "applicationDeadline": "2026-12-20",
   "organization": "Central University of Rajasthan",
   "shortName": "CURAJ",
   "state": "Rajasthan",
+  "sector": "University & Entrance",
+  "qualification": "Post Graduate / Law",
   "canonicalUrl": "https://biharresult.live/posts/jobs/curaj-ldc-recruitment-2026.html",
   "relativeUrl": "posts/jobs/curaj-ldc-recruitment-2026.html",
   "officialWebsite": "https://www.curaj.ac.in/acts/recruitments",
@@ -60,24 +64,6 @@
     {
       "label": "17 November addendum",
       "action": "Read Addendum",
-      "url": "https://www.curaj.ac.in/sites/default/files/ADDENDUM%20No.%207562%20%20dated%2017.11.2026%20-%20Added%20post%20of%20LDC%20%28ST%29.pdf",
-      "type": "notification",
-      "host": "www.curaj.ac.in"
-    },
-    {
-      "label": "CURAJ recruitment page",
-      "url": "https://www.curaj.ac.in/acts/recruitments",
-      "type": "other",
-      "host": "www.curaj.ac.in"
-    },
-    {
-      "label": "CURAJ Recruitment Page",
-      "url": "https://www.curaj.ac.in/acts/recruitments",
-      "type": "other",
-      "host": "www.curaj.ac.in"
-    },
-    {
-      "label": "Read Addendum",
       "url": "https://www.curaj.ac.in/sites/default/files/ADDENDUM%20No.%207562%20%20dated%2017.11.2026%20-%20Added%20post%20of%20LDC%20%28ST%29.pdf",
       "type": "notification",
       "host": "www.curaj.ac.in"
@@ -548,5 +534,5 @@
       ]
     }
   ],
-  "contentHash": "547a5b9dffbdf563"
+  "contentHash": "ba9ef5714f563b72"
 }

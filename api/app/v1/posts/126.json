@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "126",
   "slug": "rrb-ntpc-graduate-level-06-2026",
   "title": "RRB NTPC Graduate Level Exam Date 2026",
@@ -14,13 +14,17 @@
     "RRB"
   ],
   "status": "Admit Card Update",
+  "lifecycleStatus": "UPCOMING",
   "badge": "RRB Official Update",
   "priority": true,
   "publishedDate": "2026-12-01",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2026-11-08",
   "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
   "shortName": "RRB",
   "state": "All India",
+  "sector": "Railway",
+  "qualification": "Graduate",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
   "relativeUrl": "posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
   "officialWebsite": "https://rrb.indianrailways.gov.in/-/image/1796126438652Notice_regarding_Tentative_CBT-1_Exam_dates_under_CEN-06_2026_(NTPC_Graduate).pdf/examsDocuments",
@@ -47,8 +51,8 @@
     "notificationLabel": "Download Official Notification PDF",
     "downloadUrl": "https://www.rrbapply.gov.in/#/auth/home",
     "downloadLabel": "Download Admit Card",
-    "officialUrl": "https://rrb.indianrailways.gov.in/-/image/1796126438652Notice_regarding_Tentative_CBT-1_Exam_dates_under_CEN-06_2026_(NTPC_Graduate).pdf/examsDocuments",
-    "officialLabel": "RRB Official Website"
+    "officialUrl": "https://www.rrbapply.gov.in/#/auth/home",
+    "officialLabel": "Download Admit Card"
   },
   "links": [
     {
@@ -68,30 +72,6 @@
     {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "RRB Official Website",
-      "action": "Click Here",
-      "url": "https://rrb.indianrailways.gov.in/-/image/1796126438652Notice_regarding_Tentative_CBT-1_Exam_dates_under_CEN-06_2026_(NTPC_Graduate).pdf/examsDocuments",
-      "type": "official",
-      "host": "rrb.indianrailways.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://www.rrbapply.gov.in/#/auth/home",
-      "type": "other",
-      "host": "www.rrbapply.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://rrb.indianrailways.gov.in/-/image/1796126438652Notice_regarding_Tentative_CBT-1_Exam_dates_under_CEN-06_2026_(NTPC_Graduate).pdf/examsDocuments",
-      "type": "other",
-      "host": "rrb.indianrailways.gov.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -120,7 +100,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Railway Recruitment Boards / Cells (RRB / RRC) (RRB) has issued an official notification for RRB NTPC Graduate Level Exam Date 2026 covering 3548 Posts. Eligible candidates from across India can review the verified factual summary below and visit the official RRB portal to download the official admit card and verify exam centre details."
+          "text": "Railway Recruitment Boards / Cells (RRB / RRC) has notified hall ticket and examination details for RRB NTPC Graduate Level Exam Date 2026 (Ref: 06/2026). The scheduled examination window is 23, 24, 28, 29, 30 &amp; 31 December 2026. Registered candidates across India can verify key dates, reporting requirements, and direct official download links below."
         }
       ]
     },
@@ -153,7 +133,7 @@
           {
             "runs": [
               {
-                "text": "Railway Recruitment Boards / Cells (RRB / RRC) (RRB)"
+                "text": "Railway Recruitment Boards / Cells (RRB / RRC)"
               }
             ]
           }
@@ -749,7 +729,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Railway Recruitment Boards / Cells (RRB / RRC) (RRB) for eligible candidates (All India)."
+          "text": "This update is issued by Railway Recruitment Boards / Cells (RRB / RRC) for eligible candidates (All India)."
         }
       ]
     },
@@ -846,24 +826,6 @@
               }
             ]
           }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "RRB Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://rrb.indianrailways.gov.in/-/image/1796126438652Notice_regarding_Tentative_CBT-1_Exam_dates_under_CEN-06_2026_(NTPC_Graduate).pdf/examsDocuments"
-              }
-            ]
-          }
         ]
       ],
       "links": true
@@ -877,5 +839,5 @@
       ]
     }
   ],
-  "contentHash": "e39b38e0a54c79ac"
+  "contentHash": "b56eecc0560d52ca"
 }

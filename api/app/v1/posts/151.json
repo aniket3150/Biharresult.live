@@ -1,10 +1,10 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "151",
   "slug": "railway-rrb-station-master-2026",
   "title": "Railway RRB Station Master Correction / Edit Form 2026",
   "articleTitle": "Railway RRB Station Master Correction / Edit Form 2026",
-  "summary": "Railway RRB Station Master Correction / Edit Form 2026 — Verified RRB (All India) update with official links, dates, eligibility, and notification details on",
+  "summary": "Railway RRB Station Master Correction / Edit Form 2026 — Verified RRB (All India) update with official links, dates, eligibility, and notification details on BiharResult.Live.",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -14,13 +14,17 @@
     "RRB"
   ],
   "status": "Active Update",
+  "lifecycleStatus": "CLOSED",
   "badge": "RRB Official Update",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-12-02",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2026-11-25",
   "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
   "shortName": "RRB",
   "state": "All India",
+  "sector": "Railway",
+  "qualification": "Graduate",
   "canonicalUrl": "https://biharresult.live/posts/jobs/railway-rrb-station-master-2026.html",
   "relativeUrl": "posts/jobs/railway-rrb-station-master-2026.html",
   "officialWebsite": "https://rrb.indianrailways.gov.in/",
@@ -45,8 +49,6 @@
   "quickActions": {
     "applyUrl": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
     "applyLabel": "Apply Online / Official Form",
-    "notificationUrl": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
-    "notificationLabel": "Download Official Notification PDF",
     "officialUrl": "https://rrb.indianrailways.gov.in/",
     "officialLabel": "RRB Official Website"
   },
@@ -56,13 +58,6 @@
       "action": "Click Here",
       "url": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
       "type": "apply",
-      "host": "rrb.indianrailways.gov.in"
-    },
-    {
-      "label": "Download Official Notification PDF",
-      "action": "Click Here",
-      "url": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
-      "type": "notification",
       "host": "rrb.indianrailways.gov.in"
     },
     {
@@ -76,23 +71,6 @@
       "action": "Click Here",
       "url": "https://rrb.indianrailways.gov.in/",
       "type": "official",
-      "host": "rrb.indianrailways.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments",
-      "type": "other",
-      "host": "rrb.indianrailways.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://rrb.indianrailways.gov.in/",
-      "type": "other",
       "host": "rrb.indianrailways.gov.in"
     }
   ],
@@ -120,7 +98,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Railway Recruitment Boards / Cells (RRB / RRC) (RRB) has issued an official notification for Railway RRB Station Master Correction / Edit Form 2026 covering 1265 Posts. Eligible candidates from across India can review the verified factual summary below and visit the official RRB portal to read the official notification and submit the application form."
+          "text": "Railway Recruitment Boards / Cells (RRB / RRC) has invited applications for Railway RRB Station Master Correction / Edit Form 2026 covering 1265 Posts (Ref: 08/2026) for candidates across India. Applications close on 25 November 2026. Check verified dates, category-wise fees, age criteria, and official notification links below before applying."
         }
       ]
     },
@@ -153,7 +131,7 @@
           {
             "runs": [
               {
-                "text": "Railway Recruitment Boards / Cells (RRB / RRC) (RRB)"
+                "text": "Railway Recruitment Boards / Cells (RRB / RRC)"
               }
             ]
           }
@@ -749,7 +727,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Railway Recruitment Boards / Cells (RRB / RRC) (RRB) for eligible candidates (All India)."
+          "text": "This update is issued by Railway Recruitment Boards / Cells (RRB / RRC) for eligible candidates (All India)."
         }
       ]
     },
@@ -812,27 +790,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification PDF"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments"
-              },
-              {
-                "text": " Official PDF"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -877,5 +834,5 @@
       ]
     }
   ],
-  "contentHash": "f9503cf9c0dab767"
+  "contentHash": "354dec2b52e2fad5"
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "4",
   "slug": "bihar-police-constable-admit-card-2026",
   "title": "Bihar Police Constable Admit Card 2026: CSBC Stage Updates",
@@ -13,6 +13,7 @@
     "Bihar Police"
   ],
   "status": "Stage Updates",
+  "lifecycleStatus": "ADMIT_CARD_RELEASED",
   "badge": "Current CSBC notices",
   "priority": true,
   "publishedDate": "2026-05-13",
@@ -20,6 +21,8 @@
   "organization": "Central Selection Board of Constable",
   "shortName": "CSBC",
   "state": "Bihar",
+  "sector": "Police",
+  "qualification": "Check Official Notice",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-police-constable-admit-card-2026.html",
   "relativeUrl": "posts/admit-card/bihar-police-constable-admit-card-2026.html",
   "officialWebsite": "https://csbc.bihar.gov.in",
@@ -228,5 +231,5 @@
       ]
     }
   ],
-  "contentHash": "23c55be76a5ad39e"
+  "contentHash": "0d4e7dffc4507c2d"
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "118",
   "slug": "ssb-hc-ministerial-2026",
   "title": "SSB HC (Ministerial) 2020 DV Admit Card",
@@ -14,13 +14,17 @@
     "SSB"
   ],
   "status": "Admit Card Update",
+  "lifecycleStatus": "ADMIT_CARD_RELEASED",
   "badge": "SSB Official Update",
   "priority": true,
   "publishedDate": "2026-12-02",
   "updatedDate": "2026-12-02",
+  "applicationDeadline": "2021-08-22",
   "organization": "Sashastra Seema Bal (SSB)",
   "shortName": "SSB",
   "state": "All India",
+  "sector": "Defence",
+  "qualification": "12th Pass",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/ssb-hc-ministerial-2026.html",
   "relativeUrl": "posts/admit-card/ssb-hc-ministerial-2026.html",
   "officialWebsite": "https://ssb.gov.in/",
@@ -43,12 +47,10 @@
     "Some Useful Important Links"
   ],
   "quickActions": {
-    "notificationUrl": "https://ssb.gov.in/",
-    "notificationLabel": "Download Official Notification",
     "downloadUrl": "https://ssb.gov.in/",
     "downloadLabel": "Download Admit Card",
     "officialUrl": "https://ssb.gov.in/",
-    "officialLabel": "SSB Official Website"
+    "officialLabel": "Download Admit Card"
   },
   "links": [
     {
@@ -59,33 +61,8 @@
       "host": "ssb.gov.in"
     },
     {
-      "label": "Download Official Notification",
-      "action": "Click Here",
-      "url": "https://ssb.gov.in/",
-      "type": "notification",
-      "host": "ssb.gov.in"
-    },
-    {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "SSB Official Website",
-      "action": "Click Here",
-      "url": "https://ssb.gov.in/",
-      "type": "official",
-      "host": "ssb.gov.in"
-    },
-    {
-      "label": "Click Here",
-      "url": "https://ssb.gov.in/",
-      "type": "other",
-      "host": "ssb.gov.in"
-    },
-    {
-      "label": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
     }
@@ -114,7 +91,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Sashastra Seema Bal (SSB) (SSB) has issued an official notification for SSB HC (Ministerial) 2020 DV Admit Card covering 115 Post. Eligible candidates from across India can review the verified factual summary below and visit the official SSB portal to download the official admit card and verify exam centre details."
+          "text": "Sashastra Seema Bal (SSB) has notified hall ticket and examination details for SSB HC (Ministerial) 2020 DV Admit Card. The scheduled examination window is 07 July 2026. Admit card status: 13 January 2026. Registered candidates across India can verify key dates, reporting requirements, and direct official download links below."
         }
       ]
     },
@@ -147,7 +124,7 @@
           {
             "runs": [
               {
-                "text": "Sashastra Seema Bal (SSB) (SSB)"
+                "text": "Sashastra Seema Bal (SSB)"
               }
             ]
           }
@@ -760,7 +737,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Sashastra Seema Bal (SSB) (SSB) for eligible candidates (All India)."
+          "text": "This update is issued by Sashastra Seema Bal (SSB) for eligible candidates (All India)."
         }
       ]
     },
@@ -823,24 +800,6 @@
           {
             "runs": [
               {
-                "text": "Download Official Notification"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ssb.gov.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
                 "text": "Check Latest Sarkari Result"
               }
             ],
@@ -851,24 +810,6 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "SSB Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ssb.gov.in/"
               }
             ]
           }
@@ -885,5 +826,5 @@
       ]
     }
   ],
-  "contentHash": "0efdd7b76e256010"
+  "contentHash": "5cf40b7c47a15439"
 }

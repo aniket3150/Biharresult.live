@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "101",
   "slug": "bihar-vidhan-sabha-recruitment-2026",
   "title": "Bihar Vidhan Sabha Recruitment 2026: 20 Junior Secretariat Assistant and Office Attendant Posts",
@@ -15,6 +15,7 @@
     "Bihar Jobs"
   ],
   "status": "Applications Open",
+  "lifecycleStatus": "ACTIVE",
   "badge": "Apply by 6 December",
   "priority": true,
   "publishedDate": "2026-11-09",
@@ -22,6 +23,8 @@
   "organization": "Bihar Vidhan Sabha Secretariat",
   "shortName": "BVS",
   "state": "Bihar",
+  "sector": "State Govt",
+  "qualification": "12th Pass",
   "canonicalUrl": "https://biharresult.live/posts/jobs/bihar-vidhan-sabha-recruitment-2026.html",
   "relativeUrl": "posts/jobs/bihar-vidhan-sabha-recruitment-2026.html",
   "officialWebsite": "https://vidhansabha.bihar.gov.in/",
@@ -78,30 +81,6 @@
       "action": "Open Recruitment Portal",
       "url": "https://blasrecruit.in/",
       "type": "apply",
-      "host": "blasrecruit.in"
-    },
-    {
-      "label": "Read JSA Notice",
-      "url": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/Advertisment/Advertisemnt%20No-01-2026%20%28Junior%20Secretariat%20Assistant%29.pdf",
-      "type": "notification",
-      "host": "vidhansabha.bihar.gov.in"
-    },
-    {
-      "label": "Read Office Attendant Notice",
-      "url": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/Advertisment/Advertisemnt%20No-02-2026%20%28Office%20Attendent%29.pdf",
-      "type": "notification",
-      "host": "vidhansabha.bihar.gov.in"
-    },
-    {
-      "label": "Visit Bihar Vidhan Sabha",
-      "url": "https://vidhansabha.bihar.gov.in/",
-      "type": "official",
-      "host": "vidhansabha.bihar.gov.in"
-    },
-    {
-      "label": "Open Recruitment Portal",
-      "url": "https://blasrecruit.in/",
-      "type": "official",
       "host": "blasrecruit.in"
     },
     {
@@ -763,5 +742,5 @@
       ]
     }
   ],
-  "contentHash": "ec6d033227e64d95"
+  "contentHash": "a24024c7811afbf3"
 }

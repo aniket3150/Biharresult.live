@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "30",
   "slug": "ignou-hall-ticket-june-2026-download-admit-card-link",
   "title": "IGNOU June 2026 TEE Hall Ticket: Official Exam Archive",
@@ -13,13 +13,17 @@
     "Admit Card"
   ],
   "status": "Exam Completed",
+  "lifecycleStatus": "ARCHIVED",
   "badge": "June 2026 TEE archive",
   "priority": false,
   "publishedDate": "2026-05-19",
   "updatedDate": "2026-11-30",
+  "applicationDeadline": "2026-07-21",
   "organization": "Indira Gandhi National Open University",
   "shortName": "IGNOU",
   "state": "All India",
+  "sector": "University & Entrance",
+  "qualification": "ITI / Diploma / Engg",
   "canonicalUrl": "https://biharresult.live/ignou-hall-ticket-june-2026-download-admit-card-link.html",
   "relativeUrl": "ignou-hall-ticket-june-2026-download-admit-card-link.html",
   "officialWebsite": "https://ignou.samarth.edu.in/",
@@ -46,8 +50,8 @@
     "notificationLabel": "Download Date Sheet",
     "downloadUrl": "https://ignou.samarth.edu.in/",
     "downloadLabel": "Download Hall Ticket",
-    "officialUrl": "https://www.ignou.ac.in/",
-    "officialLabel": "Official Website"
+    "officialUrl": "https://ignou.samarth.edu.in/",
+    "officialLabel": "Download Hall Ticket"
   },
   "links": [
     {
@@ -62,31 +66,6 @@
       "action": "Open Date Sheet Portal",
       "url": "https://www.ignou.ac.in/",
       "type": "notification",
-      "host": "www.ignou.ac.in"
-    },
-    {
-      "label": "Official Website",
-      "action": "Open IGNOU Website",
-      "url": "https://www.ignou.ac.in/",
-      "type": "official",
-      "host": "www.ignou.ac.in"
-    },
-    {
-      "label": "Link Active Soon",
-      "url": "https://ignou.samarth.edu.in/",
-      "type": "other",
-      "host": "ignou.samarth.edu.in"
-    },
-    {
-      "label": "Open Date Sheet Portal",
-      "url": "https://www.ignou.ac.in/",
-      "type": "notification",
-      "host": "www.ignou.ac.in"
-    },
-    {
-      "label": "Open IGNOU Website",
-      "url": "https://www.ignou.ac.in/",
-      "type": "official",
       "host": "www.ignou.ac.in"
     }
   ],
@@ -595,5 +574,5 @@
       ]
     }
   ],
-  "contentHash": "af879703db0352c6"
+  "contentHash": "2f94d2843269d9c5"
 }
