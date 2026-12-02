@@ -2,10 +2,10 @@ import fs from "node:fs";
 import path from "node:path";
 import { REPO_ROOT, readJson, writeJson, normalizeUrl, todayIso } from "./lib/utils.mjs";
 import { discoverUpdates } from "./lib/discover.mjs";
-import { loadExistingPostsData, isDuplicateCandidate, verifyCandidate } from "./lib/verify.mjs";
+import { loadExistingPostsData, classifyCandidate, verifyCandidate } from "./lib/verify.mjs";
 import { generateArticle } from "./lib/generate.mjs";
 import { validateGeneratedArticle } from "./lib/validate.mjs";
-import { publishPost } from "./lib/publish.mjs";
+import { publishPost, updateExistingPost } from "./lib/publish.mjs";
 import { runSiteQa } from "./lib/qa.mjs";
 
 const args = process.argv.slice(2);
@@ -15,8 +15,14 @@ const maxArg = args.find((a) => a.startsWith("--max-posts="));
 const configPath = path.join(REPO_ROOT, "automation", "sources.json");
 const statePath = path.join(REPO_ROOT, "automation", "state", "processed.json");
 const config = readJson(configPath);
-const state = readJson(statePath, { lastRunAt: null, processedUrls: [], processedSlugs: [], processedAdvtNos: [], sourceStats: {} });
-const MAX_POSTS = Number(maxArg ? maxArg.split("=")[1] : process.env.MAX_POSTS || config.defaultMaxPostsPerRun || 2);
+const state = readJson(statePath, {
+  lastRunAt: null,
+  processedUrls: [],
+  processedSlugs: [],
+  processedAdvtNos: [],
+  sourceStats: {}
+});
+const MAX_POSTS = Number(maxArg ? maxArg.split("=")[1] : process.env.MAX_POSTS || config.defaultMaxPostsPerRun || 3);
 
 const today = todayIso();
 const report = {
@@ -28,6 +34,7 @@ const report = {
   duplicatesSkipped: [],
   verifiedCount: 0,
   published: [],
+  updated: [],
   needsReview: [],
   errors: [],
   qa: null
@@ -41,11 +48,11 @@ report.sourcesChecked = sourceReport;
 report.discoveredCount = candidates.length;
 
 for (const candidate of candidates) {
-  if (report.published.length >= MAX_POSTS) break;
+  if (report.published.length + report.updated.length >= MAX_POSTS) break;
 
-  const dup = isDuplicateCandidate(candidate, state, existingPosts);
-  if (dup.duplicate) {
-    report.duplicatesSkipped.push({ title: candidate.title, reason: dup.reason });
+  const classification = classifyCandidate(candidate, state, existingPosts);
+  if (classification.action === "SKIP_DUPLICATE") {
+    report.duplicatesSkipped.push({ title: candidate.title, reason: classification.reason });
     continue;
   }
 
@@ -53,7 +60,13 @@ for (const candidate of candidates) {
   if (verification.verified) report.verifiedCount++;
 
   if (!verification.verified) {
-    const item = { candidate, verification, decision: "NEEDS_REVIEW", reasons: verification.reasons };
+    const item = {
+      candidate,
+      verification,
+      classification: classification.action,
+      decision: "NEEDS_REVIEW",
+      reasons: verification.reasons
+    };
     report.needsReview.push({ title: candidate.title, reasons: verification.reasons });
     if (!DRY_RUN) {
       writeJson(path.join(REPO_ROOT, "automation", "review-queue", `${today}-${candidate.slug}.json`), item);
@@ -83,12 +96,37 @@ for (const candidate of candidates) {
     continue;
   }
 
+  if (classification.action === "UPDATE_EXISTING") {
+    const existing = classification.existingPost;
+    if (DRY_RUN) {
+      report.updated.push({
+        id: existing.id,
+        title: existing.title,
+        relUrl: existing.url,
+        liveUrl: `https://biharresult.live/${existing.url}`,
+        reason: classification.reason,
+        provider: gen.provider,
+        dryRunSimulated: true
+      });
+    } else {
+      try {
+        const upd = updateExistingPost(existing, gen.article, candidate, verification);
+        report.updated.push({ title: existing.title, ...upd, reason: classification.reason, provider: gen.provider });
+        state.processedUrls.push(normalizeUrl(candidate.sourceUrl));
+      } catch (err) {
+        report.errors.push(`Update error (${existing.url}): ${err.message}`);
+      }
+    }
+    continue;
+  }
+
   if (DRY_RUN) {
     report.published.push({
       title: gen.article.title,
       relUrl: `posts/${candidate.folder}/${candidate.slug}.html`,
       liveUrl: `https://biharresult.live/posts/${candidate.folder}/${candidate.slug}.html`,
       provider: gen.provider,
+      verifiedOfficialUrl: verification.officialUrl,
       dryRunSimulated: true
     });
   } else {
@@ -118,16 +156,20 @@ const md = `# Daily Automation Report — ${today}
 - **Duplicates Skipped:** ${report.duplicatesSkipped.length}
 - **Official Authorities Verified:** ${report.verifiedCount}
 - **Published (${DRY_RUN ? "Simulated" : "Live"}):** ${report.published.length}
-- **Sent to NEEDS_REVIEW:** ${report.needsReview.length}
+- **Updated Existing Posts (${DRY_RUN ? "Simulated" : "Live"}):** ${report.updated.length}
+- **Sent to NEEDS_REVIEW (Unverified):** ${report.needsReview.length}
 - **Sitewide QA:** ${report.qa.ok ? `PASS (${report.qa.htmlCount} HTML files, ${report.qa.sitemapUrlCount} sitemap URLs)` : `FAIL (${report.qa.errors.length} errors)`}
 
 ## Source Health
 ${report.sourcesChecked.map((s) => `- **${s.name}** (${s.id}): \`${s.status}\` — ${s.discovered} items${s.error ? ` (${s.error})` : ""}`).join("\n")}
 
-## Published Posts
+## Published New Posts
 ${report.published.length ? report.published.map((p) => `- ${p.title} → \`${p.relUrl}\` (${p.provider})`).join("\n") : "- None in this run."}
 
-## Needs Review Queue
+## Updated Existing Posts (URL Preserved)
+${report.updated.length ? report.updated.map((u) => `- ${u.title} → \`${u.relUrl}\` (${u.reason})`).join("\n") : "- None in this run."}
+
+## Needs Review Queue (Unverified / Hold)
 ${report.needsReview.length ? report.needsReview.map((r) => `- ${r.title} — ${r.reasons.join("; ")}`).join("\n") : "- None."}
 
 ## Errors & Warnings
@@ -142,7 +184,7 @@ if (!DRY_RUN) {
   fs.writeFileSync(reportPath, md, "utf8");
   writeJson(path.join(REPO_ROOT, "automation", "state", "last-published-urls.json"), {
     date: today,
-    urls: report.published.map((p) => p.liveUrl)
+    urls: [...report.published.map((p) => p.liveUrl), ...report.updated.map((u) => u.liveUrl)]
   });
 }
 

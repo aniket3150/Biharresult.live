@@ -2,20 +2,55 @@ import fs from "node:fs";
 import path from "node:path";
 import { REPO_ROOT, escapeHtml, todayIso } from "./utils.mjs";
 
-const VERSION = "20261201a";
+const VERSION = "20261201g";
 
 function renderTable(rows) {
   if (!Array.isArray(rows) || !rows.length) return "";
   return `<div class="table-wrap"><table><tbody>${rows
-    .map((r) => `<tr><th>${escapeHtml(r[0])}</th><td>${escapeHtml(r[1])}</td></tr>`)
+    .map((r) => `<tr><th>${escapeHtml(r[0])}</th><td>${escapeHtml(r.slice(1).join(" — "))}</td></tr>`)
     .join("")}</tbody></table></div>`;
+}
+
+function buildImportantLinksRows(article, candidate, verification) {
+  const vl = verification.verifiedLinks || {};
+  const fallback = verification.officialUrl;
+  const rows = [];
+
+  if (candidate.folder === "admit-card" && (vl.admitCardUrl || fallback)) {
+    rows.push(["Download Admit Card", vl.admitCardUrl || fallback, article.badge || article.status || "Official Link"]);
+  } else if (candidate.folder === "results" && (vl.resultUrl || fallback)) {
+    rows.push(["Check Result / Merit List", vl.resultUrl || fallback, article.badge || article.status || "Official Link"]);
+  } else if (candidate.folder === "answer-key" && (vl.answerKeyUrl || fallback)) {
+    rows.push(["Download Answer Key", vl.answerKeyUrl || fallback, article.badge || article.status || "Official Link"]);
+  } else if (vl.applyUrl || fallback) {
+    rows.push(["Apply Online / Official Form", vl.applyUrl || fallback, article.badge || article.status || "Official Link"]);
+  }
+
+  if (vl.notificationPdfUrl) {
+    rows.push(["Download Official Notification PDF", vl.notificationPdfUrl, "Official PDF"]);
+  } else if (fallback) {
+    rows.push(["Download Official Notification", fallback, null]);
+  }
+
+  rows.push(["Check Latest Sarkari Result", "../../latest-result.html", null, true]);
+  rows.push([`${verification.authority.key} Official Website`, vl.officialWebsiteUrl || fallback, null]);
+
+  return rows
+    .map(([label, href, note, internal]) => {
+      const targetAttr = internal ? "" : ` target="_blank" rel="nofollow noopener noreferrer"`;
+      const noteHtml = note ? ` <span class="imp-link-note">${escapeHtml(note)}</span>` : "";
+      return `            <tr>
+              <th>${escapeHtml(label)}</th>
+              <td><a class="imp-click-link" href="${escapeHtml(href)}"${targetAttr}>Click Here</a>${noteHtml}</td>
+            </tr>`;
+    })
+    .join("\n");
 }
 
 export function renderPostHtml(article, candidate, verification) {
   const relUrl = `posts/${candidate.folder}/${candidate.slug}.html`;
   const canonical = `https://biharresult.live/${relUrl}`;
   const today = todayIso();
-  const org = verification.authority.name;
   const kw = Array.isArray(article.keywords) ? article.keywords.join(", ") : candidate.category;
 
   const schemaGraph = {
@@ -56,13 +91,36 @@ export function renderPostHtml(article, candidate, verification) {
     ]
   };
 
-  const eligibilityHtml = Array.isArray(article.eligibility) && article.eligibility.length
-    ? `<h2>Eligibility &amp; Key Requirements</h2><ul>${article.eligibility.map((e) => `<li>${escapeHtml(e)}</li>`).join("")}</ul>`
-    : "";
+  const feeHtml =
+    Array.isArray(article.applicationFee) && article.applicationFee.length
+      ? `<h2>Application Fee</h2>${renderTable(article.applicationFee)}`
+      : "";
 
-  const stepsHtml = Array.isArray(article.steps) && article.steps.length
-    ? `<h2>How to Apply / Check Official Update</h2><ol>${article.steps.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ol>`
-    : "";
+  const ageHeading = article.ageAsOn ? `Age Limit (As on ${escapeHtml(article.ageAsOn)})` : "Age Limit";
+  const ageHtml =
+    Array.isArray(article.ageLimit) && article.ageLimit.length
+      ? `<h2>${ageHeading}</h2>${renderTable(article.ageLimit)}`
+      : "";
+
+  const vacancyHtml =
+    Array.isArray(article.vacancyDetails) && article.vacancyDetails.length
+      ? `<h2>Vacancy Details</h2>${renderTable(article.vacancyDetails)}`
+      : "";
+
+  const eligibilityHtml =
+    Array.isArray(article.eligibility) && article.eligibility.length
+      ? `<h2>Eligibility &amp; Key Requirements</h2><ul>${article.eligibility.map((e) => `<li>${escapeHtml(e)}</li>`).join("")}</ul>`
+      : "";
+
+  const selectionHtml =
+    Array.isArray(article.selectionProcess) && article.selectionProcess.length
+      ? `<h2>Selection Process</h2><ul>${article.selectionProcess.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ul>`
+      : "";
+
+  const stepsHtml =
+    Array.isArray(article.steps) && article.steps.length
+      ? `<h2>How to Apply / Check Official Update</h2><ol>${article.steps.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ol>`
+      : "";
 
   const faqsHtml = (article.faqs || [])
     .map((f) => `<h3>${escapeHtml(f.q)}</h3><p>${escapeHtml(f.a)}</p>`)
@@ -142,7 +200,11 @@ export function renderPostHtml(article, candidate, verification) {
     <h2>Important Highlights</h2>
     ${renderTable(article.highlights)}
     ${Array.isArray(article.importantDates) && article.importantDates.length ? `<h2>Important Dates</h2>${renderTable(article.importantDates)}` : ""}
+    ${feeHtml}
+    ${ageHtml}
+    ${vacancyHtml}
     ${eligibilityHtml}
+    ${selectionHtml}
     ${stepsHtml}
     <h2>Frequently Asked Questions</h2>
     ${faqsHtml}
@@ -151,30 +213,12 @@ export function renderPostHtml(article, candidate, verification) {
       <div class="table-wrap">
         <table class="important-links-table">
           <tbody>
-            <tr>
-              <th>${candidate.folder === "admit-card" ? "Download Admit Card" : candidate.folder === "results" ? "Check Result / Merit List" : candidate.folder === "answer-key" ? "Download Answer Key" : "Apply Online / Official Form"}</th>
-              <td>
-                <a class="imp-click-link" href="${escapeHtml(verification.officialUrl)}" target="_blank" rel="nofollow noopener noreferrer">Click Here</a>
-                <span class="imp-link-note">${escapeHtml(article.badge || article.status || "Official Update")}</span>
-              </td>
-            </tr>
-            <tr>
-              <th>Download Official Notification</th>
-              <td><a class="imp-click-link" href="${escapeHtml(verification.officialUrl)}" target="_blank" rel="nofollow noopener noreferrer">Click Here</a></td>
-            </tr>
-            <tr>
-              <th>Check Latest Sarkari Result</th>
-              <td><a class="imp-click-link" href="../../latest-result.html">Click Here</a></td>
-            </tr>
-            <tr>
-              <th>${escapeHtml(verification.authority.key)} Official Website</th>
-              <td><a class="imp-click-link" href="${escapeHtml(verification.officialUrl)}" target="_blank" rel="nofollow noopener noreferrer">Click Here</a></td>
-            </tr>
+${buildImportantLinksRows(article, candidate, verification)}
           </tbody>
         </table>
       </div>
     </section>
-    <div class="disclaimer-box">BiharResult.Live is an independent educational portal. Always confirm final dates, eligibility, and fees on the official issuing authority website.</div>
+    <div class="disclaimer-box">BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources.</div>
   </article>
 </main>
 <footer>
@@ -257,7 +301,7 @@ export function publishPost(article, candidate, verification, existingPosts) {
     shortName: verification.authority.key,
     state: verification.authority.state || "All India",
     url: relUrl,
-    officialWebsite: verification.officialUrl,
+    officialWebsite: verification.verifiedLinks?.officialWebsiteUrl || verification.officialUrl,
     badge: article.badge || article.status || "Official Update",
     priority: true,
     keywords: Array.isArray(article.keywords) ? article.keywords : [article.title]
@@ -277,4 +321,67 @@ export function publishPost(article, candidate, verification, existingPosts) {
 
   existingPosts.unshift(entry);
   return { id: nextId, relUrl, liveUrl: `https://biharresult.live/${relUrl}` };
+}
+
+/**
+ * Update an existing BiharResult.Live article in place without creating a duplicate
+ * or changing its URL, canonical link, layout, CSS, or numeric ID.
+ */
+export function updateExistingPost(existingPost, article, candidate, verification) {
+  const relUrl = String(existingPost.url || "").replace(/^\/+/, "");
+  const absPath = path.join(REPO_ROOT, relUrl);
+  if (!relUrl || !fs.existsSync(absPath)) {
+    throw new Error(`Cannot update missing post file: ${relUrl}`);
+  }
+
+  const today = todayIso();
+  let html = fs.readFileSync(absPath, "utf8");
+
+  // 1. Update JSON-LD dateModified
+  html = html.replace(/"dateModified"\s*:\s*"[^"]+"/g, `"dateModified":"${today}"`);
+
+  // 2. Update visible "Updated:" line if present
+  html = html.replace(
+    /(<strong>Updated(?:\s+On)?:<\/strong>\s*)([^<]+)/i,
+    `$1${today}`
+  );
+
+  // 3. Insert or refresh a verified update callout right under <h1> without disturbing existing layout
+  const updateBanner = `<div class="notice-box" data-auto-update="${today}"><strong>Latest Verified Update (${escapeHtml(today)}):</strong> ${escapeHtml(article.noticeBox || `Verified fresh details on ${verification.officialUrl}.`)}</div>`;
+  if (/data-auto-update="[^"]*"/i.test(html)) {
+    html = html.replace(/<div class="notice-box" data-auto-update="[^"]*">[\s\S]*?<\/div>/i, updateBanner);
+  } else {
+    html = html.replace(/(<\/h1>)/i, `$1\n    ${updateBanner}`);
+  }
+
+  fs.writeFileSync(absPath, html, "utf8");
+
+  // 4. Update lastUpdated in js/posts-data.js strictly for this post's entry block
+  const postsDataPath = path.join(REPO_ROOT, "js", "posts-data.js");
+  let rawPostsData = fs.readFileSync(postsDataPath, "utf8");
+  const escapedUrl = relUrl.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const entryRegex = new RegExp(`(\\{[^{}]*"?url"?\\s*:\\s*"${escapedUrl}"[^{}]*\\})`, "s");
+  rawPostsData = rawPostsData.replace(entryRegex, (block) => {
+    let next = block.replace(/("?lastUpdated"?\s*:\s*)"[^"]*"/, `$1"${today}"`);
+    if (article.status) {
+      next = next.replace(/("?status"?\s*:\s*)"[^"]*"/, `$1${JSON.stringify(article.status)}`);
+    }
+    return next;
+  });
+  fs.writeFileSync(postsDataPath, rawPostsData, "utf8");
+
+  // 5. Update <lastmod> in sitemap.xml for this exact existing URL
+  const sitemapPath = path.join(REPO_ROOT, "sitemap.xml");
+  let rawSitemap = fs.readFileSync(sitemapPath, "utf8");
+  const smRegex = new RegExp(
+    `(<url>\\s*<loc>https:\\/\\/biharresult\\.live\\/${escapedUrl}<\\/loc>\\s*<lastmod>)[^<]+(<\\/lastmod>)`,
+    "i"
+  );
+  if (smRegex.test(rawSitemap)) {
+    rawSitemap = rawSitemap.replace(smRegex, `$1${today}$2`);
+    fs.writeFileSync(sitemapPath, rawSitemap, "utf8");
+  }
+
+  existingPost.lastUpdated = today;
+  return { id: existingPost.id, relUrl, liveUrl: `https://biharresult.live/${relUrl}`, updatedExisting: true };
 }
