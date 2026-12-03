@@ -1,5 +1,29 @@
 const postsData = [
   {
+    "id": 172,
+    "title": "UP Free Tablet / Smartphone Yojana 2026: DigiShakti Portal & MeriPehchaan e-KYC Guide",
+    "category": "Sarkari Yojana,Scholarship,Uttar Pradesh",
+    "status": "e-KYC Active",
+    "date": "2026-12-03",
+    "lastUpdated": "2026-12-03",
+    "organization": "Government of Uttar Pradesh (DigiShakti)",
+    "shortName": "DigiShakti UP",
+    "state": "Uttar Pradesh",
+    "url": "posts/sarkari-yojana/up-free-tablet-smartphone-digishakti-ekyc-portal-2026.html",
+    "officialWebsite": "https://digishakti.up.gov.in/",
+    "badge": "Aadhaar e-KYC Live",
+    "priority": true,
+    "keywords": [
+      "UP Free Tablet Yojana 2026",
+      "UP Free Tablet Laptop e KYC Portal 2026",
+      "DigiShakti Portal",
+      "MeriPehchaan eKYC",
+      "Swami Vivekananda Yuva Sashaktikaran Yojana",
+      "Sarkari Yojana",
+      "Uttar Pradesh"
+    ]
+  },
+  {
     "id": 171,
     "title": "UP Polytechnic JEECUP 2027 Online Form",
     "category": "Admission,JEECUP",

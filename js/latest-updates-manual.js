@@ -1,6 +1,12 @@
 ﻿// Manual Latest Updates List for Homepage (100% Internal BiharResult.Live URLs)
 window.latestUpdatesManual = [
   {
+    title: "UP Free Tablet / Smartphone Yojana 2026: DigiShakti Portal & MeriPehchaan e-KYC Guide",
+    url: "posts/sarkari-yojana/up-free-tablet-smartphone-digishakti-ekyc-portal-2026.html",
+    updated: "2026-12-03",
+    date: "2026-12-03"
+  },
+  {
     title: "UPSC Annual Exam Calendar 2027: CSE Prelims, NDA I (1 Dec) & CDS Schedule",
     url: "posts/jobs/upsc-annual-exam-calendar-2027.html",
     updated: "2026-11-30",
@@ -41,11 +47,5 @@ window.latestUpdatesManual = [
     url: "posts/jobs/up-tet-2026-online-application-form.html",
     updated: "2026-11-30",
     date: "2026-11-24"
-  },
-  {
-    title: "BPSC Agriculture Department Recruitment 2026: 147 Posts (Opens 15 Dec)",
-    url: "posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
-    updated: "2026-11-30",
-    date: "2026-11-28"
   }
 ];
