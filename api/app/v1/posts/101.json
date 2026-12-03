@@ -275,7 +275,7 @@
           {
             "runs": [
               {
-                "text": "Level 2: â‚¹19,900â€“â‚¹63,200"
+                "text": "Level 2: ₹19,900–₹63,200"
               }
             ]
           }
@@ -298,7 +298,7 @@
           {
             "runs": [
               {
-                "text": "Level 1: â‚¹18,000â€“â‚¹56,900"
+                "text": "Level 1: ₹18,000–₹56,900"
               }
             ]
           }
@@ -425,7 +425,7 @@
             "bold": true
           },
           {
-            "text": " â‚¹600 for UR/EWS/OBC/EBC men and candidates outside Bihar; â‚¹150 for SC/ST/PwD and Bihar domicile women."
+            "text": " ₹600 for UR/EWS/OBC/EBC men and candidates outside Bihar; ₹150 for SC/ST/PwD and Bihar domicile women."
           }
         ],
         [
@@ -434,12 +434,12 @@
             "bold": true
           },
           {
-            "text": " â‚¹400 for UR/EWS/OBC/EBC men and candidates outside Bihar; â‚¹100 for SC/ST/PwD and Bihar domicile women."
+            "text": " ₹400 for UR/EWS/OBC/EBC men and candidates outside Bihar; ₹100 for SC/ST/PwD and Bihar domicile women."
           }
         ],
         [
           {
-            "text": "Womenâ€™s horizontal reservation is applied as specified; Bihar reservation benefits require Bihar domicile."
+            "text": "Women’s horizontal reservation is applied as specified; Bihar reservation benefits require Bihar domicile."
           }
         ]
       ]
@@ -486,7 +486,7 @@
             "bold": true
           },
           {
-            "text": " Level 2, â‚¹19,900â€“â‚¹63,200."
+            "text": " Level 2, ₹19,900–₹63,200."
           }
         ],
         [
@@ -495,7 +495,7 @@
             "bold": true
           },
           {
-            "text": " Level 1, â‚¹18,000â€“â‚¹56,900."
+            "text": " Level 1, ₹18,000–₹56,900."
           }
         ]
       ]
@@ -742,5 +742,5 @@
       ]
     }
   ],
-  "contentHash": "a24024c7811afbf3"
+  "contentHash": "9c3b5b6d4da8ae56"
 }

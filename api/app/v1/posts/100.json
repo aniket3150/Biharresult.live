@@ -542,7 +542,7 @@
           {
             "runs": [
               {
-                "text": "Bachelorâ€™s degree in Agricultural Engineering from a recognized agricultural university/institute or a central university faculty of agriculture."
+                "text": "Bachelor’s degree in Agricultural Engineering from a recognized agricultural university/institute or a central university faculty of agriculture."
               }
             ]
           }
@@ -558,7 +558,7 @@
           {
             "runs": [
               {
-                "text": "Bachelorâ€™s degree in Statistics, Mathematics, or Agriculture Statistics in Agricultural Science from a recognized agricultural university/institute or central university."
+                "text": "Bachelor’s degree in Statistics, Mathematics, or Agriculture Statistics in Agricultural Science from a recognized agricultural university/institute or central university."
               }
             ]
           }
@@ -574,7 +574,7 @@
           {
             "runs": [
               {
-                "text": "Bachelorâ€™s degree in Science with Physics, Engineering, or Technology from a recognized university/institute/national university."
+                "text": "Bachelor’s degree in Science with Physics, Engineering, or Technology from a recognized university/institute/national university."
               }
             ]
           }
@@ -590,7 +590,7 @@
           {
             "runs": [
               {
-                "text": "Bachelorâ€™s degree in Agricultural Science or a Bachelorâ€™s degree in Science with Chemistry from a recognized university."
+                "text": "Bachelor’s degree in Agricultural Science or a Bachelor’s degree in Science with Chemistry from a recognized university."
               }
             ]
           }
@@ -606,7 +606,7 @@
           {
             "runs": [
               {
-                "text": "Bachelorâ€™s degree with Plant Protection as an elective from a recognized agricultural university/institute or central university faculty of agriculture."
+                "text": "Bachelor’s degree with Plant Protection as an elective from a recognized agricultural university/institute or central university faculty of agriculture."
               }
             ]
           }
@@ -760,12 +760,12 @@
       "items": [
         [
           {
-            "text": "Application fee: â‚¹100 per advertisement for all candidates."
+            "text": "Application fee: ₹100 per advertisement for all candidates."
           }
         ],
         [
           {
-            "text": "Additional biometric fee without Aadhaar: â‚¹200."
+            "text": "Additional biometric fee without Aadhaar: ₹200."
           }
         ],
         [
@@ -847,7 +847,7 @@
         ],
         [
           {
-            "text": "Fee is â‚¹100 for each advertisement; an additional â‚¹200 biometric fee applies without Aadhaar."
+            "text": "Fee is ₹100 for each advertisement; an additional ₹200 biometric fee applies without Aadhaar."
           }
         ]
       ]
@@ -1135,5 +1135,5 @@
       ]
     }
   ],
-  "contentHash": "701b6ebd9273168c"
+  "contentHash": "1ac769ccd546e3ac"
 }
