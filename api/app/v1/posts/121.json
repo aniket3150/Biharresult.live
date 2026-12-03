@@ -14,9 +14,9 @@
     "RRB"
   ],
   "status": "Active Update",
-  "lifecycleStatus": "CLOSING_SOON",
+  "lifecycleStatus": "CLOSED",
   "badge": "RRB Official Update",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-12-02",
   "updatedDate": "2026-12-02",
   "applicationDeadline": "2026-12-02",
@@ -677,5 +677,5 @@
       ]
     }
   ],
-  "contentHash": "2a042a7f497a790b"
+  "contentHash": "7d72ea5b4a4be8c5"
 }

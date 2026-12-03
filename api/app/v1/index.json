@@ -813,9 +813,9 @@
         "latest-jobs"
       ],
       "status": "Active Update",
-      "lifecycleStatus": "CLOSING_SOON",
+      "lifecycleStatus": "CLOSED",
       "badge": "RRB Official Update",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-12-02",
       "updatedDate": "2026-12-02",
       "applicationDeadline": "2026-12-02",
@@ -832,7 +832,7 @@
         "Latest Jobs",
         "All India Exams"
       ],
-      "contentHash": "2a042a7f497a790b"
+      "contentHash": "7d72ea5b4a4be8c5"
     },
     {
       "id": "120",
@@ -1987,9 +1987,9 @@
         "admissions"
       ],
       "status": "Admission Update",
-      "lifecycleStatus": "CLOSING_SOON",
+      "lifecycleStatus": "CLOSED",
       "badge": "NTA Official Update",
-      "priority": true,
+      "priority": false,
       "publishedDate": "2026-11-23",
       "updatedDate": "2026-12-02",
       "applicationDeadline": "2026-12-02",
@@ -2006,7 +2006,7 @@
         "Admission",
         "All India Exams"
       ],
-      "contentHash": "36e891e0c60136e5"
+      "contentHash": "a3ce0d3d0bc0cb7d"
     },
     {
       "id": "144",
