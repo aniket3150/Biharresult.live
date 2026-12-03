@@ -18,7 +18,7 @@
   "badge": "JEECUP Official Update",
   "priority": true,
   "publishedDate": "2026-12-02",
-  "updatedDate": "2026-12-02",
+  "updatedDate": "2026-12-03",
   "applicationDeadline": "2027-04-20",
   "organization": "Joint Entrance Examination Council, Uttar Pradesh (JEECUP)",
   "shortName": "JEECUP",
@@ -84,6 +84,18 @@
   ],
   "blocks": [
     {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "Latest Verified Update (2026-12-03):",
+          "bold": true
+        },
+        {
+          "text": " Official source verified (https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==). Always confirm final dates, fees, and eligibility directly on the official JEECUP portal."
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "runs": [
         {
@@ -98,7 +110,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-02"
+          "text": " 2026-12-03"
         }
       ]
     },
@@ -653,5 +665,5 @@
       ]
     }
   ],
-  "contentHash": "537847c8448583cb"
+  "contentHash": "0f380b858a09f13c"
 }

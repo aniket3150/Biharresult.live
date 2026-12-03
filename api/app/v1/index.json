@@ -177,7 +177,7 @@
       "badge": "JEECUP Official Update",
       "priority": true,
       "publishedDate": "2026-12-02",
-      "updatedDate": "2026-12-02",
+      "updatedDate": "2026-12-03",
       "applicationDeadline": "2027-04-20",
       "organization": "Joint Entrance Examination Council, Uttar Pradesh (JEECUP)",
       "shortName": "JEECUP",
@@ -192,7 +192,38 @@
         "Admission",
         "Uttar Pradesh Exams"
       ],
-      "contentHash": "537847c8448583cb"
+      "contentHash": "0f380b858a09f13c"
+    },
+    {
+      "id": "123",
+      "slug": "uptet-2027-feb-exam",
+      "title": "UPTET Exam 2027 Online Form",
+      "summary": "UPTET Exam 2027 Online Form — Verified SSC (All India) update with official links, dates, eligibility, and notification details on BiharResult.Live.",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Active Update",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "SSC Official Update",
+      "priority": true,
+      "publishedDate": "2026-12-02",
+      "updatedDate": "2026-12-03",
+      "applicationDeadline": "2026-12-23",
+      "organization": "Staff Selection Commission (SSC)",
+      "shortName": "SSC",
+      "state": "Uttar Pradesh",
+      "sector": "SSC",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/uptet-2027-feb-exam.html",
+      "relativeUrl": "posts/jobs/uptet-2027-feb-exam.html",
+      "keywords": [
+        "UPTET Exam 2027 Online Form",
+        "SSC 2026",
+        "Latest Jobs",
+        "All India Exams"
+      ],
+      "contentHash": "3b3b702dc9225752"
     },
     {
       "id": "170",
@@ -900,37 +931,6 @@
         "All India Exams"
       ],
       "contentHash": "92e6d3b8babf3cf1"
-    },
-    {
-      "id": "123",
-      "slug": "uptet-2027-feb-exam",
-      "title": "UPTET Exam 2027 Online Form",
-      "summary": "UPTET Exam 2027 Online Form — Verified SSC (All India) update with official links, dates, eligibility, and notification details on BiharResult.Live.",
-      "primaryCategory": "latest-jobs",
-      "categories": [
-        "latest-jobs"
-      ],
-      "status": "Active Update",
-      "lifecycleStatus": "ACTIVE",
-      "badge": "SSC Official Update",
-      "priority": true,
-      "publishedDate": "2026-12-02",
-      "updatedDate": "2026-12-02",
-      "applicationDeadline": "2026-12-23",
-      "organization": "Staff Selection Commission (SSC)",
-      "shortName": "SSC",
-      "state": "Uttar Pradesh",
-      "sector": "SSC",
-      "qualification": "B.Ed / TET",
-      "canonicalUrl": "https://biharresult.live/posts/jobs/uptet-2027-feb-exam.html",
-      "relativeUrl": "posts/jobs/uptet-2027-feb-exam.html",
-      "keywords": [
-        "UPTET Exam 2027 Online Form",
-        "SSC 2026",
-        "Latest Jobs",
-        "All India Exams"
-      ],
-      "contentHash": "8ab47d861410db8c"
     },
     {
       "id": "122",

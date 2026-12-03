@@ -18,7 +18,7 @@
   "badge": "SSC Official Update",
   "priority": true,
   "publishedDate": "2026-12-02",
-  "updatedDate": "2026-12-02",
+  "updatedDate": "2026-12-03",
   "applicationDeadline": "2026-12-23",
   "organization": "Staff Selection Commission (SSC)",
   "shortName": "SSC",
@@ -84,6 +84,18 @@
   ],
   "blocks": [
     {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "Latest Verified Update (2026-12-03):",
+          "bold": true
+        },
+        {
+          "text": " Official source verified (https://apply.upessc.org/register). Always confirm final dates, fees, and eligibility directly on the official UPESSC portal."
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "runs": [
         {
@@ -98,7 +110,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-02"
+          "text": " 2026-12-03"
         }
       ]
     },
@@ -687,5 +699,5 @@
       ]
     }
   ],
-  "contentHash": "8ab47d861410db8c"
+  "contentHash": "3b3b702dc9225752"
 }
