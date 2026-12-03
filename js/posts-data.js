@@ -1,5 +1,93 @@
 const postsData = [
   {
+    "id": 176,
+    "title": "MPESB MP Police Constable GD Admit Card 2026 Out: 7,500 Posts, Exam From 9 December",
+    "category": "Admit Card,MPESB",
+    "status": "Admit Card Out",
+    "date": "2026-12-03",
+    "lastUpdated": "2026-12-03",
+    "organization": "Madhya Pradesh Employees Selection Board (MPESB)",
+    "shortName": "MPESB",
+    "state": "Madhya Pradesh",
+    "url": "posts/admit-card/mpesb-mp-police-constable-gd-admit-card-2026.html",
+    "officialWebsite": "https://esb.mp.gov.in/",
+    "badge": "Exam From 9 Dec",
+    "priority": true,
+    "keywords": [
+      "MP Police Constable Admit Card 2026",
+      "MPESB Police Constable GD",
+      "7500 Posts",
+      "esb.mp.gov.in",
+      "Admit Card"
+    ]
+  },
+  {
+    "id": 175,
+    "title": "RPSC RAS Pre Admit Card 2026 Released: 6 December Exam Timings & SSO Download Link",
+    "category": "Admit Card,RPSC",
+    "status": "Admit Card Out",
+    "date": "2026-12-03",
+    "lastUpdated": "2026-12-03",
+    "organization": "Rajasthan Public Service Commission (RPSC)",
+    "shortName": "RPSC",
+    "state": "Rajasthan",
+    "url": "posts/admit-card/rpsc-ras-pre-admit-card-2026.html",
+    "officialWebsite": "https://sso.rajasthan.gov.in/",
+    "badge": "Exam on 6 Dec",
+    "priority": true,
+    "keywords": [
+      "RPSC RAS Pre Admit Card 2026",
+      "Rajasthan RAS Prelims 2026",
+      "sso.rajasthan.gov.in",
+      "rpsc.rajasthan.gov.in",
+      "Admit Card"
+    ]
+  },
+  {
+    "id": 174,
+    "title": "UPPSC PCS Prelims Admit Card 2026 Out: 6 December Exam Schedule & OTR Download Link",
+    "category": "Admit Card,UPPSC",
+    "status": "Admit Card Out",
+    "date": "2026-12-03",
+    "lastUpdated": "2026-12-03",
+    "organization": "Uttar Pradesh Public Service Commission (UPPSC)",
+    "shortName": "UPPSC",
+    "state": "Uttar Pradesh",
+    "url": "posts/admit-card/uppsc-pcs-prelims-admit-card-2026.html",
+    "officialWebsite": "https://uppsc.up.nic.in/",
+    "badge": "Exam on 6 Dec",
+    "priority": true,
+    "keywords": [
+      "UPPSC PCS Prelims Admit Card 2026",
+      "UPPCS 2026 Admit Card",
+      "uppsc.up.nic.in",
+      "UPPSC Exam 6 December 2026",
+      "Admit Card"
+    ]
+  },
+  {
+    "id": 173,
+    "title": "BSEB Bihar D.El.Ed. Admission Online Form 2027–29: Apply by 10 December 2026",
+    "category": "Admission,Bihar Board",
+    "status": "Apply Online",
+    "date": "2026-12-03",
+    "lastUpdated": "2026-12-03",
+    "organization": "Bihar School Examination Board (BSEB)",
+    "shortName": "BSEB",
+    "state": "Bihar",
+    "url": "posts/admission/bihar-deled-joint-entrance-exam-2027-29-online-form.html",
+    "officialWebsite": "https://deledregistration.cbrt.co.in/",
+    "badge": "Last Date: 10 Dec",
+    "priority": true,
+    "keywords": [
+      "Bihar DELED 2027-29 Online Form",
+      "BSEB Bihar DElEd Admission 2027",
+      "Bihar Board",
+      "Bihar Result",
+      "Admission"
+    ]
+  },
+  {
     "id": 172,
     "title": "UP Free Tablet / Smartphone Yojana 2026: DigiShakti Portal & MeriPehchaan e-KYC Guide",
     "category": "Sarkari Yojana,Scholarship,Uttar Pradesh",
