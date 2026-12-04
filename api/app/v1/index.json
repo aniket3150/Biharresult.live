@@ -1,8 +1,101 @@
 {
   "schemaVersion": 2,
   "siteUrl": "https://biharresult.live",
-  "postCount": 116,
+  "postCount": 119,
   "posts": [
+    {
+      "id": "183",
+      "slug": "upsc-nda-1-2027-syllabus-exam-pattern-eligibility-age-limit",
+      "title": "UPSC NDA 1 2027 Syllabus, Exam Pattern (900 Written + 900 SSB), Age Limit & Eligibility",
+      "summary": "Complete UPSC NDA & NA (I) 2027 syllabus, Mathematics (300) & GAT (600) exam pattern, 1/3 negative marking, 5-day SSB interview (900 marks), and 16.5–19.5 age limit eligibility.",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Syllabus Guide",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "NDA 2027 Guide",
+      "priority": true,
+      "publishedDate": "2026-12-04",
+      "updatedDate": "2026-12-04",
+      "organization": "Union Public Service Commission (UPSC)",
+      "shortName": "UPSC",
+      "state": "All India",
+      "sector": "UPSC",
+      "qualification": "12th Pass",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/upsc-nda-1-2027-syllabus-exam-pattern-eligibility-age-limit.html",
+      "relativeUrl": "posts/jobs/upsc-nda-1-2027-syllabus-exam-pattern-eligibility-age-limit.html",
+      "keywords": [
+        "UPSC NDA 1 2027 Syllabus",
+        "NDA 2027 Exam Pattern",
+        "NDA Negative Marking",
+        "UPSC",
+        "All India Exams"
+      ],
+      "contentHash": "1cdca3532cb9f90c"
+    },
+    {
+      "id": "182",
+      "slug": "ctet-december-2026-admit-card-exam-pattern-qualifying-marks",
+      "title": "CTET December 2026 Admit Card, Shift Timings (12–13 Dec), Exam Pattern & Qualifying Marks",
+      "summary": "CBSE CTET December 2026 exam on 12 & 13 December 2026: Paper 2 (9:30 AM) & Paper 1 (2:30 PM) shift timings, admit card download on ctet.nic.in, 150-MCQ pattern & 90/82 passing marks.",
+      "primaryCategory": "admit-cards",
+      "categories": [
+        "admit-cards"
+      ],
+      "status": "Exam Day Guide",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
+      "badge": "Exam 12–13 Dec",
+      "priority": true,
+      "publishedDate": "2026-12-04",
+      "updatedDate": "2026-12-04",
+      "organization": "Central Board of Secondary Education (CBSE)",
+      "shortName": "CBSE CTET",
+      "state": "All India",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html",
+      "relativeUrl": "posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html",
+      "keywords": [
+        "CTET December 2026 Admit Card",
+        "CTET Exam Pattern 2026",
+        "CTET Qualifying Marks",
+        "CBSE",
+        "Admit Card"
+      ],
+      "contentHash": "4f34d8206d3ad13c"
+    },
+    {
+      "id": "181",
+      "slug": "up-tet-2026-syllabus-exam-pattern-qualifying-marks",
+      "title": "UP TET 2026 Syllabus, Paper 1 & Paper 2 Exam Pattern, Qualifying Marks & Validity",
+      "summary": "Complete UPTET 2026 syllabus and exam pattern for Paper 1 (Classes 1–5) & Paper 2 (Classes 6–8): 150 MCQs, 150 marks, zero negative marking, 60%/55% passing marks & lifetime validity.",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Syllabus Guide",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "No Negative Marking",
+      "priority": true,
+      "publishedDate": "2026-12-04",
+      "updatedDate": "2026-12-04",
+      "organization": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
+      "shortName": "UPTET",
+      "state": "Uttar Pradesh",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/up-tet-2026-syllabus-exam-pattern-qualifying-marks.html",
+      "relativeUrl": "posts/jobs/up-tet-2026-syllabus-exam-pattern-qualifying-marks.html",
+      "keywords": [
+        "UPTET 2026 Syllabus",
+        "UP TET Exam Pattern 2026",
+        "UPTET Passing Marks",
+        "Uttar Pradesh",
+        "Latest Jobs"
+      ],
+      "contentHash": "4fc8349fa9454bb6"
+    },
     {
       "id": "180",
       "slug": "bihar-board-10th-12th-exam-date-2027-model-paper-guide",

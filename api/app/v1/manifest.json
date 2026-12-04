@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "appMinVersionCode": 1,
-  "generatedAt": "2026-12-04T15:33:05.935Z",
-  "postCount": 116,
-  "indexHash": "3427c82cc9ec59fd",
-  "categoriesHash": "28777d01323ea135",
+  "generatedAt": "2026-12-04T15:39:21.085Z",
+  "postCount": 119,
+  "indexHash": "e398504d071e5fcb",
+  "categoriesHash": "8647d3fad391319b",
   "endpoints": {
     "index": "api/app/v1/index.json",
     "categories": "api/app/v1/categories.json",
