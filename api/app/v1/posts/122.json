@@ -18,7 +18,7 @@
   "badge": "RBI Official Update",
   "priority": true,
   "publishedDate": "2026-12-02",
-  "updatedDate": "2026-12-02",
+  "updatedDate": "2026-12-04",
   "applicationDeadline": "2026-12-24",
   "organization": "Reserve Bank of India (RBI)",
   "shortName": "RBI",
@@ -69,6 +69,18 @@
   ],
   "blocks": [
     {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "Latest Verified Update (2026-12-04):",
+          "bold": true
+        },
+        {
+          "text": " Official source verified (https://ibpsreg.ibps.in/rbiocsgaug26/). Always confirm final dates, fees, and eligibility directly on the official RBI portal."
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "runs": [
         {
@@ -83,7 +95,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-02"
+          "text": " 2026-12-04"
         }
       ]
     },
@@ -673,5 +685,5 @@
       ]
     }
   ],
-  "contentHash": "ec554ce578c8a917"
+  "contentHash": "f547cca801b32f63"
 }
