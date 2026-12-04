@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-03T20:57:13.057Z",
+  "lastRunAt": "2026-12-04T10:36:04.849Z",
   "processedUrls": [
     "https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/kaagaz_20260502_160639877178_bpsc-20260502-zjmn51.pdf",
     "https://cuet.nta.nic.in",
@@ -47,7 +47,9 @@
     "https://sarkariresult.com.cm/upsc-nda-na-i-2027",
     "https://sarkariresult.com.cm/up-polytechnic-jeecup-2027",
     "https://sarkariresult.com.cm/uptet-2027-feb-exam",
-    "https://sarkariresult.com.cm/up-polytechnic-jeecup-2027"
+    "https://sarkariresult.com.cm/up-polytechnic-jeecup-2027",
+    "https://sarkariresult.com.cm/rbi-officer-grade-a-2026",
+    "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf"
   ],
   "processedSlugs": [
     "important-notice-regarding-introduction-of-5th-answer-option-e-in-mcq-based-exam",
@@ -93,7 +95,8 @@
     "nta-swayam-2026-2",
     "upsc-cds-i-2027",
     "upsc-nda-na-i-2027",
-    "up-polytechnic-jeecup-2027"
+    "up-polytechnic-jeecup-2027",
+    "public-notice-corrigendum-to-the-information-bulletin-of-ugc-net-december-2026-e"
   ],
   "processedAdvtNos": [
     "05/2026",
@@ -104,68 +107,68 @@
   ],
   "sourceStats": {
     "biharhelp-wp-api": {
-      "lastChecked": "2026-12-03T20:55:50.944Z",
+      "lastChecked": "2026-12-04T10:34:23.109Z",
       "lastSuccess": "2026-12-02T06:39:34.173Z",
-      "errorCount": 2,
+      "errorCount": 3,
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "bpsc-notices": {
-      "lastChecked": "2026-12-03T20:55:53.252Z",
-      "lastSuccess": "2026-12-03T20:55:53.252Z",
+      "lastChecked": "2026-12-04T10:34:26.557Z",
+      "lastSuccess": "2026-12-04T10:34:26.557Z",
       "errorCount": 0,
       "lastError": null
     },
     "ssc-official": {
-      "lastChecked": "2026-12-03T20:55:56.273Z",
-      "lastSuccess": "2026-12-03T20:55:56.273Z",
+      "lastChecked": "2026-12-04T10:34:30.106Z",
+      "lastSuccess": "2026-12-04T10:34:30.106Z",
       "errorCount": 0,
       "lastError": null
     },
     "upsc-official": {
-      "lastChecked": "2026-12-03T20:55:59.069Z",
+      "lastChecked": "2026-12-04T10:34:32.991Z",
       "lastSuccess": null,
-      "errorCount": 3,
+      "errorCount": 4,
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "nta-official": {
-      "lastChecked": "2026-12-03T20:56:00.948Z",
-      "lastSuccess": "2026-12-03T20:56:00.948Z",
+      "lastChecked": "2026-12-04T10:34:34.855Z",
+      "lastSuccess": "2026-12-04T10:34:34.855Z",
       "errorCount": 0,
       "lastError": null
     },
     "bssc-notices": {
-      "lastChecked": "2026-12-03T20:56:04.370Z",
+      "lastChecked": "2026-12-04T10:34:38.699Z",
       "lastSuccess": null,
-      "errorCount": 3,
+      "errorCount": 4,
       "lastError": "fetch failed"
     },
     "bpssc-notices": {
-      "lastChecked": "2026-12-03T20:56:11.640Z",
-      "lastSuccess": "2026-12-03T20:56:11.640Z",
+      "lastChecked": "2026-12-04T10:34:47.046Z",
+      "lastSuccess": "2026-12-04T10:34:47.046Z",
       "errorCount": 0,
       "lastError": null
     },
     "csbc-notices": {
-      "lastChecked": "2026-12-03T20:56:14.126Z",
-      "lastSuccess": "2026-12-03T20:56:14.126Z",
+      "lastChecked": "2026-12-04T10:34:50.134Z",
+      "lastSuccess": "2026-12-04T10:34:50.134Z",
       "errorCount": 0,
       "lastError": null
     },
     "bceceb-notices": {
-      "lastChecked": "2026-12-03T20:56:17.369Z",
-      "lastSuccess": "2026-12-03T20:56:17.369Z",
+      "lastChecked": "2026-12-04T10:34:53.050Z",
+      "lastSuccess": "2026-12-04T10:34:53.050Z",
       "errorCount": 0,
       "lastError": null
     },
     "cbse-notices": {
-      "lastChecked": "2026-12-03T20:56:23.569Z",
+      "lastChecked": "2026-12-04T10:34:57.192Z",
       "lastSuccess": null,
-      "errorCount": 3,
+      "errorCount": 4,
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "sarkariresult-wp-api": {
-      "lastChecked": "2026-12-03T20:55:40.317Z",
-      "lastSuccess": "2026-12-03T20:55:40.317Z",
+      "lastChecked": "2026-12-04T10:34:11.340Z",
+      "lastSuccess": "2026-12-04T10:34:11.340Z",
       "errorCount": 0,
       "lastError": null
     }

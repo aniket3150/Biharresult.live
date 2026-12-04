@@ -1,0 +1,49 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/upsc-13-2026-various-posts-2026/",
+    "officialUrlHint": null,
+    "title": "UPSC 13/2026 Various Posts Online Form 2026 – Last Date Today",
+    "slug": "upsc-13-2026-various-posts-2026",
+    "publishedDate": "2026-12-04",
+    "modifiedDate": "2026-12-04",
+    "excerpt": "UPSC 13/2026 Various Posts Online Form 2026 – Last Date Today — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": null,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": {
+      "key": "UPSC",
+      "name": "Union Public Service Commission (UPSC)",
+      "state": "All India",
+      "url": "https://www.upsc.gov.in/",
+      "keywords": [
+        "upsc",
+        "cse",
+        "nda",
+        "cds",
+        "capf",
+        "ies",
+        "engineering services"
+      ]
+    },
+    "officialUrl": "https://www.upsc.gov.in/",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-04T10:35:21.016Z",
+    "reasons": [
+      "Official portal returned HTTP 403"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 403"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/cisf-constable-tradesmen-trade-test-dv-admit-card-2025/",
+    "officialUrlHint": null,
+    "title": "CISF Constable Tradesmen Answer Key 2026 – Out",
+    "slug": "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
+    "publishedDate": "2026-12-04",
+    "modifiedDate": "2026-12-04",
+    "excerpt": "CISF Constable Tradesmen Answer Key 2026 – Out — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": null,
+    "folder": "answer-key",
+    "category": "Answer Key",
+    "breadcrumbName": "Answer Key",
+    "breadcrumbUrl": "answer-key.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": {
+      "key": "ARMY",
+      "name": "Indian Army / Defence Forces",
+      "state": "All India",
+      "url": "https://joinindianarmy.nic.in/",
+      "keywords": [
+        "indian army",
+        "agniveer",
+        "crpf",
+        "bsf",
+        "cisf",
+        "itbp",
+        "coast guard",
+        "air force",
+        "indian navy"
+      ]
+    },
+    "officialUrl": "https://joinindianarmy.nic.in/",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-04T10:36:03.419Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)"
+  ]
+}

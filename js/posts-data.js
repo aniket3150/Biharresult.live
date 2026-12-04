@@ -1,5 +1,26 @@
 const postsData = [
   {
+    "id": 177,
+    "title": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
+    "category": "Latest Jobs,OFFICIAL",
+    "status": "Active Update",
+    "date": "2026-12-04",
+    "lastUpdated": "2026-12-04",
+    "organization": "Official Authority",
+    "shortName": "OFFICIAL",
+    "state": "All India",
+    "url": "posts/jobs/public-notice-corrigendum-to-the-information-bulletin-of-ugc-net-december-2026-e.html",
+    "officialWebsite": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+    "badge": "OFFICIAL Official Update",
+    "priority": true,
+    "keywords": [
+      "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
+      "OFFICIAL 2026",
+      "Latest Jobs",
+      "All India Exams"
+    ]
+  },
+  {
     "id": 176,
     "title": "MPESB MP Police Constable GD Admit Card 2026 Out: 7,500 Posts, Exam From 9 December",
     "category": "Admit Card,MPESB",
@@ -1146,7 +1167,7 @@ const postsData = [
     "category": "Latest Jobs,RBI",
     "status": "Active Update",
     "date": "2026-12-02",
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-04",
     "organization": "Reserve Bank of India (RBI)",
     "shortName": "RBI",
     "state": "All India",

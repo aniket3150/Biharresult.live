@@ -1,0 +1,92 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/up-sant-kabir-nagar-ecce-educator-2026/",
+    "officialUrlHint": "https://sewayojan.up.nic.in/IEP/login.aspx?jobidvar=sYbxaTcrKMvegv3sF9iFDg==",
+    "title": "UP Sant Kabir Nagar ECCE Educator Online Form 2026",
+    "slug": "up-sant-kabir-nagar-ecce-educator-2026",
+    "publishedDate": "2026-12-03",
+    "modifiedDate": "2026-12-04",
+    "excerpt": "UP Sant Kabir Nagar ECCE Educator Online Form 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "06 November 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "22 November 2026"
+        ]
+      ],
+      "applicationFee": [],
+      "ageLimit": [
+        [
+          "For Minimum Age",
+          "21 years"
+        ],
+        [
+          "For Maximum Age",
+          "40 years"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": null,
+      "totalVacancies": "24 Posts",
+      "vacancyDetails": [],
+      "eligibility": [],
+      "selectionProcess": [
+        "As Per UP Rojgar Sangam (Sewayojan) Portal."
+      ],
+      "officialLinks": {
+        "applyUrl": "https://sewayojan.up.nic.in/IEP/login.aspx?jobidvar=sYbxaTcrKMvegv3sF9iFDg==",
+        "notificationPdfUrl": null,
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://sewayojan.up.nic.in/",
+        "allCandidates": [
+          {
+            "label": "Apply Online",
+            "url": "https://sewayojan.up.nic.in/IEP/login.aspx?jobidvar=sYbxaTcrKMvegv3sF9iFDg==",
+            "isPdf": false
+          },
+          {
+            "label": "Sewayojan Official Website",
+            "url": "https://sewayojan.up.nic.in/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": null,
+    "officialUrl": "https://sewayojan.up.nic.in/IEP/login.aspx?jobidvar=sYbxaTcrKMvegv3sF9iFDg==",
+    "verifiedLinks": {
+      "applyUrl": "https://sewayojan.up.nic.in/IEP/login.aspx?jobidvar=sYbxaTcrKMvegv3sF9iFDg==",
+      "officialWebsiteUrl": "https://sewayojan.up.nic.in/"
+    },
+    "verifiedAt": "2026-12-04T10:35:13.552Z",
+    "reasons": [
+      "Discovered via secondary source without recognized authority directory match (routed for human review)"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Discovered via secondary source without recognized authority directory match (routed for human review)"
+  ]
+}

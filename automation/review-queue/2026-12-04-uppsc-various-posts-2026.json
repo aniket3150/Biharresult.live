@@ -1,0 +1,45 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/uppsc-various-posts-2026/",
+    "officialUrlHint": null,
+    "title": "UPPSC Various Posts Online Form 2026 – Last Date Today",
+    "slug": "uppsc-various-posts-2026",
+    "publishedDate": "2026-12-04",
+    "modifiedDate": "2026-12-04",
+    "excerpt": "UPPSC Various Posts Online Form 2026 – Last Date Today — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": null,
+    "folder": "syllabus",
+    "category": "Syllabus",
+    "breadcrumbName": "Syllabus",
+    "breadcrumbUrl": "syllabus.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": {
+      "key": "UPPSC",
+      "name": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "state": "Uttar Pradesh",
+      "url": "https://uppsc.up.nic.in/",
+      "keywords": [
+        "uppsc",
+        "uppcs",
+        "up ro aro"
+      ]
+    },
+    "officialUrl": "https://uppsc.up.nic.in/",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-04T10:35:20.299Z",
+    "reasons": [
+      "Official portal returned HTTP 404"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 404"
+  ]
+}
