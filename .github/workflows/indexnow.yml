@@ -1,0 +1,80 @@
+name: IndexNow Auto-Submit (Bing, Yandex, DuckDuckGo)
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'sitemap.xml'
+      - 'posts/**/*.html'
+      - 'index.html'
+  workflow_dispatch:
+
+jobs:
+  submit-indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Wait for Hostinger deploy propagation
+        run: sleep 25
+
+      - name: Submit changed & top URLs to IndexNow
+        run: |
+          python3 - <<'EOF'
+          import json
+          import subprocess
+          import urllib.request
+          import xml.etree.ElementTree as ET
+
+          HOST = "biharresult.live"
+          KEY = "a7f3c91d4b824e609c5a1f28e7d3b460"
+          KEY_LOCATION = f"https://{HOST}/{KEY}.txt"
+
+          urls = set()
+          try:
+              diff = subprocess.check_output(
+                  ["git", "diff", "--name-only", "HEAD~1", "HEAD"],
+                  text=True
+              ).splitlines()
+              for path in diff:
+                  path = path.strip()
+                  if path.endswith(".html") and not path.startswith("automation/"):
+                      if path == "index.html":
+                          urls.add(f"https://{HOST}/")
+                      else:
+                          urls.add(f"https://{HOST}/{path}")
+          except Exception:
+              pass
+
+          # Always include homepage + latest URLs from sitemap.xml on manual dispatch or if empty
+          if not urls:
+              tree = ET.parse("sitemap.xml")
+              root = tree.getroot()
+              ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+              locs = [el.text.strip() for el in root.findall(".//sm:loc", ns) if el.text]
+              urls.update(locs[-50:])
+              urls.add(f"https://{HOST}/")
+          else:
+              urls.add(f"https://{HOST}/")
+
+          payload = {
+              "host": HOST,
+              "key": KEY,
+              "keyLocation": KEY_LOCATION,
+              "urlList": sorted(urls)
+          }
+          data = json.dumps(payload).encode("utf-8")
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=data,
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST"
+          )
+          with urllib.request.urlopen(req, timeout=30) as resp:
+              print(f"IndexNow HTTP {resp.status} — submitted {len(payload['urlList'])} URLs:")
+              for u in payload["urlList"]:
+                  print("  -", u)
+          EOF
