@@ -1,8 +1,103 @@
 {
   "schemaVersion": 2,
   "siteUrl": "https://biharresult.live",
-  "postCount": 113,
+  "postCount": 116,
   "posts": [
+    {
+      "id": "180",
+      "slug": "bihar-board-10th-12th-exam-date-2027-model-paper-guide",
+      "title": "Bihar Board 10th & 12th Exam 2027: BSEB Model Paper PDF, 50% OMR Pattern & Dummy Admit Card Guide",
+      "summary": "Bihar Board (BSEB) Class 10th Matric & 12th Inter Exam 2027 guide: Official model paper download steps on biharboardonline.bihar.gov.in, 50% objective OMR rule, and dummy admit card correction.",
+      "primaryCategory": "latest-results",
+      "categories": [
+        "latest-results",
+        "bihar-board"
+      ],
+      "status": "2027 Guide",
+      "lifecycleStatus": "RESULT_DECLARED",
+      "badge": "Model Paper & Pattern",
+      "priority": true,
+      "publishedDate": "2026-12-04",
+      "updatedDate": "2026-12-04",
+      "organization": "Bihar School Examination Board (BSEB)",
+      "shortName": "BSEB",
+      "state": "Bihar",
+      "sector": "Board Exams",
+      "qualification": "12th Pass",
+      "canonicalUrl": "https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html",
+      "relativeUrl": "posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html",
+      "keywords": [
+        "Bihar Board 2027 Model Paper",
+        "BSEB 10th 12th Exam Pattern 2027",
+        "Bihar Board Dummy Admit Card Correction Kaise Kare",
+        "Bihar Board",
+        "Bihar Result"
+      ],
+      "contentHash": "1050fcef0c7d4a7e"
+    },
+    {
+      "id": "179",
+      "slug": "bpsc-aedo-2026-syllabus-exam-pattern-selection-process",
+      "title": "BPSC AEDO Syllabus 2026 & Exam Pattern: 935 Posts Prelims, Mains, Negative Marking & Selection",
+      "summary": "BPSC AEDO Recruitment 2026 (935 Posts, Advt. No. 16/2026): Complete Prelims & Mains syllabus, 3-paper objective pattern, 1/3 negative marking, no interview, and Bihar GK topics.",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Syllabus Guide",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "No Interview",
+      "priority": true,
+      "publishedDate": "2026-12-04",
+      "updatedDate": "2026-12-04",
+      "organization": "Bihar Public Service Commission (BPSC)",
+      "shortName": "BPSC",
+      "state": "Bihar",
+      "sector": "Teaching",
+      "qualification": "Graduate",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-aedo-2026-syllabus-exam-pattern-selection-process.html",
+      "relativeUrl": "posts/jobs/bpsc-aedo-2026-syllabus-exam-pattern-selection-process.html",
+      "keywords": [
+        "BPSC AEDO Syllabus 2026",
+        "BPSC AEDO Exam Pattern 2026",
+        "BPSC AEDO 935 Posts",
+        "BPSC",
+        "Bihar Result"
+      ],
+      "contentHash": "26f585ea945f5dd7"
+    },
+    {
+      "id": "178",
+      "slug": "bihar-deled-2027-syllabus-exam-pattern-documents-guide",
+      "title": "Bihar D.El.Ed. 2027 Syllabus, Exam Pattern, Qualifying Marks & Documents Guide",
+      "summary": "Complete Bihar D.El.Ed. Joint Entrance Exam 2027 syllabus, 120-question CBT exam pattern, zero negative marking, 35%/30% qualifying marks, and documents required (Form Kaise Bhare).",
+      "primaryCategory": "admissions",
+      "categories": [
+        "admissions",
+        "bihar-board"
+      ],
+      "status": "Syllabus Guide",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "No Negative Marking",
+      "priority": true,
+      "publishedDate": "2026-12-04",
+      "updatedDate": "2026-12-04",
+      "organization": "Bihar School Examination Board (BSEB)",
+      "shortName": "BSEB",
+      "state": "Bihar",
+      "sector": "Board Exams",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/admission/bihar-deled-2027-syllabus-exam-pattern-documents-guide.html",
+      "relativeUrl": "posts/admission/bihar-deled-2027-syllabus-exam-pattern-documents-guide.html",
+      "keywords": [
+        "Bihar DElEd 2027 Syllabus",
+        "Bihar DElEd Exam Pattern 2027",
+        "Bihar DElEd Form Kaise Bhare",
+        "Bihar Board",
+        "Admission"
+      ],
+      "contentHash": "fbb8d2d5948525cf"
+    },
     {
       "id": "177",
       "slug": "public-notice-corrigendum-to-the-information-bulletin-of-ugc-net-december-2026-e",
