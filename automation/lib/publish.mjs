@@ -100,10 +100,10 @@ export function renderPostHtml(article, candidate, verification) {
 
   const feeHtml =
     Array.isArray(article.applicationFee) && article.applicationFee.length
-      ? `<h2>Application Fee</h2>${renderTable(article.applicationFee)}`
+      ? `<h2>Application Fee (आवेदन शुल्क)</h2>${renderTable(article.applicationFee)}`
       : "";
 
-  const ageHeading = article.ageAsOn ? `Age Limit (As on ${escapeHtml(article.ageAsOn)})` : "Age Limit";
+  const ageHeading = article.ageAsOn ? `Age Limit — आयु सीमा (As on ${escapeHtml(article.ageAsOn)})` : "Age Limit (आयु सीमा)";
   const ageHtml =
     Array.isArray(article.ageLimit) && article.ageLimit.length
       ? `<h2>${ageHeading}</h2>${renderTable(article.ageLimit)}`
@@ -111,22 +111,22 @@ export function renderPostHtml(article, candidate, verification) {
 
   const vacancyHtml =
     Array.isArray(article.vacancyDetails) && article.vacancyDetails.length
-      ? `<h2>Vacancy Details</h2>${renderTable(article.vacancyDetails)}`
+      ? `<h2>Vacancy Details (रिक्तियों का विवरण)</h2>${renderTable(article.vacancyDetails)}`
       : "";
 
   const eligibilityHtml =
     Array.isArray(article.eligibility) && article.eligibility.length
-      ? `<h2>Eligibility &amp; Key Requirements</h2><ul>${article.eligibility.map((e) => `<li>${escapeHtml(e)}</li>`).join("")}</ul>`
+      ? `<h2>Eligibility &amp; Key Requirements (पात्रता मानदंड)</h2><ul>${article.eligibility.map((e) => `<li>${escapeHtml(e)}</li>`).join("")}</ul>`
       : "";
 
   const selectionHtml =
     Array.isArray(article.selectionProcess) && article.selectionProcess.length
-      ? `<h2>Selection Process</h2><ul>${article.selectionProcess.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ul>`
+      ? `<h2>Selection Process (चयन प्रक्रिया)</h2><ul>${article.selectionProcess.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ul>`
       : "";
 
   const stepsHtml =
     Array.isArray(article.steps) && article.steps.length
-      ? `<h2>How to Apply / Check Official Update</h2><ol>${article.steps.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ol>`
+      ? `<h2>How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)</h2><ol>${article.steps.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ol>`
       : "";
 
   const faqsHtml = (article.faqs || [])
@@ -204,9 +204,9 @@ export function renderPostHtml(article, candidate, verification) {
     <p><strong>Published:</strong> ${escapeHtml(candidate.publishedDate)} &nbsp;|&nbsp; <strong>Updated:</strong> ${escapeHtml(today)}</p>
     <p>${escapeHtml(article.intro)}</p>
     <div class="notice-box"><strong>${escapeHtml(article.noticeBox || "Verify all final dates and official instructions directly on the issuing authority portal.")}</strong></div>
-    <h2>Important Highlights</h2>
+    <h2>Important Highlights (मुख्य जानकारी)</h2>
     ${renderTable(article.highlights)}
-    ${Array.isArray(article.importantDates) && article.importantDates.length ? `<h2>Important Dates</h2>${renderTable(article.importantDates)}` : ""}
+    ${Array.isArray(article.importantDates) && article.importantDates.length ? `<h2>Important Dates (महत्वपूर्ण तिथियाँ)</h2>${renderTable(article.importantDates)}` : ""}
     ${feeHtml}
     ${ageHtml}
     ${vacancyHtml}
