@@ -72,7 +72,7 @@ return @"
         <p style="font-size: 0.85rem; margin-bottom: 0.75rem; opacity: 0.9;">Follow for daily verified exam and job alerts:</p>
         <div class="social-btns">
           <a href="https://t.me/biharresultlive" class="social-btn telegram" target="_blank" rel="noopener noreferrer">Telegram</a>
-          <a href="https://whatsapp.com/channel/biharresultlive" class="social-btn whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="https://whatsapp.com/channel/0029Vb9gUBXGE56kppWg8C40" class="social-btn whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
         </div>
       </div>
     </div>
