@@ -1,21 +1,87 @@
 const postsData = [
   {
+    "id": 187,
+    "title": "RBI Officers Grade 'A' (General) Recruitment 2026 Online Form: 40 Posts, Apply by 24 Dec",
+    "category": "Latest Jobs,Banking",
+    "status": "Apply Online",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "organization": "Reserve Bank of India (RBI)",
+    "shortName": "RBI",
+    "state": "All India",
+    "url": "posts/jobs/rbi-officers-grade-a-recruitment-2026-online-form.html",
+    "officialWebsite": "https://www.rbi.org.in/",
+    "badge": "Last Date: 24 Dec",
+    "priority": true,
+    "keywords": [
+      "RBI Officers Grade A 2026",
+      "RBI Grade A Online Form",
+      "rbi.org.in",
+      "Banking Jobs",
+      "Latest Jobs"
+    ]
+  },
+  {
+    "id": 186,
+    "title": "CRPF Tradesman & Pioneer PET/PST Admit Card 2026 Out: 9,195 Posts, Physical Test From 14 Dec",
+    "category": "Admit Card,CRPF",
+    "status": "Admit Card Out",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "organization": "Central Reserve Police Force (CRPF)",
+    "shortName": "CRPF",
+    "state": "All India",
+    "url": "posts/admit-card/crpf-tradesman-pioneer-pet-pst-admit-card-2026.html",
+    "officialWebsite": "https://rect.crpf.gov.in/",
+    "badge": "PET From 14 Dec",
+    "priority": true,
+    "keywords": [
+      "CRPF Tradesman Admit Card 2026",
+      "CRPF PET PST Admit Card",
+      "9195 Posts",
+      "rect.crpf.gov.in",
+      "Admit Card"
+    ]
+  },
+  {
+    "id": 185,
+    "title": "UP Police Sub Inspector (SI) Recruitment 2026 Online Form: 1,668 Posts, Apply From 5 Dec",
+    "category": "Latest Jobs,UP Police",
+    "status": "Apply Online",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "organization": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
+    "shortName": "UPPRPB",
+    "state": "Uttar Pradesh",
+    "url": "posts/jobs/up-police-si-recruitment-2026-online-form.html",
+    "officialWebsite": "https://uppbpb.gov.in/",
+    "badge": "1,668 Posts Live",
+    "priority": true,
+    "keywords": [
+      "UP Police SI Recruitment 2026",
+      "UP Police Sub Inspector Online Form",
+      "UPPRPB 1668 Posts",
+      "uppbpb.gov.in",
+      "Latest Jobs"
+    ]
+  },
+  {
     "id": 184,
     "title": "CISF ASI Paramedical Staff Exam Date 2026",
-    "category": "Admit Card,ARMY",
+    "category": "Admit Card,CISF",
     "status": "Admit Card Update",
     "date": "2026-12-04",
     "lastUpdated": "2026-12-05",
-    "organization": "Indian Army / Defence Forces",
-    "shortName": "ARMY",
+    "organization": "Central Industrial Security Force (CISF)",
+    "shortName": "CISF",
     "state": "All India",
     "url": "posts/admit-card/cisf-asi-paramedical-staff-2026.html",
     "officialWebsite": "https://www.cisf.gov.in/assets/pdfs/2026/08/rectt_imp_not_pmsr_hindi.pdf",
-    "badge": "ARMY Official Update",
+    "badge": "CISF Official Update",
     "priority": true,
     "keywords": [
       "CISF ASI Paramedical Staff Exam Date 2026",
-      "ARMY 2026",
+      "CISF 2026",
       "Admit Card",
       "All India Exams"
     ]
