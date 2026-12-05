@@ -19,16 +19,37 @@
     document.head.appendChild(script);
   }
 
+  function loadOneSignal() {
+    if (window.__brOneSignalLoaded) return;
+    window.__brOneSignalLoaded = true;
+    window.OneSignalDeferred = window.OneSignalDeferred || [];
+    window.OneSignalDeferred.push(async function (OneSignal) {
+      await OneSignal.init({
+        appId: "16d3d680-0464-4f0f-8c78-aadd487c6370"
+      });
+    });
+    const osScript = document.createElement("script");
+    osScript.defer = true;
+    osScript.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
+    document.head.appendChild(osScript);
+  }
+
   function scheduleAnalytics() {
     if (scheduled) return;
     scheduled = true;
 
     const runner = () => {
       if (typeof window.requestIdleCallback === "function") {
-        window.requestIdleCallback(loadAnalytics, { timeout: 4000 });
+        window.requestIdleCallback(() => {
+          loadAnalytics();
+          loadOneSignal();
+        }, { timeout: 4000 });
         return;
       }
-      window.setTimeout(loadAnalytics, 1200);
+      window.setTimeout(() => {
+        loadAnalytics();
+        loadOneSignal();
+      }, 1200);
     };
 
     if (document.readyState === "complete") {

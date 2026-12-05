@@ -34,6 +34,14 @@
   <meta name="twitter:description" content="Accurate Central &amp; State government job notifications, results, admit cards, entrance exams, and scholarships across India.">
   <meta name="twitter:image" content="https://biharresult.live/assets/og-banner.png">
   <link rel="stylesheet" href="css/style.css?v=20261201g">
+  <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+  <script>
+    window.__brOneSignalLoaded = true;
+    window.OneSignalDeferred = window.OneSignalDeferred || [];
+    OneSignalDeferred.push(async function(OneSignal) {
+      await OneSignal.init({ appId: "16d3d680-0464-4f0f-8c78-aadd487c6370" });
+    });
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -495,7 +503,7 @@
 
   <button id="back-to-top" class="back-to-top" aria-label="Back to top">Top</button>
 
-  <script src="analytics.js?v=20261201g" defer></script>
+  <script src="analytics.js?v=20261205c" defer></script>
   <script src="js/latest-updates-manual.js?v=20261205b" defer></script>
   <script src="js/posts-data.js?v=20261205b" defer></script>
   <script src="js/main.js?v=20261201g" defer></script>
