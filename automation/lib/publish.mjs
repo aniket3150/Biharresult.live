@@ -60,6 +60,18 @@ export function renderPostHtml(article, candidate, verification) {
   const today = todayIso();
   const kw = Array.isArray(article.keywords) ? article.keywords.join(", ") : candidate.category;
 
+  const folderBreadcrumbMap = {
+    jobs: { name: "Latest Jobs", url: "latest-jobs.html" },
+    results: { name: "Latest Result", url: "latest-result.html" },
+    "admit-card": { name: "Admit Card", url: "admit-card.html" },
+    "answer-key": { name: "Answer Key", url: "answer-key.html" },
+    admission: { name: "Admissions", url: "admission.html" },
+    "sarkari-yojana": { name: "Scholarships", url: "scholarships.html" }
+  };
+  const fb = folderBreadcrumbMap[candidate.folder] || { name: "Latest Updates", url: "index.html" };
+  const breadcrumbName = candidate.breadcrumbName || fb.name;
+  const breadcrumbUrl = candidate.breadcrumbUrl || fb.url;
+
   const isJobPost = candidate.folder === "jobs" && !/calendar|syllabus|notice|corrigendum/i.test(article.title);
   const jobPostingNode = isJobPost
     ? [
@@ -112,7 +124,7 @@ export function renderPostHtml(article, candidate, verification) {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: "https://biharresult.live/" },
-          { "@type": "ListItem", position: 2, name: candidate.breadcrumbName, item: `https://biharresult.live/${candidate.breadcrumbUrl}` },
+          { "@type": "ListItem", position: 2, name: breadcrumbName, item: `https://biharresult.live/${breadcrumbUrl}` },
           { "@type": "ListItem", position: 3, name: article.title, item: canonical }
         ]
       },
@@ -224,7 +236,7 @@ export function renderPostHtml(article, candidate, verification) {
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <ol>
       <li><a href="../../index.html">Home</a></li>
-      <li><a href="../../${escapeHtml(candidate.breadcrumbUrl)}">${escapeHtml(candidate.breadcrumbName)}</a></li>
+      <li><a href="../../${escapeHtml(breadcrumbUrl)}">${escapeHtml(breadcrumbName)}</a></li>
       <li>${escapeHtml(article.title)}</li>
     </ol>
   </nav>
