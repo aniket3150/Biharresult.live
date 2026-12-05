@@ -11,17 +11,17 @@
   ],
   "tags": [
     "Admit Card",
-    "ARMY"
+    "CISF"
   ],
   "status": "Admit Card Update",
   "lifecycleStatus": "UPCOMING",
-  "badge": "ARMY Official Update",
+  "badge": "CISF Official Update",
   "priority": true,
   "publishedDate": "2026-12-04",
   "updatedDate": "2026-12-05",
   "applicationDeadline": "2026-07-07",
-  "organization": "Indian Army / Defence Forces",
-  "shortName": "ARMY",
+  "organization": "Central Industrial Security Force (CISF)",
+  "shortName": "CISF",
   "state": "All India",
   "sector": "Defence",
   "qualification": "Medical / Nursing",
@@ -30,7 +30,7 @@
   "officialWebsite": "https://www.cisf.gov.in/assets/pdfs/2026/08/rectt_imp_not_pmsr_hindi.pdf",
   "keywords": [
     "CISF ASI Paramedical Staff Exam Date 2026",
-    "ARMY 2026",
+    "CISF 2026",
     "Admit Card",
     "All India Exams"
   ],
@@ -767,5 +767,5 @@
       ]
     }
   ],
-  "contentHash": "a0a4a5bd4d6c7e6d"
+  "contentHash": "22f2683beef65e1c"
 }

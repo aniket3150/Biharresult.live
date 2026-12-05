@@ -1,8 +1,101 @@
 {
   "schemaVersion": 2,
   "siteUrl": "https://biharresult.live",
-  "postCount": 120,
+  "postCount": 123,
   "posts": [
+    {
+      "id": "187",
+      "slug": "rbi-officers-grade-a-recruitment-2026-online-form",
+      "title": "RBI Officers Grade 'A' (General) Recruitment 2026 Online Form: 40 Posts, Apply by 24 Dec",
+      "summary": "Reserve Bank of India (RBI) Officers Grade 'A' (General) Recruitment 2026 (40 posts): Apply online at rbi.org.in by 24 December 2026 (6 PM). CBT exam on 18 January 2027.",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Apply Online",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "Last Date: 24 Dec",
+      "priority": true,
+      "publishedDate": "2026-12-05",
+      "updatedDate": "2026-12-05",
+      "organization": "Reserve Bank of India (RBI)",
+      "shortName": "RBI",
+      "state": "All India",
+      "sector": "Banking",
+      "qualification": "Post Graduate / Law",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/rbi-officers-grade-a-recruitment-2026-online-form.html",
+      "relativeUrl": "posts/jobs/rbi-officers-grade-a-recruitment-2026-online-form.html",
+      "keywords": [
+        "RBI Officers Grade A 2026",
+        "RBI Grade A Online Form",
+        "rbi.org.in",
+        "Banking Jobs",
+        "Latest Jobs"
+      ],
+      "contentHash": "0d34e016a3fe94bf"
+    },
+    {
+      "id": "186",
+      "slug": "crpf-tradesman-pioneer-pet-pst-admit-card-2026",
+      "title": "CRPF Tradesman & Pioneer PET/PST Admit Card 2026 Out: 9,195 Posts, Physical Test From 14 Dec",
+      "summary": "CRPF Constable Technical, Tradesmen & Pioneer PET/PST Admit Card 2026 released for 9,195 posts. Physical tests from 14 Dec 2026 to 13 Jan 2027. Download at rect.crpf.gov.in.",
+      "primaryCategory": "admit-cards",
+      "categories": [
+        "admit-cards"
+      ],
+      "status": "Admit Card Out",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
+      "badge": "PET From 14 Dec",
+      "priority": true,
+      "publishedDate": "2026-12-05",
+      "updatedDate": "2026-12-05",
+      "organization": "Central Reserve Police Force (CRPF)",
+      "shortName": "CRPF",
+      "state": "All India",
+      "sector": "Defence",
+      "qualification": "Check Official Notice",
+      "canonicalUrl": "https://biharresult.live/posts/admit-card/crpf-tradesman-pioneer-pet-pst-admit-card-2026.html",
+      "relativeUrl": "posts/admit-card/crpf-tradesman-pioneer-pet-pst-admit-card-2026.html",
+      "keywords": [
+        "CRPF Tradesman Admit Card 2026",
+        "CRPF PET PST Admit Card",
+        "9195 Posts",
+        "rect.crpf.gov.in",
+        "Admit Card"
+      ],
+      "contentHash": "47cf14e0cea11ff7"
+    },
+    {
+      "id": "185",
+      "slug": "up-police-si-recruitment-2026-online-form",
+      "title": "UP Police Sub Inspector (SI) Recruitment 2026 Online Form: 1,668 Posts, Apply From 5 Dec",
+      "summary": "UPPRPB UP Police Sub Inspector (SI) & Platoon Commander Recruitment 2026 (1,668 posts): Online form starts 5 December 2026 till 4 January 2027. Check fee, 21–28 age limit & OTR link.",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Apply Online",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "1,668 Posts Live",
+      "priority": true,
+      "publishedDate": "2026-12-05",
+      "updatedDate": "2026-12-05",
+      "organization": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
+      "shortName": "UPPRPB",
+      "state": "Uttar Pradesh",
+      "sector": "Police",
+      "qualification": "Graduate",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/up-police-si-recruitment-2026-online-form.html",
+      "relativeUrl": "posts/jobs/up-police-si-recruitment-2026-online-form.html",
+      "keywords": [
+        "UP Police SI Recruitment 2026",
+        "UP Police Sub Inspector Online Form",
+        "UPPRPB 1668 Posts",
+        "uppbpb.gov.in",
+        "Latest Jobs"
+      ],
+      "contentHash": "e32727c081775752"
+    },
     {
       "id": "184",
       "slug": "cisf-asi-paramedical-staff-2026",
@@ -14,13 +107,13 @@
       ],
       "status": "Admit Card Update",
       "lifecycleStatus": "UPCOMING",
-      "badge": "ARMY Official Update",
+      "badge": "CISF Official Update",
       "priority": true,
       "publishedDate": "2026-12-04",
       "updatedDate": "2026-12-05",
       "applicationDeadline": "2026-07-07",
-      "organization": "Indian Army / Defence Forces",
-      "shortName": "ARMY",
+      "organization": "Central Industrial Security Force (CISF)",
+      "shortName": "CISF",
       "state": "All India",
       "sector": "Defence",
       "qualification": "Medical / Nursing",
@@ -28,11 +121,11 @@
       "relativeUrl": "posts/admit-card/cisf-asi-paramedical-staff-2026.html",
       "keywords": [
         "CISF ASI Paramedical Staff Exam Date 2026",
-        "ARMY 2026",
+        "CISF 2026",
         "Admit Card",
         "All India Exams"
       ],
-      "contentHash": "a0a4a5bd4d6c7e6d"
+      "contentHash": "22f2683beef65e1c"
     },
     {
       "id": "183",
