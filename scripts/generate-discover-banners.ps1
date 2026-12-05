@@ -1,4 +1,4 @@
-Add-Type -AssemblyName System.Drawing
+﻿Add-Type -AssemblyName System.Drawing
 
 $outDir = Join-Path $PSScriptRoot "..\assets\banners"
 if (-not (Test-Path $outDir)) { New-Item -ItemType Directory -Path $outDir -Force | Out-Null }
@@ -99,3 +99,24 @@ New-DiscoverBanner -FileName "ssc-calendar-2027-discover.png" `
     -Line1 "SSC Exam Calendar 2027" `
     -Line2 "CGL, CHSL, MTS, GD & CPO" `
     -SubText "Complete 2027 Exam Windows, Qualification, Age Limit & ssc.gov.in OTR Guide"
+
+New-DiscoverBanner -FileName "up-police-si-2026-banner.png" `
+    -TopColorHex "#0f172a" -BottomColorHex "#1e3a8a" -AccentColorHex "#f59e0b" `
+    -BadgeText "UPPRPB VACANCY ALERT — 1,668 POSTS" `
+    -Line1 "UP Police SI Recruitment 2026" `
+    -Line2 "1,668 Posts | Apply Till 4 Jan" `
+    -SubText "Qualification: Graduation | Age: 21-28 Yrs | Fee: Rs 500/400 | uppbpb.gov.in"
+
+New-DiscoverBanner -FileName "rbi-grade-a-2026-banner.png" `
+    -TopColorHex "#14332b" -BottomColorHex "#065f46" -AccentColorHex "#fbbf24" `
+    -BadgeText "RBI BANKING JOB — 40 OFFICERS" `
+    -Line1 "RBI Officers Grade 'A' 2026" `
+    -Line2 "Online Form | Last Date 24 Dec" `
+    -SubText "Graduation 55% / PG 50% | Age: 21-28 Yrs | CBT Exam: 18 Jan 2027 | rbi.org.in"
+
+New-DiscoverBanner -FileName "bpsc-aedo-2026-banner.png" `
+    -TopColorHex "#3b0764" -BottomColorHex "#581c87" -AccentColorHex "#facc15" `
+    -BadgeText "BPSC BIHAR VACANCY — 935 POSTS" `
+    -Line1 "BPSC AEDO Recruitment 2026" `
+    -Line2 "935 Posts | No Interview | Fee Rs 100" `
+    -SubText "Apply Open: 1-31 Dec 2026 | Graduation | Prelims + Mains | bpsc.bihar.gov.in"

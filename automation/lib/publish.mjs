@@ -60,6 +60,33 @@ export function renderPostHtml(article, candidate, verification) {
   const today = todayIso();
   const kw = Array.isArray(article.keywords) ? article.keywords.join(", ") : candidate.category;
 
+  const isJobPost = candidate.folder === "jobs" && !/calendar|syllabus|notice|corrigendum/i.test(article.title);
+  const jobPostingNode = isJobPost
+    ? [
+        {
+          "@type": "JobPosting",
+          title: article.title,
+          description: article.metaDescription,
+          datePosted: candidate.publishedDate,
+          validThrough: new Date(Date.now() + 30 * 86400000).toISOString().slice(0, 10),
+          employmentType: "FULL_TIME",
+          hiringOrganization: {
+            "@type": "Organization",
+            name: verification.authority.name,
+            sameAs: verification.verifiedLinks?.officialWebsiteUrl || verification.officialUrl
+          },
+          jobLocation: {
+            "@type": "Place",
+            address: {
+              "@type": "PostalAddress",
+              addressRegion: verification.authority.state || "India",
+              addressCountry: "IN"
+            }
+          }
+        }
+      ]
+    : [];
+
   const schemaGraph = {
     "@context": "https://schema.org",
     "@graph": [
@@ -68,6 +95,7 @@ export function renderPostHtml(article, candidate, verification) {
         inLanguage: "en-IN",
         headline: article.title,
         description: article.metaDescription,
+        image: { "@type": "ImageObject", url: "https://biharresult.live/assets/og-banner.png", width: 1200, height: 630 },
         author: { "@type": "Organization", name: "BiharResult.Live" },
         publisher: {
           "@type": "Organization",
@@ -79,6 +107,7 @@ export function renderPostHtml(article, candidate, verification) {
         datePublished: candidate.publishedDate,
         dateModified: today
       },
+      ...jobPostingNode,
       {
         "@type": "BreadcrumbList",
         itemListElement: [
