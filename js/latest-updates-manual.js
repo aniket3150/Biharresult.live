@@ -1,6 +1,30 @@
 ﻿// Manual Latest Updates List for Homepage (100% Internal BiharResult.Live URLs)
 window.latestUpdatesManual = [
   {
+    title: "National Seeds Corporation (NSC) Recruitment 2026: 177 Posts Online Form (9 Dec – 8 Jan)",
+    url: "posts/jobs/nsc-various-posts-recruitment-2026-online-form.html",
+    updated: "2026-12-05",
+    date: "2026-12-05"
+  },
+  {
+    title: "UPSSSC Excise Constable PET Admit Card 2026 Out: 7–8 Dec Lucknow Schedule",
+    url: "posts/admit-card/upsssc-excise-constable-pet-admit-card-2026.html",
+    updated: "2026-12-05",
+    date: "2026-12-05"
+  },
+  {
+    title: "IBPS Clerk Mains 2026: 27 December Exam Date, 160-Question Pattern & Call Letter",
+    url: "posts/admit-card/ibps-clerk-mains-2026-exam-date-pattern-admit-card.html",
+    updated: "2026-12-05",
+    date: "2026-12-05"
+  },
+  {
+    title: "RRC NCR Prayagraj Group C & D Recruitment 2026 Online Form (Last Date 31 Dec)",
+    url: "posts/jobs/rrc-ncr-group-c-d-scouts-guides-recruitment-2026.html",
+    updated: "2026-12-05",
+    date: "2026-12-05"
+  },
+  {
     title: "Bihar Board 10th & 12th Final Admit Card 2027: Practical (11 Jan) & Theory (1 Feb / 17 Feb)",
     url: "posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html",
     updated: "2026-12-05",
@@ -19,33 +43,9 @@ window.latestUpdatesManual = [
     date: "2026-12-05"
   },
   {
-    title: "SSC Exam Calendar 2027: CGL, CHSL, MTS, GD Constable & OTR Registration Guide",
-    url: "posts/jobs/ssc-exam-calendar-2027-cgl-chsl-mts-gd-schedule.html",
-    updated: "2026-12-05",
-    date: "2026-12-05"
-  },
-  {
-    title: "NTA NEET UG 2027 Application Form, 720-Mark Pattern, Eligibility & Syllabus Guide",
-    url: "posts/admission/neet-ug-2027-application-form-eligibility-syllabus-exam-pattern.html",
-    updated: "2026-12-05",
-    date: "2026-12-05"
-  },
-  {
     title: "RBI Officers Grade 'A' Recruitment 2026 Online Form: 40 Posts (Last Date 24 Dec)",
     url: "posts/jobs/rbi-officers-grade-a-recruitment-2026-online-form.html",
     updated: "2026-12-05",
     date: "2026-12-05"
-  },
-  {
-    title: "BSEB Bihar D.El.Ed. Admission Online Form 2027–29: Apply by 10 December 2026",
-    url: "posts/admission/bihar-deled-joint-entrance-exam-2027-29-online-form.html",
-    updated: "2026-12-03",
-    date: "2026-12-03"
-  },
-  {
-    title: "CTET December 2026 Admit Card, Shift Timings (12–13 Dec) & Qualifying Marks Guide",
-    url: "posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html",
-    updated: "2026-12-04",
-    date: "2026-12-04"
   }
 ];

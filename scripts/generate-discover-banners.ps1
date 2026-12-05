@@ -120,3 +120,31 @@ New-DiscoverBanner -FileName "bpsc-aedo-2026-banner.png" `
     -Line1 "BPSC AEDO Recruitment 2026" `
     -Line2 "935 Posts | No Interview | Fee Rs 100" `
     -SubText "Apply Open: 1-31 Dec 2026 | Graduation | Prelims + Mains | bpsc.bihar.gov.in"
+
+New-DiscoverBanner -FileName "nsc-177-posts-2026-banner.png" `
+    -TopColorHex "#14532d" -BottomColorHex "#166534" -AccentColorHex "#facc15" `
+    -BadgeText "CENTRAL PSU JOB — 177 VACANCIES" `
+    -Line1 "NSC Recruitment 2026" `
+    -Line2 "177 Trainee & Officer Posts" `
+    -SubText "Apply: 9 Dec 2026 - 8 Jan 2027 | CBT: 21 Feb 2027 | indiaseeds.com"
+
+New-DiscoverBanner -FileName "rrc-ncr-2026-banner.png" `
+    -TopColorHex "#1e1b4b" -BottomColorHex "#3730a3" -AccentColorHex "#fbbf24" `
+    -BadgeText "RAILWAY RRC NCR PRAYAGRAJ" `
+    -Line1 "RRC NCR Group C & D 2026" `
+    -Line2 "Scouts & Guides Quota Form" `
+    -SubText "Last Date: 31 Dec 2026 | 10th / 12th / ITI | Fee Refundable | rrcpryj.org"
+
+New-DiscoverBanner -FileName "upsssc-excise-pet-2026-banner.png" `
+    -TopColorHex "#7c2d12" -BottomColorHex "#9a3412" -AccentColorHex "#fde047" `
+    -BadgeText "UPSSSC PET/PST ADMIT CARD OUT" `
+    -Line1 "UPSSSC Excise Constable" `
+    -Line2 "PET Admit Card 2026 (7-8 Dec)" `
+    -SubText "Lucknow Physical Test | Shift 1: 7 AM | Shift 2: 11 AM | upsssc.gov.in"
+
+New-DiscoverBanner -FileName "ibps-clerk-mains-2026-banner.png" `
+    -TopColorHex "#0c4a6e" -BottomColorHex "#0369a1" -AccentColorHex "#facc15" `
+    -BadgeText "IBPS BANKING MAINS — 27 DEC" `
+    -Line1 "IBPS Clerk Mains 2026" `
+    -Line2 "160 Questions | 200 Marks Pattern" `
+    -SubText "Exam Date: 27 Dec 2026 | 125 Mins | 0.25 Negative Marking | ibps.in"

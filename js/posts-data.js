@@ -1,5 +1,90 @@
 const postsData = [
   {
+    "id": 194,
+    "title": "IBPS Clerk Mains 2026 (CRP CSA-XVI): 27 December Exam Date, 160-Question Pattern & Call Letter",
+    "category": "Admit Card,Banking",
+    "status": "Exam 27 Dec",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "organization": "Institute of Banking Personnel Selection (IBPS)",
+    "shortName": "IBPS",
+    "state": "All India",
+    "url": "posts/admit-card/ibps-clerk-mains-2026-exam-date-pattern-admit-card.html",
+    "officialWebsite": "https://www.ibps.in/",
+    "badge": "Mains 27 Dec",
+    "priority": true,
+    "keywords": [
+      "IBPS Clerk Mains 2026",
+      "IBPS Clerk 27 December Exam",
+      "IBPS Clerk Mains Pattern",
+      "ibps.in",
+      "Admit Card"
+    ]
+  },
+  {
+    "id": 193,
+    "title": "UPSSSC Excise Constable (Aabkari Sipahi) PET Admit Card 2026 Out: 7–8 Dec Lucknow Schedule",
+    "category": "Admit Card,UPSSSC",
+    "status": "Admit Card Out",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "organization": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+    "shortName": "UPSSSC",
+    "state": "Uttar Pradesh",
+    "url": "posts/admit-card/upsssc-excise-constable-pet-admit-card-2026.html",
+    "officialWebsite": "https://upsssc.gov.in/",
+    "badge": "PET 7–8 Dec",
+    "priority": true,
+    "keywords": [
+      "UPSSSC Excise Constable PET Admit Card 2026",
+      "Aabkari Sipahi PET 2026",
+      "upsssc.gov.in",
+      "Admit Card"
+    ]
+  },
+  {
+    "id": 192,
+    "title": "RRC NCR Prayagraj Group C & D Recruitment 2026 Online Form: Apply by 31 December",
+    "category": "Latest Jobs,Railway",
+    "status": "Apply Online",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "organization": "Railway Recruitment Cell (RRC), North Central Railway",
+    "shortName": "RRC NCR",
+    "state": "Uttar Pradesh",
+    "url": "posts/jobs/rrc-ncr-group-c-d-scouts-guides-recruitment-2026.html",
+    "officialWebsite": "https://www.rrcpryj.org/",
+    "badge": "Last Date: 31 Dec",
+    "priority": true,
+    "keywords": [
+      "RRC NCR Group C D 2026",
+      "Railway Scouts Guides Quota",
+      "rrcpryj.org",
+      "Latest Jobs"
+    ]
+  },
+  {
+    "id": 191,
+    "title": "National Seeds Corporation (NSC) Recruitment 2026: 177 Posts Online Form (9 Dec – 8 Jan)",
+    "category": "Latest Jobs,All India Jobs",
+    "status": "Apply Online",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "organization": "National Seeds Corporation Limited (NSCL)",
+    "shortName": "NSC",
+    "state": "All India",
+    "url": "posts/jobs/nsc-various-posts-recruitment-2026-online-form.html",
+    "officialWebsite": "https://www.indiaseeds.com/",
+    "badge": "177 Posts Live",
+    "priority": true,
+    "keywords": [
+      "NSC Recruitment 2026",
+      "National Seeds Corporation 177 Posts",
+      "indiaseeds.com",
+      "Latest Jobs"
+    ]
+  },
+  {
     "id": 190,
     "title": "SSC Exam Calendar 2027: CGL, CHSL, MTS, GD Constable, CPO Eligibility & OTR Guide",
     "category": "Latest Jobs,SSC",
