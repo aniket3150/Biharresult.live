@@ -1,5 +1,72 @@
 const postsData = [
   {
+    "id": 190,
+    "title": "SSC Exam Calendar 2027: CGL, CHSL, MTS, GD Constable, CPO Eligibility & OTR Guide",
+    "category": "Latest Jobs,SSC",
+    "status": "2027 Calendar",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "organization": "Staff Selection Commission (SSC)",
+    "shortName": "SSC",
+    "state": "All India",
+    "url": "posts/jobs/ssc-exam-calendar-2027-cgl-chsl-mts-gd-schedule.html",
+    "officialWebsite": "https://ssc.gov.in/",
+    "badge": "SSC 2027 Guide",
+    "priority": true,
+    "keywords": [
+      "SSC Exam Calendar 2027",
+      "SSC CGL 2027",
+      "SSC CHSL 2027",
+      "SSC MTS 2027",
+      "SSC GD 2027",
+      "ssc.gov.in"
+    ]
+  },
+  {
+    "id": 189,
+    "title": "NTA NEET UG 2027 Application Form, Eligibility, Age Limit, 720-Mark Exam Pattern & Syllabus",
+    "category": "Admission,NEET",
+    "status": "2027 Guide",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "organization": "National Testing Agency (NTA)",
+    "shortName": "NTA NEET",
+    "state": "All India",
+    "url": "posts/admission/neet-ug-2027-application-form-eligibility-syllabus-exam-pattern.html",
+    "officialWebsite": "https://neet.nta.nic.in/",
+    "badge": "NEET UG 2027",
+    "priority": true,
+    "keywords": [
+      "NEET UG 2027 Application Form",
+      "NTA NEET 2027 Syllabus",
+      "NEET 2027 Exam Pattern",
+      "neet.nta.nic.in",
+      "Admission"
+    ]
+  },
+  {
+    "id": 188,
+    "title": "Bihar Board 10th & 12th Final Admit Card 2027, Practical & Theory Exam Schedule (BSEB)",
+    "category": "Admit Card,Bihar Board",
+    "status": "2027 Schedule Out",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "organization": "Bihar School Examination Board (BSEB)",
+    "shortName": "BSEB",
+    "state": "Bihar",
+    "url": "posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html",
+    "officialWebsite": "https://biharboardonline.bihar.gov.in/",
+    "badge": "Inter 1 Feb / Matric 17 Feb",
+    "priority": true,
+    "keywords": [
+      "Bihar Board 10th 12th Final Admit Card 2027",
+      "BSEB 2027 Exam Date",
+      "Bihar Board",
+      "Bihar Result",
+      "Admit Card"
+    ]
+  },
+  {
     "id": 187,
     "title": "RBI Officers Grade 'A' (General) Recruitment 2026 Online Form: 40 Posts, Apply by 24 Dec",
     "category": "Latest Jobs,Banking",
