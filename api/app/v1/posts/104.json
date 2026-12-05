@@ -39,11 +39,11 @@
     "Overview and Dates",
     "Vacancy Summary",
     "Eligibility, Pay and Fee",
-    "Selection Process",
-    "How to Apply",
+    "Selection Process (चयन प्रक्रिया)",
+    "How to Apply (आवेदन कैसे करें)",
     "Official Links",
     "Related Job Updates",
-    "Frequently Asked Questions"
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
   ],
   "quickActions": {
     "applyUrl": "https://bpsconline.bihar.gov.in/",
@@ -619,7 +619,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Selection Process"
+      "text": "Selection Process (चयन प्रक्रिया)"
     },
     {
       "type": "list",
@@ -650,7 +650,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Apply"
+      "text": "How to Apply (आवेदन कैसे करें)"
     },
     {
       "type": "list",
@@ -813,7 +813,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -889,5 +889,5 @@
       ]
     }
   ],
-  "contentHash": "7285a05632a561ac"
+  "contentHash": "874fb6602bee5397"
 }

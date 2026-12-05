@@ -35,7 +35,7 @@
   ],
   "sections": [
     "How to Find the Right Admission Notice",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -134,7 +134,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -213,5 +213,5 @@
       ]
     }
   ],
-  "contentHash": "5c84559bd558b42e"
+  "contentHash": "0db9c074d6a89e97"
 }

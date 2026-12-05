@@ -38,8 +38,8 @@
     "CTET December 2026 Exam Schedule & Pattern",
     "Paper 1 & Paper 2 Subject Distribution",
     "How to Download CTET December 2026 Admit Card",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "downloadUrl": "https://ctet.nic.in/",
@@ -98,46 +98,46 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "CBSE",
+          "text": "केंद्रीय माध्यमिक शिक्षा बोर्ड (CBSE)",
           "bold": true
         },
         {
-          "text": " dwara "
+          "text": " द्वारा "
         },
         {
           "text": "CTET December 2026",
           "bold": true
         },
         {
-          "text": " ka offline (OMR-based) exam "
+          "text": " की ऑफलाइन (OMR-आधारित) परीक्षा "
         },
         {
-          "text": "12 aur 13 December 2026",
+          "text": "12 और 13 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": " ko liya jayega. Exam City Intimation Slip pehle hi "
+          "text": " को आयोजित की जाएगी। परीक्षा शहर की जानकारी (Exam City Slip) "
         },
         {
           "text": "ctet.nic.in",
           "bold": true
         },
         {
-          "text": " par live ho chuki hai (dekhein: "
+          "text": " पर जारी हो चुकी है (देखें: "
         },
         {
           "text": "CTET City Slip Guide",
           "href": "https://biharresult.live/posts/admit-card/ctet-december-2026-exam-city-admit-card.html"
         },
         {
-          "text": "), aur final Admit Card exam date se lagbhag "
+          "text": "), तथा अंतिम एडमिट कार्ड परीक्षा तिथि से लगभग "
         },
         {
-          "text": "2 din pehle",
+          "text": "2 दिन पहले",
           "bold": true
         },
         {
-          "text": " download ke liye aata hai."
+          "text": " डाउनलोड के लिए उपलब्ध होगा।"
         }
       ]
     },
@@ -145,39 +145,39 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Shift Timing Yaad Rakhein:",
+          "text": "शिफ्ट का समय याद रखें:",
           "bold": true
         },
         {
           "text": " "
         },
         {
-          "text": "Paper II (Classes 6–8)",
+          "text": "Paper II (कक्षा 6–8)",
           "bold": true
         },
         {
-          "text": " pehle "
+          "text": " पहले "
         },
         {
-          "text": "Morning Shift (9:30 AM – 12:00 PM)",
+          "text": "सुबह की पाली (9:30 AM – 12:00 PM)",
           "bold": true
         },
         {
-          "text": " mein hoga, aur "
+          "text": " में होगा, और "
         },
         {
-          "text": "Paper I (Classes 1–5)",
+          "text": "Paper I (कक्षा 1–5)",
           "bold": true
         },
         {
           "text": " "
         },
         {
-          "text": "Afternoon Shift (2:30 PM – 5:00 PM)",
+          "text": "दोपहर की पाली (2:30 PM – 5:00 PM)",
           "bold": true
         },
         {
-          "text": " mein hoga. Koi Negative Marking nahi hai!"
+          "text": " में होगा। इसमें कोई नेगेटिव मार्किंग नहीं है!"
         }
       ]
     },
@@ -420,7 +420,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -506,7 +506,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -593,10 +593,14 @@
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक सरकारी वेबसाइट से करें।"
         }
       ]
     }
   ],
-  "contentHash": "140d5e7fa5b4d03a"
+  "contentHash": "90c9236da97d0f28"
 }

@@ -44,9 +44,9 @@
     "Important Links",
     "How To Proceed Safely",
     "Source References",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Priority Internal Links",
-    "Frequently Asked Questions"
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
   ],
   "quickActions": {
     "notificationUrl": "https://bpsc.bihar.gov.in/exam-calendar/",
@@ -712,7 +712,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -819,7 +819,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -882,5 +882,5 @@
       ]
     }
   ],
-  "contentHash": "7d7fcb8b073fa9c2"
+  "contentHash": "d03337de537598a2"
 }

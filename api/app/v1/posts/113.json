@@ -39,7 +39,7 @@
     "IBPS RRBs-XV Schedule (Regional Rural Banks)",
     "IBPS Public Sector Banks Schedule (PO, CSA/Clerk, SO)",
     "Important Application Guidelines",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -341,7 +341,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -395,5 +395,5 @@
       ]
     }
   ],
-  "contentHash": "ee7c89e91c326d56"
+  "contentHash": "7f06d6d422ad7306"
 }

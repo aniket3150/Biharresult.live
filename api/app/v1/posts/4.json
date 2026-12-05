@@ -35,7 +35,7 @@
   ],
   "sections": [
     "CSBC Recruitment Status",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -158,7 +158,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -231,5 +231,5 @@
       ]
     }
   ],
-  "contentHash": "0d4e7dffc4507c2d"
+  "contentHash": "2c804db4ef1c0333"
 }

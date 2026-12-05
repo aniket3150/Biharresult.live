@@ -34,13 +34,13 @@
     "70 Plus Ayushman Card"
   ],
   "sections": [
-    "Important Highlights",
-    "Important Dates",
-    "Eligibility & Key Requirements",
-    "Selection Process",
-    "How to Apply / Check Official Update",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Important Highlights (मुख्य जानकारी)",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
+    "Eligibility & Key Requirements (पात्रता मानदंड)",
+    "Selection Process (चयन प्रक्रिया)",
+    "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "applyUrl": "https://beneficiary.nha.gov.in/",
@@ -103,7 +103,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Highlights"
+      "text": "Important Highlights (मुख्य जानकारी)"
     },
     {
       "type": "table",
@@ -215,7 +215,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -242,7 +242,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Eligibility & Key Requirements"
+      "text": "Eligibility & Key Requirements (पात्रता मानदंड)"
     },
     {
       "type": "list",
@@ -268,7 +268,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Selection Process"
+      "text": "Selection Process (चयन प्रक्रिया)"
     },
     {
       "type": "list",
@@ -294,7 +294,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Apply / Check Official Update"
+      "text": "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)"
     },
     {
       "type": "list",
@@ -325,7 +325,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -356,7 +356,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -407,10 +407,14 @@
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक सरकारी वेबसाइट से करें।"
         }
       ]
     }
   ],
-  "contentHash": "73466651ff1747e3"
+  "contentHash": "1bfd64bfcfc7f94c"
 }

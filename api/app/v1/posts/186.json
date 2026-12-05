@@ -35,10 +35,10 @@
     "Admit Card"
   ],
   "sections": [
-    "Important Highlights",
-    "How to Download CRPF PET/PST Admit Card 2026 (Kaise Download Karein)",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Important Highlights (मुख्य जानकारी)",
+    "How to Download CRPF PET/PST Admit Card 2026 (एडमिट कार्ड कैसे डाउनलोड करें)",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "downloadUrl": "https://rect.crpf.gov.in/",
@@ -91,46 +91,46 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Central Reserve Police Force (CRPF)",
+          "text": "केंद्रीय रिजर्व पुलिस बल (CRPF)",
           "bold": true
         },
         {
-          "text": " ne "
+          "text": " ने "
         },
         {
           "text": "Constable (Technical, Tradesmen & Pioneer) Recruitment 2026",
           "bold": true
         },
         {
-          "text": " ke "
+          "text": " के "
         },
         {
-          "text": "9,195 posts",
+          "text": "9,195 पदों",
           "bold": true
         },
         {
-          "text": " ke liye "
+          "text": " के लिए "
         },
         {
           "text": "PET/PST e-Admit Card",
           "bold": true
         },
         {
-          "text": " jaari kar diya hai. Jo candidates written exam mein qualify ho chuke hain, wo ab "
+          "text": " जारी कर दिया है। लिखित परीक्षा (Written Exam) में सफल अभ्यर्थी अब "
         },
         {
           "text": "rect.crpf.gov.in",
           "bold": true
         },
         {
-          "text": " se apna physical test call letter download kar sakte hain. Physical test "
+          "text": " से अपना फिजिकल टेस्ट प्रवेश पत्र डाउनलोड कर सकते हैं। शारीरिक परीक्षा (PET/PST) "
         },
         {
-          "text": "14 December 2026",
+          "text": "14 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": " se shuru hoga."
+          "text": " से शुरू होगी।"
         }
       ]
     },
@@ -138,32 +138,32 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Zaroori Baat (Important):",
+          "text": "महत्वपूर्ण सूचना (Important):",
           "bold": true
         },
         {
-          "text": " Admit Card post (dak) se ghar nahi bheja jayega — ise sirf online download karna hoga. Apne e-Admit Card ka "
+          "text": " एडमिट कार्ड डाक (Post) द्वारा नहीं भेजा जाएगा — इसे केवल ऑनलाइन डाउनलोड करना होगा। परीक्षा केंद्र पर अपने e-Admit Card का "
         },
         {
-          "text": "clear color printout",
+          "text": "रंगीन प्रिंटआउट",
           "bold": true
         },
         {
-          "text": " aur ek "
+          "text": " और एक "
         },
         {
-          "text": "original government photo ID",
+          "text": "मूल सरकारी फोटो पहचान पत्र",
           "bold": true
         },
         {
-          "text": " (Aadhaar / PAN / Voter ID / Driving Licence) PET/PST center par zaroor le kar jayein."
+          "text": " (आधार कार्ड / पैन कार्ड / वोटर आईडी / ड्राइविंग लाइसेंस) अवश्य लेकर जाएँ।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Highlights"
+      "text": "Important Highlights (मुख्य जानकारी)"
     },
     {
       "type": "table",
@@ -172,7 +172,7 @@
           {
             "runs": [
               {
-                "text": "Conducting Force"
+                "text": "Conducting Force (भर्ती बोर्ड)"
               }
             ],
             "header": true
@@ -180,7 +180,7 @@
           {
             "runs": [
               {
-                "text": "Central Reserve Police Force (CRPF)"
+                "text": "केंद्रीय रिजर्व पुलिस बल (CRPF)"
               }
             ]
           }
@@ -189,7 +189,7 @@
           {
             "runs": [
               {
-                "text": "Post Name"
+                "text": "Post Name (पद का नाम)"
               }
             ],
             "header": true
@@ -206,7 +206,7 @@
           {
             "runs": [
               {
-                "text": "Total Vacancies"
+                "text": "Total Vacancies (कुल पद)"
               }
             ],
             "header": true
@@ -224,7 +224,7 @@
           {
             "runs": [
               {
-                "text": "PET/PST Schedule"
+                "text": "PET/PST Schedule (फिजिकल तिथि)"
               }
             ],
             "header": true
@@ -232,7 +232,7 @@
           {
             "runs": [
               {
-                "text": "14 December 2026 to 13 January 2027",
+                "text": "14 दिसंबर 2026 से 13 जनवरी 2027",
                 "bold": true
               }
             ]
@@ -242,7 +242,7 @@
           {
             "runs": [
               {
-                "text": "Official Website"
+                "text": "Official Website (आधिकारिक वेबसाइट)"
               }
             ],
             "header": true
@@ -260,7 +260,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Download CRPF PET/PST Admit Card 2026 (Kaise Download Karein)"
+      "text": "How to Download CRPF PET/PST Admit Card 2026 (एडमिट कार्ड कैसे डाउनलोड करें)"
     },
     {
       "type": "list",
@@ -268,50 +268,50 @@
       "items": [
         [
           {
-            "text": "Sabse pehle CRPF ke official recruitment portal "
+            "text": "सबसे पहले CRPF के आधिकारिक भर्ती पोर्टल "
           },
           {
             "text": "https://rect.crpf.gov.in/",
             "bold": true
           },
           {
-            "text": " par jayein."
+            "text": " पर जाएँ।"
           }
         ],
         [
           {
-            "text": "Homepage par "
+            "text": "होमपेज पर "
           },
           {
             "text": "\"Constable (Technical, Tradesmen & Pioneer) PET/PST Admit Card 2026\"",
             "bold": true
           },
           {
-            "text": " link par click karein."
+            "text": " लिंक पर क्लिक करें।"
           }
         ],
         [
           {
-            "text": "Apna "
+            "text": "अपना "
           },
           {
             "text": "User ID / Registration Number",
             "bold": true
           },
           {
-            "text": " aur "
+            "text": " और "
           },
           {
             "text": "Password / Date of Birth",
             "bold": true
           },
           {
-            "text": " daal kar login karein."
+            "text": " दर्ज करके लॉगिन करें।"
           }
         ],
         [
           {
-            "text": "Screen par aapka e-Admit Card khul jayega — apna PET/PST center ka address, date aur reporting time dhyan se check karein aur 2 clear printout nikal lein."
+            "text": "स्क्रीन पर आपका e-Admit Card खुल जाएगा — अपने PET/PST केंद्र का पता, तिथि और रिपोर्टिंग समय ध्यान से जाँचें और 2 साफ प्रिंटआउट निकाल लें।"
           }
         ]
       ]
@@ -319,7 +319,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -330,14 +330,14 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "CRPF ka physical test (PET/PST) "
+          "text": "CRPF की शारीरिक दक्षता एवं मानक परीक्षा (PET/PST) "
         },
         {
-          "text": "14 December 2026 se 13 January 2027",
+          "text": "14 दिसंबर 2026 से 13 जनवरी 2027",
           "bold": true
         },
         {
-          "text": " tak alag-alag centers par chalega."
+          "text": " तक आयोजित की जाएगी।"
         }
       ]
     },
@@ -350,21 +350,21 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Aap "
+          "text": "आप "
         },
         {
           "text": "rect.crpf.gov.in",
           "bold": true
         },
         {
-          "text": " par apna Registration Number / User ID aur Password / DOB daal kar aasani se admit card download kar sakte hain."
+          "text": " पर अपना Registration Number / User ID और Password / जन्म तिथि दर्ज करके एडमिट कार्ड डाउनलोड कर सकते हैं।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -433,10 +433,14 @@
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक सरकारी वेबसाइट से करें।"
         }
       ]
     }
   ],
-  "contentHash": "6468cc2c6c956f9a"
+  "contentHash": "00d6eeb3ddb33d37"
 }

@@ -38,13 +38,13 @@
   "sections": [
     "Overview",
     "Vacancies and Pay",
-    "Important Dates",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Eligibility and Application Fee",
     "Selection and Pay: Point by Point",
     "Apply Online",
     "Related Job Updates",
-    "Frequently Asked Questions",
-    "Frequently Asked Questions"
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
   ],
   "quickActions": {
     "applyUrl": "https://blasrecruit.in/",
@@ -308,7 +308,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -635,7 +635,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -679,7 +679,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -742,5 +742,5 @@
       ]
     }
   ],
-  "contentHash": "9c3b5b6d4da8ae56"
+  "contentHash": "196945cc402b12b1"
 }

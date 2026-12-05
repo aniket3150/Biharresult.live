@@ -38,13 +38,13 @@
   ],
   "sections": [
     "Overview",
-    "Important Dates",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Eligibility",
     "Vacancies and Selection",
-    "How to Apply",
-    "Frequently Asked Questions",
+    "How to Apply (आवेदन कैसे करें)",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Related Job Updates",
-    "Frequently Asked Questions"
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
   ],
   "quickActions": {
     "applyUrl": "https://bpbcc.bihar.gov.in/PageContents/Careers/19112026180820_0.pdf",
@@ -219,7 +219,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -364,7 +364,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Apply"
+      "text": "How to Apply (आवेदन कैसे करें)"
     },
     {
       "type": "list",
@@ -402,7 +402,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -581,7 +581,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -644,5 +644,5 @@
       ]
     }
   ],
-  "contentHash": "4fb45dce9bec5fb3"
+  "contentHash": "4f6fc65b69d56c71"
 }

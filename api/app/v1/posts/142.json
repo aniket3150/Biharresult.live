@@ -35,13 +35,13 @@
     "All India Exams"
   ],
   "sections": [
-    "Important Highlights",
-    "Important Dates",
-    "Application Fee",
-    "Eligibility & Key Requirements",
-    "How to Apply / Check Official Update",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Important Highlights (मुख्य जानकारी)",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
+    "Application Fee (आवेदन शुल्क)",
+    "Eligibility & Key Requirements (पात्रता मानदंड)",
+    "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "applyUrl": "https://examinationservices.nic.in/JeeMaink2027/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5",
@@ -105,15 +105,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Official source verified (https://examinationservices.nic.in/JeeMaink2027/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5). Always confirm final dates, fees, and eligibility directly on the official NTA portal.",
+          "text": "महत्वपूर्ण सूचना:",
           "bold": true
+        },
+        {
+          "text": " आधिकारिक स्रोत सत्यापित (https://examinationservices.nic.in/JeeMaink2027/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5)। आवेदन या डाउनलोड करने से पहले अंतिम तिथि, शुल्क और पात्रता मानदंड की पुष्टि "
+        },
+        {
+          "text": "NTA",
+          "bold": true
+        },
+        {
+          "text": " के आधिकारिक पोर्टल पर अवश्य करें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Highlights"
+      "text": "Important Highlights (मुख्य जानकारी)"
     },
     {
       "type": "table",
@@ -208,7 +218,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -337,7 +347,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Application Fee"
+      "text": "Application Fee (आवेदन शुल्क)"
     },
     {
       "type": "table",
@@ -398,7 +408,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Eligibility & Key Requirements"
+      "text": "Eligibility & Key Requirements (पात्रता मानदंड)"
     },
     {
       "type": "list",
@@ -406,7 +416,14 @@
       "items": [
         [
           {
-            "text": "Verify post-specific educational qualification, age limit, and relaxation rules directly in the official NTA notification."
+            "text": "पद के अनुसार शैक्षणिक योग्यता (Qualification), आयु सीमा (Age Limit) और आरक्षित वर्ग की छूट (पात्रता मानदंड) की पुष्टि "
+          },
+          {
+            "text": "NTA",
+            "bold": true
+          },
+          {
+            "text": " के आधिकारिक नोटिफिकेशन में अवश्य करें।"
           }
         ]
       ]
@@ -414,7 +431,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Apply / Check Official Update"
+      "text": "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)"
     },
     {
       "type": "list",
@@ -422,22 +439,43 @@
       "items": [
         [
           {
-            "text": "Visit the official NTA portal at https://examinationservices.nic.in/JeeMaink2027/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5."
+            "text": "सबसे पहले "
+          },
+          {
+            "text": "NTA",
+            "bold": true
+          },
+          {
+            "text": " के आधिकारिक पोर्टल "
+          },
+          {
+            "text": "https://examinationservices.nic.in/JeeMaink2027/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5",
+            "bold": true
+          },
+          {
+            "text": " पर जाएँ।"
           }
         ],
         [
           {
-            "text": "Open the latest recruitment/examination notice for NTA JEE Mains Session I Correction / Edit Form 2027."
+            "text": "होमपेज पर "
+          },
+          {
+            "text": "NTA JEE Mains Session I Correction / Edit Form 2027",
+            "bold": true
+          },
+          {
+            "text": " से संबंधित नवीनतम लिंक खोलें।"
           }
         ],
         [
           {
-            "text": "Read the official notification PDF carefully to confirm eligibility, dates, and fee requirements."
+            "text": "आधिकारिक नोटिफिकेशन PDF को ध्यान से पढ़ें और पात्रता मानदंड, अंतिम तिथि व शुल्क की पुष्टि करें।"
           }
         ],
         [
           {
-            "text": "Complete the online process using valid candidate credentials and save a copy of the confirmation receipt."
+            "text": "अपनी सही जानकारी व दस्तावेजों के साथ ऑनलाइन प्रक्रिया पूरी करें और भविष्य के लिए प्रिंटआउट सुरक्षित रखें।"
           }
         ]
       ]
@@ -445,7 +483,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -456,7 +494,21 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "All official notices, dates, and direct links are published by National Testing Agency (NTA) on https://examinationservices.nic.in/JeeMaink2027/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5."
+          "text": "सभी आधिकारिक सूचनाएँ, तिथियाँ और सीधे लिंक "
+        },
+        {
+          "text": "National Testing Agency (NTA)",
+          "bold": true
+        },
+        {
+          "text": " की आधिकारिक वेबसाइट "
+        },
+        {
+          "text": "https://examinationservices.nic.in/JeeMaink2027/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5",
+          "bold": true
+        },
+        {
+          "text": " पर प्रकाशित किए जाते हैं।"
         }
       ]
     },
@@ -469,7 +521,14 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by National Testing Agency (NTA) for eligible candidates (All India)."
+          "text": "यह आधिकारिक अपडेट "
+        },
+        {
+          "text": "National Testing Agency (NTA)",
+          "bold": true
+        },
+        {
+          "text": " द्वारा योग्य अभ्यर्थियों (All India) के लिए जारी किया गया है।"
         }
       ]
     },
@@ -482,14 +541,21 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "No. BiharResult.Live is an independent informational platform. Always confirm final deadlines and official notices on https://examinationservices.nic.in/JeeMaink2027/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5."
+          "text": "नहीं। BiharResult.Live एक स्वतंत्र सूचना पोर्टल है। अंतिम तिथियों और आधिकारिक सूचनाओं की पुष्टि सदैव "
+        },
+        {
+          "text": "https://examinationservices.nic.in/JeeMaink2027/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5",
+          "bold": true
+        },
+        {
+          "text": " पर करें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -561,10 +627,14 @@
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक सरकारी वेबसाइट से करें।"
         }
       ]
     }
   ],
-  "contentHash": "fe17a19313b47865"
+  "contentHash": "82e31f9ae28fb80b"
 }

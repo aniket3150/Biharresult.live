@@ -34,12 +34,12 @@
     "All India Exams"
   ],
   "sections": [
-    "Important Highlights",
-    "Important Dates",
-    "Eligibility & Key Requirements",
-    "How to Apply / Check Official Update",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Important Highlights (मुख्य जानकारी)",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
+    "Eligibility & Key Requirements (पात्रता मानदंड)",
+    "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "applyUrl": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
@@ -86,7 +86,18 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Official Authority (OFFICIAL) has invited applications under Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination for eligible candidates in all Indian states."
+          "text": "Official Authority (OFFICIAL)",
+          "bold": true
+        },
+        {
+          "text": " ने योग्य अभ्यर्थियों के लिए "
+        },
+        {
+          "text": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
+          "bold": true
+        },
+        {
+          "text": " हेतु ऑनलाइन आवेदन आमंत्रित किए हैं। पात्र उम्मीदवार नीचे महत्वपूर्ण तिथियाँ, पात्रता मानदंड, चयन प्रक्रिया और आधिकारिक आवेदन लिंक देख सकते हैं।"
         }
       ]
     },
@@ -94,15 +105,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Official source verified (http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf). Always confirm final dates, fees, and eligibility directly on the official OFFICIAL portal.",
+          "text": "महत्वपूर्ण सूचना:",
           "bold": true
+        },
+        {
+          "text": " आधिकारिक स्रोत सत्यापित (http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf)। आवेदन या डाउनलोड करने से पहले अंतिम तिथि, शुल्क और पात्रता मानदंड की पुष्टि "
+        },
+        {
+          "text": "OFFICIAL",
+          "bold": true
+        },
+        {
+          "text": " के आधिकारिक पोर्टल पर अवश्य करें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Highlights"
+      "text": "Important Highlights (मुख्य जानकारी)"
     },
     {
       "type": "table",
@@ -197,7 +218,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -241,7 +262,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Eligibility & Key Requirements"
+      "text": "Eligibility & Key Requirements (पात्रता मानदंड)"
     },
     {
       "type": "list",
@@ -249,7 +270,14 @@
       "items": [
         [
           {
-            "text": "Verify post-specific educational qualification, age limit, and relaxation rules directly in the official OFFICIAL notification."
+            "text": "पद के अनुसार शैक्षणिक योग्यता (Qualification), आयु सीमा (Age Limit) और आरक्षित वर्ग की छूट (पात्रता मानदंड) की पुष्टि "
+          },
+          {
+            "text": "OFFICIAL",
+            "bold": true
+          },
+          {
+            "text": " के आधिकारिक नोटिफिकेशन में अवश्य करें।"
           }
         ]
       ]
@@ -257,7 +285,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Apply / Check Official Update"
+      "text": "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)"
     },
     {
       "type": "list",
@@ -265,22 +293,43 @@
       "items": [
         [
           {
-            "text": "Visit the official OFFICIAL portal at http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf."
+            "text": "सबसे पहले "
+          },
+          {
+            "text": "OFFICIAL",
+            "bold": true
+          },
+          {
+            "text": " के आधिकारिक पोर्टल "
+          },
+          {
+            "text": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+            "bold": true
+          },
+          {
+            "text": " पर जाएँ।"
           }
         ],
         [
           {
-            "text": "Open the latest recruitment/examination notice for Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination."
+            "text": "होमपेज पर "
+          },
+          {
+            "text": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
+            "bold": true
+          },
+          {
+            "text": " से संबंधित नवीनतम लिंक खोलें।"
           }
         ],
         [
           {
-            "text": "Read the official notification PDF carefully to confirm eligibility, dates, and fee requirements."
+            "text": "आधिकारिक नोटिफिकेशन PDF को ध्यान से पढ़ें और पात्रता मानदंड, अंतिम तिथि व शुल्क की पुष्टि करें।"
           }
         ],
         [
           {
-            "text": "Complete the online process using valid candidate credentials and save a copy of the confirmation receipt."
+            "text": "अपनी सही जानकारी व दस्तावेजों के साथ ऑनलाइन प्रक्रिया पूरी करें और भविष्य के लिए प्रिंटआउट सुरक्षित रखें।"
           }
         ]
       ]
@@ -288,7 +337,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -299,7 +348,21 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "All official notices, dates, and direct links are published by Official Authority on http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf."
+          "text": "सभी आधिकारिक सूचनाएँ, तिथियाँ और सीधे लिंक "
+        },
+        {
+          "text": "Official Authority",
+          "bold": true
+        },
+        {
+          "text": " की आधिकारिक वेबसाइट "
+        },
+        {
+          "text": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+          "bold": true
+        },
+        {
+          "text": " पर प्रकाशित किए जाते हैं।"
         }
       ]
     },
@@ -312,7 +375,14 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Official Authority (OFFICIAL) for eligible candidates (All India)."
+          "text": "यह आधिकारिक अपडेट "
+        },
+        {
+          "text": "Official Authority (OFFICIAL)",
+          "bold": true
+        },
+        {
+          "text": " द्वारा योग्य अभ्यर्थियों (All India) के लिए जारी किया गया है।"
         }
       ]
     },
@@ -325,14 +395,21 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "No. BiharResult.Live is an independent informational platform. Always confirm final deadlines and official notices on http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf."
+          "text": "नहीं। BiharResult.Live एक स्वतंत्र सूचना पोर्टल है। अंतिम तिथियों और आधिकारिक सूचनाओं की पुष्टि सदैव "
+        },
+        {
+          "text": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+          "bold": true
+        },
+        {
+          "text": " पर करें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -383,10 +460,14 @@
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक सरकारी वेबसाइट से करें।"
         }
       ]
     }
   ],
-  "contentHash": "d17e6449683e9353"
+  "contentHash": "a6e6b524d2a106f1"
 }

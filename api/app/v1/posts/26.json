@@ -36,7 +36,7 @@
   ],
   "sections": [
     "Candidate Guidance",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -118,7 +118,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -185,5 +185,5 @@
       ]
     }
   ],
-  "contentHash": "3f7e2bdb37b24539"
+  "contentHash": "8c0104212a6e3ef7"
 }

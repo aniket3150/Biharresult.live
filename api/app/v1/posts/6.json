@@ -35,7 +35,7 @@
   ],
   "sections": [
     "Verified Notice Timeline",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -175,7 +175,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -248,5 +248,5 @@
       ]
     }
   ],
-  "contentHash": "ba534256379def13"
+  "contentHash": "1a420492079e20e3"
 }

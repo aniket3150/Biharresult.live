@@ -37,10 +37,10 @@
   ],
   "sections": [
     "Highlights",
-    "Important Dates",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Objection Fee",
     "How to Check Answer Key & Response Sheet",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Related Posts",
     "Official Links"
   ],
@@ -196,7 +196,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -363,7 +363,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -447,5 +447,5 @@
       ]
     }
   ],
-  "contentHash": "b7d304adac4cdaf3"
+  "contentHash": "072d4b31db7253fb"
 }

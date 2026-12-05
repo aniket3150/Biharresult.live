@@ -35,7 +35,7 @@
   ],
   "sections": [
     "Admit-Card Status",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -177,7 +177,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -250,5 +250,5 @@
       ]
     }
   ],
-  "contentHash": "e6453c74569a3bb3"
+  "contentHash": "126da7047311373a"
 }

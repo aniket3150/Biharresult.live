@@ -35,16 +35,16 @@
     "All India Exams"
   ],
   "sections": [
-    "Important Highlights",
-    "Important Dates",
-    "Application Fee",
-    "Age Limit",
-    "Vacancy Details",
-    "Eligibility & Key Requirements",
-    "Selection Process",
-    "How to Apply / Check Official Update",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Important Highlights (मुख्य जानकारी)",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
+    "Application Fee (आवेदन शुल्क)",
+    "Age Limit (आयु सीमा)",
+    "Vacancy Details (रिक्तियों का विवरण)",
+    "Eligibility & Key Requirements (पात्रता मानदंड)",
+    "Selection Process (चयन प्रक्रिया)",
+    "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "applyUrl": "https://upsconline.nic.in/",
@@ -91,7 +91,18 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Union Public Service Commission (UPSC) has invited applications under UPSC NDA / NA-I Online Form 2027 – Start for 394 Posts for eligible candidates in all Indian states. The notified closing date is 22 December 2026. Applicants should check the prescribed qualification (Army: Candidates must have passed Class 12 (Intermediate) from a recognized board.) before applying."
+          "text": "Union Public Service Commission (UPSC)",
+          "bold": true
+        },
+        {
+          "text": " ने योग्य अभ्यर्थियों के लिए "
+        },
+        {
+          "text": "UPSC NDA / NA-I Online Form 2027 – Start for 394 Posts",
+          "bold": true
+        },
+        {
+          "text": " हेतु ऑनलाइन आवेदन आमंत्रित किए हैं। पात्र उम्मीदवार नीचे महत्वपूर्ण तिथियाँ, पात्रता मानदंड, चयन प्रक्रिया और आधिकारिक आवेदन लिंक देख सकते हैं। The notified closing date is 22 December 2026. Applicants should check the prescribed qualification (Army: Candidates must have passed Class 12 (Intermediate) from a recognized board.) before applying."
         }
       ]
     },
@@ -99,15 +110,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Official source verified (https://upsconline.nic.in/). Always confirm final dates, fees, and eligibility directly on the official UPSC portal.",
+          "text": "महत्वपूर्ण सूचना:",
           "bold": true
+        },
+        {
+          "text": " आधिकारिक स्रोत सत्यापित (https://upsconline.nic.in/)। आवेदन या डाउनलोड करने से पहले अंतिम तिथि, शुल्क और पात्रता मानदंड की पुष्टि "
+        },
+        {
+          "text": "UPSC",
+          "bold": true
+        },
+        {
+          "text": " के आधिकारिक पोर्टल पर अवश्य करें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Highlights"
+      "text": "Important Highlights (मुख्य जानकारी)"
     },
     {
       "type": "table",
@@ -219,7 +240,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -331,7 +352,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Application Fee"
+      "text": "Application Fee (आवेदन शुल्क)"
     },
     {
       "type": "table",
@@ -409,7 +430,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Age Limit"
+      "text": "Age Limit (आयु सीमा)"
     },
     {
       "type": "table",
@@ -470,7 +491,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Vacancy Details"
+      "text": "Vacancy Details (रिक्तियों का विवरण)"
     },
     {
       "type": "table",
@@ -514,7 +535,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Eligibility & Key Requirements"
+      "text": "Eligibility & Key Requirements (पात्रता मानदंड)"
     },
     {
       "type": "list",
@@ -535,7 +556,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Selection Process"
+      "text": "Selection Process (चयन प्रक्रिया)"
     },
     {
       "type": "list",
@@ -551,7 +572,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Apply / Check Official Update"
+      "text": "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)"
     },
     {
       "type": "list",
@@ -564,17 +585,24 @@
         ],
         [
           {
-            "text": "Open the latest recruitment/examination notice for UPSC NDA / NA-I Online Form 2027 – Start."
+            "text": "होमपेज पर "
+          },
+          {
+            "text": "UPSC NDA / NA-I Online Form 2027 – Start",
+            "bold": true
+          },
+          {
+            "text": " से संबंधित नवीनतम लिंक खोलें।"
           }
         ],
         [
           {
-            "text": "Read the official notification PDF carefully to confirm eligibility, dates, and fee requirements."
+            "text": "आधिकारिक नोटिफिकेशन PDF को ध्यान से पढ़ें और पात्रता मानदंड, अंतिम तिथि व शुल्क की पुष्टि करें।"
           }
         ],
         [
           {
-            "text": "Complete the online process using valid candidate credentials and save a copy of the confirmation receipt."
+            "text": "अपनी सही जानकारी व दस्तावेजों के साथ ऑनलाइन प्रक्रिया पूरी करें और भविष्य के लिए प्रिंटआउट सुरक्षित रखें।"
           }
         ]
       ]
@@ -582,7 +610,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -606,7 +634,14 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Union Public Service Commission (UPSC) (UPSC) for eligible candidates (All India)."
+          "text": "यह आधिकारिक अपडेट "
+        },
+        {
+          "text": "Union Public Service Commission (UPSC) (UPSC)",
+          "bold": true
+        },
+        {
+          "text": " द्वारा योग्य अभ्यर्थियों (All India) के लिए जारी किया गया है।"
         }
       ]
     },
@@ -639,7 +674,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -690,10 +725,14 @@
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक सरकारी वेबसाइट से करें।"
         }
       ]
     }
   ],
-  "contentHash": "60cfd237397dd764"
+  "contentHash": "82d7a881edb796c8"
 }

@@ -38,7 +38,7 @@
   ],
   "sections": [
     "Exam Information",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -178,7 +178,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -251,5 +251,5 @@
       ]
     }
   ],
-  "contentHash": "df572cd73fff06a1"
+  "contentHash": "67716dd4a4f213c2"
 }

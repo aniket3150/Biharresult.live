@@ -34,11 +34,11 @@
     "Bihar Exams"
   ],
   "sections": [
-    "Important Highlights",
-    "Important Dates",
-    "Eligibility & Key Requirements",
-    "How to Apply / Check Official Update",
-    "Frequently Asked Questions",
+    "Important Highlights (मुख्य जानकारी)",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
+    "Eligibility & Key Requirements (पात्रता मानदंड)",
+    "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -95,7 +95,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Highlights"
+      "text": "Important Highlights (मुख्य जानकारी)"
     },
     {
       "type": "table",
@@ -190,7 +190,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -234,7 +234,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Eligibility & Key Requirements"
+      "text": "Eligibility & Key Requirements (पात्रता मानदंड)"
     },
     {
       "type": "list",
@@ -242,7 +242,14 @@
       "items": [
         [
           {
-            "text": "Verify post-specific educational qualification, age limit, and relaxation rules directly in the official BPSC notification."
+            "text": "पद के अनुसार शैक्षणिक योग्यता (Qualification), आयु सीमा (Age Limit) और आरक्षित वर्ग की छूट (पात्रता मानदंड) की पुष्टि "
+          },
+          {
+            "text": "BPSC",
+            "bold": true
+          },
+          {
+            "text": " के आधिकारिक नोटिफिकेशन में अवश्य करें।"
           }
         ]
       ]
@@ -250,7 +257,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Apply / Check Official Update"
+      "text": "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)"
     },
     {
       "type": "list",
@@ -281,7 +288,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -292,7 +299,21 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "All official notices, dates, and direct links are published by Bihar Public Service Commission (BPSC) on https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Kaagaz_20260502_160639877178_BPSC-20260502-zjmn51.pdf."
+          "text": "सभी आधिकारिक सूचनाएँ, तिथियाँ और सीधे लिंक "
+        },
+        {
+          "text": "Bihar Public Service Commission (BPSC)",
+          "bold": true
+        },
+        {
+          "text": " की आधिकारिक वेबसाइट "
+        },
+        {
+          "text": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Kaagaz_20260502_160639877178_BPSC-20260502-zjmn51.pdf",
+          "bold": true
+        },
+        {
+          "text": " पर प्रकाशित किए जाते हैं।"
         }
       ]
     },
@@ -305,7 +326,14 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Bihar Public Service Commission (BPSC) (BPSC) for eligible candidates (Bihar)."
+          "text": "यह आधिकारिक अपडेट "
+        },
+        {
+          "text": "Bihar Public Service Commission (BPSC) (BPSC)",
+          "bold": true
+        },
+        {
+          "text": " द्वारा योग्य अभ्यर्थियों (Bihar) के लिए जारी किया गया है।"
         }
       ]
     },
@@ -318,7 +346,14 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "No. BiharResult.Live is an independent educational information portal. Always confirm final deadlines and official notices on https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Kaagaz_20260502_160639877178_BPSC-20260502-zjmn51.pdf."
+          "text": "नहीं। BiharResult.Live एक स्वतंत्र सूचना पोर्टल है। अंतिम तिथियों और आधिकारिक सूचनाओं की पुष्टि सदैव "
+        },
+        {
+          "text": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Kaagaz_20260502_160639877178_BPSC-20260502-zjmn51.pdf",
+          "bold": true
+        },
+        {
+          "text": " पर करें।"
         }
       ]
     },
@@ -348,5 +383,5 @@
       ]
     }
   ],
-  "contentHash": "8c5ecc9d8ab8b7b2"
+  "contentHash": "837634695cec7338"
 }

@@ -35,10 +35,10 @@
     "Latest Jobs"
   ],
   "sections": [
-    "Important Dates & Fee",
-    "Vacancy Details (Total: 40 Posts) & Eligibility",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Important Dates & Application Fee (महत्वपूर्ण तिथियाँ व शुल्क)",
+    "Vacancy Details (रिक्तियाँ) & Eligibility Criteria (पात्रता मानदंड)",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "applyUrl": "https://www.rbi.org.in/",
@@ -97,32 +97,32 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Reserve Bank of India (RBI)",
+          "text": "भारतीय रिजर्व बैंक (RBI)",
           "bold": true
         },
         {
-          "text": " ne "
+          "text": " ने "
         },
         {
           "text": "40 Officers in Grade 'A' (Direct Recruit – General)",
           "bold": true
         },
         {
-          "text": " posts (Advt. No. RBISB/DA/03/2026-27) ke liye online application start kar diya hai. Eligible Graduate aur Post-Graduate candidates "
+          "text": " पदों (विज्ञापन संख्या RBISB/DA/03/2026-27) के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। योग्य स्नातक (Graduate) एवं स्नातकोत्तर (Post-Graduate) अभ्यर्थी "
         },
         {
           "text": "rbi.org.in",
           "bold": true
         },
         {
-          "text": " par "
+          "text": " पर "
         },
         {
-          "text": "24 December 2026 (shaam 6:00 baje)",
+          "text": "24 दिसंबर 2026 (शाम 6:00 बजे)",
           "bold": true
         },
         {
-          "text": " tak online apply kar sakte hain."
+          "text": " तक ऑनलाइन आवेदन कर सकते हैं।"
         }
       ]
     },
@@ -130,32 +130,32 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Quick Schedule Alert:",
+          "text": "महत्वपूर्ण समय-सारणी:",
           "bold": true
         },
         {
-          "text": " Online form aur edit window "
+          "text": " ऑनलाइन फॉर्म और संशोधन विंडो "
         },
         {
-          "text": "24 December 2026 ko shaam 6:00 baje",
+          "text": "24 दिसंबर 2026 को शाम 6:00 बजे",
           "bold": true
         },
         {
-          "text": " band ho jayegi. Online CBT exam "
+          "text": " बंद हो जाएगी। ऑनलाइन CBT परीक्षा "
         },
         {
-          "text": "18 January 2027",
+          "text": "18 जनवरी 2027",
           "bold": true
         },
         {
-          "text": " ko hoga, isliye last date ka wait na karein."
+          "text": " को आयोजित की जाएगी।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates & Fee"
+      "text": "Important Dates & Application Fee (महत्वपूर्ण तिथियाँ व शुल्क)"
     },
     {
       "type": "table",
@@ -164,7 +164,7 @@
           {
             "runs": [
               {
-                "text": "Online Apply Start Date"
+                "text": "Online Apply Start Date (आवेदन प्रारंभ)"
               }
             ],
             "header": true
@@ -172,7 +172,7 @@
           {
             "runs": [
               {
-                "text": "4 December 2026"
+                "text": "4 दिसंबर 2026"
               }
             ]
           }
@@ -181,7 +181,7 @@
           {
             "runs": [
               {
-                "text": "Last Date to Apply & Pay Fee"
+                "text": "Last Date to Apply & Pay Fee (अंतिम तिथि)"
               }
             ],
             "header": true
@@ -189,7 +189,7 @@
           {
             "runs": [
               {
-                "text": "24 December 2026 (up to 6:00 PM)",
+                "text": "24 दिसंबर 2026 (शाम 6:00 बजे तक)",
                 "bold": true
               }
             ]
@@ -199,7 +199,7 @@
           {
             "runs": [
               {
-                "text": "Online CBT Exam Date"
+                "text": "Online CBT Exam Date (परीक्षा तिथि)"
               }
             ],
             "header": true
@@ -207,7 +207,7 @@
           {
             "runs": [
               {
-                "text": "18 January 2027",
+                "text": "18 जनवरी 2027",
                 "bold": true
               }
             ]
@@ -252,7 +252,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Vacancy Details (Total: 40 Posts) & Eligibility"
+      "text": "Vacancy Details (रिक्तियाँ) & Eligibility Criteria (पात्रता मानदंड)"
     },
     {
       "type": "list",
@@ -260,7 +260,7 @@
       "items": [
         [
           {
-            "text": "Category Breakdown:",
+            "text": "श्रेणी-वार पद (कुल 40 पद):",
             "bold": true
           },
           {
@@ -299,60 +299,53 @@
             "bold": true
           },
           {
-            "text": " (Kul "
-          },
-          {
-            "text": "40 Posts",
-            "bold": true
-          },
-          {
-            "text": ")."
+            "text": "।"
           }
         ],
         [
           {
-            "text": "Age Limit (1 December 2026 ke anusar):",
+            "text": "आयु सीमा (1 दिसंबर 2026 के अनुसार):",
             "bold": true
           },
           {
-            "text": " Umar "
+            "text": " आयु "
           },
           {
-            "text": "21 se 28 saal",
+            "text": "21 से 28 वर्ष",
             "bold": true
           },
           {
-            "text": " ke beech honi chahiye (Janm 02/12/1998 se 01/12/2005 ke beech; reserved categories ko government rules ke mutabik relaxation milega)."
+            "text": " के बीच होनी चाहिए (जन्म 02/12/1998 से 01/12/2005 के बीच; आरक्षित वर्गों को नियमानुसार छूट मिलेगी)।"
           }
         ],
         [
           {
-            "text": "Qualification:",
+            "text": "शैक्षणिक योग्यता (Qualification):",
             "bold": true
           },
           {
-            "text": " Kisi bhi discipline mein Graduation kam se kam "
+            "text": " किसी भी विषय में न्यूनतम "
           },
           {
-            "text": "55% marks",
+            "text": "55% अंकों",
             "bold": true
           },
           {
-            "text": " ke saath (SC/ST/PwBD ke liye 45%), "
+            "text": " के साथ स्नातक (SC/ST/PwBD के लिए 45%), "
           },
           {
-            "text": "YA",
+            "text": "या",
             "bold": true
           },
           {
-            "text": " Post-Graduate degree kam se kam "
+            "text": " न्यूनतम "
           },
           {
-            "text": "50% marks",
+            "text": "50% अंकों",
             "bold": true
           },
           {
-            "text": " ke saath."
+            "text": " के साथ स्नातकोत्तर (Post-Graduate) डिग्री।"
           }
         ]
       ]
@@ -360,7 +353,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -371,21 +364,21 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Form bharne ki last date "
+          "text": "ऑनलाइन आवेदन की अंतिम तिथि "
         },
         {
-          "text": "24 December 2026 (6:00 PM)",
+          "text": "24 दिसंबर 2026 (शाम 6:00 बजे)",
           "bold": true
         },
         {
-          "text": " hai aur online CBT exam "
+          "text": " है और CBT परीक्षा "
         },
         {
-          "text": "18 January 2027",
+          "text": "18 जनवरी 2027",
           "bold": true
         },
         {
-          "text": " ko hoga."
+          "text": " को होगी।"
         }
       ]
     },
@@ -398,21 +391,21 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Graduate (55% marks; SC/ST/PwBD ke liye 45%) ya Post-Graduate (50% marks) candidates jinki umar "
+          "text": "न्यूनतम 55% अंकों के साथ स्नातक (SC/ST/PwBD के लिए 45%) या 50% अंकों के साथ स्नातकोत्तर अभ्यर्थी जिनकी आयु "
         },
         {
-          "text": "1 December 2026 ko 21–28 saal",
+          "text": "1 दिसंबर 2026 को 21–28 वर्ष",
           "bold": true
         },
         {
-          "text": " hai, wo apply kar sakte hain."
+          "text": " है, आवेदन के पात्र हैं।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -499,10 +492,14 @@
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक सरकारी वेबसाइट से करें।"
         }
       ]
     }
   ],
-  "contentHash": "4cf53e794bc83fb9"
+  "contentHash": "97374fbbf0971922"
 }

@@ -36,7 +36,7 @@
   ],
   "sections": [
     "Verified Exam Information",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -184,7 +184,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -263,5 +263,5 @@
       ]
     }
   ],
-  "contentHash": "79745708861233b9"
+  "contentHash": "8c8a703e44dd5ebb"
 }

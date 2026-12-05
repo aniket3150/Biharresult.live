@@ -38,18 +38,18 @@
   ],
   "sections": [
     "Recruitment Overview",
-    "Important Dates",
-    "Vacancy Details",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
+    "Vacancy Details (रिक्तियों का विवरण)",
     "Educational Qualification",
     "Age Limit (As of 1 August 2026)",
     "Application Fee and Salary",
     "Selection Process and Exam Pattern",
     "Documents and Application Steps",
-    "How to Apply",
+    "How to Apply (आवेदन कैसे करें)",
     "Official Links",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Related Job Updates",
-    "Frequently Asked Questions"
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
   ],
   "quickActions": {
     "applyUrl": "https://bpsconline.bihar.gov.in/",
@@ -231,7 +231,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -339,7 +339,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Vacancy Details"
+      "text": "Vacancy Details (रिक्तियों का विवरण)"
     },
     {
       "type": "table",
@@ -855,7 +855,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Apply"
+      "text": "How to Apply (आवेदन कैसे करें)"
     },
     {
       "type": "list",
@@ -974,7 +974,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -1072,7 +1072,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -1135,5 +1135,5 @@
       ]
     }
   ],
-  "contentHash": "1ac769ccd546e3ac"
+  "contentHash": "b8363bf6e8bcfc42"
 }

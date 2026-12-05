@@ -37,7 +37,7 @@
   "sections": [
     "Important Dates & Shift Timings",
     "How to Check City Slip & Admit Card (When Released)",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -282,7 +282,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -342,5 +342,5 @@
       ]
     }
   ],
-  "contentHash": "77d57af6f9fee6c3"
+  "contentHash": "dbdf4e8bd07e629b"
 }

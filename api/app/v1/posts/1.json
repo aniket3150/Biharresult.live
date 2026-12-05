@@ -37,7 +37,7 @@
   ],
   "sections": [
     "Result Details",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -179,7 +179,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -252,5 +252,5 @@
       ]
     }
   ],
-  "contentHash": "3491810bbff2fa44"
+  "contentHash": "fc43c6323108bf4f"
 }

@@ -38,7 +38,7 @@
     "Result Summary",
     "How to View the STET 2025 Result",
     "Official Link",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Browse More in This Topic",
     "Related Posts"
   ],
@@ -255,7 +255,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "paragraph",
@@ -387,5 +387,5 @@
       ]
     }
   ],
-  "contentHash": "4974b6a7e337195c"
+  "contentHash": "466083a8b3e38e1b"
 }

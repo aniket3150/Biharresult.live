@@ -38,7 +38,7 @@
   "sections": [
     "Major UPSC 2027 Exam Dates",
     "How to Download Official UPSC Calendar PDF",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -367,7 +367,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -440,5 +440,5 @@
       ]
     }
   ],
-  "contentHash": "d41715fb09dd1207"
+  "contentHash": "af0b2980f069b5dd"
 }

@@ -39,13 +39,13 @@
   ],
   "sections": [
     "Highlights",
-    "Important Dates",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Post Details",
-    "Eligibility Criteria",
-    "Application Fee",
-    "Selection Process",
+    "Eligibility Criteria (पात्रता मानदंड)",
+    "Application Fee (आवेदन शुल्क)",
+    "Selection Process (चयन प्रक्रिया)",
     "How to Check Exam Date and Official Notices",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Related Posts",
     "Official Links"
   ],
@@ -270,7 +270,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -439,7 +439,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Eligibility Criteria"
+      "text": "Eligibility Criteria (पात्रता मानदंड)"
     },
     {
       "type": "list",
@@ -486,7 +486,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Application Fee"
+      "text": "Application Fee (आवेदन शुल्क)"
     },
     {
       "type": "table",
@@ -564,7 +564,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Selection Process"
+      "text": "Selection Process (चयन प्रक्रिया)"
     },
     {
       "type": "list",
@@ -654,7 +654,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -769,5 +769,5 @@
       ]
     }
   ],
-  "contentHash": "f8708164f2b45d80"
+  "contentHash": "f74fd09267167a9c"
 }

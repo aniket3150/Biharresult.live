@@ -38,14 +38,14 @@
   ],
   "sections": [
     "Highlights",
-    "Important Dates",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Vacancy Breakdown",
-    "Application Fee",
-    "Age Limit",
-    "Eligibility Criteria",
-    "Selection Process",
+    "Application Fee (आवेदन शुल्क)",
+    "Age Limit (आयु सीमा)",
+    "Eligibility Criteria (पात्रता मानदंड)",
+    "Selection Process (चयन प्रक्रिया)",
     "How to Apply (Application Closed)",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Related Posts",
     "Official Links"
   ],
@@ -241,7 +241,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -497,7 +497,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Application Fee"
+      "text": "Application Fee (आवेदन शुल्क)"
     },
     {
       "type": "table",
@@ -532,7 +532,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Age Limit"
+      "text": "Age Limit (आयु सीमा)"
     },
     {
       "type": "table",
@@ -618,7 +618,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Eligibility Criteria"
+      "text": "Eligibility Criteria (पात्रता मानदंड)"
     },
     {
       "type": "table",
@@ -746,7 +746,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Selection Process"
+      "text": "Selection Process (चयन प्रक्रिया)"
     },
     {
       "type": "list",
@@ -836,7 +836,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -970,5 +970,5 @@
       ]
     }
   ],
-  "contentHash": "5ae1b84b94001afd"
+  "contentHash": "e61f6d799126c2a7"
 }

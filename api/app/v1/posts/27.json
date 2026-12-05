@@ -36,8 +36,8 @@
   "sections": [
     "UPTET 2026 Important Dates",
     "Test Papers",
-    "How to Apply",
-    "Frequently Asked Questions",
+    "How to Apply (आवेदन कैसे करें)",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -221,7 +221,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Apply"
+      "text": "How to Apply (आवेदन कैसे करें)"
     },
     {
       "type": "list",
@@ -252,7 +252,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -394,5 +394,5 @@
       ]
     }
   ],
-  "contentHash": "a30dae0321436367"
+  "contentHash": "c6a18c6e4b92049f"
 }

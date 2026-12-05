@@ -36,7 +36,7 @@
   ],
   "sections": [
     "Recruitment Summary",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -256,7 +256,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -398,5 +398,5 @@
       ]
     }
   ],
-  "contentHash": "f47268c45feee183"
+  "contentHash": "ff0b6fa947fc8a80"
 }

@@ -39,8 +39,8 @@
     "Bihar Polytechnic Syllabus and Test Pattern 2026",
     "How Candidates Downloaded the 2026 Admit Card",
     "Official DCECE 2026 Notices and Current Updates",
-    "Frequently Asked Questions",
-    "Frequently Asked Questions"
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
   ],
   "quickActions": {
     "notificationUrl": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_DCECE26_04.pdf",
@@ -1005,7 +1005,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -1049,7 +1049,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -1112,5 +1112,5 @@
       ]
     }
   ],
-  "contentHash": "6ced5a5194ecc9ad"
+  "contentHash": "f0263a8df668b892"
 }

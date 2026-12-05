@@ -40,8 +40,8 @@
     "Minimum Qualifying Marks",
     "Subject-Wise Syllabus (Class 10 / Matric Standard)",
     "Documents Required for Bihar D.El.Ed. 2027 Form & Counselling",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "applyUrl": "https://deledregistration.cbrt.co.in/",
@@ -100,21 +100,21 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Agar aap "
+          "text": "यदि आप "
         },
         {
-          "text": "BSEB Bihar D.El.Ed. Joint Entrance Exam 2027 (Session 2027–29)",
+          "text": "BSEB Bihar D.El.Ed. Joint Entrance Exam 2027 (सत्र 2027–29)",
           "bold": true
         },
         {
-          "text": " ki taiyari kar rahe hain, toh yahan aapko poora subject-wise syllabus, 120-question CBT exam pattern, passing marks aur zaroori documents ki list mil jayegi. Agar aapne abhi tak form nahi bhara hai, toh "
+          "text": " की तैयारी कर रहे हैं, तो यहाँ संपूर्ण विषय-वार सिलेबस, 120 प्रश्नों का CBT परीक्षा पैटर्न, न्यूनतम उत्तीर्णांक (Qualifying Marks) और आवश्यक दस्तावेजों की पूरी सूची हिन्दी में दी गई है। यदि आपने अभी तक आवेदन नहीं किया है, तो "
         },
         {
-          "text": "Bihar D.El.Ed. 2027–29 Online Form (Last Date: 10 Dec 2026)",
+          "text": "Bihar D.El.Ed. 2027–29 Online Form (अंतिम तिथि: 10 दिसंबर 2026)",
           "href": "https://biharresult.live/posts/admission/bihar-deled-joint-entrance-exam-2027-29-online-form.html"
         },
         {
-          "text": " zaroor dekhein."
+          "text": " अवश्य देखें।"
         }
       ]
     },
@@ -122,32 +122,32 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Bada Fayda (No Negative Marking):",
+          "text": "बड़ा लाभ (No Negative Marking):",
           "bold": true
         },
         {
-          "text": " Bihar D.El.Ed. CBT exam mein "
+          "text": " बिहार D.El.Ed. CBT परीक्षा में "
         },
         {
-          "text": "koi Negative Marking nahi hoti",
+          "text": "कोई नेगेटिव मार्किंग नहीं होती",
           "bold": true
         },
         {
-          "text": ". Isliye "
+          "text": "। इसलिए "
         },
         {
-          "text": "150 minutes (2 ghante 30 minute)",
+          "text": "150 मिनट (2 घंटे 30 मिनट)",
           "bold": true
         },
         {
-          "text": " mein poore "
+          "text": " में सभी "
         },
         {
-          "text": "120 questions",
+          "text": "120 प्रश्न",
           "bold": true
         },
         {
-          "text": " zaroor attempt karein taaki Government DIET college seat milne ke chances badh jayein."
+          "text": " अवश्य हल करें ताकि सरकारी DIET कॉलेज की सीट मिलने की संभावना बढ़े।"
         }
       ]
     },
@@ -532,7 +532,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -624,7 +624,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -711,10 +711,14 @@
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक सरकारी वेबसाइट से करें।"
         }
       ]
     }
   ],
-  "contentHash": "d98158438e3f7cb3"
+  "contentHash": "087214b2b8c79af5"
 }

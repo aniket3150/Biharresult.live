@@ -38,8 +38,8 @@
     "BPSC AEDO 2026 Selection Process (3 Stages)",
     "BPSC AEDO Mains Exam Pattern",
     "Detailed Topic-Wise Syllabus",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "officialUrl": "https://www.bpsc.bihar.gov.in/",
@@ -96,25 +96,25 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Bihar Public Service Commission (BPSC)",
+          "text": "बिहार लोक सेवा आयोग (BPSC)",
           "bold": true
         },
         {
-          "text": " ne "
+          "text": " ने "
         },
         {
-          "text": "935 Assistant Education Development Officer (AEDO)",
+          "text": "935 सहायक शिक्षा विकास पदाधिकारी (AEDO)",
           "bold": true
         },
         {
-          "text": " posts (Advt. No. 16/2026) ke liye online form shuru kar diya hai. Neeche aapko Prelims aur Mains ka poora exam pattern, 1/3rd negative marking rule aur topic-wise syllabus aasan bhasha mein diya gaya hai. Apply karne ke liye "
+          "text": " पदों (विज्ञापन संख्या 16/2026) के लिए ऑनलाइन आवेदन आमंत्रित किए हैं। नीचे प्रारंभिक (Prelims) एवं मुख्य परीक्षा (Mains) का संपूर्ण पैटर्न, 1/3 नेगेटिव मार्किंग नियम और विषय-वार सिलेबस सरल हिन्दी में दिया गया है। आवेदन करने के लिए "
         },
         {
-          "text": "BPSC AEDO 2026 Online Form page",
+          "text": "BPSC AEDO 2026 Online Form पेज",
           "href": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html"
         },
         {
-          "text": " par jayein."
+          "text": " देखें।"
         }
       ]
     },
@@ -122,32 +122,32 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Selection Ki Khaas Baat:",
+          "text": "चयन प्रक्रिया की मुख्य बात:",
           "bold": true
         },
         {
-          "text": " BPSC AEDO 2026 mein "
+          "text": " BPSC AEDO 2026 में "
         },
         {
-          "text": "KOI Interview nahi hoga",
+          "text": "कोई साक्षात्कार (Interview) नहीं होगा",
           "bold": true
         },
         {
-          "text": ". Prelims sirf screening test hai — aapka final selection sirf "
+          "text": "। प्रारंभिक परीक्षा केवल स्क्रीनिंग टेस्ट है — अंतिम मेरिट सूची केवल "
         },
         {
           "text": "Mains Paper II (General Studies) + Paper III (General Aptitude)",
           "bold": true
         },
         {
-          "text": " ke marks se hoga, aur har galat jawab par "
+          "text": " के अंकों पर बनेगी, और प्रत्येक गलत उत्तर पर "
         },
         {
-          "text": "1/3rd (0.33) negative marking",
+          "text": "1/3 (0.33) अंक",
           "bold": true
         },
         {
-          "text": " kategi."
+          "text": " काटे जाएँगे।"
         }
       ]
     },
@@ -454,7 +454,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -526,7 +526,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -613,10 +613,14 @@
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक सरकारी वेबसाइट से करें।"
         }
       ]
     }
   ],
-  "contentHash": "0eeb7a17c52b97e5"
+  "contentHash": "2e1e68ad55ec06c5"
 }

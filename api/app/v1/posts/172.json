@@ -39,13 +39,13 @@
     "Uttar Pradesh"
   ],
   "sections": [
-    "Important Highlights",
-    "Eligibility Criteria",
+    "Important Highlights (मुख्य जानकारी)",
+    "Eligibility Criteria (पात्रता मानदंड)",
     "Documents & Details Required for Aadhaar e-KYC",
     "How to Complete UP Free Tablet e-KYC via DigiShakti & MeriPehchaan",
     "What to Do If Your Record Is Not Found or e-KYC Fails?",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "officialUrl": "https://digishakti.up.gov.in/",
@@ -103,28 +103,28 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Uttar Pradesh Sarkar ki "
+          "text": "उत्तर प्रदेश सरकार द्वारा संचालित "
         },
         {
           "text": "UP Free Tablet / Smartphone Yojana",
           "bold": true
         },
         {
-          "text": " (jiska official naam "
+          "text": " (आधिकारिक नाम: "
         },
         {
-          "text": "Swami Vivekananda Yuva Sashaktikaran Yojana",
+          "text": "स्वामी विवेकानंद युवा सशक्तिकरण योजना",
           "bold": true
         },
         {
-          "text": " hai, aur students ise UP Free Tablet / Laptop Yojana ke naam se bhi search karte hain) ka official portal "
+          "text": ") का आधिकारिक पोर्टल "
         },
         {
           "text": "DigiShakti Portal (digishakti.up.gov.in)",
           "bold": true
         },
         {
-          "text": " hai. 15 November 2026 se shuru hue naye distribution phase mein UP ke 25 lakh aur eligible students ko free tablet/smartphone diye ja rahe hain."
+          "text": " है। 15 नवंबर 2026 से शुरू हुए नए वितरण चरण के तहत उत्तर प्रदेश के 25 लाख अतिरिक्त पात्र छात्र-छात्राओं को मुफ्त टैबलेट/स्मार्टफोन वितरित किए जा रहे हैं।"
         }
       ]
     },
@@ -132,46 +132,39 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Zaroori Baat:",
+          "text": "महत्वपूर्ण सूचना:",
           "bold": true
         },
         {
-          "text": " Is yojana ke liye students ko "
+          "text": " इस योजना का लाभ लेने के लिए छात्रों को "
         },
         {
-          "text": "koi alag se online registration form ya login ID nahi banana hai",
+          "text": "अलग से कोई ऑनलाइन रजिस्ट्रेशन या लॉगिन ID नहीं बनाना है",
           "bold": true
         },
         {
-          "text": ", aur iski fee "
-        },
-        {
-          "text": "₹0 (bilkul free)",
-          "bold": true
-        },
-        {
-          "text": " hai. Aapka college/university khud aapka data upload karta hai — eligible students ko sirf "
+          "text": ", और कोई शुल्क (₹0) नहीं लगता। आपका कॉलेज/विश्वविद्यालय स्वयं आपका डेटा अपलोड करता है — पात्र छात्रों को केवल "
         },
         {
           "text": "MeriPehchaan (e-Pramaan)",
           "bold": true
         },
         {
-          "text": " portal se apni "
+          "text": " पोर्टल के माध्यम से "
         },
         {
-          "text": "Aadhaar e-KYC",
+          "text": "आधार e-KYC",
           "bold": true
         },
         {
-          "text": " poori karni hoti hai."
+          "text": " पूरी करनी होती है।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Highlights"
+      "text": "Important Highlights (मुख्य जानकारी)"
     },
     {
       "type": "table",
@@ -300,7 +293,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Eligibility Criteria"
+      "text": "Eligibility Criteria (पात्रता मानदंड)"
     },
     {
       "type": "list",
@@ -611,7 +604,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -709,7 +702,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -799,10 +792,14 @@
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक सरकारी वेबसाइट से करें।"
         }
       ]
     }
   ],
-  "contentHash": "ff460c86f49eead3"
+  "contentHash": "ac381f5662643aad"
 }

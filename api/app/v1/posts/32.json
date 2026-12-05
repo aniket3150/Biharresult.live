@@ -36,7 +36,7 @@
   ],
   "sections": [
     "2026 Admit-Card Information",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -176,7 +176,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -249,5 +249,5 @@
       ]
     }
   ],
-  "contentHash": "1f335f880694d974"
+  "contentHash": "2d3d6d8dc48da6f2"
 }

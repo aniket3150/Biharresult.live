@@ -35,16 +35,16 @@
     "Rajasthan Exams"
   ],
   "sections": [
-    "Important Highlights",
-    "Important Dates",
-    "Application Fee",
+    "Important Highlights (मुख्य जानकारी)",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
+    "Application Fee (आवेदन शुल्क)",
     "Age Limit (As on 01 January 2026)",
-    "Vacancy Details",
-    "Eligibility & Key Requirements",
-    "Selection Process",
-    "How to Apply / Check Official Update",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Vacancy Details (रिक्तियों का विवरण)",
+    "Eligibility & Key Requirements (पात्रता मानदंड)",
+    "Selection Process (चयन प्रक्रिया)",
+    "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "notificationUrl": "https://rpsc.rajasthan.gov.in/Static/Result/6411D187FEEC42308AFD4ED5B272E0CD.pdf",
@@ -107,7 +107,18 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Rajasthan Public Service Commission (RPSC) has published the official result update for RPSC School Lecturer PGT (Math) Result 2026 – Updated. Candidates who appeared in this Rajasthan examination can review the verified status, download steps, and direct official result portal link below."
+          "text": "Rajasthan Public Service Commission (RPSC)",
+          "bold": true
+        },
+        {
+          "text": " ने "
+        },
+        {
+          "text": "RPSC School Lecturer PGT (Math) Result 2026 – Updated",
+          "bold": true
+        },
+        {
+          "text": " का आधिकारिक परिणाम (Result) जारी कर दिया है। इस परीक्षा में शामिल हुए अभ्यर्थी नीचे दिए गए चरणों और आधिकारिक लिंक के माध्यम से अपना रिजल्ट व मेरिट सूची देख सकते हैं।"
         }
       ]
     },
@@ -115,15 +126,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Official source verified (https://rpsc.rajasthan.gov.in/Static/Result/6411D187FEEC42308AFD4ED5B272E0CD.pdf). Always confirm final dates, fees, and eligibility directly on the official RPSC portal.",
+          "text": "महत्वपूर्ण सूचना:",
           "bold": true
+        },
+        {
+          "text": " आधिकारिक स्रोत सत्यापित (https://rpsc.rajasthan.gov.in/Static/Result/6411D187FEEC42308AFD4ED5B272E0CD.pdf)। आवेदन या डाउनलोड करने से पहले अंतिम तिथि, शुल्क और पात्रता मानदंड की पुष्टि "
+        },
+        {
+          "text": "RPSC",
+          "bold": true
+        },
+        {
+          "text": " के आधिकारिक पोर्टल पर अवश्य करें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Highlights"
+      "text": "Important Highlights (मुख्य जानकारी)"
     },
     {
       "type": "table",
@@ -235,7 +256,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -381,7 +402,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Application Fee"
+      "text": "Application Fee (आवेदन शुल्क)"
     },
     {
       "type": "table",
@@ -520,7 +541,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Vacancy Details"
+      "text": "Vacancy Details (रिक्तियों का विवरण)"
     },
     {
       "type": "table",
@@ -547,7 +568,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Eligibility & Key Requirements"
+      "text": "Eligibility & Key Requirements (पात्रता मानदंड)"
     },
     {
       "type": "list",
@@ -555,7 +576,14 @@
       "items": [
         [
           {
-            "text": "Verify post-specific educational qualification, age limit, and relaxation rules directly in the official RPSC notification."
+            "text": "पद के अनुसार शैक्षणिक योग्यता (Qualification), आयु सीमा (Age Limit) और आरक्षित वर्ग की छूट (पात्रता मानदंड) की पुष्टि "
+          },
+          {
+            "text": "RPSC",
+            "bold": true
+          },
+          {
+            "text": " के आधिकारिक नोटिफिकेशन में अवश्य करें।"
           }
         ]
       ]
@@ -563,7 +591,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Selection Process"
+      "text": "Selection Process (चयन प्रक्रिया)"
     },
     {
       "type": "list",
@@ -579,7 +607,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Apply / Check Official Update"
+      "text": "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)"
     },
     {
       "type": "list",
@@ -587,22 +615,43 @@
       "items": [
         [
           {
-            "text": "Visit the official RPSC portal at https://rpsc.rajasthan.gov.in/news."
+            "text": "सबसे पहले "
+          },
+          {
+            "text": "RPSC",
+            "bold": true
+          },
+          {
+            "text": " के आधिकारिक पोर्टल "
+          },
+          {
+            "text": "https://rpsc.rajasthan.gov.in/news",
+            "bold": true
+          },
+          {
+            "text": " पर जाएँ।"
           }
         ],
         [
           {
-            "text": "Open the latest recruitment/examination notice for RPSC School Lecturer PGT (Math) Result 2026 – Updated."
+            "text": "होमपेज पर "
+          },
+          {
+            "text": "RPSC School Lecturer PGT (Math) Result 2026 – Updated",
+            "bold": true
+          },
+          {
+            "text": " से संबंधित नवीनतम लिंक खोलें।"
           }
         ],
         [
           {
-            "text": "Read the official notification PDF carefully to confirm eligibility, dates, and fee requirements."
+            "text": "आधिकारिक नोटिफिकेशन PDF को ध्यान से पढ़ें और पात्रता मानदंड, अंतिम तिथि व शुल्क की पुष्टि करें।"
           }
         ],
         [
           {
-            "text": "Complete the online process using valid candidate credentials and save a copy of the confirmation receipt."
+            "text": "अपनी सही जानकारी व दस्तावेजों के साथ ऑनलाइन प्रक्रिया पूरी करें और भविष्य के लिए प्रिंटआउट सुरक्षित रखें।"
           }
         ]
       ]
@@ -610,7 +659,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -621,7 +670,21 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "All official notices, dates, and direct links are published by Rajasthan Public Service Commission (RPSC) on https://rpsc.rajasthan.gov.in/news."
+          "text": "सभी आधिकारिक सूचनाएँ, तिथियाँ और सीधे लिंक "
+        },
+        {
+          "text": "Rajasthan Public Service Commission (RPSC)",
+          "bold": true
+        },
+        {
+          "text": " की आधिकारिक वेबसाइट "
+        },
+        {
+          "text": "https://rpsc.rajasthan.gov.in/news",
+          "bold": true
+        },
+        {
+          "text": " पर प्रकाशित किए जाते हैं।"
         }
       ]
     },
@@ -634,7 +697,14 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Rajasthan Public Service Commission (RPSC) (RPSC) for eligible candidates (Rajasthan)."
+          "text": "यह आधिकारिक अपडेट "
+        },
+        {
+          "text": "Rajasthan Public Service Commission (RPSC) (RPSC)",
+          "bold": true
+        },
+        {
+          "text": " द्वारा योग्य अभ्यर्थियों (Rajasthan) के लिए जारी किया गया है।"
         }
       ]
     },
@@ -660,14 +730,21 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "No. BiharResult.Live is an independent informational platform. Always confirm final deadlines and official notices on https://rpsc.rajasthan.gov.in/news."
+          "text": "नहीं। BiharResult.Live एक स्वतंत्र सूचना पोर्टल है। अंतिम तिथियों और आधिकारिक सूचनाओं की पुष्टि सदैव "
+        },
+        {
+          "text": "https://rpsc.rajasthan.gov.in/news",
+          "bold": true
+        },
+        {
+          "text": " पर करें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -757,10 +834,14 @@
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक सरकारी वेबसाइट से करें।"
         }
       ]
     }
   ],
-  "contentHash": "d5e83fb94c23c750"
+  "contentHash": "01e2e3b95aefb63e"
 }

@@ -35,7 +35,7 @@
   ],
   "sections": [
     "Latest Verified Status",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -175,7 +175,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -248,5 +248,5 @@
       ]
     }
   ],
-  "contentHash": "cfa04cb7d08d1ab1"
+  "contentHash": "4abda4db79c7c4d0"
 }

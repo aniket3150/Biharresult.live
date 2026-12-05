@@ -38,11 +38,11 @@
   ],
   "sections": [
     "Highlights",
-    "Important Dates",
-    "Application Fee",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
+    "Application Fee (आवेदन शुल्क)",
     "Eligibility & Age Limit",
     "Required Documents for Counselling",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Related Posts",
     "Official Links"
   ],
@@ -214,7 +214,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -326,7 +326,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Application Fee"
+      "text": "Application Fee (आवेदन शुल्क)"
     },
     {
       "type": "table",
@@ -439,7 +439,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -541,5 +541,5 @@
       ]
     }
   ],
-  "contentHash": "e985da2b90cb25e0"
+  "contentHash": "76f66b94fa2e8659"
 }

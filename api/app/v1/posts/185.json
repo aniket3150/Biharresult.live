@@ -35,11 +35,11 @@
     "Latest Jobs"
   ],
   "sections": [
-    "Important Dates & Application Fee",
-    "Vacancy Breakdown (Total: 1,668 Posts)",
-    "Eligibility Criteria & Selection Process",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Important Dates & Application Fee (महत्वपूर्ण तिथियाँ व शुल्क)",
+    "Vacancy Breakdown — रिक्तियों का विवरण (Total: 1,668 Posts)",
+    "Eligibility Criteria (पात्रता मानदंड) & Selection Process (चयन प्रक्रिया)",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "applyUrl": "https://uppbpb.gov.in/",
@@ -98,39 +98,39 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
+          "text": "उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड (UPPRPB)",
           "bold": true
         },
         {
-          "text": " ne "
+          "text": " ने "
         },
         {
-          "text": "1,668 Sub Inspector (SI) aur Platoon Commander",
+          "text": "1,668 सब इंस्पेक्टर (SI) और प्लाटून कमांडर",
           "bold": true
         },
         {
-          "text": " posts (Advt. No. PRPB-B (SI Cadre)-25/2026) ke liye online form aaj "
+          "text": " पदों (विज्ञापन संख्या PRPB-B (SI Cadre)-25/2026) के लिए ऑनलाइन आवेदन "
         },
         {
-          "text": "5 December 2026",
+          "text": "5 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": " se shuru kar diya hai. Eligible graduate candidates "
+          "text": " से शुरू कर दिए हैं। योग्य स्नातक (Graduate) अभ्यर्थी "
         },
         {
           "text": "uppbpb.gov.in",
           "bold": true
         },
         {
-          "text": " par One Time Registration (OTR) karke "
+          "text": " पर One Time Registration (OTR) पूरा करके "
         },
         {
-          "text": "4 January 2027",
+          "text": "4 जनवरी 2027",
           "bold": true
         },
         {
-          "text": " tak online apply kar sakte hain."
+          "text": " तक आवेदन कर सकते हैं।"
         }
       ]
     },
@@ -138,32 +138,32 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Zaroori Eligibility Rule:",
+          "text": "महत्वपूर्ण पात्रता नियम:",
           "bold": true
         },
         {
-          "text": " Form bharne ki last date ("
+          "text": " आवेदन की अंतिम तिथि ("
         },
         {
-          "text": "4 January 2027",
+          "text": "4 जनवरी 2027",
           "bold": true
         },
         {
-          "text": ") tak aapki Graduation complete honi chahiye. Final-year appearing students (jinka result nahi aaya hai) is form ke liye eligible nahi hain. Apni exact age check karne ke liye humara "
+          "text": ") तक आपकी स्नातक (Graduation) डिग्री पूरी होनी चाहिए। अंतिम वर्ष (Appearing) के छात्र जिनका परिणाम घोषित नहीं हुआ है, वे पात्र नहीं हैं। अपनी सही आयु जांचने के लिए हमारा "
         },
         {
           "text": "Age Calculator",
           "href": "https://biharresult.live/age-calculator.html"
         },
         {
-          "text": " use karein."
+          "text": " उपयोग करें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates & Application Fee"
+      "text": "Important Dates & Application Fee (महत्वपूर्ण तिथियाँ व शुल्क)"
     },
     {
       "type": "table",
@@ -172,7 +172,7 @@
           {
             "runs": [
               {
-                "text": "Online Application Start Date"
+                "text": "Online Application Start Date (आवेदन शुरू)"
               }
             ],
             "header": true
@@ -180,7 +180,7 @@
           {
             "runs": [
               {
-                "text": "5 December 2026",
+                "text": "5 दिसंबर 2026",
                 "bold": true
               }
             ]
@@ -190,7 +190,7 @@
           {
             "runs": [
               {
-                "text": "Last Date to Apply & Pay Fee"
+                "text": "Last Date to Apply & Pay Fee (अंतिम तिथि)"
               }
             ],
             "header": true
@@ -198,7 +198,7 @@
           {
             "runs": [
               {
-                "text": "4 January 2027",
+                "text": "4 जनवरी 2027",
                 "bold": true
               }
             ]
@@ -208,7 +208,7 @@
           {
             "runs": [
               {
-                "text": "Form Correction Last Date"
+                "text": "Form Correction Last Date (संशोधन अंतिम तिथि)"
               }
             ],
             "header": true
@@ -216,7 +216,7 @@
           {
             "runs": [
               {
-                "text": "7 January 2027"
+                "text": "7 जनवरी 2027"
               }
             ]
           }
@@ -242,7 +242,7 @@
           {
             "runs": [
               {
-                "text": "Fee — SC / ST / Female"
+                "text": "Fee — SC / ST / Female (महिला)"
               }
             ],
             "header": true
@@ -260,7 +260,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Vacancy Breakdown (Total: 1,668 Posts)"
+      "text": "Vacancy Breakdown — रिक्तियों का विवरण (Total: 1,668 Posts)"
     },
     {
       "type": "table",
@@ -269,7 +269,7 @@
           {
             "runs": [
               {
-                "text": "Post Name"
+                "text": "Post Name (पद का नाम)"
               }
             ],
             "header": true
@@ -277,7 +277,7 @@
           {
             "runs": [
               {
-                "text": "Eligible Gender"
+                "text": "Eligible Gender (पात्रता)"
               }
             ],
             "header": true
@@ -285,7 +285,7 @@
           {
             "runs": [
               {
-                "text": "Vacancies"
+                "text": "Vacancies (पद)"
               }
             ],
             "header": true
@@ -302,7 +302,7 @@
           {
             "runs": [
               {
-                "text": "Male & Female"
+                "text": "पुरुष एवं महिला (Male & Female)"
               }
             ]
           },
@@ -325,7 +325,7 @@
           {
             "runs": [
               {
-                "text": "Male Only"
+                "text": "केवल पुरुष (Male Only)"
               }
             ]
           },
@@ -348,7 +348,7 @@
           {
             "runs": [
               {
-                "text": "Male Only"
+                "text": "केवल पुरुष (Male Only)"
               }
             ]
           },
@@ -364,7 +364,7 @@
           {
             "runs": [
               {
-                "text": "Total"
+                "text": "Total (कुल पद)"
               }
             ],
             "header": true
@@ -391,7 +391,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Eligibility Criteria & Selection Process"
+      "text": "Eligibility Criteria (पात्रता मानदंड) & Selection Process (चयन प्रक्रिया)"
     },
     {
       "type": "list",
@@ -399,71 +399,71 @@
       "items": [
         [
           {
-            "text": "Education (Qualification):",
+            "text": "शैक्षणिक योग्यता (Education):",
             "bold": true
           },
           {
-            "text": " Bharat ki kisi bhi recognized university se kisi bhi stream mein "
+            "text": " भारत की किसी भी मान्यता प्राप्त विश्वविद्यालय से किसी भी विषय में "
           },
           {
-            "text": "Bachelor's Degree (Graduation)",
+            "text": "स्नातक (Bachelor's Degree / Graduation)",
             "bold": true
           },
           {
-            "text": " pass hona zaroori hai."
+            "text": " उत्तीर्ण होना अनिवार्य है।"
           }
         ],
         [
           {
-            "text": "Age Limit (1 July 2026 ke anusar):",
+            "text": "आयु सीमा (Age Limit — 1 जुलाई 2026 के अनुसार):",
             "bold": true
           },
           {
-            "text": " Candidate ki umar "
+            "text": " अभ्यर्थी की आयु "
           },
           {
-            "text": "21 se 28 saal",
+            "text": "21 से 28 वर्ष",
             "bold": true
           },
           {
-            "text": " ke beech honi chahiye (Janm 01/07/1998 se 01/07/2005 ke beech; UP ke reserved categories ko rules ke hisaab se age relaxation milega)."
+            "text": " के बीच होनी चाहिए (जन्म तिथि 01/07/1998 से 01/07/2005 के बीच; यूपी के आरक्षित वर्गों को सरकारी नियमों के अनुसार आयु में छूट मिलेगी)।"
           }
         ],
         [
           {
-            "text": "Selection Process:",
+            "text": "चयन प्रक्रिया (Selection Process):",
             "bold": true
           },
           {
             "text": " (1) "
           },
           {
-            "text": "Online Written Exam",
+            "text": "ऑनलाइन लिखित परीक्षा",
             "bold": true
           },
           {
-            "text": " (400 Marks — Hindi, Moolvidhi/Constitution/GK, Numerical & Mental Ability, Reasoning), (2) "
+            "text": " (400 अंक — सामान्य हिन्दी, मूलविधि/संविधान/सामान्य ज्ञान, संख्यात्मक एवं मानसिक योग्यता, रीजनिंग), (2) "
           },
           {
-            "text": "Document Verification (DV)",
+            "text": "अभिलेखों की संवीक्षा (Document Verification)",
             "bold": true
           },
           {
             "text": ", (3) "
           },
           {
-            "text": "Physical Standard Test (PST)",
+            "text": "शारीरिक मानक परीक्षण (PST)",
             "bold": true
           },
           {
-            "text": ", aur (4) "
+            "text": ", तथा (4) "
           },
           {
-            "text": "Physical Efficiency Test (PET / Running)",
+            "text": "शारीरिक दक्षता परीक्षा (PET / दौड़)",
             "bold": true
           },
           {
-            "text": "."
+            "text": "।"
           }
         ]
       ]
@@ -471,7 +471,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -482,21 +482,21 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Online form aur fee payment ki last date "
+          "text": "ऑनलाइन आवेदन और शुल्क भुगतान की अंतिम तिथि "
         },
         {
-          "text": "4 January 2027",
+          "text": "4 जनवरी 2027",
           "bold": true
         },
         {
-          "text": " hai, aur form mein koi galti sudharne (correction) ka mauka "
+          "text": " है, तथा फॉर्म में सुधार (Correction) "
         },
         {
-          "text": "7 January 2027",
+          "text": "7 जनवरी 2027",
           "bold": true
         },
         {
-          "text": " tak milega."
+          "text": " तक किया जा सकता है।"
         }
       ]
     },
@@ -509,14 +509,14 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Is bharti mein kul "
+          "text": "कुल "
         },
         {
-          "text": "1,668 posts",
+          "text": "1,668 पद",
           "bold": true
         },
         {
-          "text": " hain: 115 SI Civil Police (Male/Female), 1,513 Platoon Commander PAC (Male), aur 40 Platoon Commander SSF (Male)."
+          "text": " जारी किए गए हैं: 115 SI सिविल पुलिस, 1,513 प्लाटून कमांडर PAC, और 40 प्लाटून कमांडर SSF।"
         }
       ]
     },
@@ -529,21 +529,21 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Kisi bhi stream se Graduate candidates jinki umar "
+          "text": "किसी भी स्ट्रीम से स्नातक (Graduate) अभ्यर्थी जिनकी आयु "
         },
         {
-          "text": "1 July 2026 ko 21–28 saal",
+          "text": "1 जुलाई 2026 को 21 से 28 वर्ष",
           "bold": true
         },
         {
-          "text": " hai, wo apply kar sakte hain (reserved categories ko rules ke according chhoot milegi)."
+          "text": " के बीच है, आवेदन कर सकते हैं।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -630,10 +630,14 @@
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक सरकारी वेबसाइट से करें।"
         }
       ]
     }
   ],
-  "contentHash": "ad370848f620b032"
+  "contentHash": "e3f1e21481b071d0"
 }

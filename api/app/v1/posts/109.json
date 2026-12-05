@@ -37,11 +37,11 @@
   ],
   "sections": [
     "Highlights",
-    "Important Dates",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Tier-I Exam Pattern",
     "How to Download SSC CGL Admit Card 2026",
     "Important Instructions",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -208,7 +208,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -591,7 +591,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -658,5 +658,5 @@
       ]
     }
   ],
-  "contentHash": "11a2f2c890bbb9ea"
+  "contentHash": "e4e639718a76f06d"
 }

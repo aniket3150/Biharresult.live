@@ -38,8 +38,8 @@
     "UPTET Paper 1 Exam Pattern (Classes 1 to 5 — Primary Level)",
     "UPTET Paper 2 Exam Pattern (Classes 6 to 8 — Upper Primary Level)",
     "Qualifying Marks & Certificate Validity",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "officialUrl": "https://updeled.gov.in/",
@@ -96,28 +96,25 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Agar aap "
-        },
-        {
-          "text": "Uttar Pradesh Teacher Eligibility Test (UPTET 2026)",
+          "text": "उत्तर प्रदेश शिक्षक पात्रता परीक्षा (UPTET 2026)",
           "bold": true
         },
         {
-          "text": " ki taiyari kar rahe hain, toh yahan Paper 1 (Classes 1–5) aur Paper 2 (Classes 6–8) ka poora exam pattern aur passing marks samajh lein. Dono papers offline (OMR-based) hote hain — "
+          "text": " की तैयारी कर रहे अभ्यर्थियों के लिए Paper 1 (प्राथमिक: कक्षा 1–5) और Paper 2 (उच्च प्राथमिक: कक्षा 6–8) का संपूर्ण परीक्षा पैटर्न व उत्तीर्णांक नीचे दिया गया है। दोनों पेपर ऑफलाइन (OMR) माध्यम में होते हैं — "
         },
         {
-          "text": "150 MCQs, 150 marks aur 2 ghante 30 minute",
+          "text": "150 प्रश्न, 150 अंक और 2 घंटे 30 मिनट",
           "bold": true
         },
         {
-          "text": " ka samay. Agar form abhi tak nahi bhara hai toh "
+          "text": "। यदि फॉर्म नहीं भरा है तो "
         },
         {
-          "text": "UP TET 2026 Online Form (Last Date: 23 December 2026)",
+          "text": "UP TET 2026 Online Form (अंतिम तिथि: 23 दिसंबर 2026)",
           "href": "https://biharresult.live/posts/jobs/up-tet-2026-online-application-form.html"
         },
         {
-          "text": " check karein."
+          "text": " देखें।"
         }
       ]
     },
@@ -125,25 +122,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Zaroori Rules:",
+          "text": "महत्वपूर्ण नियम:",
           "bold": true
         },
         {
-          "text": " UPTET 2026 mein "
+          "text": " UPTET 2026 में "
         },
         {
-          "text": "KOI Negative Marking nahi hoti",
+          "text": "कोई नेगेटिव मार्किंग नहीं होती",
           "bold": true
         },
         {
-          "text": ". Pass hone par aapko "
+          "text": "। उत्तीर्ण होने पर "
         },
         {
-          "text": "Lifetime Valid",
+          "text": "आजीवन वैध (Lifetime Valid)",
           "bold": true
         },
         {
-          "text": " certificate milta hai (General: 90/150; OBC/SC/ST/EWS/PwD: 82/150)."
+          "text": " पात्रता प्रमाण पत्र मिलता है (सामान्य वर्ग: 90/150; OBC/SC/ST/EWS/PwD: 82/150)।"
         }
       ]
     },
@@ -554,7 +551,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -626,7 +623,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -713,10 +710,14 @@
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक सरकारी वेबसाइट से करें।"
         }
       ]
     }
   ],
-  "contentHash": "3a15ca426d25a027"
+  "contentHash": "24c8f4911e81306f"
 }

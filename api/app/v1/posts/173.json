@@ -37,12 +37,12 @@
     "Admission"
   ],
   "sections": [
-    "Important Dates",
-    "Application Fee",
-    "Eligibility Criteria & Age Limit",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
+    "Application Fee (आवेदन शुल्क)",
+    "Eligibility Criteria & Age Limit (पात्रता मानदंड व आयु सीमा)",
     "How to Apply Online for Bihar D.El.Ed. 2027–29",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "applyUrl": "https://deledregistration.cbrt.co.in/",
@@ -102,25 +102,25 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Bihar School Examination Board (BSEB)",
+          "text": "बिहार विद्यालय परीक्षा समिति (BSEB)",
           "bold": true
         },
         {
-          "text": " ne 2-year "
+          "text": " ने 2-वर्षीय "
         },
         {
-          "text": "Bihar D.El.Ed. Joint Entrance Exam 2027 (Session 2027–29)",
+          "text": "Bihar D.El.Ed. Joint Entrance Exam 2027 (सत्र 2027–29)",
           "bold": true
         },
         {
-          "text": " ke liye online application start kar diya hai. Jo students Bihar ke government (DIET) ya private training colleges mein admission lena chahte hain, wo "
+          "text": " के लिए ऑनलाइन आवेदन शुरू कर दिए हैं। बिहार के सरकारी (DIET) एवं निजी प्रशिक्षण कॉलेजों में नामांकन के इच्छुक छात्र "
         },
         {
-          "text": "10 December 2026",
+          "text": "10 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": " tak online form bhar sakte hain."
+          "text": " तक ऑनलाइन फॉर्म भर सकते हैं।"
         }
       ]
     },
@@ -128,25 +128,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Deadline Alert:",
+          "text": "अंतिम तिथि अलर्ट (Deadline Alert):",
           "bold": true
         },
         {
-          "text": " Online registration aur fee payment ki last date "
+          "text": " ऑनलाइन पंजीकरण एवं शुल्क भुगतान की अंतिम तिथि "
         },
         {
-          "text": "10 December 2026",
+          "text": "10 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": " hai. Final submit karne se pehle apna Class 10th aur 12th ka data dhyan se check kar lein."
+          "text": " है। फॉर्म अंतिम रूप से सबमिट करने से पहले अपने 10वीं और 12वीं के विवरण अवश्य जाँच लें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -226,7 +226,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Application Fee"
+      "text": "Application Fee (आवेदन शुल्क)"
     },
     {
       "type": "table",
@@ -287,7 +287,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Eligibility Criteria & Age Limit"
+      "text": "Eligibility Criteria & Age Limit (पात्रता मानदंड व आयु सीमा)"
     },
     {
       "type": "list",
@@ -435,7 +435,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -520,7 +520,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -607,10 +607,14 @@
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक सरकारी वेबसाइट से करें।"
         }
       ]
     }
   ],
-  "contentHash": "a41d9b1cce81deee"
+  "contentHash": "a82a02a669cabe57"
 }

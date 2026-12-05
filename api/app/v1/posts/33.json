@@ -36,7 +36,7 @@
   ],
   "sections": [
     "What to Check",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -124,7 +124,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -197,5 +197,5 @@
       ]
     }
   ],
-  "contentHash": "442d2fc88e613f2b"
+  "contentHash": "2bc8c3c62a4306d7"
 }

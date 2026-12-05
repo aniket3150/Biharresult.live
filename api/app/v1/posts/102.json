@@ -38,7 +38,7 @@
     "Interview Schedule",
     "Application and Selection: Point by Point",
     "Related Job Updates",
-    "Frequently Asked Questions"
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
   ],
   "quickActions": {
     "officialUrl": "https://ecr.indianrailways.gov.in/",
@@ -329,7 +329,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -392,5 +392,5 @@
       ]
     }
   ],
-  "contentHash": "f059bf8bf15672f2"
+  "contentHash": "3a1ed3958a376f2f"
 }

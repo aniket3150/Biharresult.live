@@ -37,7 +37,7 @@
   "sections": [
     "Key Schedule & Highlights",
     "How to Check CTET Exam City Slip & Download Admit Card",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links"
   ],
   "quickActions": {
@@ -283,7 +283,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -350,5 +350,5 @@
       ]
     }
   ],
-  "contentHash": "a456dfbe7370db93"
+  "contentHash": "d5a87cbddb13d83f"
 }

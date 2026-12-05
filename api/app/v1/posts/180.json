@@ -36,11 +36,11 @@
     "Bihar Result"
   ],
   "sections": [
-    "Bihar Board 2027 Exam Pattern (Class 10th & 12th)",
-    "How to Download Official BSEB 10th & 12th Model Paper 2027 PDF",
-    "Bihar Board Dummy Admit Card Correction Kaise Kare?",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Bihar Board 2027 Exam Pattern — परीक्षा पैटर्न (Class 10th & 12th)",
+    "How to Download BSEB 10th & 12th Model Paper 2027 PDF (मॉडल पेपर कैसे डाउनलोड करें)",
+    "Bihar Board Dummy Admit Card Correction Kaise Kare? (डमी एडमिट कार्ड सुधार प्रक्रिया)",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "officialUrl": "https://biharboardonline.bihar.gov.in/",
@@ -97,18 +97,18 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Bihar School Examination Board (BSEB)",
+          "text": "बिहार विद्यालय परीक्षा समिति (BSEB)",
           "bold": true
         },
         {
-          "text": " Class 10th (Matric) aur Class 12th (Intermediate) 2027 board exam dene wale students ke liye yeh complete guide hai. Yahan aap "
+          "text": " की कक्षा 10वीं (मैट्रिक) और 12वीं (इंटरमीडिएट) वार्षिक बोर्ड परीक्षा 2027 की तैयारी कर रहे छात्रों के लिए यह संपूर्ण गाइड है। यहाँ आप "
         },
         {
-          "text": "50% Objective OMR exam pattern",
+          "text": "50% Objective OMR परीक्षा पैटर्न",
           "bold": true
         },
         {
-          "text": ", official "
+          "text": ", आधिकारिक "
         },
         {
           "text": "BSEB Model Paper PDF",
@@ -122,14 +122,14 @@
           "bold": true
         },
         {
-          "text": " se kaise download karein), aur "
+          "text": " से डाउनलोड करने का तरीका), और "
         },
         {
           "text": "Bihar Board 2027 2nd Dummy Admit Card",
           "href": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-2nd-dummy-admit-card-2027.html"
         },
         {
-          "text": " mein correction ka process samajh sakte hain."
+          "text": " में सुधार (Correction) की पूरी प्रक्रिया हिन्दी में समझ सकते हैं।"
         }
       ]
     },
@@ -137,32 +137,32 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Zaroori OMR Rule:",
+          "text": "महत्वपूर्ण OMR नियम (Important Rule):",
           "bold": true
         },
         {
-          "text": " 100 marks ke paper mein 100 objective MCQs milte hain jinme se koi bhi "
+          "text": " 100 अंकों के थ्योरी पेपर में 100 ऑब्जेक्टिव प्रश्न (MCQs) दिए जाते हैं, जिनमें से किसी भी "
         },
         {
-          "text": "50 sawal",
+          "text": "50 प्रश्नों",
           "bold": true
         },
         {
-          "text": " banane hote hain. Agar aap 50 se zyada gole (bubbles) bhar dete hain, toh BSEB sirf "
+          "text": " का उत्तर देना होता है। यदि आप 50 से अधिक गोले भरते हैं, तो BSEB केवल "
         },
         {
-          "text": "pehle 50 answers",
+          "text": "पहले 50 उत्तरों",
           "bold": true
         },
         {
-          "text": " hi check karta hai — isliye galti se extra bubbles na bharein."
+          "text": " की ही जाँच करता है — इसलिए अतिरिक्त गोले न भरें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Bihar Board 2027 Exam Pattern (Class 10th & 12th)"
+      "text": "Bihar Board 2027 Exam Pattern — परीक्षा पैटर्न (Class 10th & 12th)"
     },
     {
       "type": "table",
@@ -171,7 +171,7 @@
           {
             "runs": [
               {
-                "text": "Conducting Board"
+                "text": "Conducting Board (बोर्ड)"
               }
             ],
             "header": true
@@ -179,7 +179,7 @@
           {
             "runs": [
               {
-                "text": "Bihar School Examination Board (BSEB), Patna"
+                "text": "बिहार विद्यालय परीक्षा समिति (BSEB), पटना"
               }
             ]
           }
@@ -188,7 +188,7 @@
           {
             "runs": [
               {
-                "text": "Theory Structure"
+                "text": "Theory Structure (परीक्षा संरचना)"
               }
             ],
             "header": true
@@ -207,7 +207,7 @@
                 "bold": true
               },
               {
-                "text": " (Short & Long Answer)"
+                "text": " (लघु एवं दीर्घ उत्तरीय प्रश्न)"
               }
             ]
           }
@@ -216,7 +216,7 @@
           {
             "runs": [
               {
-                "text": "Practical Subjects (e.g., Science / Social Science)"
+                "text": "Practical Subjects (प्रैक्टिकल विषय)"
               }
             ],
             "header": true
@@ -224,7 +224,7 @@
           {
             "runs": [
               {
-                "text": "80 Marks Theory (40 Objective + 40 Subjective) + 20 Marks Internal / Practical"
+                "text": "80 अंक थ्योरी (40 Objective + 40 Subjective) + 20 अंक प्रैक्टिकल / आंतरिक मूल्यांकन"
               }
             ]
           }
@@ -233,7 +233,7 @@
           {
             "runs": [
               {
-                "text": "Exam Duration"
+                "text": "Exam Duration (समय अवधि)"
               }
             ],
             "header": true
@@ -241,11 +241,11 @@
           {
             "runs": [
               {
-                "text": "3 Hours 15 Minutes",
+                "text": "3 घंटे 15 मिनट",
                 "bold": true
               },
               {
-                "text": " (includes 15-minute cool-off reading time)"
+                "text": " (15 मिनट प्रश्न पत्र पढ़ने का अतिरिक्त समय शामिल)"
               }
             ]
           }
@@ -254,7 +254,7 @@
           {
             "runs": [
               {
-                "text": "Negative Marking"
+                "text": "Negative Marking (नेगेटिव मार्किंग)"
               }
             ],
             "header": true
@@ -262,7 +262,7 @@
           {
             "runs": [
               {
-                "text": "No Negative Marking",
+                "text": "कोई नेगेटिव मार्किंग नहीं (No Negative Marking)",
                 "bold": true
               }
             ]
@@ -272,7 +272,7 @@
           {
             "runs": [
               {
-                "text": "Official Website"
+                "text": "Official Website (आधिकारिक वेबसाइट)"
               }
             ],
             "header": true
@@ -290,7 +290,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Download Official BSEB 10th & 12th Model Paper 2027 PDF"
+      "text": "How to Download BSEB 10th & 12th Model Paper 2027 PDF (मॉडल पेपर कैसे डाउनलोड करें)"
     },
     {
       "type": "list",
@@ -298,57 +298,54 @@
       "items": [
         [
           {
-            "text": "Open the official Bihar Board website at "
+            "text": "सबसे पहले बिहार बोर्ड की आधिकारिक वेबसाइट "
           },
           {
             "text": "https://biharboardonline.bihar.gov.in/",
             "bold": true
           },
           {
-            "text": " (or "
+            "text": " (या मैट्रिक के लिए "
           },
           {
             "text": "secondary.biharboardonline.com",
             "bold": true
           },
           {
-            "text": " for Matric updates)."
+            "text": ") पर जाएँ।"
           }
         ],
         [
           {
-            "text": "Scroll to the "
+            "text": "होमपेज पर "
           },
           {
             "text": "Model Papers / Latest Circulars",
             "bold": true
           },
           {
-            "text": " section on the homepage."
+            "text": " सेक्शन में जाएँ।"
           }
         ],
         [
-          {
-            "text": "Select "
-          },
           {
             "text": "Matric (Class 10) Model Set",
             "bold": true
           },
           {
-            "text": " or "
+            "text": " या "
           },
           {
             "text": "Inter (Class 12) Model Set",
             "bold": true
           },
           {
-            "text": " (Science, Arts, or Commerce)."
+            "text": " (Science, Arts या Commerce) चुनें।"
           }
         ],
         [
           {
-            "text": "Click any subject link (Hindi, English, Mathematics, Science, Physics, Chemistry, etc.) to download the official PDF and practice strictly within the 3-hour-15-minute timer."
+            "text": "अपने विषय (हिन्दी, अंग्रेज़ी, गणित, विज्ञान, भौतिकी, रसायन विज्ञान आदि) पर क्लिक करके आधिकारिक PDF डाउनलोड करें और 3 घंटे 15 मिनट के टाइमर के साथ अभ्यास करें।"
           }
         ]
       ]
@@ -356,7 +353,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Bihar Board Dummy Admit Card Correction Kaise Kare?"
+      "text": "Bihar Board Dummy Admit Card Correction Kaise Kare? (डमी एडमिट कार्ड सुधार प्रक्रिया)"
     },
     {
       "type": "list",
@@ -364,27 +361,27 @@
       "items": [
         [
           {
-            "text": "Verify Every Field:",
+            "text": "सभी विवरण जांचें:",
             "bold": true
           },
           {
-            "text": " Check your Name, Father/Mother Name, Date of Birth, Gender, Category, Photograph, Signature, and Subject Codes on your 2nd Dummy Admit Card."
+            "text": " अपने 2nd Dummy Admit Card पर अपना नाम, माता-पिता का नाम, जन्म तिथि, लिंग, श्रेणी (Category), फोटो, हस्ताक्षर और विषय कोड ध्यान से जाँचें।"
           }
         ],
         [
           {
-            "text": "Submit Correction via School/College:",
+            "text": "स्कूल/कॉलेज के माध्यम से सुधार:",
             "bold": true
           },
           {
-            "text": " Students cannot edit details directly online. Mark the required corrections on a printed copy, attach valid proof (Registration Card / Aadhaar), sign it, and submit it to your "
+            "text": " छात्र सीधे ऑनलाइन सुधार नहीं कर सकते। त्रुटि होने पर डमी एडमिट कार्ड का प्रिंटआउट निकालकर उसमें सही विवरण लिखें, प्रमाण पत्र (Registration Card / Aadhaar) की फोटोकॉपी संलग्न करें और हस्ताक्षर करके अपने "
           },
           {
-            "text": "School/College Principal",
+            "text": "स्कूल/कॉलेज के प्रधानाचार्य (Principal)",
             "bold": true
           },
           {
-            "text": " so they can upload the correction on the BSEB institution portal before the board deadline."
+            "text": " को अंतिम तिथि से पहले जमा करें।"
           }
         ]
       ]
@@ -392,7 +389,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -403,14 +400,14 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "BSEB uses a "
+          "text": "बिहार बोर्ड 2027 की परीक्षा "
         },
         {
-          "text": "50% Objective (OMR) + 50% Subjective",
+          "text": "50% ऑब्जेक्टिव (OMR) और 50% सब्जेक्टिव",
           "bold": true
         },
         {
-          "text": " theory pattern lasting 3 hours 15 minutes with zero negative marking."
+          "text": " पैटर्न पर होगी। परीक्षा की अवधि 3 घंटे 15 मिनट होगी और इसमें कोई नेगेटिव मार्किंग नहीं है।"
         }
       ]
     },
@@ -423,14 +420,14 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Only the "
+          "text": "100 में से 50 प्रश्न हल करने वाले पेपर में यदि आप 50 से ज्यादा उत्तर भरते हैं, तो बोर्ड केवल "
         },
         {
-          "text": "first 50 attempted responses",
+          "text": "क्रम से पहले 50 उत्तरों",
           "bold": true
         },
         {
-          "text": " in sequence are evaluated by BSEB, so always count carefully before darkening OMR bubbles."
+          "text": " का ही मूल्यांकन करेगा।"
         }
       ]
     },
@@ -443,14 +440,14 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Submit a signed printed copy marking the errors along with proof to your school/college Principal before the BSEB correction deadline."
+          "text": "डमी एडमिट कार्ड की फोटोकॉपी पर गलती चिह्नित करके आवश्यक प्रमाण पत्र के साथ अपने स्कूल/कॉलेज के प्रधानाचार्य को अंतिम तिथि से पहले जमा करें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -537,10 +534,14 @@
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक सरकारी वेबसाइट से करें।"
         }
       ]
     }
   ],
-  "contentHash": "507103a7047df3a7"
+  "contentHash": "3e97423a05a708b2"
 }

@@ -38,9 +38,9 @@
   "sections": [
     "Recruitment Summary",
     "Recent Official Notices",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Link",
-    "Frequently Asked Questions"
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
   ],
   "quickActions": {
     "officialUrl": "https://bpssc.bihar.gov.in/A-HG.htm",
@@ -258,7 +258,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -351,7 +351,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -414,5 +414,5 @@
       ]
     }
   ],
-  "contentHash": "2f178f8351f813e8"
+  "contentHash": "3386c2444dde2545"
 }

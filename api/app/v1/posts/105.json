@@ -40,10 +40,10 @@
     "Overview and Dates",
     "Eligibility and Pay",
     "Application Steps",
-    "Frequently Asked Questions",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links",
     "Related Job Updates",
-    "Frequently Asked Questions"
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
   ],
   "quickActions": {
     "applyUrl": "https://www.curaj.ac.in/acts/recruitments",
@@ -319,7 +319,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -471,7 +471,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -534,5 +534,5 @@
       ]
     }
   ],
-  "contentHash": "ba9ef5714f563b72"
+  "contentHash": "bb35e7e823e736ef"
 }

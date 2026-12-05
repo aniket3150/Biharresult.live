@@ -35,16 +35,16 @@
     "All India Exams"
   ],
   "sections": [
-    "Important Highlights",
-    "Important Dates",
-    "Application Fee",
+    "Important Highlights (मुख्य जानकारी)",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
+    "Application Fee (आवेदन शुल्क)",
     "Age Limit (As on 01 August 2026)",
-    "Vacancy Details",
-    "Eligibility & Key Requirements",
-    "Selection Process",
-    "How to Apply / Check Official Update",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Vacancy Details (रिक्तियों का विवरण)",
+    "Eligibility & Key Requirements (पात्रता मानदंड)",
+    "Selection Process (चयन प्रक्रिया)",
+    "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "notificationUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf",
@@ -115,15 +115,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Official source verified (https://ssc.gov.in/candidate-portal/one-time-registration/home-page). Always confirm final dates, fees, and eligibility directly on the official SSC portal.",
+          "text": "महत्वपूर्ण सूचना:",
           "bold": true
+        },
+        {
+          "text": " आधिकारिक स्रोत सत्यापित (https://ssc.gov.in/candidate-portal/one-time-registration/home-page)। आवेदन या डाउनलोड करने से पहले अंतिम तिथि, शुल्क और पात्रता मानदंड की पुष्टि "
+        },
+        {
+          "text": "SSC",
+          "bold": true
+        },
+        {
+          "text": " के आधिकारिक पोर्टल पर अवश्य करें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Highlights"
+      "text": "Important Highlights (मुख्य जानकारी)"
     },
     {
       "type": "table",
@@ -235,7 +245,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -381,7 +391,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Application Fee"
+      "text": "Application Fee (आवेदन शुल्क)"
     },
     {
       "type": "table",
@@ -520,7 +530,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Vacancy Details"
+      "text": "Vacancy Details (रिक्तियों का विवरण)"
     },
     {
       "type": "table",
@@ -581,7 +591,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Eligibility & Key Requirements"
+      "text": "Eligibility & Key Requirements (पात्रता मानदंड)"
     },
     {
       "type": "list",
@@ -602,7 +612,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Selection Process"
+      "text": "Selection Process (चयन प्रक्रिया)"
     },
     {
       "type": "list",
@@ -618,7 +628,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Apply / Check Official Update"
+      "text": "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)"
     },
     {
       "type": "list",
@@ -626,22 +636,43 @@
       "items": [
         [
           {
-            "text": "Visit the official SSC portal at https://ssc.gov.in/."
+            "text": "सबसे पहले "
+          },
+          {
+            "text": "SSC",
+            "bold": true
+          },
+          {
+            "text": " के आधिकारिक पोर्टल "
+          },
+          {
+            "text": "https://ssc.gov.in/",
+            "bold": true
+          },
+          {
+            "text": " पर जाएँ।"
           }
         ],
         [
           {
-            "text": "Open the latest recruitment/examination notice for SSC CHSL 10+2 Tier-I Admit Card 2026."
+            "text": "होमपेज पर "
+          },
+          {
+            "text": "SSC CHSL 10+2 Tier-I Admit Card 2026",
+            "bold": true
+          },
+          {
+            "text": " से संबंधित नवीनतम लिंक खोलें।"
           }
         ],
         [
           {
-            "text": "Read the official notification PDF carefully to confirm eligibility, dates, and fee requirements."
+            "text": "आधिकारिक नोटिफिकेशन PDF को ध्यान से पढ़ें और पात्रता मानदंड, अंतिम तिथि व शुल्क की पुष्टि करें।"
           }
         ],
         [
           {
-            "text": "Complete the online process using valid candidate credentials and save a copy of the confirmation receipt."
+            "text": "अपनी सही जानकारी व दस्तावेजों के साथ ऑनलाइन प्रक्रिया पूरी करें और भविष्य के लिए प्रिंटआउट सुरक्षित रखें।"
           }
         ]
       ]
@@ -649,7 +680,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
       "type": "heading",
@@ -660,7 +691,21 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "All official notices, dates, and direct links are published by Staff Selection Commission (SSC) on https://ssc.gov.in/."
+          "text": "सभी आधिकारिक सूचनाएँ, तिथियाँ और सीधे लिंक "
+        },
+        {
+          "text": "Staff Selection Commission (SSC)",
+          "bold": true
+        },
+        {
+          "text": " की आधिकारिक वेबसाइट "
+        },
+        {
+          "text": "https://ssc.gov.in/",
+          "bold": true
+        },
+        {
+          "text": " पर प्रकाशित किए जाते हैं।"
         }
       ]
     },
@@ -673,7 +718,14 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "This update is issued by Staff Selection Commission (SSC) for eligible candidates (All India)."
+          "text": "यह आधिकारिक अपडेट "
+        },
+        {
+          "text": "Staff Selection Commission (SSC)",
+          "bold": true
+        },
+        {
+          "text": " द्वारा योग्य अभ्यर्थियों (All India) के लिए जारी किया गया है।"
         }
       ]
     },
@@ -699,14 +751,21 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "No. BiharResult.Live is an independent informational platform. Always confirm final deadlines and official notices on https://ssc.gov.in/."
+          "text": "नहीं। BiharResult.Live एक स्वतंत्र सूचना पोर्टल है। अंतिम तिथियों और आधिकारिक सूचनाओं की पुष्टि सदैव "
+        },
+        {
+          "text": "https://ssc.gov.in/",
+          "bold": true
+        },
+        {
+          "text": " पर करें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -796,10 +855,14 @@
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक सरकारी वेबसाइट से करें।"
         }
       ]
     }
   ],
-  "contentHash": "4e72ec21d275d8ed"
+  "contentHash": "a900f7239ab85f33"
 }
