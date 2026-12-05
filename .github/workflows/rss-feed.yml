@@ -1,0 +1,94 @@
+name: Auto-Update RSS Feed (rss.xml)
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'js/posts-data.js'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-rss:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate rss.xml from js/posts-data.js
+        run: |
+          python3 - <<'EOF'
+          import datetime
+          import json
+          import xml.sax.saxutils as saxutils
+
+          with open("js/posts-data.js", "r", encoding="utf-8") as f:
+              raw = f.read()
+
+          start = raw.index("[")
+          end = raw.rindex("]") + 1
+          posts = json.loads(raw[start:end])[:30]
+
+          def esc(s):
+              return saxutils.escape(str(s or ""), {'"': "&quot;", "'": "&apos;"})
+
+          def rfc2822(date_str):
+              try:
+                  dt = datetime.datetime.strptime(str(date_str)[:10], "%Y-%m-%d")
+                  return dt.strftime("%a, %d %b %Y 09:00:00 +0530")
+              except Exception:
+                  return datetime.datetime.utcnow().strftime("%a, %d %b %Y %H:%M:%S GMT")
+
+          now_rfc = datetime.datetime.utcnow().strftime("%a, %d %b %Y %H:%M:%S GMT")
+          lines = [
+              '<?xml version="1.0" encoding="UTF-8"?>',
+              '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+              '  <channel>',
+              '    <title>BiharResult.Live — Latest Sarkari Result, Govt Jobs, Admit Card &amp; Exam Updates</title>',
+              '    <link>https://biharresult.live/</link>',
+              '    <description>Verified Pan-India Sarkari Result, Bihar Board, BPSC, BSSC, SSC, UPSC, Railway RRB, UP Police, Admit Cards, Answer Keys, and Scholarships in Hindi &amp; English.</description>',
+              '    <language>en-in</language>',
+              f'    <lastBuildDate>{now_rfc}</lastBuildDate>',
+              '    <atom:link href="https://biharresult.live/rss.xml" rel="self" type="application/rss+xml" />',
+          ]
+
+          for p in posts:
+              title = esc(p.get("title", ""))
+              rel_url = str(p.get("url", "")).lstrip("/")
+              link = f"https://biharresult.live/{rel_url}"
+              cat = esc(p.get("category", "Latest Updates"))
+              org = p.get("organization") or "BiharResult.Live"
+              status = p.get("status") or "Latest Update"
+              state = p.get("state") or "All India"
+              desc = esc(f"{p.get('title', '')} — {status} ({org}, {state}). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.")
+              pub_date = rfc2822(p.get("lastUpdated") or p.get("date"))
+              lines.extend([
+                  '    <item>',
+                  f'      <title>{title}</title>',
+                  f'      <link>{link}</link>',
+                  f'      <guid isPermaLink="true">{link}</guid>',
+                  f'      <pubDate>{pub_date}</pubDate>',
+                  f'      <category>{cat}</category>',
+                  f'      <description>{desc}</description>',
+                  '    </item>',
+              ])
+
+          lines.extend(['  </channel>', '</rss>', ''])
+          with open("rss.xml", "w", encoding="utf-8") as f:
+              f.write("\n".join(lines))
+          print(f"Generated rss.xml with {len(posts)} items.")
+          EOF
+
+      - name: Commit rss.xml if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add rss.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto-update rss.xml feed"
+            git push
+          else
+            echo "rss.xml unchanged."
+          fi
