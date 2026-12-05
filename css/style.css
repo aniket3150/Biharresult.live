@@ -1410,6 +1410,7 @@ footer a:hover {
 
 .social-btn.telegram { background: #0284c7; }
 .social-btn.whatsapp { background: #15803d; }
+.social-btn.instagram { background: linear-gradient(135deg, #e1306c, #c13584); }
 
 .footer-bottom {
   margin-top: 1.5rem;
