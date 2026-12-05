@@ -1,6 +1,18 @@
 ﻿// Manual Latest Updates List for Homepage (100% Internal BiharResult.Live URLs)
 window.latestUpdatesManual = [
   {
+    title: "Union Bank of India (UBI) SO Result 2026 Out: 395 Posts Shortlist (Upload Docs by 7 Dec)",
+    url: "posts/results/union-bank-so-result-2026-shortlist-pdf.html",
+    updated: "2026-12-05",
+    date: "2026-12-05"
+  },
+  {
+    title: "Rajasthan RSSB CET 10+2 2026 Question Paper, Answer Key & Correction Window (5–11 Dec)",
+    url: "posts/answer-key/rssb-rajasthan-cet-10-2-question-paper-answer-key-2026.html",
+    updated: "2026-12-05",
+    date: "2026-12-05"
+  },
+  {
     title: "National Seeds Corporation (NSC) Recruitment 2026: 177 Posts Online Form (9 Dec – 8 Jan)",
     url: "posts/jobs/nsc-various-posts-recruitment-2026-online-form.html",
     updated: "2026-12-05",
@@ -19,12 +31,6 @@ window.latestUpdatesManual = [
     date: "2026-12-05"
   },
   {
-    title: "RRC NCR Prayagraj Group C & D Recruitment 2026 Online Form (Last Date 31 Dec)",
-    url: "posts/jobs/rrc-ncr-group-c-d-scouts-guides-recruitment-2026.html",
-    updated: "2026-12-05",
-    date: "2026-12-05"
-  },
-  {
     title: "Bihar Board 10th & 12th Final Admit Card 2027: Practical (11 Jan) & Theory (1 Feb / 17 Feb)",
     url: "posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html",
     updated: "2026-12-05",
@@ -39,12 +45,6 @@ window.latestUpdatesManual = [
   {
     title: "CRPF Tradesman & Pioneer PET/PST Admit Card 2026 Out: 9,195 Posts (From 14 Dec)",
     url: "posts/admit-card/crpf-tradesman-pioneer-pet-pst-admit-card-2026.html",
-    updated: "2026-12-05",
-    date: "2026-12-05"
-  },
-  {
-    title: "RBI Officers Grade 'A' Recruitment 2026 Online Form: 40 Posts (Last Date 24 Dec)",
-    url: "posts/jobs/rbi-officers-grade-a-recruitment-2026-online-form.html",
     updated: "2026-12-05",
     date: "2026-12-05"
   }

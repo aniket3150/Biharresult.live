@@ -1,5 +1,47 @@
 const postsData = [
   {
+    "id": 196,
+    "title": "Rajasthan RSSB CET 10+2 (Senior Secondary) 2026 Question Paper, Answer Key & Correction (5–11 Dec)",
+    "category": "Answer Key,RSSB",
+    "status": "Question Paper Out",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "organization": "Rajasthan Staff Selection Board (RSSB)",
+    "shortName": "RSSB",
+    "state": "Rajasthan",
+    "url": "posts/answer-key/rssb-rajasthan-cet-10-2-question-paper-answer-key-2026.html",
+    "officialWebsite": "https://rssb.rajasthan.gov.in/",
+    "badge": "Correction 5–11 Dec",
+    "priority": true,
+    "keywords": [
+      "RSSB CET 10+2 Answer Key 2026",
+      "Rajasthan CET Question Paper",
+      "rssb.rajasthan.gov.in",
+      "Answer Key"
+    ]
+  },
+  {
+    "id": 195,
+    "title": "Union Bank of India (UBI) Specialist Officer Result 2026 Out: 395 Posts Shortlist & 7 Dec Document Upload",
+    "category": "Result,Banking",
+    "status": "Result Out",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "organization": "Union Bank of India (UBI)",
+    "shortName": "UBI",
+    "state": "All India",
+    "url": "posts/results/union-bank-so-result-2026-shortlist-pdf.html",
+    "officialWebsite": "https://www.unionbankofindia.bank.in/",
+    "badge": "Upload Docs by 7 Dec",
+    "priority": true,
+    "keywords": [
+      "Union Bank SO Result 2026",
+      "UBI Specialist Officer Shortlist PDF",
+      "unionbankofindia.bank.in",
+      "Result"
+    ]
+  },
+  {
     "id": 194,
     "title": "IBPS Clerk Mains 2026 (CRP CSA-XVI): 27 December Exam Date, 160-Question Pattern & Call Letter",
     "category": "Admit Card,Banking",
