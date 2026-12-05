@@ -98,42 +98,39 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "The "
-        },
-        {
           "text": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
           "bold": true
         },
         {
-          "text": " has started online registration today, "
+          "text": " ne "
+        },
+        {
+          "text": "1,668 Sub Inspector (SI) aur Platoon Commander",
+          "bold": true
+        },
+        {
+          "text": " posts (Advt. No. PRPB-B (SI Cadre)-25/2026) ke liye online form aaj "
         },
         {
           "text": "5 December 2026",
           "bold": true
         },
         {
-          "text": ", for "
-        },
-        {
-          "text": "1,668 Sub Inspector (SI) and Platoon Commander",
-          "bold": true
-        },
-        {
-          "text": " posts (Advt. No. PRPB-B (SI Cadre)-25/2026). Eligible graduates can complete One Time Registration (OTR) and apply online at "
+          "text": " se shuru kar diya hai. Eligible graduate candidates "
         },
         {
           "text": "uppbpb.gov.in",
           "bold": true
         },
         {
-          "text": " till "
+          "text": " par One Time Registration (OTR) karke "
         },
         {
           "text": "4 January 2027",
           "bold": true
         },
         {
-          "text": "."
+          "text": " tak online apply kar sakte hain."
         }
       ]
     },
@@ -141,25 +138,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Important Eligibility Note:",
+          "text": "Zaroori Eligibility Rule:",
           "bold": true
         },
         {
-          "text": " Candidates must have completed their Bachelor's degree by the last date ("
+          "text": " Form bharne ki last date ("
         },
         {
           "text": "4 January 2027",
           "bold": true
         },
         {
-          "text": "). Final-year appearing students without results are not eligible. Check your exact age with our "
+          "text": ") tak aapki Graduation complete honi chahiye. Final-year appearing students (jinka result nahi aaya hai) is form ke liye eligible nahi hain. Apni exact age check karne ke liye humara "
         },
         {
           "text": "Age Calculator",
           "href": "https://biharresult.live/age-calculator.html"
         },
         {
-          "text": "."
+          "text": " use karein."
         }
       ]
     },
@@ -402,36 +399,71 @@
       "items": [
         [
           {
-            "text": "Education:",
+            "text": "Education (Qualification):",
             "bold": true
           },
           {
-            "text": " Bachelor's Degree in any discipline from a recognized university in India."
+            "text": " Bharat ki kisi bhi recognized university se kisi bhi stream mein "
+          },
+          {
+            "text": "Bachelor's Degree (Graduation)",
+            "bold": true
+          },
+          {
+            "text": " pass hona zaroori hai."
           }
         ],
         [
           {
-            "text": "Age Limit (as on 1 July 2026):",
+            "text": "Age Limit (1 July 2026 ke anusar):",
             "bold": true
           },
           {
-            "text": " "
+            "text": " Candidate ki umar "
           },
           {
-            "text": "21 to 28 Years",
+            "text": "21 se 28 saal",
             "bold": true
           },
           {
-            "text": " (born between 01/07/1998 and 01/07/2005; relaxation for UP reserved categories as per rules)."
+            "text": " ke beech honi chahiye (Janm 01/07/1998 se 01/07/2005 ke beech; UP ke reserved categories ko rules ke hisaab se age relaxation milega)."
           }
         ],
         [
           {
-            "text": "Selection Stages:",
+            "text": "Selection Process:",
             "bold": true
           },
           {
-            "text": " (1) Online Written Exam (400 Marks: Hindi, Law/Constitution/GK, Numerical & Mental Ability, Reasoning/IQ), (2) Document Verification (DV), (3) Physical Standard Test (PST), and (4) Physical Efficiency Test (PET)."
+            "text": " (1) "
+          },
+          {
+            "text": "Online Written Exam",
+            "bold": true
+          },
+          {
+            "text": " (400 Marks — Hindi, Moolvidhi/Constitution/GK, Numerical & Mental Ability, Reasoning), (2) "
+          },
+          {
+            "text": "Document Verification (DV)",
+            "bold": true
+          },
+          {
+            "text": ", (3) "
+          },
+          {
+            "text": "Physical Standard Test (PST)",
+            "bold": true
+          },
+          {
+            "text": ", aur (4) "
+          },
+          {
+            "text": "Physical Efficiency Test (PET / Running)",
+            "bold": true
+          },
+          {
+            "text": "."
           }
         ]
       ]
@@ -450,21 +482,21 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Online applications close on "
+          "text": "Online form aur fee payment ki last date "
         },
         {
           "text": "4 January 2027",
           "bold": true
         },
         {
-          "text": ", and form corrections are open till "
+          "text": " hai, aur form mein koi galti sudharne (correction) ka mauka "
         },
         {
           "text": "7 January 2027",
           "bold": true
         },
         {
-          "text": "."
+          "text": " tak milega."
         }
       ]
     },
@@ -477,14 +509,14 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Total "
+          "text": "Is bharti mein kul "
         },
         {
           "text": "1,668 posts",
           "bold": true
         },
         {
-          "text": ": 115 SI Civil Police, 1,513 Platoon Commander PAC, and 40 Platoon Commander SSF."
+          "text": " hain: 115 SI Civil Police (Male/Female), 1,513 Platoon Commander PAC (Male), aur 40 Platoon Commander SSF (Male)."
         }
       ]
     },
@@ -497,14 +529,14 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Graduates aged "
+          "text": "Kisi bhi stream se Graduate candidates jinki umar "
         },
         {
-          "text": "21–28 years as on 1 July 2026",
+          "text": "1 July 2026 ko 21–28 saal",
           "bold": true
         },
         {
-          "text": " are eligible (age relaxation applies to reserved categories)."
+          "text": " hai, wo apply kar sakte hain (reserved categories ko rules ke according chhoot milegi)."
         }
       ]
     },
@@ -603,5 +635,5 @@
       ]
     }
   ],
-  "contentHash": "e32727c081775752"
+  "contentHash": "ad370848f620b032"
 }

@@ -97,35 +97,32 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "The "
-        },
-        {
           "text": "Reserve Bank of India (RBI)",
           "bold": true
         },
         {
-          "text": " has invited online applications for "
+          "text": " ne "
         },
         {
           "text": "40 Officers in Grade 'A' (Direct Recruit – General)",
           "bold": true
         },
         {
-          "text": " posts in the Combined Seniority Group (CSG) Cadre (Advt. No. RBISB/DA/03/2026-27). Eligible graduates and postgraduates can apply online at "
+          "text": " posts (Advt. No. RBISB/DA/03/2026-27) ke liye online application start kar diya hai. Eligible Graduate aur Post-Graduate candidates "
         },
         {
           "text": "rbi.org.in",
           "bold": true
         },
         {
-          "text": " until "
+          "text": " par "
         },
         {
-          "text": "24 December 2026 (6:00 PM)",
+          "text": "24 December 2026 (shaam 6:00 baje)",
           "bold": true
         },
         {
-          "text": "."
+          "text": " tak online apply kar sakte hain."
         }
       ]
     },
@@ -133,25 +130,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Quick Schedule:",
+          "text": "Quick Schedule Alert:",
           "bold": true
         },
         {
-          "text": " Online form & edit window closes at "
+          "text": " Online form aur edit window "
         },
         {
-          "text": "6:00 PM on 24 December 2026",
+          "text": "24 December 2026 ko shaam 6:00 baje",
           "bold": true
         },
         {
-          "text": ". Online CBT Examination is scheduled for "
+          "text": " band ho jayegi. Online CBT exam "
         },
         {
           "text": "18 January 2027",
           "bold": true
         },
         {
-          "text": "."
+          "text": " ko hoga, isliye last date ka wait na karein."
         }
       ]
     },
@@ -302,7 +299,7 @@
             "bold": true
           },
           {
-            "text": " (Total: "
+            "text": " (Kul "
           },
           {
             "text": "40 Posts",
@@ -314,41 +311,48 @@
         ],
         [
           {
-            "text": "Age Limit (as on 1 December 2026):",
+            "text": "Age Limit (1 December 2026 ke anusar):",
             "bold": true
           },
           {
-            "text": " "
+            "text": " Umar "
           },
           {
-            "text": "21 to 28 Years",
+            "text": "21 se 28 saal",
             "bold": true
           },
           {
-            "text": " (born between 02/12/1998 and 01/12/2005; relaxation for reserved categories as per govt norms)."
+            "text": " ke beech honi chahiye (Janm 02/12/1998 se 01/12/2005 ke beech; reserved categories ko government rules ke mutabik relaxation milega)."
           }
         ],
         [
           {
-            "text": "Educational Qualification:",
+            "text": "Qualification:",
             "bold": true
           },
           {
-            "text": " Bachelor's Degree in any discipline with minimum "
+            "text": " Kisi bhi discipline mein Graduation kam se kam "
           },
           {
             "text": "55% marks",
             "bold": true
           },
           {
-            "text": " (45% for SC/ST/PwBD) OR Post-Graduate Degree with minimum "
+            "text": " ke saath (SC/ST/PwBD ke liye 45%), "
+          },
+          {
+            "text": "YA",
+            "bold": true
+          },
+          {
+            "text": " Post-Graduate degree kam se kam "
           },
           {
             "text": "50% marks",
             "bold": true
           },
           {
-            "text": "."
+            "text": " ke saath."
           }
         ]
       ]
@@ -367,21 +371,21 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Applications close on "
+          "text": "Form bharne ki last date "
         },
         {
           "text": "24 December 2026 (6:00 PM)",
           "bold": true
         },
         {
-          "text": " and the CBT exam is on "
+          "text": " hai aur online CBT exam "
         },
         {
           "text": "18 January 2027",
           "bold": true
         },
         {
-          "text": "."
+          "text": " ko hoga."
         }
       ]
     },
@@ -394,14 +398,14 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Graduates (55% marks; 45% SC/ST/PwBD) or Postgraduates (50% marks) aged "
+          "text": "Graduate (55% marks; SC/ST/PwBD ke liye 45%) ya Post-Graduate (50% marks) candidates jinki umar "
         },
         {
-          "text": "21–28 years as on 1 December 2026",
+          "text": "1 December 2026 ko 21–28 saal",
           "bold": true
         },
         {
-          "text": " are eligible."
+          "text": " hai, wo apply kar sakte hain."
         }
       ]
     },
@@ -500,5 +504,5 @@
       ]
     }
   ],
-  "contentHash": "0d34e016a3fe94bf"
+  "contentHash": "4cf53e794bc83fb9"
 }

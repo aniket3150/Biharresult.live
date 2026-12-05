@@ -89,7 +89,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-04"
+          "text": " 2026-12-05"
         }
       ]
     },
@@ -97,42 +97,39 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Students preparing for the "
-        },
-        {
-          "text": "Bihar School Examination Board (BSEB) Class 10th (Matric) and Class 12th (Intermediate) Annual Board Examinations 2027",
+          "text": "Bihar School Examination Board (BSEB)",
           "bold": true
         },
         {
-          "text": " can use this complete guide to understand the "
+          "text": " Class 10th (Matric) aur Class 12th (Intermediate) 2027 board exam dene wale students ke liye yeh complete guide hai. Yahan aap "
         },
         {
           "text": "50% Objective OMR exam pattern",
           "bold": true
         },
         {
-          "text": ", download official "
+          "text": ", official "
         },
         {
-          "text": "BSEB Model Papers",
+          "text": "BSEB Model Paper PDF",
           "bold": true
         },
         {
-          "text": " from "
+          "text": " ("
         },
         {
           "text": "biharboardonline.bihar.gov.in",
           "bold": true
         },
         {
-          "text": ", and verify or correct their "
+          "text": " se kaise download karein), aur "
         },
         {
           "text": "Bihar Board 2027 2nd Dummy Admit Card",
           "href": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-2nd-dummy-admit-card-2027.html"
         },
         {
-          "text": "."
+          "text": " mein correction ka process samajh sakte hain."
         }
       ]
     },
@@ -140,18 +137,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Important OMR Rule:",
+          "text": "Zaroori OMR Rule:",
           "bold": true
         },
         {
-          "text": " In 100-mark theory papers with 100 objective MCQs (attempt any 50), BSEB evaluates "
+          "text": " 100 marks ke paper mein 100 objective MCQs milte hain jinme se koi bhi "
         },
         {
-          "text": "only the first 50 marked responses",
+          "text": "50 sawal",
           "bold": true
         },
         {
-          "text": ". Do not bubble extra answers on your OMR sheet."
+          "text": " banane hote hain. Agar aap 50 se zyada gole (bubbles) bhar dete hain, toh BSEB sirf "
+        },
+        {
+          "text": "pehle 50 answers",
+          "bold": true
+        },
+        {
+          "text": " hi check karta hai — isliye galti se extra bubbles na bharein."
         }
       ]
     },
@@ -538,5 +542,5 @@
       ]
     }
   ],
-  "contentHash": "1050fcef0c7d4a7e"
+  "contentHash": "507103a7047df3a7"
 }

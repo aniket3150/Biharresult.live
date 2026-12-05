@@ -88,7 +88,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-04"
+          "text": " 2026-12-05"
         }
       ]
     },
@@ -96,35 +96,28 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Preparing for the "
+          "text": "Agar aap "
         },
         {
           "text": "Uttar Pradesh Teacher Eligibility Test (UPTET 2026)",
           "bold": true
         },
         {
-          "text": "? Both Paper 1 (Primary: Classes 1–5) and Paper 2 (Upper Primary: Classes 6–8) are conducted offline (OMR-based) with "
+          "text": " ki taiyari kar rahe hain, toh yahan Paper 1 (Classes 1–5) aur Paper 2 (Classes 6–8) ka poora exam pattern aur passing marks samajh lein. Dono papers offline (OMR-based) hote hain — "
         },
         {
-          "text": "150 MCQs for 150 marks",
+          "text": "150 MCQs, 150 marks aur 2 ghante 30 minute",
           "bold": true
         },
         {
-          "text": " in "
+          "text": " ka samay. Agar form abhi tak nahi bhara hai toh "
         },
         {
-          "text": "2 hours 30 minutes",
-          "bold": true
-        },
-        {
-          "text": ". Haven't applied yet? Check the "
-        },
-        {
-          "text": "UP TET 2026 Online Application Form (Last Date: 23 December 2026)",
+          "text": "UP TET 2026 Online Form (Last Date: 23 December 2026)",
           "href": "https://biharresult.live/posts/jobs/up-tet-2026-online-application-form.html"
         },
         {
-          "text": "."
+          "text": " check karein."
         }
       ]
     },
@@ -132,25 +125,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Key Rules:",
+          "text": "Zaroori Rules:",
           "bold": true
         },
         {
-          "text": " There is "
+          "text": " UPTET 2026 mein "
         },
         {
-          "text": "NO Negative Marking",
+          "text": "KOI Negative Marking nahi hoti",
           "bold": true
         },
         {
-          "text": " in UPTET 2026. Qualifying grants a "
+          "text": ". Pass hone par aapko "
         },
         {
           "text": "Lifetime Valid",
           "bold": true
         },
         {
-          "text": " eligibility certificate (90/150 for General; 82/150 for OBC/SC/ST/EWS/PwD)."
+          "text": " certificate milta hai (General: 90/150; OBC/SC/ST/EWS/PwD: 82/150)."
         }
       ]
     },
@@ -725,5 +718,5 @@
       ]
     }
   ],
-  "contentHash": "4fc8349fa9454bb6"
+  "contentHash": "3a15ca426d25a027"
 }

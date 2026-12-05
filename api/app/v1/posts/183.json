@@ -88,7 +88,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-04"
+          "text": " 2026-12-05"
         }
       ]
     },
@@ -96,28 +96,25 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "The "
-        },
-        {
-          "text": "Union Public Service Commission (UPSC)",
+          "text": "UPSC",
           "bold": true
         },
         {
-          "text": " has started applications for "
+          "text": " ne "
         },
         {
           "text": "NDA & NA Examination (I) 2027",
           "bold": true
         },
         {
-          "text": " (see the "
+          "text": " ke liye online form shuru kar diya hai (dekhein: "
         },
         {
-          "text": "UPSC NDA / NA-I 2027 Online Form page",
+          "text": "UPSC NDA / NA-I 2027 Online Form",
           "href": "https://biharresult.live/posts/jobs/upsc-nda-na-i-2027.html"
         },
         {
-          "text": "). Below is the complete written exam pattern, 1/3rd negative marking scheme, Mathematics & GAT syllabus, 5-day SSB interview structure, and age/education eligibility."
+          "text": "). Neeche aapko Written Exam ka poora pattern, 1/3rd negative marking rule, Mathematics & GAT ka syllabus, 5-day SSB interview aur Class 12 eligibility ki poori jankari simple Hinglish mein mil jayegi."
         }
       ]
     },
@@ -125,39 +122,39 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Total Merit Formula:",
+          "text": "Final Merit Formula:",
           "bold": true
         },
         {
-          "text": " Final selection is based on "
+          "text": " Selection "
         },
         {
           "text": "1,800 Marks",
           "bold": true
         },
         {
-          "text": " = "
+          "text": " ke basis par hota hai = "
         },
         {
           "text": "900 Marks Written Exam",
           "bold": true
         },
         {
-          "text": " (Mathematics 300 + GAT 600) + "
+          "text": " (Maths 300 + GAT 600) + "
         },
         {
           "text": "900 Marks SSB Interview",
           "bold": true
         },
         {
-          "text": ". Check your exact age using our "
+          "text": ". Apni exact age check karne ke liye "
         },
         {
-          "text": "Exam Age Calculator",
+          "text": "Age Calculator",
           "href": "https://biharresult.live/age-calculator.html"
         },
         {
-          "text": "."
+          "text": " use karein."
         }
       ]
     },
@@ -619,5 +616,5 @@
       ]
     }
   ],
-  "contentHash": "1cdca3532cb9f90c"
+  "contentHash": "9e5041fcb024523c"
 }

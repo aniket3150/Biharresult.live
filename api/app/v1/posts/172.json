@@ -95,7 +95,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-03"
+          "text": " 2026-12-05"
         }
       ]
     },
@@ -103,28 +103,28 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "The Uttar Pradesh Government operates the "
+          "text": "Uttar Pradesh Sarkar ki "
         },
         {
           "text": "UP Free Tablet / Smartphone Yojana",
           "bold": true
         },
         {
-          "text": " (officially known as the "
+          "text": " (jiska official naam "
         },
         {
           "text": "Swami Vivekananda Yuva Sashaktikaran Yojana",
           "bold": true
         },
         {
-          "text": ", often searched by students as the UP Free Tablet / Laptop Yojana) through the official "
+          "text": " hai, aur students ise UP Free Tablet / Laptop Yojana ke naam se bhi search karte hain) ka official portal "
         },
         {
           "text": "DigiShakti Portal (digishakti.up.gov.in)",
           "bold": true
         },
         {
-          "text": ". Under the 2026 distribution phase (starting from 15 November 2026 for an additional 25 lakh eligible students across the state), colleges and universities upload verified student data directly to the portal."
+          "text": " hai. 15 November 2026 se shuru hue naye distribution phase mein UP ke 25 lakh aur eligible students ko free tablet/smartphone diye ja rahe hain."
         }
       ]
     },
@@ -132,39 +132,39 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Important Notice:",
+          "text": "Zaroori Baat:",
           "bold": true
         },
         {
-          "text": " Students do "
+          "text": " Is yojana ke liye students ko "
         },
         {
-          "text": "NOT",
+          "text": "koi alag se online registration form ya login ID nahi banana hai",
           "bold": true
         },
         {
-          "text": " need to complete any separate online registration form or create a standalone DigiShakti login ID, and there is "
+          "text": ", aur iski fee "
         },
         {
-          "text": "₹0 fee",
+          "text": "₹0 (bilkul free)",
           "bold": true
         },
         {
-          "text": ". Eligible students only need to complete mandatory "
-        },
-        {
-          "text": "Aadhaar e-KYC",
-          "bold": true
-        },
-        {
-          "text": " via the "
+          "text": " hai. Aapka college/university khud aapka data upload karta hai — eligible students ko sirf "
         },
         {
           "text": "MeriPehchaan (e-Pramaan)",
           "bold": true
         },
         {
-          "text": " portal once their college uploads their record."
+          "text": " portal se apni "
+        },
+        {
+          "text": "Aadhaar e-KYC",
+          "bold": true
+        },
+        {
+          "text": " poori karni hoti hai."
         }
       ]
     },
@@ -804,5 +804,5 @@
       ]
     }
   ],
-  "contentHash": "1835582306283eb6"
+  "contentHash": "ff460c86f49eead3"
 }

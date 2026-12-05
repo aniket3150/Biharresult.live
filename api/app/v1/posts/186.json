@@ -36,7 +36,7 @@
   ],
   "sections": [
     "Important Highlights",
-    "How to Download CRPF PET/PST Admit Card 2026",
+    "How to Download CRPF PET/PST Admit Card 2026 (Kaise Download Karein)",
     "Frequently Asked Questions",
     "Some Useful Important Links"
   ],
@@ -91,49 +91,46 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "The "
-        },
-        {
           "text": "Central Reserve Police Force (CRPF)",
           "bold": true
         },
         {
-          "text": " has released the "
-        },
-        {
-          "text": "PET/PST e-Admit Cards",
-          "bold": true
-        },
-        {
-          "text": " for the "
+          "text": " ne "
         },
         {
           "text": "Constable (Technical, Tradesmen & Pioneer) Recruitment 2026",
           "bold": true
         },
         {
-          "text": " covering "
+          "text": " ke "
         },
         {
-          "text": "9,195 vacancies",
+          "text": "9,195 posts",
           "bold": true
         },
         {
-          "text": ". Qualified candidates can download their physical test call letters on "
+          "text": " ke liye "
+        },
+        {
+          "text": "PET/PST e-Admit Card",
+          "bold": true
+        },
+        {
+          "text": " jaari kar diya hai. Jo candidates written exam mein qualify ho chuke hain, wo ab "
         },
         {
           "text": "rect.crpf.gov.in",
           "bold": true
         },
         {
-          "text": " ahead of tests starting "
+          "text": " se apna physical test call letter download kar sakte hain. Physical test "
         },
         {
           "text": "14 December 2026",
           "bold": true
         },
         {
-          "text": "."
+          "text": " se shuru hoga."
         }
       ]
     },
@@ -141,11 +138,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Important:",
+          "text": "Zaroori Baat (Important):",
           "bold": true
         },
         {
-          "text": " No admit cards are dispatched by post. Take clear color printouts of your e-Admit Card and carry an original government photo ID (Aadhaar/PAN/Voter ID/DL) to your allotted PET/PST center."
+          "text": " Admit Card post (dak) se ghar nahi bheja jayega — ise sirf online download karna hoga. Apne e-Admit Card ka "
+        },
+        {
+          "text": "clear color printout",
+          "bold": true
+        },
+        {
+          "text": " aur ek "
+        },
+        {
+          "text": "original government photo ID",
+          "bold": true
+        },
+        {
+          "text": " (Aadhaar / PAN / Voter ID / Driving Licence) PET/PST center par zaroor le kar jayein."
         }
       ]
     },
@@ -249,7 +260,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Download CRPF PET/PST Admit Card 2026"
+      "text": "How to Download CRPF PET/PST Admit Card 2026 (Kaise Download Karein)"
     },
     {
       "type": "list",
@@ -257,50 +268,50 @@
       "items": [
         [
           {
-            "text": "Visit the official CRPF recruitment portal at "
+            "text": "Sabse pehle CRPF ke official recruitment portal "
           },
           {
             "text": "https://rect.crpf.gov.in/",
             "bold": true
           },
           {
-            "text": "."
+            "text": " par jayein."
           }
         ],
         [
           {
-            "text": "Click on "
+            "text": "Homepage par "
           },
           {
             "text": "\"Constable (Technical, Tradesmen & Pioneer) PET/PST Admit Card 2026\"",
             "bold": true
           },
           {
-            "text": "."
+            "text": " link par click karein."
           }
         ],
         [
           {
-            "text": "Enter your "
+            "text": "Apna "
           },
           {
             "text": "User ID / Registration Number",
             "bold": true
           },
           {
-            "text": " and "
+            "text": " aur "
           },
           {
             "text": "Password / Date of Birth",
             "bold": true
           },
           {
-            "text": "."
+            "text": " daal kar login karein."
           }
         ],
         [
           {
-            "text": "Download your e-Admit Card, verify your PET/PST center venue and reporting time, and print 2 clear copies."
+            "text": "Screen par aapka e-Admit Card khul jayega — apna PET/PST center ka address, date aur reporting time dhyan se check karein aur 2 clear printout nikal lein."
           }
         ]
       ]
@@ -319,14 +330,14 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "The physical tests run from "
+          "text": "CRPF ka physical test (PET/PST) "
         },
         {
-          "text": "14 December 2026 to 13 January 2027",
+          "text": "14 December 2026 se 13 January 2027",
           "bold": true
         },
         {
-          "text": "."
+          "text": " tak alag-alag centers par chalega."
         }
       ]
     },
@@ -339,14 +350,14 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Log in at "
+          "text": "Aap "
         },
         {
           "text": "rect.crpf.gov.in",
           "bold": true
         },
         {
-          "text": " using your Registration Number/User ID and Password/DOB."
+          "text": " par apna Registration Number / User ID aur Password / DOB daal kar aasani se admit card download kar sakte hain."
         }
       ]
     },
@@ -427,5 +438,5 @@
       ]
     }
   ],
-  "contentHash": "47cf14e0cea11ff7"
+  "contentHash": "6468cc2c6c956f9a"
 }

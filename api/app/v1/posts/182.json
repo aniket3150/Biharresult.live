@@ -90,7 +90,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-04"
+          "text": " 2026-12-05"
         }
       ]
     },
@@ -98,49 +98,46 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "The "
-        },
-        {
-          "text": "Central Board of Secondary Education (CBSE)",
+          "text": "CBSE",
           "bold": true
         },
         {
-          "text": " will conduct the "
+          "text": " dwara "
         },
         {
           "text": "CTET December 2026",
           "bold": true
         },
         {
-          "text": " offline (OMR-based) examination on "
+          "text": " ka offline (OMR-based) exam "
         },
         {
-          "text": "12 and 13 December 2026",
+          "text": "12 aur 13 December 2026",
           "bold": true
         },
         {
-          "text": ". While Exam City Intimation Slips are already active on "
+          "text": " ko liya jayega. Exam City Intimation Slip pehle hi "
         },
         {
           "text": "ctet.nic.in",
           "bold": true
         },
         {
-          "text": " (see our "
+          "text": " par live ho chuki hai (dekhein: "
         },
         {
           "text": "CTET City Slip Guide",
           "href": "https://biharresult.live/posts/admit-card/ctet-december-2026-exam-city-admit-card.html"
         },
         {
-          "text": "), final hall tickets are released approximately "
+          "text": "), aur final Admit Card exam date se lagbhag "
         },
         {
-          "text": "2 days before the exam date",
+          "text": "2 din pehle",
           "bold": true
         },
         {
-          "text": "."
+          "text": " download ke liye aata hai."
         }
       ]
     },
@@ -148,7 +145,7 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Shift Reminder:",
+          "text": "Shift Timing Yaad Rakhein:",
           "bold": true
         },
         {
@@ -159,28 +156,28 @@
           "bold": true
         },
         {
-          "text": " is conducted first in the "
+          "text": " pehle "
         },
         {
           "text": "Morning Shift (9:30 AM – 12:00 PM)",
           "bold": true
         },
         {
-          "text": ", followed by "
+          "text": " mein hoga, aur "
         },
         {
           "text": "Paper I (Classes 1–5)",
           "bold": true
         },
         {
-          "text": " in the "
+          "text": " "
         },
         {
           "text": "Afternoon Shift (2:30 PM – 5:00 PM)",
           "bold": true
         },
         {
-          "text": "."
+          "text": " mein hoga. Koi Negative Marking nahi hai!"
         }
       ]
     },
@@ -601,5 +598,5 @@
       ]
     }
   ],
-  "contentHash": "4f34d8206d3ad13c"
+  "contentHash": "140d5e7fa5b4d03a"
 }
