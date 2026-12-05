@@ -1,7 +1,8 @@
 import { safeFetch } from "./utils.mjs";
 
 const SYSTEM_INSTRUCTIONS = `You are the Senior Education & Exam Content Specialist for BiharResult.Live (an independent Pan-India education portal).
-Generate a completely ORIGINAL, factual, student-first English article JSON from the provided verified facts.
+Generate a completely ORIGINAL, factual, student-first article JSON from the provided verified facts.
+Keep the post title and headings in clean English, and write the intro, noticeBox, steps, and FAQ answers in clear, natural Hinglish (simple Hindi + English mix) so Bihar, UP, and Pan-India students can understand everything easily.
 
 STRICT RULES:
 1. NEVER copy third-party paragraphs or competitor wording verbatim. Write fresh, clear, independent BiharResult.Live prose.
@@ -112,23 +113,23 @@ function buildDeterministicArticle(candidate, verification) {
         ? "download the official answer key and response sheet"
         : "read the official notification and submit the application form";
 
-  const vacancyClause = facts.totalVacancies ? ` for ${facts.totalVacancies}` : "";
+  const vacancyClause = facts.totalVacancies ? ` (${facts.totalVacancies})` : "";
   const deadlineRow = (facts.importantDates || []).find(([k]) => /last date|deadline|closing/i.test(k));
-  const deadlineClause = deadlineRow ? ` The notified closing date is ${deadlineRow[1]}.` : "";
+  const deadlineClause = deadlineRow ? ` Apply karne ki last date ${deadlineRow[1]} hai.` : "";
   const eligSnippet =
     Array.isArray(facts.eligibility) && facts.eligibility.length
-      ? ` Applicants should check the prescribed qualification (${facts.eligibility[0].slice(0, 110)}) before applying.`
+      ? ` Form bharne se pehle qualification (${facts.eligibility[0].slice(0, 110)}) zaroor check kar lein.`
       : "";
 
   const intro = isResult
-    ? `${orgDisplay} has published the official result update for ${cleanTitle}. Candidates who appeared in this ${state === "All India" ? "all-India" : state} examination can review the verified status, download steps, and direct official result portal link below.`
+    ? `${orgDisplay} ne ${cleanTitle} ka official result update jaari kar diya hai. Jo candidates is ${state === "All India" ? "All-India" : state} exam mein shaamil hue the, wo neeche diye gaye steps aur direct official portal link se apna result aur merit list check kar sakte hain.`
     : isAdmit
-      ? `Hall ticket and examination schedule details for ${cleanTitle} have been notified by ${orgDisplay}. Registered candidates across ${state === "All India" ? "India" : state} can verify exam dates, reporting instructions, and the official download portal below.`
+      ? `${orgDisplay} ne ${cleanTitle} ke liye Admit Card / Exam Schedule notice jaari kar diya hai. Registered candidates neeche exam date, zaroori instructions aur direct official download link check kar sakte hain.`
       : isAnswer
-        ? `${orgDisplay} has released the official answer key update for ${cleanTitle}. Candidates can verify provisional responses, calculate expected scores, and check objection window instructions through the official link below.`
+        ? `${orgDisplay} ne ${cleanTitle} ki official Answer Key jaari kar di hai. Candidates neeche diye gaye official link se apna response sheet check kar sakte hain aur objection rules dekh sakte hain.`
         : isAdmission
-          ? `Admission and entrance examination details for ${cleanTitle} are now available from ${orgDisplay}. Prospective applicants can check verified schedule highlights, eligibility criteria, and the official portal link below.${deadlineClause}`
-          : `${orgDisplay} has invited applications under ${cleanTitle}${vacancyClause} for eligible candidates in ${state === "All India" ? "all Indian states" : state}.${deadlineClause}${eligSnippet}`;
+          ? `${orgDisplay} dwara ${cleanTitle} ke admission / entrance exam ka official update jaari kiya gaya hai. Interested students neeche important dates, eligibility aur official apply link check kar sakte hain.${deadlineClause}`
+          : `${orgDisplay} ne ${cleanTitle}${vacancyClause} ke liye online applications invite kiye hain (${state === "All India" ? "All India" : state} candidates ke liye).${deadlineClause}${eligSnippet}`;
 
   const highlights = [
     ["Issuing Authority", orgDisplay],
@@ -158,32 +159,32 @@ function buildDeterministicArticle(candidate, verification) {
       : [`Verify post-specific educational qualification, age limit, and relaxation rules directly in the official ${shortName} notification.`];
 
   const steps = [
-    `Visit the official ${shortName} portal at ${verification.verifiedLinks?.officialWebsiteUrl || verification.officialUrl}.`,
-    `Open the latest recruitment/examination notice for ${cleanTitle}.`,
-    `Read the official notification PDF carefully to confirm eligibility, dates, and fee requirements.`,
-    `Complete the online process using valid candidate credentials and save a copy of the confirmation receipt.`
+    `Sabse pehle ${shortName} ke official portal ${verification.verifiedLinks?.officialWebsiteUrl || verification.officialUrl} par jayein.`,
+    `Homepage par ${cleanTitle} ka latest recruitment / exam link kholein.`,
+    `Official notification PDF ko dhyan se padhein aur apni eligibility, last date aur application fee confirm karein.`,
+    `Sahi details aur documents ke saath online process poora karein aur confirmation receipt ka printout save rakh lein.`
   ];
 
   const faqs = [
     {
       q: `Where can I verify official details for ${cleanTitle}?`,
-      a: `All official notices, dates, and direct links are published by ${org} on ${verification.verifiedLinks?.officialWebsiteUrl || verification.officialUrl}.`
+      a: `Saari official notices, dates aur direct links ${org} ke official portal ${verification.verifiedLinks?.officialWebsiteUrl || verification.officialUrl} par available hain.`
     },
     {
       q: `Who is the conducting authority for this update?`,
-      a: `This update is issued by ${org} (${shortName}) for eligible candidates (${state}).`
+      a: `Yeh official update ${org} (${shortName}) dwara ${state} candidates ke liye jaari kiya gaya hai.`
     },
     ...(facts.totalVacancies
       ? [
           {
             q: `How many vacancies are listed for ${cleanTitle}?`,
-            a: `The recruitment notice lists ${facts.totalVacancies}. Confirm category-wise breakup in the official notification PDF.`
+            a: `Is recruitment notice mein ${facts.totalVacancies} hain. Category-wise breakup ke liye official notification PDF zaroor dekhein.`
           }
         ]
       : []),
     {
       q: `Is BiharResult.Live an official government portal?`,
-      a: `No. BiharResult.Live is an independent informational platform. Always confirm final deadlines and official notices on ${verification.verifiedLinks?.officialWebsiteUrl || verification.officialUrl}.`
+      a: `Nahi. BiharResult.Live ek independent informational portal hai. Final dates aur official notice hamesha ${verification.verifiedLinks?.officialWebsiteUrl || verification.officialUrl} par verify karein.`
     }
   ];
 
@@ -197,7 +198,7 @@ function buildDeterministicArticle(candidate, verification) {
     status,
     badge: `${shortName} Official Update`,
     intro,
-    noticeBox: `Official source verified (${verification.officialUrl}). Always confirm final dates, fees, and eligibility directly on the official ${shortName} portal.`,
+    noticeBox: `Zaroori Soochna: Official source verified (${verification.officialUrl}). Final dates, fee aur eligibility hamesha ${shortName} ke official portal par zaroor confirm karein.`,
     highlights,
     importantDates,
     applicationFee,
