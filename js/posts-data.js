@@ -1,5 +1,26 @@
 const postsData = [
   {
+    "id": 184,
+    "title": "CISF ASI Paramedical Staff Exam Date 2026",
+    "category": "Admit Card,ARMY",
+    "status": "Admit Card Update",
+    "date": "2026-12-04",
+    "lastUpdated": "2026-12-05",
+    "organization": "Indian Army / Defence Forces",
+    "shortName": "ARMY",
+    "state": "All India",
+    "url": "posts/admit-card/cisf-asi-paramedical-staff-2026.html",
+    "officialWebsite": "https://www.cisf.gov.in/assets/pdfs/2026/08/rectt_imp_not_pmsr_hindi.pdf",
+    "badge": "ARMY Official Update",
+    "priority": true,
+    "keywords": [
+      "CISF ASI Paramedical Staff Exam Date 2026",
+      "ARMY 2026",
+      "Admit Card",
+      "All India Exams"
+    ]
+  },
+  {
     "id": 183,
     "title": "UPSC NDA 1 2027 Syllabus, Exam Pattern (900 Written + 900 SSB), Age Limit & Eligibility",
     "category": "Latest Jobs,UPSC",
@@ -1339,9 +1360,9 @@ const postsData = [
     "id": 120,
     "title": "UPESSC UP Primary Teacher Admit Card 2026",
     "category": "Admit Card,SSC",
-    "status": "Admit Card Update",
+    "status": "Answer Key Update",
     "date": "2026-12-02",
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-05",
     "organization": "Staff Selection Commission (SSC)",
     "shortName": "SSC",
     "state": "All India",
