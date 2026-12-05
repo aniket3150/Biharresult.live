@@ -13,12 +13,12 @@
     "Admit Card",
     "SSC"
   ],
-  "status": "Admit Card Update",
+  "status": "Answer Key Update",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
   "badge": "SSC Official Update",
   "priority": true,
   "publishedDate": "2026-12-02",
-  "updatedDate": "2026-12-02",
+  "updatedDate": "2026-12-05",
   "applicationDeadline": "2026-11-04",
   "organization": "Staff Selection Commission (SSC)",
   "shortName": "SSC",
@@ -85,6 +85,18 @@
   ],
   "blocks": [
     {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "Latest Verified Update (2026-12-05):",
+          "bold": true
+        },
+        {
+          "text": " Official source verified (https://apply.upessc.org/). Always confirm final dates, fees, and eligibility directly on the official UPESSC portal."
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "runs": [
         {
@@ -99,7 +111,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-02"
+          "text": " 2026-12-05"
         }
       ]
     },
@@ -813,5 +825,5 @@
       ]
     }
   ],
-  "contentHash": "8631ffc704b842d6"
+  "contentHash": "4c6a6eb6c67acd5e"
 }

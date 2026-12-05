@@ -14,9 +14,9 @@
     "UPSC"
   ],
   "status": "Active Update",
-  "lifecycleStatus": "CLOSING_SOON",
+  "lifecycleStatus": "CLOSED",
   "badge": "UPSC Official Update",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-12-02",
   "updatedDate": "2026-12-02",
   "applicationDeadline": "2026-12-04",
@@ -779,5 +779,5 @@
       ]
     }
   ],
-  "contentHash": "92e6d3b8babf3cf1"
+  "contentHash": "dc28e62ca1656932"
 }
