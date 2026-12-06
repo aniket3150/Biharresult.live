@@ -1,0 +1,167 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/iocl-panipath-refinary-apprentice-2026/",
+    "officialUrlHint": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
+    "title": "IOCL Panipath Refinary Apprentice Online Form 2026",
+    "slug": "iocl-panipath-refinary-apprentice-2026",
+    "publishedDate": "2026-12-05",
+    "modifiedDate": "2026-12-05",
+    "excerpt": "IOCL Panipath Refinary Apprentice Online Form 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "04 December 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "20 December 2026"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "20 December 2026"
+        ],
+        [
+          "Candidates List For DV",
+          "01 January 2027 Tentative"
+        ],
+        [
+          "DV Date",
+          "11 – 14 January 2027 Tentative"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "No Application Fee For All Candidates",
+          "₹ 00/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "18 Years"
+        ],
+        [
+          "Maximum Age",
+          "24 Years"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "30 November 2026",
+      "totalVacancies": "324 Posts",
+      "vacancyDetails": [
+        [
+          "Trade Apprentice – Attendant Operator (Chemical Plant)",
+          "60"
+        ],
+        [
+          "Trade Apprentice (Fitter) (Mechanical)",
+          "50"
+        ],
+        [
+          "Technician Apprentice (Chemical)",
+          "45"
+        ],
+        [
+          "Technician Apprentice (Mechanical)",
+          "40"
+        ],
+        [
+          "Technician Apprentice (Electrical)",
+          "60"
+        ],
+        [
+          "Technician Apprentice (Instrumentation)",
+          "26"
+        ],
+        [
+          "Trade Apprentice- Secretarial Assistant (Panipat)",
+          "19"
+        ],
+        [
+          "Trade Apprentice- Secretarial Assistant (New Delhi)",
+          "07"
+        ],
+        [
+          "Trade Apprentice- Accountant",
+          "01"
+        ],
+        [
+          "Trade Apprentice- Data Entry Operator (Fresher)",
+          "16"
+        ],
+        [
+          "IOCL Panipath Refinary Apprentice",
+          "Candidates must have completed ITI, 12th, Diploma, or a Degree in the relevant field, as per the specific trade-wise eligibility criteria."
+        ]
+      ],
+      "eligibility": [
+        "IOCL Panipath Refinary Apprentice: Candidates must have completed ITI, 12th, Diploma, or a Degree in the relevant field, as per the specific trade-wise eligibility criteria."
+      ],
+      "selectionProcess": [
+        "Merit List Document Verification"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://nats.education.gov.in/student_login.php",
+        "notificationPdfUrl": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://iocl.com/apprenticeships",
+        "allCandidates": [
+          {
+            "label": "Apply Online Link",
+            "url": "https://nats.education.gov.in/student_login.php",
+            "isPdf": false
+          },
+          {
+            "label": "Apply Online Link",
+            "url": "https://www.apprenticeshipindia.gov.in/candidate-login",
+            "isPdf": false
+          },
+          {
+            "label": "Check Official Notification",
+            "url": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "IOCL Official Website",
+            "url": "https://iocl.com/apprenticeships",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": null,
+    "officialUrl": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-06T02:09:48.116Z",
+    "reasons": [
+      "Official URL domain not on allowlist: https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official URL domain not on allowlist: https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf"
+  ]
+}

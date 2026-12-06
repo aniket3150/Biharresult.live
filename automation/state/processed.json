@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-05T02:50:56.816Z",
+  "lastRunAt": "2026-12-06T02:11:01.385Z",
   "processedUrls": [
     "https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/kaagaz_20260502_160639877178_bpsc-20260502-zjmn51.pdf",
     "https://cuet.nta.nic.in",
@@ -51,7 +51,9 @@
     "https://sarkariresult.com.cm/rbi-officer-grade-a-2026",
     "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
     "https://sarkariresult.com.cm/upessc-prt-assistant-teacher-2026",
-    "https://sarkariresult.com.cm/cisf-asi-paramedical-staff-2026"
+    "https://sarkariresult.com.cm/cisf-asi-paramedical-staff-2026",
+    "https://sarkariresult.com.cm/kvs-nvs-teaching-non-teaching-2026",
+    "https://admissions.nic.in/bihar/applicant/root/home.aspx"
   ],
   "processedSlugs": [
     "important-notice-regarding-introduction-of-5th-answer-option-e-in-mcq-based-exam",
@@ -99,7 +101,9 @@
     "upsc-nda-na-i-2027",
     "up-polytechnic-jeecup-2027",
     "public-notice-corrigendum-to-the-information-bulletin-of-ugc-net-december-2026-e",
-    "cisf-asi-paramedical-staff-2026"
+    "cisf-asi-paramedical-staff-2026",
+    "kvs-nvs-teaching-non-teaching-2026",
+    "online-counselling-portal-of-dcece-pm-2026"
   ],
   "processedAdvtNos": [
     "05/2026",
@@ -110,68 +114,68 @@
   ],
   "sourceStats": {
     "biharhelp-wp-api": {
-      "lastChecked": "2026-12-05T02:48:32.715Z",
+      "lastChecked": "2026-12-06T02:08:40.273Z",
       "lastSuccess": "2026-12-02T06:39:34.173Z",
-      "errorCount": 4,
+      "errorCount": 5,
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "bpsc-notices": {
-      "lastChecked": "2026-12-05T02:48:35.027Z",
-      "lastSuccess": "2026-12-05T02:48:35.027Z",
+      "lastChecked": "2026-12-06T02:08:42.760Z",
+      "lastSuccess": "2026-12-06T02:08:42.760Z",
       "errorCount": 0,
       "lastError": null
     },
     "ssc-official": {
-      "lastChecked": "2026-12-05T02:48:38.493Z",
-      "lastSuccess": "2026-12-05T02:48:38.493Z",
+      "lastChecked": "2026-12-06T02:08:48.212Z",
+      "lastSuccess": "2026-12-06T02:08:48.212Z",
       "errorCount": 0,
       "lastError": null
     },
     "upsc-official": {
-      "lastChecked": "2026-12-05T02:48:41.406Z",
+      "lastChecked": "2026-12-06T02:08:51.297Z",
       "lastSuccess": null,
-      "errorCount": 5,
+      "errorCount": 6,
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "nta-official": {
-      "lastChecked": "2026-12-05T02:48:43.265Z",
-      "lastSuccess": "2026-12-05T02:48:43.265Z",
+      "lastChecked": "2026-12-06T02:08:53.591Z",
+      "lastSuccess": "2026-12-06T02:08:53.591Z",
       "errorCount": 0,
       "lastError": null
     },
     "bssc-notices": {
-      "lastChecked": "2026-12-05T02:48:46.841Z",
+      "lastChecked": "2026-12-06T02:08:57.250Z",
       "lastSuccess": null,
-      "errorCount": 5,
+      "errorCount": 6,
       "lastError": "fetch failed"
     },
     "bpssc-notices": {
-      "lastChecked": "2026-12-05T02:48:54.632Z",
-      "lastSuccess": "2026-12-05T02:48:54.632Z",
+      "lastChecked": "2026-12-06T02:09:08.599Z",
+      "lastSuccess": "2026-12-06T02:09:08.599Z",
       "errorCount": 0,
       "lastError": null
     },
     "csbc-notices": {
-      "lastChecked": "2026-12-05T02:48:57.457Z",
-      "lastSuccess": "2026-12-05T02:48:57.457Z",
+      "lastChecked": "2026-12-06T02:09:13.256Z",
+      "lastSuccess": "2026-12-06T02:09:13.256Z",
       "errorCount": 0,
       "lastError": null
     },
     "bceceb-notices": {
-      "lastChecked": "2026-12-05T02:49:00.263Z",
-      "lastSuccess": "2026-12-05T02:49:00.263Z",
+      "lastChecked": "2026-12-06T02:09:18.521Z",
+      "lastSuccess": "2026-12-06T02:09:18.521Z",
       "errorCount": 0,
       "lastError": null
     },
     "cbse-notices": {
-      "lastChecked": "2026-12-05T02:49:04.461Z",
+      "lastChecked": "2026-12-06T02:09:24.541Z",
       "lastSuccess": null,
-      "errorCount": 5,
+      "errorCount": 6,
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "sarkariresult-wp-api": {
-      "lastChecked": "2026-12-05T02:48:21.870Z",
-      "lastSuccess": "2026-12-05T02:48:21.870Z",
+      "lastChecked": "2026-12-06T02:08:29.227Z",
+      "lastSuccess": "2026-12-06T02:08:29.227Z",
       "errorCount": 0,
       "lastError": null
     }

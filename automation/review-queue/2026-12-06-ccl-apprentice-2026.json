@@ -1,0 +1,153 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/ccl-apprentice-2026/",
+    "officialUrlHint": "https://www.apprenticeshipindia.gov.in/",
+    "title": "CCL Central Coalfields Apprentice Online Form 2026",
+    "slug": "ccl-apprentice-2026",
+    "publishedDate": "2026-12-03",
+    "modifiedDate": "2026-12-05",
+    "excerpt": "CCL Central Coalfields Apprentice Online Form 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "02 December 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "22 December 2026"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "22 December 2026"
+        ],
+        [
+          "Exam Date",
+          "Notify Later"
+        ],
+        [
+          "Admit Card",
+          "Before Exam"
+        ],
+        [
+          "Result Date",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For Gen/ OBC/ EWS",
+          "₹ 00/-"
+        ],
+        [
+          "For SC/ ST/ PWD",
+          "₹ 00/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "18 Years"
+        ],
+        [
+          "Maximum Age",
+          "22 – 27 Years (For UR/ EWS)"
+        ],
+        [
+          "Maximum Age",
+          "25 – 30 Years (For OBC)"
+        ],
+        [
+          "Maximum Age",
+          "27 – 32 Years (For SC/ST)"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "01 December 2026",
+      "totalVacancies": "1181 Posts",
+      "vacancyDetails": [
+        [
+          "Trade Apprentice",
+          "Candidates must have passed class 10th with NCVT-approved ITI certificate from recognized institute / university. LLB degree specifically for Associate Legal Analyst."
+        ],
+        [
+          "Fresher Apprentice",
+          "Candidates must have passed class 10th / 12th with Physics, Chemistry, and Biology (PCB) from recognized institute / university."
+        ],
+        [
+          "Technician Apprentice",
+          "Candidates must have Engineering diploma in Mining, Electrical, Mechanical, Electronics, Computer Science, IT, or another relevant branch, completed after 2022 from recognized institute / university."
+        ],
+        [
+          "Graduate Apprentice",
+          "Candidates must have Bachelor Degree in Mining, Engineering, B.Com, BBA, BCA, or B.Sc Nursing, completed in 2022 from recognized institute / university."
+        ]
+      ],
+      "eligibility": [
+        "Trade Apprentice: Candidates must have passed class 10th with NCVT-approved ITI certificate from recognized institute / university. LLB degree specifically for Associate Legal Analyst.",
+        "Fresher Apprentice: Candidates must have passed class 10th / 12th with Physics, Chemistry, and Biology (PCB) from recognized institute / university.",
+        "Technician Apprentice: Candidates must have Engineering diploma in Mining, Electrical, Mechanical, Electronics, Computer Science, IT, or another relevant branch, completed after 2022 from recognized institute / university.",
+        "Graduate Apprentice: Candidates must have Bachelor Degree in Mining, Engineering, B.Com, BBA, BCA, or B.Sc Nursing, completed in 2022 from recognized institute / university."
+      ],
+      "selectionProcess": [
+        "Merit List Document Verification"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://www.apprenticeshipindia.gov.in/",
+        "notificationPdfUrl": null,
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://www.centralcoalfields.in/ccl/",
+        "allCandidates": [
+          {
+            "label": "Apply Online (Fresher & Trade)",
+            "url": "https://www.apprenticeshipindia.gov.in/",
+            "isPdf": false
+          },
+          {
+            "label": "Apply Online (Technician & Graduate)",
+            "url": "https://nats.education.gov.in/",
+            "isPdf": false
+          },
+          {
+            "label": "CCL Central Coalfields Official Website",
+            "url": "https://www.centralcoalfields.in/ccl/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": null,
+    "officialUrl": "https://www.apprenticeshipindia.gov.in/",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-06T02:09:51.157Z",
+    "reasons": [
+      "Official portal returned HTTP 403"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 403"
+  ]
+}

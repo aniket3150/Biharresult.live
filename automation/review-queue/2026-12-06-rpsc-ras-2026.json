@@ -1,0 +1,45 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/rpsc-ras-2026/",
+    "officialUrlHint": null,
+    "title": "RPSC RAS Pre Admit Card 2026",
+    "slug": "rpsc-ras-2026",
+    "publishedDate": "2026-12-05",
+    "modifiedDate": "2026-12-05",
+    "excerpt": "RPSC RAS Pre Admit Card 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": null,
+    "folder": "admit-card",
+    "category": "Admit Card",
+    "breadcrumbName": "Admit Card",
+    "breadcrumbUrl": "admit-card.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": {
+      "key": "RPSC",
+      "name": "Rajasthan Public Service Commission (RPSC)",
+      "state": "Rajasthan",
+      "url": "https://rpsc.rajasthan.gov.in/",
+      "keywords": [
+        "rpsc",
+        "ras",
+        "rajasthan"
+      ]
+    },
+    "officialUrl": "https://rpsc.rajasthan.gov.in/",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-06T02:10:57.359Z",
+    "reasons": [
+      "Official portal unreachable (fetch failed)"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (fetch failed)"
+  ]
+}

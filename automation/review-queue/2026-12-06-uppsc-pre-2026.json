@@ -1,0 +1,45 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/uppsc-pre-2026/",
+    "officialUrlHint": null,
+    "title": "UPPSC Pre Admit Card 2026",
+    "slug": "uppsc-pre-2026",
+    "publishedDate": "2026-12-05",
+    "modifiedDate": "2026-12-05",
+    "excerpt": "UPPSC Pre Admit Card 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": null,
+    "folder": "admit-card",
+    "category": "Admit Card",
+    "breadcrumbName": "Admit Card",
+    "breadcrumbUrl": "admit-card.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": {
+      "key": "UPPSC",
+      "name": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "state": "Uttar Pradesh",
+      "url": "https://uppsc.up.nic.in/",
+      "keywords": [
+        "uppsc",
+        "uppcs",
+        "up ro aro"
+      ]
+    },
+    "officialUrl": "https://uppsc.up.nic.in/",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-06T02:10:59.727Z",
+    "reasons": [
+      "Official portal returned HTTP 404"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 404"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/up-varanasi-ecce-educator-form-2026/",
+    "officialUrlHint": null,
+    "title": "UP Varanasi ECCE Educator Online Form 2026",
+    "slug": "up-varanasi-ecce-educator-form-2026",
+    "publishedDate": "2026-12-05",
+    "modifiedDate": "2026-12-05",
+    "excerpt": "UP Varanasi ECCE Educator Online Form 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": null,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": null,
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-06T02:10:59.730Z",
+    "reasons": [
+      "No official Indian examination authority matched"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "No official Indian examination authority matched"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/nscl-national-seeds-2026/",
+    "officialUrlHint": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
+    "title": "National Seeds NSCL Various Post Online Form 2026",
+    "slug": "nscl-national-seeds-2026",
+    "publishedDate": "2026-12-04",
+    "modifiedDate": "2026-12-05",
+    "excerpt": "National Seeds NSCL Various Post Online Form 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Application Start Date",
+          "09 December 2026"
+        ],
+        [
+          "Application Last Date",
+          "08 January 2027"
+        ],
+        [
+          "Fee Payment Last Date",
+          "08 January 2027"
+        ],
+        [
+          "CBT Exam Date",
+          "21 February 2027"
+        ],
+        [
+          "Admit Card Available",
+          "Before Exam"
+        ],
+        [
+          "Result Available",
+          "Will Be Updated Here Soon."
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General / OBC / EWS",
+          "Rs. 850/-"
+        ],
+        [
+          "For SC / ST / PWD",
+          "Rs. 00/-"
+        ],
+        [
+          "For All Category Candidates",
+          "Rs. 500/- (Intimation Charges)"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "18 Years"
+        ],
+        [
+          "Maximum Age",
+          "27 years (Management Trainee, Trainee, Diploma Trainee)"
+        ],
+        [
+          "Maximum Age",
+          "30 years (Junior Officer I)"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "08 January 2027",
+      "totalVacancies": "177 Posts",
+      "vacancyDetails": [
+        [
+          "Management Trainee (Marketing)",
+          "Candidates must have a PG Degree/Diploma in B.Sc. (Agri.) plus MBA (Mktg./Agri. Business Management) with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions."
+        ],
+        [
+          "Management Trainee (HR)",
+          "Candidates must have a PG Degree/Diploma in Personnel Management / Industrial Relations / Labour Welfare / HR Management with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions."
+        ],
+        [
+          "Junior Officer I (Official Language)",
+          "Candidates must have a Master’s degree in Hindi or English with English or Hindi as a compulsory or elective subject with 02 Years experience of translation from Hindi to English and vice-versa in Central Government or State Government offices."
+        ],
+        [
+          "Diploma Trainee (Agri. Engg.)",
+          "Candidates must have a Diploma in Agriculture Engineering/ Mechanical Engineering with minimum 55% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions."
+        ],
+        [
+          "Trainee (Agri.)",
+          "Candidates must have a B.Sc. (Agri.) with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions."
+        ],
+        [
+          "Trainee (QC)",
+          "Candidates must have a B.Sc. (Agri.) with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions."
+        ],
+        [
+          "Trainee (Mktg.)",
+          "Candidates must have a B.Sc. (Agri.) with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions."
+        ],
+        [
+          "Trainee (Accounts)",
+          "Candidates must have a B.Com (Agri.) with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions."
+        ]
+      ],
+      "eligibility": [
+        "Management Trainee (Marketing): Candidates must have a PG Degree/Diploma in B.Sc. (Agri.) plus MBA (Mktg./Agri. Business Management) with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions.",
+        "Management Trainee (HR): Candidates must have a PG Degree/Diploma in Personnel Management / Industrial Relations / Labour Welfare / HR Management with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions.",
+        "Junior Officer I (Official Language): Candidates must have a Master’s degree in Hindi or English with English or Hindi as a compulsory or elective subject with 02 Years experience of translation from Hindi to English and vice-versa in Central Government or State Government offices.",
+        "Diploma Trainee (Agri. Engg.): Candidates must have a Diploma in Agriculture Engineering/ Mechanical Engineering with minimum 55% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions.",
+        "Trainee (Agri.): Candidates must have a B.Sc. (Agri.) with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions.",
+        "Trainee (QC): Candidates must have a B.Sc. (Agri.) with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions.",
+        "Trainee (Mktg.): Candidates must have a B.Sc. (Agri.) with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions.",
+        "Trainee (Accounts): Candidates must have a B.Com (Agri.) with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions."
+      ],
+      "selectionProcess": [
+        "Written Examination Document Verification Medical Examination"
+      ],
+      "officialLinks": {
+        "applyUrl": null,
+        "notificationPdfUrl": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://indiaseeds.com/current-vacancy",
+        "allCandidates": [
+          {
+            "label": "Check Official Notification",
+            "url": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "NSCL Official Website",
+            "url": "https://indiaseeds.com/current-vacancy",
+            "isPdf": false
+          },
+          {
+            "label": "National Seeds Corporation Limited (NSCL),",
+            "url": "https://indiaseeds.com/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": null,
+    "officialUrl": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-06T02:09:51.159Z",
+    "reasons": [
+      "Official URL domain not on allowlist: https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official URL domain not on allowlist: https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf"
+  ]
+}

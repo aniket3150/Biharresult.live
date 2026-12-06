@@ -1,0 +1,165 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/union-bank-so-2026/",
+    "officialUrlHint": "https://www.unionbankofindia.bank.in/pdf/qualified-candidates-in-online-written-examination-for-scale-ii-and-iii.pdf",
+    "title": "Union Bank Specialist Officer SO Result 2026",
+    "slug": "union-bank-so-2026",
+    "publishedDate": "2026-12-05",
+    "modifiedDate": "2026-12-05",
+    "excerpt": "Union Bank Specialist Officer SO Result 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "21 July 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "10 August 2026"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "10 August 2026"
+        ],
+        [
+          "Exam Date",
+          "06 September 2026"
+        ],
+        [
+          "Admit Card",
+          "31 August 2026"
+        ],
+        [
+          "Result Date",
+          "05 December 2026 Available Now"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General / OBC / EWS",
+          "Rs. 1180/-"
+        ],
+        [
+          "For SC / ST/ PwBD",
+          "Rs. 177/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "22 – 25 Years"
+        ],
+        [
+          "Maximum Age",
+          "35 – 50 Years"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": null,
+      "totalVacancies": "395 Posts",
+      "vacancyDetails": [
+        [
+          "Manager",
+          "163 Posts"
+        ],
+        [
+          "Senior Manager",
+          "153 Posts"
+        ],
+        [
+          "Chief Manager",
+          "52 Posts"
+        ],
+        [
+          "Assistant General Manager",
+          "20 Posts"
+        ],
+        [
+          "Deputy General Manager",
+          "07 Posts"
+        ],
+        [
+          "Union Bank Specialist Officer SO",
+          "Candidates must have a Bachelor’s Degree & Master Degree in any discipline from a university recognized by the Government of India"
+        ]
+      ],
+      "eligibility": [
+        "Union Bank Specialist Officer SO: Candidates must have a Bachelor’s Degree & Master Degree in any discipline from a university recognized by the Government of India"
+      ],
+      "selectionProcess": [
+        "Written Exam Personal Interview Medical Examination Document Verification"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://ibpsreg.ibps.in/ubijul26/",
+        "notificationPdfUrl": "https://www.unionbankofindia.bank.in/pdf/qualified-candidates-in-online-written-examination-for-scale-ii-and-iii.pdf",
+        "admitCardUrl": "https://ibpsreg.ibps.in/ubijul26/oecla_aug26/login.php?appid=e86e69203d8c7f71a2897baeeb2fcd5c",
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://www.unionbankofindia.bank.in/en/common/recruitment",
+        "allCandidates": [
+          {
+            "label": "Download Result",
+            "url": "https://www.unionbankofindia.bank.in/pdf/qualified-candidates-in-online-written-examination-for-scale-ii-and-iii.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Download Admit Card",
+            "url": "https://ibpsreg.ibps.in/ubijul26/oecla_aug26/login.php?appid=e86e69203d8c7f71a2897baeeb2fcd5c",
+            "isPdf": false
+          },
+          {
+            "label": "Check Exam Date / Admit Card Notice",
+            "url": "https://www.unionbankofindia.bank.in/pdf/notice-for-examination-date-for-posts-under-phase-1.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Apply Online",
+            "url": "https://ibpsreg.ibps.in/ubijul26/",
+            "isPdf": false
+          },
+          {
+            "label": "Check Official Notification",
+            "url": "https://www.unionbankofindia.bank.in/pdf/union-bank-recruitment-project-2026-27.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Union Bank Official Website",
+            "url": "https://www.unionbankofindia.bank.in/en/common/recruitment",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "folder": "results",
+    "category": "Result",
+    "breadcrumbName": "Latest Result",
+    "breadcrumbUrl": "latest-result.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": null,
+    "officialUrl": "https://www.unionbankofindia.bank.in/pdf/qualified-candidates-in-online-written-examination-for-scale-ii-and-iii.pdf",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-06T02:10:11.255Z",
+    "reasons": [
+      "Official URL domain not on allowlist: https://www.unionbankofindia.bank.in/pdf/qualified-candidates-in-online-written-examination-for-scale-ii-and-iii.pdf"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official URL domain not on allowlist: https://www.unionbankofindia.bank.in/pdf/qualified-candidates-in-online-written-examination-for-scale-ii-and-iii.pdf"
+  ]
+}

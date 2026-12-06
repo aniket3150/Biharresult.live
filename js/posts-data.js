@@ -1,5 +1,47 @@
 const postsData = [
   {
+    "id": 198,
+    "title": "online Counselling Portal of DCECE[PM]-2026",
+    "category": "Admission,BCECEB",
+    "status": "Admission Update",
+    "date": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "organization": "BCECEB Bihar",
+    "shortName": "BCECEB",
+    "state": "Bihar",
+    "url": "posts/admission/online-counselling-portal-of-dcece-pm-2026.html",
+    "officialWebsite": "https://bceceboard.bihar.gov.in/",
+    "badge": "BCECEB Official Update",
+    "priority": true,
+    "keywords": [
+      "online Counselling Portal of DCECE[PM]-2026",
+      "BCECEB 2026",
+      "Admission",
+      "Bihar Exams"
+    ]
+  },
+  {
+    "id": 197,
+    "title": "KVS NVS Teaching & Non-Teaching Final Result 2026 – Out",
+    "category": "Result,CBSE",
+    "status": "Result Update",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-06",
+    "organization": "Central Board of Secondary Education (CBSE)",
+    "shortName": "CBSE",
+    "state": "All India",
+    "url": "posts/results/kvs-nvs-teaching-non-teaching-2026.html",
+    "officialWebsite": "https://kvsangathan.nic.in/en/",
+    "badge": "CBSE Official Update",
+    "priority": true,
+    "keywords": [
+      "KVS NVS Teaching & Non-Teaching Final Result 2026 – Out",
+      "CBSE 2026",
+      "Result",
+      "All India Exams"
+    ]
+  },
+  {
     "id": 196,
     "title": "Rajasthan RSSB CET 10+2 (Senior Secondary) 2026 Question Paper, Answer Key & Correction (5–11 Dec)",
     "category": "Answer Key,RSSB",
