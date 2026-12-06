@@ -28,6 +28,7 @@
   "canonicalUrl": "https://biharresult.live/posts/jobs/upsc-nda-na-i-2027.html",
   "relativeUrl": "posts/jobs/upsc-nda-na-i-2027.html",
   "officialWebsite": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2Fcc3eba0c-04cb-4d80-dddc-a25ec78d74d2&response_type=code&scope=openid",
+  "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
   "keywords": [
     "UPSC NDA / NA-I Online Form 2027 – Start",
     "UPSC 2026",
@@ -734,5 +735,5 @@
       ]
     }
   ],
-  "contentHash": "82d7a881edb796c8"
+  "contentHash": "b040571cdca76be8"
 }

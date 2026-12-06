@@ -1,4 +1,4 @@
-name: Auto-Update RSS Feed (rss.xml)
+name: Auto-Update RSS & Google Discover Feeds (rss.xml, news-sitemap.xml)
 
 on:
   push:
@@ -17,11 +17,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate rss.xml from js/posts-data.js
+      - name: Generate rss.xml and news-sitemap.xml from js/posts-data.js
         run: |
           python3 - <<'EOF'
           import datetime
           import json
+          import os
+          import re
           import xml.sax.saxutils as saxutils
 
           with open("js/posts-data.js", "r", encoding="utf-8") as f:
@@ -29,7 +31,7 @@ jobs:
 
           start = raw.index("[")
           end = raw.rindex("]") + 1
-          posts = json.loads(raw[start:end])[:30]
+          posts = json.loads(raw[start:end])[:40]
 
           def esc(s):
               return saxutils.escape(str(s or ""), {'"': "&quot;", "'": "&apos;"})
@@ -41,10 +43,34 @@ jobs:
               except Exception:
                   return datetime.datetime.utcnow().strftime("%a, %d %b %Y %H:%M:%S GMT")
 
+          def iso_ist(date_str):
+              s = str(date_str or "")[:10]
+              if re.match(r"^\d{4}-\d{2}-\d{2}$", s):
+                  return f"{s}T09:00:00+05:30"
+              return datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
+
+          def find_banner(rel_url):
+              default_img = "https://biharresult.live/assets/banners/discover-default-1200x675.png"
+              if rel_url and os.path.exists(rel_url):
+                  try:
+                      html = open(rel_url, "r", encoding="utf-8", errors="ignore").read()
+                      m = re.search(r'<meta\s+property="og:image"\s+content="([^"]+)"', html, re.I)
+                      if m:
+                          return m.group(1)
+                  except Exception:
+                      pass
+              return default_img
+
+          def img_byte_len(img_url):
+              rel = img_url.replace("https://biharresult.live/", "").lstrip("/")
+              if os.path.exists(rel):
+                  return os.path.getsize(rel)
+              return 140000
+
           now_rfc = datetime.datetime.utcnow().strftime("%a, %d %b %Y %H:%M:%S GMT")
-          lines = [
+          rss_lines = [
               '<?xml version="1.0" encoding="UTF-8"?>',
-              '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+              '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">',
               '  <channel>',
               '    <title>BiharResult.Live — Latest Sarkari Result, Govt Jobs, Admit Card &amp; Exam Updates</title>',
               '    <link>https://biharresult.live/</link>',
@@ -52,6 +78,16 @@ jobs:
               '    <language>en-in</language>',
               f'    <lastBuildDate>{now_rfc}</lastBuildDate>',
               '    <atom:link href="https://biharresult.live/rss.xml" rel="self" type="application/rss+xml" />',
+              '    <image>',
+              '      <url>https://biharresult.live/assets/banners/discover-default-1200x675.png</url>',
+              '      <title>BiharResult.Live</title>',
+              '      <link>https://biharresult.live/</link>',
+              '    </image>',
+          ]
+
+          news_lines = [
+              '<?xml version="1.0" encoding="UTF-8"?>',
+              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
           ]
 
           for p in posts:
@@ -64,7 +100,10 @@ jobs:
               state = p.get("state") or "All India"
               desc = esc(f"{p.get('title', '')} — {status} ({org}, {state}). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.")
               pub_date = rfc2822(p.get("lastUpdated") or p.get("date"))
-              lines.extend([
+              iso_date = iso_ist(p.get("lastUpdated") or p.get("date"))
+              img_url = find_banner(rel_url)
+              img_len = img_byte_len(img_url)
+              rss_lines.extend([
                   '    <item>',
                   f'      <title>{title}</title>',
                   f'      <link>{link}</link>',
@@ -72,23 +111,46 @@ jobs:
                   f'      <pubDate>{pub_date}</pubDate>',
                   f'      <category>{cat}</category>',
                   f'      <description>{desc}</description>',
+                  f'      <enclosure url="{esc(img_url)}" length="{img_len}" type="image/png" />',
+                  f'      <media:content url="{esc(img_url)}" medium="image" type="image/png" width="1200" height="675" />',
                   '    </item>',
               ])
+              news_lines.extend([
+                  '  <url>',
+                  f'    <loc>{link}</loc>',
+                  f'    <lastmod>{iso_date}</lastmod>',
+                  '    <news:news>',
+                  '      <news:publication>',
+                  '        <news:name>BiharResult.Live</news:name>',
+                  '        <news:language>en</news:language>',
+                  '      </news:publication>',
+                  f'      <news:publication_date>{iso_date}</news:publication_date>',
+                  f'      <news:title>{title}</news:title>',
+                  '    </news:news>',
+                  '    <image:image>',
+                  f'      <image:loc>{esc(img_url)}</image:loc>',
+                  f'      <image:title>{title}</image:title>',
+                  '    </image:image>',
+                  '  </url>',
+              ])
 
-          lines.extend(['  </channel>', '</rss>', ''])
+          rss_lines.extend(['  </channel>', '</rss>', ''])
+          news_lines.extend(['</urlset>', ''])
           with open("rss.xml", "w", encoding="utf-8") as f:
-              f.write("\n".join(lines))
-          print(f"Generated rss.xml with {len(posts)} items.")
+              f.write("\n".join(rss_lines))
+          with open("news-sitemap.xml", "w", encoding="utf-8") as f:
+              f.write("\n".join(news_lines))
+          print(f"Generated rss.xml and news-sitemap.xml with {len(posts)} items.")
           EOF
 
-      - name: Commit rss.xml if changed
+      - name: Commit rss.xml and news-sitemap.xml if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add rss.xml
+          git add rss.xml news-sitemap.xml
           if ! git diff --cached --quiet; then
-            git commit -m "Auto-update rss.xml feed"
+            git commit -m "Auto-update rss.xml and news-sitemap.xml feeds"
             git push
           else
-            echo "rss.xml unchanged."
+            echo "Feeds unchanged."
           fi
