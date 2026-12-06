@@ -148,3 +148,94 @@ New-HindiMixInstagramBanner -FileName "ig-hindi-crpf-pet-2026.png" `
         "एडमिट कार्ड केवल ऑनलाइन डाउनलोड होगा",
         "साथ ले जाएँ: Color Printout + Original ID"
     )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-nsc-177-2026.png" `
+    -TopColorHex "#14532d" -BottomColorHex "#166534" -AccentColorHex "#facc15" `
+    -BadgeText "केंद्र सरकार PSU भर्ती — 177 पद" `
+    -TitleLine1 "NSC Recruitment 2026" `
+    -TitleLine2 "Trainee व Officer ऑनलाइन फॉर्म" `
+    -Bullets @(
+        "कुल पद: 177 (Agriculture 87, Marketing 39)",
+        "आवेदन तिथि: 9 Dec 2026 से 8 Jan 2027",
+        "संभावित CBT परीक्षा: 21 फरवरी 2027",
+        "आयु सीमा: 18–27 वर्ष (JO: 18–30 वर्ष)",
+        "आधिकारिक वेबसाइट: indiaseeds.com"
+    )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-ibps-clerk-mains-2026.png" `
+    -TopColorHex "#0c4a6e" -BottomColorHex "#0369a1" -AccentColorHex "#facc15" `
+    -BadgeText "IBPS बैंकिंग मुख्य परीक्षा — 27 Dec" `
+    -TitleLine1 "IBPS Clerk Mains 2026" `
+    -TitleLine2 "160 प्रश्न | 200 अंक परीक्षा पैटर्न" `
+    -Bullets @(
+        "मुख्य परीक्षा तिथि: 27 दिसंबर 2026",
+        "पैटर्न: 160 प्रश्न | 200 अंक | 125 मिनट",
+        "चयन: केवल Mains स्कोर (कोई Interview नहीं)",
+        "नेगेटिव मार्किंग: 1/4 (0.25) अंक",
+        "कॉल लेटर पोर्टल: ibps.in"
+    )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-ubi-so-result-2026.png" `
+    -TopColorHex "#1e1b4b" -BottomColorHex "#312e81" -AccentColorHex "#fbbf24" `
+    -BadgeText "UBI RESULT OUT — 395 POSTS" `
+    -TitleLine1 "Union Bank SO Result 2026" `
+    -TitleLine2 "इंटरव्यू शॉर्टलिस्ट PDF जारी!" `
+    -Bullets @(
+        "कुल पद: 395 Specialist Officers (Scale II/III)",
+        "डॉक्यूमेंट अपलोड अंतिम तिथि: 7 Dec 2026",
+        "परीक्षा तिथि: 6 Sep & 10 Oct 2026",
+        "वेबसाइट: unionbankofindia.bank.in",
+        "PDF में CTRL+F से अपना Roll No. चेक करें"
+    )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-rssb-cet-2026.png" `
+    -TopColorHex "#701a75" -BottomColorHex "#86198f" -AccentColorHex "#fde047" `
+    -BadgeText "RSSB राजस्थान CET 10+2 अपडेट" `
+    -TitleLine1 "Rajasthan RSSB CET 10+2" `
+    -TitleLine2 "Question Paper व Correction" `
+    -Bullets @(
+        "परीक्षा: 1 से 3 दिसंबर 2026 (6 शिफ्ट)",
+        "मास्टर प्रश्न पत्र rssb.rajasthan.gov.in पर",
+        "ऑनलाइन सुधार (Correction): 5 – 11 Dec 2026",
+        "आपत्ति शुल्क (Answer Key): ₹100 / प्रश्न",
+        "लॉगिन पोर्टल: sso.rajasthan.gov.in"
+    )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-ccl-apprentice-2026.png" `
+    -TopColorHex "#064e3b" -BottomColorHex "#065f46" -AccentColorHex "#facc15" `
+    -BadgeText "CCL बड़ी भर्ती — 1,181 पद (₹0 शुल्क)" `
+    -TitleLine1 "CCL Apprentice Recruitment" `
+    -TitleLine2 "बिना परीक्षा मेरिट से चयन!" `
+    -Bullets @(
+        "कुल पद: 1,181 (Trade, Fresher, Tech, Grad)",
+        "आवेदन अंतिम तिथि: 22 दिसंबर 2026",
+        "आवेदन शुल्क: ₹0 (सभी वर्गों के लिए फ्री)",
+        "योग्यता: 10वीं / 12वीं / ITI / Diploma / Grad",
+        "चयन: Merit List + Document Verification"
+    )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-iocl-panipat-2026.png" `
+    -TopColorHex "#7c2d12" -BottomColorHex "#9a3412" -AccentColorHex "#fde047" `
+    -BadgeText "IOCL पानीपत रिफाइनरी — 324 पद" `
+    -TitleLine1 "IOCL Panipat Apprentice" `
+    -TitleLine2 "ऑनलाइन फॉर्म 2026 (₹0 शुल्क)" `
+    -Bullets @(
+        "कुल पद: 324 (Chemical, Fitter, Mech, DEO)",
+        "आवेदन तिथि: 4 से 20 दिसंबर 2026",
+        "आयु सीमा: 18–24 वर्ष (30 Nov 2026 तक)",
+        "योग्यता: 12वीं / ITI / Diploma / Degree",
+        "DV सूची: 1 जनवरी 2027 (संभावित)"
+    )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-kvs-nvs-result-2026.png" `
+    -TopColorHex "#0b2a52" -BottomColorHex "#1d4ed8" -AccentColorHex "#fbbf24" `
+    -BadgeText "CBSE KVS / NVS RESULT OUT!" `
+    -TitleLine1 "KVS & NVS Final Result 2026" `
+    -TitleLine2 "Teaching व Non-Teaching जारी" `
+    -Bullets @(
+        "जारीकर्ता: CBSE / KVS / NVS (All India)",
+        "स्टेटस: Final Result PDF घोषित",
+        "ऑफिशियल पोर्टल: kvsangathan.nic.in",
+        "अपना Roll Number व Name चेक करें",
+        "Direct Link के लिए BiharResult.Live देखें"
+    )

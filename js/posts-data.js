@@ -1,5 +1,68 @@
 const postsData = [
   {
+    "id": 201,
+    "title": "BSF Constable Tradesman Answer Key & Response Sheet 2026: 2 Dec CBT Download Steps",
+    "category": "Answer Key,BSF,Defence",
+    "status": "Answer Key Update",
+    "date": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "organization": "Border Security Force (BSF)",
+    "shortName": "BSF",
+    "state": "All India",
+    "url": "posts/answer-key/bsf-constable-tradesman-answer-key-2026.html",
+    "officialWebsite": "https://rectt.bsf.gov.in/",
+    "badge": "2 Dec CBT Response Sheet",
+    "priority": true,
+    "keywords": [
+      "BSF Constable Tradesman Answer Key 2026",
+      "BSF Tradesman Response Sheet",
+      "rectt.bsf.gov.in",
+      "Answer Key"
+    ]
+  },
+  {
+    "id": 200,
+    "title": "IOCL Panipat Refinery Apprentice Recruitment 2026: 324 Posts, Zero Fee, Last Date 20 Dec",
+    "category": "Latest Jobs,All India Jobs,IOCL",
+    "status": "Apply Till 20 Dec",
+    "date": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "organization": "Indian Oil Corporation Limited (IOCL)",
+    "shortName": "IOCL",
+    "state": "All India",
+    "url": "posts/jobs/iocl-panipat-refinery-apprentice-recruitment-2026.html",
+    "officialWebsite": "https://www.iocl.com/apprenticeships",
+    "badge": "324 Posts • Zero Fee",
+    "priority": true,
+    "keywords": [
+      "IOCL Panipat Refinery Apprentice 2026",
+      "IOCL 324 Posts Online Form",
+      "nats.education.gov.in",
+      "Latest Jobs"
+    ]
+  },
+  {
+    "id": 199,
+    "title": "CCL Central Coalfields Apprentice Recruitment 2026: 1,181 Posts, Zero Fee, Apply Till 22 Dec",
+    "category": "Latest Jobs,All India Jobs,CCL",
+    "status": "Apply Till 22 Dec",
+    "date": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "organization": "Central Coalfields Limited (CCL)",
+    "shortName": "CCL",
+    "state": "Jharkhand",
+    "url": "posts/jobs/ccl-central-coalfields-apprentice-recruitment-2026.html",
+    "officialWebsite": "https://www.centralcoalfields.in/",
+    "badge": "1,181 Posts • Zero Fee",
+    "priority": true,
+    "keywords": [
+      "CCL Apprentice Recruitment 2026",
+      "Central Coalfields 1181 Posts",
+      "apprenticeshipindia.gov.in",
+      "Latest Jobs"
+    ]
+  },
+  {
     "id": 198,
     "title": "online Counselling Portal of DCECE[PM]-2026",
     "category": "Admission,BCECEB",

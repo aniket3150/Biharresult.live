@@ -148,3 +148,24 @@ New-DiscoverBanner -FileName "ibps-clerk-mains-2026-banner.png" `
     -Line1 "IBPS Clerk Mains 2026" `
     -Line2 "160 Questions | 200 Marks Pattern" `
     -SubText "Exam Date: 27 Dec 2026 | 125 Mins | 0.25 Negative Marking | ibps.in"
+
+New-DiscoverBanner -FileName "ccl-apprentice-2026-banner.png" `
+    -TopColorHex "#064e3b" -BottomColorHex "#065f46" -AccentColorHex "#facc15" `
+    -BadgeText "CCL COAL INDIA — 1,181 POSTS" `
+    -Line1 "CCL Apprentice Recruitment" `
+    -Line2 "1,181 Posts | Zero Fee | No Exam" `
+    -SubText "Apply Till 22 Dec 2026 | 10th / 12th / ITI / Diploma / Grad | Merit Selection"
+
+New-DiscoverBanner -FileName "iocl-panipat-2026-banner.png" `
+    -TopColorHex "#7c2d12" -BottomColorHex "#9a3412" -AccentColorHex "#fde047" `
+    -BadgeText "IOCL PANIPAT REFINERY — 324 POSTS" `
+    -Line1 "IOCL Apprentice 2026 Form" `
+    -Line2 "324 Posts | Zero Fee | Last Date 20 Dec" `
+    -SubText "12th / ITI / Diploma / Grad | Age: 18-24 Yrs | Merit List + DV | iocl.com"
+
+New-DiscoverBanner -FileName "bsf-tradesman-key-2026-banner.png" `
+    -TopColorHex "#1e293b" -BottomColorHex "#0f172a" -AccentColorHex "#fbbf24" `
+    -BadgeText "BSF ANSWER KEY & RESPONSE SHEET" `
+    -Line1 "BSF Constable Tradesman" `
+    -Line2 "Answer Key 2026 (2 Dec CBT)" `
+    -SubText "Download Response Sheet & Raise Online Objections at rectt.bsf.gov.in"
