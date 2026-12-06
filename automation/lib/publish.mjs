@@ -99,6 +99,23 @@ export function renderPostHtml(article, candidate, verification) {
       ]
     : [];
 
+  const folderBannerMap = {
+    jobs: "discover-jobs-1200x675.png",
+    results: "discover-results-1200x675.png",
+    "admit-card": "discover-admit-card-1200x675.png",
+    "answer-key": "discover-answer-key-1200x675.png",
+    admission: "discover-admission-1200x675.png",
+    "sarkari-yojana": "discover-admission-1200x675.png"
+  };
+  const bannerFile = candidate.bannerFile || folderBannerMap[candidate.folder] || "discover-default-1200x675.png";
+  const bannerUrl = `https://biharresult.live/assets/banners/${bannerFile}`;
+  const publishedIso = /^\d{4}-\d{2}-\d{2}$/.test(String(candidate.publishedDate || ""))
+    ? `${candidate.publishedDate}T09:00:00+05:30`
+    : candidate.publishedDate;
+  const modifiedIso = /^\d{4}-\d{2}-\d{2}$/.test(String(today || ""))
+    ? `${today}T09:00:00+05:30`
+    : today;
+
   const schemaGraph = {
     "@context": "https://schema.org",
     "@graph": [
@@ -107,8 +124,8 @@ export function renderPostHtml(article, candidate, verification) {
         inLanguage: "en-IN",
         headline: article.title,
         description: article.metaDescription,
-        image: { "@type": "ImageObject", url: "https://biharresult.live/assets/og-banner.png", width: 1200, height: 630 },
-        author: { "@type": "Organization", name: "BiharResult.Live" },
+        image: { "@type": "ImageObject", url: bannerUrl, width: 1200, height: 675 },
+        author: { "@type": "Organization", name: "BiharResult.Live", url: "https://biharresult.live/about.html" },
         publisher: {
           "@type": "Organization",
           name: "BiharResult.Live",
@@ -116,8 +133,8 @@ export function renderPostHtml(article, candidate, verification) {
         },
         mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
         articleSection: candidate.category,
-        datePublished: candidate.publishedDate,
-        dateModified: today
+        datePublished: publishedIso,
+        dateModified: modifiedIso
       },
       ...jobPostingNode,
       {
@@ -187,11 +204,14 @@ export function renderPostHtml(article, candidate, verification) {
   <meta property="og:type" content="article">
   <meta property="og:url" content="${canonical}">
   <meta property="og:site_name" content="BiharResult.Live">
-  <meta property="og:image" content="https://biharresult.live/assets/og-banner.png">
+  <meta property="og:image" content="${bannerUrl}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(article.title)}">
   <meta name="twitter:description" content="${escapeHtml(article.metaDescription)}">
-  <meta name="twitter:image" content="https://biharresult.live/assets/og-banner.png">
+  <meta name="twitter:image" content="${bannerUrl}">
+  <link rel="alternate" type="application/rss+xml" title="BiharResult.Live RSS Feed" href="https://biharresult.live/rss.xml">
   <link rel="stylesheet" href="../../css/style.css?v=${VERSION}">
   <link rel="icon" type="image/svg+xml" href="https://biharresult.live/favicon.svg">
   <script type="application/ld+json">${JSON.stringify(schemaGraph)}</script>
@@ -243,6 +263,9 @@ export function renderPostHtml(article, candidate, verification) {
   <article class="section-card post-header">
     <h1>${escapeHtml(article.title)}</h1>
     <p><strong>Published:</strong> ${escapeHtml(candidate.publishedDate)} &nbsp;|&nbsp; <strong>Updated:</strong> ${escapeHtml(today)}</p>
+    <figure class="discover-hero" style="margin: 0.75rem 0 1rem;">
+      <img src="../../assets/banners/${escapeHtml(bannerFile)}" alt="${escapeHtml(article.title)}" width="1200" height="675" style="width:100%;height:auto;border-radius:10px;border:1px solid #e2e8f0;" loading="eager" fetchpriority="high">
+    </figure>
     <p>${escapeHtml(article.intro)}</p>
     <div class="notice-box"><strong>${escapeHtml(article.noticeBox || "Verify all final dates and official instructions directly on the issuing authority portal.")}</strong></div>
     <h2>Important Highlights (मुख्य जानकारी)</h2>
