@@ -1,5 +1,68 @@
 const postsData = [
   {
+    "id": 204,
+    "title": "NLC India Nurse & Paramedical Staff Recruitment 2026: 56 Posts Online Form (Last Date 4 Jan 2027)",
+    "category": "Latest Jobs,All India Jobs,PSU",
+    "status": "Apply Till 4 Jan",
+    "date": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "organization": "NLC India Limited (NLCIL)",
+    "shortName": "NLCIL",
+    "state": "Tamil Nadu",
+    "url": "posts/jobs/nlc-india-paramedical-staff-recruitment-2026.html",
+    "officialWebsite": "https://www.nlcindia.in/",
+    "badge": "56 Posts • ₹25k–₹36k/Mo",
+    "priority": true,
+    "keywords": [
+      "NLC India Paramedical Recruitment 2026",
+      "NLC Nurse Vacancy 56 Posts",
+      "nlcindia.in Advt 09/2026",
+      "Latest Jobs"
+    ]
+  },
+  {
+    "id": 203,
+    "title": "BSSC Field Assistant Mains Exam Date & Admit Card 2026: 14 Dec CBT (Advt. 03/25)",
+    "category": "Admit Card,BSSC,Bihar",
+    "status": "Exam 14 Dec",
+    "date": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "organization": "Bihar Staff Selection Commission (BSSC)",
+    "shortName": "BSSC",
+    "state": "Bihar",
+    "url": "posts/admit-card/bssc-field-assistant-mains-admit-card-2026.html",
+    "officialWebsite": "https://bssc.bihar.gov.in/",
+    "badge": "14 Dec CBT • Patna",
+    "priority": true,
+    "keywords": [
+      "BSSC Field Assistant Mains Admit Card 2026",
+      "BSSC Advt 03/25 14 Dec CBT",
+      "bssc.bihar.gov.in",
+      "Admit Card"
+    ]
+  },
+  {
+    "id": 202,
+    "title": "Bihar STET 2026 Answer Key & Response Sheet: Release Date 8 Dec, Objection Window 8–12 Dec",
+    "category": "Answer Key,Bihar Board,BSEB",
+    "status": "Release 8 Dec",
+    "date": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "organization": "Bihar School Examination Board (BSEB)",
+    "shortName": "BSEB",
+    "state": "Bihar",
+    "url": "posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
+    "officialWebsite": "https://stetqrs.cbrt.co.in/",
+    "badge": "Objection 8–12 Dec",
+    "priority": true,
+    "keywords": [
+      "Bihar STET 2026 Answer Key",
+      "BSEB STET Response Sheet 8 Dec",
+      "stetqrs.cbrt.co.in",
+      "Answer Key"
+    ]
+  },
+  {
     "id": 201,
     "title": "BSF Constable Tradesman Answer Key & Response Sheet 2026: 2 Dec CBT Download Steps",
     "category": "Answer Key,BSF,Defence",

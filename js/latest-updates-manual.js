@@ -1,6 +1,24 @@
 ﻿// Manual Latest Updates List for Homepage (100% Internal BiharResult.Live URLs)
 window.latestUpdatesManual = [
   {
+    title: "Bihar STET 2026 Answer Key & Response Sheet: Release Date 8 Dec (Objection Window 8–12 Dec)",
+    url: "posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
+    updated: "2026-12-06",
+    date: "2026-12-06"
+  },
+  {
+    title: "BSSC Field Assistant Mains Exam Date & Admit Card 2026: 14 Dec CBT in Patna (Advt. 03/25)",
+    url: "posts/admit-card/bssc-field-assistant-mains-admit-card-2026.html",
+    updated: "2026-12-06",
+    date: "2026-12-06"
+  },
+  {
+    title: "NLC India Nurse & Paramedical Staff Recruitment 2026: 56 Posts Online Form (Last Date 4 Jan)",
+    url: "posts/jobs/nlc-india-paramedical-staff-recruitment-2026.html",
+    updated: "2026-12-06",
+    date: "2026-12-06"
+  },
+  {
     title: "CCL Central Coalfields Apprentice Recruitment 2026: 1,181 Posts, Zero Fee (Apply Till 22 Dec)",
     url: "posts/jobs/ccl-central-coalfields-apprentice-recruitment-2026.html",
     updated: "2026-12-06",
@@ -29,23 +47,5 @@ window.latestUpdatesManual = [
     url: "posts/answer-key/bsf-constable-tradesman-answer-key-2026.html",
     updated: "2026-12-06",
     date: "2026-12-06"
-  },
-  {
-    title: "Union Bank of India (UBI) SO Result 2026 Out: 395 Posts Shortlist (Upload Docs by 7 Dec)",
-    url: "posts/results/union-bank-so-result-2026-shortlist-pdf.html",
-    updated: "2026-12-05",
-    date: "2026-12-05"
-  },
-  {
-    title: "UP Police Sub Inspector (SI) Recruitment 2026 Online Form: 1,668 Posts (Apply Open)",
-    url: "posts/jobs/up-police-si-recruitment-2026-online-form.html",
-    updated: "2026-12-05",
-    date: "2026-12-05"
-  },
-  {
-    title: "Bihar Board 10th & 12th Final Admit Card 2027: Practical (11 Jan) & Theory (1 Feb / 17 Feb)",
-    url: "posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html",
-    updated: "2026-12-05",
-    date: "2026-12-05"
   }
 ];

@@ -239,3 +239,42 @@ New-HindiMixInstagramBanner -FileName "ig-hindi-kvs-nvs-result-2026.png" `
         "अपना Roll Number व Name चेक करें",
         "Direct Link के लिए BiharResult.Live देखें"
     )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-bihar-stet-key-2026.png" `
+    -TopColorHex "#1e3a8a" -BottomColorHex "#1d4ed8" -AccentColorHex "#fde047" `
+    -BadgeText "BSEB BIHAR STET 2026 UPDATE" `
+    -TitleLine1 "Bihar STET Answer Key 2026" `
+    -TitleLine2 "8 दिसंबर को जारी | आपत्ति 12 Dec तक" `
+    -Bullets @(
+        "बोर्ड: Bihar School Examination Board",
+        "Answer Key व Response Sheet: 8 Dec 2026",
+        "ऑनलाइन आपत्ति: 8 से 12 दिसंबर 2026",
+        "पोर्टल: stetqrs.cbrt.co.in / bsebstet.org",
+        "पूरी गाइड के लिए BiharResult.Live देखें"
+    )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-bssc-field-assistant-2026.png" `
+    -TopColorHex "#064e3b" -BottomColorHex "#047857" -AccentColorHex "#fde047" `
+    -BadgeText "BSSC MAINS EXAM — 14 DEC" `
+    -TitleLine1 "BSSC Field Assistant Mains" `
+    -TitleLine2 "14 दिसंबर CBT परीक्षा व Admit Card" `
+    -Bullets @(
+        "आयोग: BSSC Bihar (विज्ञापन 03/25)",
+        "परीक्षा तिथि: 14 दिसंबर 2026 (सोमवार)",
+        "मोड: ऑनलाइन CBT (दो पालियों में)",
+        "परीक्षा केंद्र: पटना (Patna Centers)",
+        "Admit Card लिंक: BiharResult.Live"
+    )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-nlc-paramedical-2026.png" `
+    -TopColorHex "#581c87" -BottomColorHex "#7e22ce" -AccentColorHex "#fde047" `
+    -BadgeText "NLC INDIA PSU — 56 POSTS" `
+    -TitleLine1 "NLC Paramedical भर्ती 2026" `
+    -TitleLine2 "Nurse व Staff — ₹36,000/माह वेतन" `
+    -Bullets @(
+        "कुल पद: 56 (Nurse 17, Nursing Asst 24+)",
+        "आवेदन तिथि: 5 Dec 2026 से 4 Jan 2027",
+        "वेतनमान: ₹25,000 से ₹36,000 प्रति माह",
+        "ऑफिशियल पोर्टल: nlcindia.in (Advt 09/26)",
+        "Apply Link के लिए BiharResult.Live देखें"
+    )

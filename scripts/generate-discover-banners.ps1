@@ -169,3 +169,24 @@ New-DiscoverBanner -FileName "bsf-tradesman-key-2026-banner.png" `
     -Line1 "BSF Constable Tradesman" `
     -Line2 "Answer Key 2026 (2 Dec CBT)" `
     -SubText "Download Response Sheet & Raise Online Objections at rectt.bsf.gov.in"
+
+New-DiscoverBanner -FileName "bihar-stet-answer-key-2026-banner.png" `
+    -TopColorHex "#1e3a8a" -BottomColorHex "#1d4ed8" -AccentColorHex "#fde047" `
+    -BadgeText "BSEB BIHAR STET 2026 ANSWER KEY" `
+    -Line1 "Bihar STET 2026 Answer Key" `
+    -Line2 "Release: 8 Dec | Objection: 8-12 Dec" `
+    -SubText "Download Response Sheet & Challenge Online at stetqrs.cbrt.co.in / bsebstet.org"
+
+New-DiscoverBanner -FileName "bssc-field-assistant-mains-2026-banner.png" `
+    -TopColorHex "#064e3b" -BottomColorHex "#065f46" -AccentColorHex "#fde047" `
+    -BadgeText "BSSC ADVT. 03/25 MAINS EXAM" `
+    -Line1 "BSSC Field Assistant Mains" `
+    -Line2 "14 Dec 2026 CBT | Patna Centers" `
+    -SubText "Two-Shift Online Exam Schedule & Admit Card Guide at bssc.bihar.gov.in"
+
+New-DiscoverBanner -FileName "nlc-india-paramedical-2026-banner.png" `
+    -TopColorHex "#701a75" -BottomColorHex "#86198f" -AccentColorHex "#fde047" `
+    -BadgeText "NLC INDIA PSU — 56 POSTS" `
+    -Line1 "NLC Paramedical Staff 2026" `
+    -Line2 "Nurse & Tech | Rs 25k-36k/Mo" `
+    -SubText "Apply Online 5 Dec 2026 - 4 Jan 2027 | Advt. 09/2026 | nlcindia.in"
