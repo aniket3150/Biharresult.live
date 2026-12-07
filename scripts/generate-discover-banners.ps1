@@ -190,3 +190,24 @@ New-DiscoverBanner -FileName "nlc-india-paramedical-2026-banner.png" `
     -Line1 "NLC Paramedical Staff 2026" `
     -Line2 "Nurse & Tech | Rs 25k-36k/Mo" `
     -SubText "Apply Online 5 Dec 2026 - 4 Jan 2027 | Advt. 09/2026 | nlcindia.in"
+
+New-DiscoverBanner -FileName "nta-ugc-net-dec-2026-banner.png" `
+    -TopColorHex "#0f172a" -BottomColorHex "#1e3a8a" -AccentColorHex "#fde047" `
+    -BadgeText "NTA UGC NET DEC 2026 ADMIT CARD" `
+    -Line1 "UGC NET Dec 2026 Admit Card" `
+    -Line2 "Exam: 14-18 & 21 Dec 2026" `
+    -SubText "Download Hall Ticket & Exam City Slip at ugcnet.nta.nic.in"
+
+New-DiscoverBanner -FileName "ibps-so-mains-result-2026-banner.png" `
+    -TopColorHex "#064e3b" -BottomColorHex "#047857" -AccentColorHex "#fde047" `
+    -BadgeText "IBPS CRP SPL-XVI RESULT OUT" `
+    -Line1 "IBPS SO Mains Result 2026" `
+    -Line2 "Scorecard Out | Interview Dec" `
+    -SubText "Check Qualification Status & Interview Schedule at ibps.in"
+
+New-DiscoverBanner -FileName "csir-nml-technician-2026-banner.png" `
+    -TopColorHex "#7c2d12" -BottomColorHex "#9a3412" -AccentColorHex "#fde047" `
+    -BadgeText "CSIR-NML JAMSHEDPUR — 28 POSTS" `
+    -Line1 "CSIR-NML Technician Gr-II" `
+    -Line2 "10th + ITI | Rs 19,900-63,200" `
+    -SubText "Apply Online 15 Dec 2026 - 8 Jan 2027 | SC/ST/Female Rs 0 | nml.res.in"

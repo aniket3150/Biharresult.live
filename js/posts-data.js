@@ -1,5 +1,68 @@
 const postsData = [
   {
+    "id": 208,
+    "title": "CSIR-NML Technician Group II Recruitment 2026: 28 Posts (10th + ITI, Pay Level-2)",
+    "category": "Latest Jobs,All India Jobs,CSIR",
+    "status": "Apply 15 Dec – 8 Jan",
+    "date": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "organization": "CSIR - National Metallurgical Laboratory (NML)",
+    "shortName": "CSIR-NML",
+    "state": "Jharkhand",
+    "url": "posts/jobs/csir-nml-technician-group-2-recruitment-2026.html",
+    "officialWebsite": "https://www.nml.res.in/",
+    "badge": "28 Posts • 10th + ITI",
+    "priority": true,
+    "keywords": [
+      "CSIR NML Technician Recruitment 2026",
+      "CSIR NML 28 Posts Jamshedpur",
+      "nml.res.in",
+      "Latest Jobs"
+    ]
+  },
+  {
+    "id": 207,
+    "title": "IBPS SO Mains Result 2026 (CRP SPL-XVI) Declared: Download Scorecard & Interview Schedule",
+    "category": "Result,Banking,IBPS",
+    "status": "Result Out",
+    "date": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "organization": "Institute of Banking Personnel Selection (IBPS)",
+    "shortName": "IBPS",
+    "state": "All India",
+    "url": "posts/results/ibps-so-mains-result-2026-scorecard.html",
+    "officialWebsite": "https://www.ibps.in/",
+    "badge": "CRP SPL-XVI Result Out",
+    "priority": true,
+    "keywords": [
+      "IBPS SO Mains Result 2026",
+      "IBPS CRP SPL XVI Scorecard",
+      "ibps.in",
+      "Result"
+    ]
+  },
+  {
+    "id": 206,
+    "title": "NTA UGC NET December 2026 Admit Card & Exam Schedule (14–18 & 21 Dec)",
+    "category": "Admit Card,NTA,UGC NET",
+    "status": "Admit Card Out",
+    "date": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "organization": "National Testing Agency (NTA)",
+    "shortName": "NTA",
+    "state": "All India",
+    "url": "posts/admit-card/nta-ugc-net-december-2026-admit-card.html",
+    "officialWebsite": "https://ugcnet.nta.nic.in/",
+    "badge": "Exam 14–18 & 21 Dec",
+    "priority": true,
+    "keywords": [
+      "UGC NET December 2026 Admit Card",
+      "NTA UGC NET Hall Ticket",
+      "ugcnet.nta.nic.in",
+      "Admit Card"
+    ]
+  },
+  {
     "id": 205,
     "title": "RPSC RAS Pre Answer Key 2026",
     "category": "Answer Key,RPSC",

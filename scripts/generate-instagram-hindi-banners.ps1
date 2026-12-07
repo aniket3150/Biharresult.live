@@ -278,3 +278,42 @@ New-HindiMixInstagramBanner -FileName "ig-hindi-nlc-paramedical-2026.png" `
         "ऑफिशियल पोर्टल: nlcindia.in (Advt 09/26)",
         "Apply Link के लिए BiharResult.Live देखें"
     )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-ugc-net-admit-2026.png" `
+    -TopColorHex "#0f172a" -BottomColorHex "#1d4ed8" -AccentColorHex "#fde047" `
+    -BadgeText "NTA UGC NET DEC 2026 UPDATE" `
+    -TitleLine1 "UGC NET Admit Card 2026" `
+    -TitleLine2 "14–18 व 21 Dec परीक्षा हॉल टिकट" `
+    -Bullets @(
+        "एजेंसी: National Testing Agency (NTA)",
+        "परीक्षा तिथि: 14–18 एवं 21 दिसंबर 2026",
+        "लॉगिन: Application No + Date of Birth",
+        "ऑफिशियल पोर्टल: ugcnet.nta.nic.in",
+        "Direct Link के लिए BiharResult.Live देखें"
+    )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-ibps-so-mains-2026.png" `
+    -TopColorHex "#064e3b" -BottomColorHex "#059669" -AccentColorHex "#fde047" `
+    -BadgeText "IBPS BANKING RESULT OUT!" `
+    -TitleLine1 "IBPS SO Mains Result 2026" `
+    -TitleLine2 "CRP SPL-XVI रिजल्ट व स्कोरकार्ड जारी" `
+    -Bullets @(
+        "जारी तिथि: 7 दिसंबर 2026 (IBPS Official)",
+        "अगला चरण: Phase-3 Interview (Dec 2026)",
+        "प्रोविजनल अलॉटमेंट: जनवरी 2027",
+        "ऑफिशियल पोर्टल: ibps.in",
+        "Scorecard लिंक: BiharResult.Live देखें"
+    )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-csir-nml-tech-2026.png" `
+    -TopColorHex "#7c2d12" -BottomColorHex "#b45309" -AccentColorHex "#fde047" `
+    -BadgeText "CSIR-NML GOVT JOB — 28 POSTS" `
+    -TitleLine1 "CSIR-NML Technician भर्ती" `
+    -TitleLine2 "10वीं + ITI | वेतन ₹63,200 तक" `
+    -Bullets @(
+        "स्थान: CSIR-NML जमशेदपुर (झारखंड)",
+        "आवेदन तिथि: 15 Dec 2026 से 8 Jan 2027",
+        "योग्यता: 10वीं (Science 55%) + ITI",
+        "फीस: SC/ST/महिला ₹0 | Gen/OBC ₹500",
+        "Apply Link के लिए BiharResult.Live देखें"
+    )
