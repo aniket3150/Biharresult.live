@@ -1,8 +1,40 @@
 {
   "schemaVersion": 2,
   "siteUrl": "https://biharresult.live",
-  "postCount": 140,
+  "postCount": 141,
   "posts": [
+    {
+      "id": "205",
+      "slug": "rpsc-ras-2026",
+      "title": "RPSC RAS Pre Answer Key 2026",
+      "summary": "RPSC RAS Pre Answer Key 2026 — Verified RPSC (Rajasthan) update with official links, dates, eligibility, and notification details on BiharResult.Live.",
+      "primaryCategory": "answer-keys",
+      "categories": [
+        "answer-keys"
+      ],
+      "status": "Answer Key Update",
+      "lifecycleStatus": "ANSWER_KEY_RELEASED",
+      "badge": "RPSC Official Update",
+      "priority": true,
+      "publishedDate": "2026-12-06",
+      "updatedDate": "2026-12-07",
+      "applicationDeadline": "2026-07-03",
+      "organization": "Rajasthan Public Service Commission (RPSC)",
+      "shortName": "RPSC",
+      "state": "Rajasthan",
+      "sector": "State Govt",
+      "qualification": "Check Official Notice",
+      "canonicalUrl": "https://biharresult.live/posts/answer-key/rpsc-ras-2026.html",
+      "relativeUrl": "posts/answer-key/rpsc-ras-2026.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-answer-key-1200x675.png",
+      "keywords": [
+        "RPSC RAS Pre Answer Key 2026",
+        "RPSC 2026",
+        "Answer Key",
+        "Rajasthan Exams"
+      ],
+      "contentHash": "1178cac88e82b865"
+    },
     {
       "id": "204",
       "slug": "nlc-india-paramedical-staff-recruitment-2026",
@@ -2942,7 +2974,7 @@
         "latest-jobs"
       ],
       "status": "Applications Open",
-      "lifecycleStatus": "ACTIVE",
+      "lifecycleStatus": "CLOSING_SOON",
       "badge": "Apply by 14 December",
       "priority": true,
       "publishedDate": "2026-11-25",
@@ -2963,7 +2995,7 @@
         "BPBCC contractual LDC",
         "INR 28,000 monthly remuneration"
       ],
-      "contentHash": "4f6fc65b69d56c71"
+      "contentHash": "12cc4ea47caa2dea"
     },
     {
       "id": "143",

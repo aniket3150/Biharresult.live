@@ -14,7 +14,7 @@
     "Bihar Jobs"
   ],
   "status": "Applications Open",
-  "lifecycleStatus": "ACTIVE",
+  "lifecycleStatus": "CLOSING_SOON",
   "badge": "Apply by 14 December",
   "priority": true,
   "publishedDate": "2026-11-25",
@@ -644,5 +644,5 @@
       ]
     }
   ],
-  "contentHash": "4f6fc65b69d56c71"
+  "contentHash": "12cc4ea47caa2dea"
 }
