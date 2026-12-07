@@ -1,5 +1,26 @@
 const postsData = [
   {
+    "id": 205,
+    "title": "RPSC RAS Pre Answer Key 2026",
+    "category": "Answer Key,RPSC",
+    "status": "Answer Key Update",
+    "date": "2026-12-06",
+    "lastUpdated": "2026-12-07",
+    "organization": "Rajasthan Public Service Commission (RPSC)",
+    "shortName": "RPSC",
+    "state": "Rajasthan",
+    "url": "posts/answer-key/rpsc-ras-2026.html",
+    "officialWebsite": "https://recruitment.rajasthan.gov.in/knowlocationservlet",
+    "badge": "RPSC Official Update",
+    "priority": true,
+    "keywords": [
+      "RPSC RAS Pre Answer Key 2026",
+      "RPSC 2026",
+      "Answer Key",
+      "Rajasthan Exams"
+    ]
+  },
+  {
     "id": 204,
     "title": "NLC India Nurse & Paramedical Staff Recruitment 2026: 56 Posts Online Form (Last Date 4 Jan 2027)",
     "category": "Latest Jobs,All India Jobs,PSU",

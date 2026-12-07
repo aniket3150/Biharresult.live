@@ -1,0 +1,146 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/bihar-vidhan-sabha-office-attendant-2026/",
+    "officialUrlHint": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/Advertisment/Advertisemnt%20No-02-2026%20(Office%20Attendent).pdf",
+    "title": "Bihar Vidhan Sabha Office Attendant Online Form 2026 – last Date Today",
+    "slug": "bihar-vidhan-sabha-office-attendant-2026",
+    "publishedDate": "2026-12-06",
+    "modifiedDate": "2026-12-06",
+    "excerpt": "Bihar Vidhan Sabha Office Attendant Online Form 2026 – last Date Today — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": "01/2026",
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "07 November 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "06 December 2026"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "06 December 2026"
+        ],
+        [
+          "Exam Date",
+          "Notify Later"
+        ],
+        [
+          "Admit Card",
+          "Before Exam"
+        ],
+        [
+          "Result Date",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General/ OBC/ EWS",
+          "₹ 600/-"
+        ],
+        [
+          "For SC/ ST/ PH",
+          "₹ 150/-"
+        ],
+        [
+          "All Category Female Candidates",
+          "₹ 150/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "18 Years"
+        ],
+        [
+          "Maximum Age",
+          "37 Years (General)"
+        ],
+        [
+          "Maximum Age",
+          "40 Years (General Female, BC, EBC (Male & Female))"
+        ],
+        [
+          "Maximum Age",
+          "42 Years (SC & ST Male & Female)"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "01 August 2026",
+      "totalVacancies": "05 Posts",
+      "vacancyDetails": [
+        [
+          "Office Attendant",
+          "05"
+        ],
+        [
+          "Office Attendant",
+          "Candidates must have passed the matric (Class 10th) examination in any subject from a board/council recognized by the State or Central Government, or an equivalent examination, by the last date of online application."
+        ]
+      ],
+      "eligibility": [
+        "Office Attendant: Candidates must have passed the matric (Class 10th) examination in any subject from a board/council recognized by the State or Central Government, or an equivalent examination, by the last date of online application."
+      ],
+      "selectionProcess": [
+        "Pre Exam Mains Exam Interview (Viva-Voce) Document Verification Medical Examination"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://blasrecruit.in/",
+        "notificationPdfUrl": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/Advertisment/Advertisemnt%20No-02-2026%20(Office%20Attendent).pdf",
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://vidhansabha.bihar.gov.in/",
+        "allCandidates": [
+          {
+            "label": "Apply Online",
+            "url": "https://blasrecruit.in/",
+            "isPdf": false
+          },
+          {
+            "label": "Check Official Notification",
+            "url": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/Advertisment/Advertisemnt%20No-02-2026%20(Office%20Attendent).pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bihar Vidhan Sabha Official Website",
+            "url": "https://vidhansabha.bihar.gov.in/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": "01/2026"
+    },
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": null,
+    "officialUrl": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/Advertisment/Advertisemnt%20No-02-2026%20(Office%20Attendent).pdf",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-07T02:20:54.325Z",
+    "reasons": [
+      "Official portal unreachable (fetch failed)"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (fetch failed)"
+  ]
+}
