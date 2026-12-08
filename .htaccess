@@ -1,3 +1,16 @@
+# ==============================================================================
+# BiharResult.Live — Production Security, Edge WAF, Performance & Canonical Rules
+# ==============================================================================
+
+# Disable server signature and directory browsing (Hostinger/LiteSpeed safe)
+ServerSignature Off
+<IfModule mod_autoindex.c>
+  Options -Indexes
+</IfModule>
+
+# Prevent oversized request DoS (1 MB max request body on static site)
+LimitRequestBody 1048576
+
 # Enable GZIP Compression
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json application/xml text/xml image/svg+xml
@@ -24,10 +37,16 @@
   ExpiresByType font/opentype "access plus 1 month"
   ExpiresByType application/font-woff "access plus 1 month"
   ExpiresByType application/font-woff2 "access plus 1 month"
+  FileETag MTime Size
 </IfModule>
 
-# Cache Control Headers
+# Cache Control & Hardened Security Headers (A+ SecurityHeaders / Mozilla Observatory)
 <IfModule mod_headers.c>
+  # Hide server technology fingerprints
+  Header always unset X-Powered-By
+  Header always unset Server
+
+  # Cache rules
   <FilesMatch "\.(html|xml)$">
     Header set Cache-Control "no-cache, no-store, must-revalidate"
     Header set Pragma "no-cache"
@@ -46,34 +65,55 @@
     Header set Cache-Control "public, max-age=2592000, immutable"
   </FilesMatch>
 
-  # Security Headers
-  Header set X-Content-Type-Options "nosniff"
-  Header set X-Frame-Options "SAMEORIGIN"
-  Header set X-XSS-Protection "1; mode=block"
-  Header set Referrer-Policy "strict-origin-when-cross-origin"
-  Header set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+  # Core Hardened Security Headers
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set X-XSS-Protection "1; mode=block"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=(), interest-cohort=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin-allow-popups"
+  Header always set Cross-Origin-Resource-Policy "same-site"
 
-  # SEO & Performance Headers
-  Header set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://t.me https://whatsapp.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com"
+  # Strict Content-Security-Policy (allows GA4 + OneSignal Web Push; blocks XSS, clickjacking, Flash/object exploits)
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://cdn.onesignal.com https://onesignal.com; style-src 'self' 'unsafe-inline' https://onesignal.com https://cdn.onesignal.com; font-src 'self' data:; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://onesignal.com https://*.onesignal.com https://api.onesignal.com; worker-src 'self' https://cdn.onesignal.com; frame-src 'self' https://onesignal.com; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
   Header set Connection "keep-alive"
 </IfModule>
 
-# Enable ETags
-<IfModule mod_expires.c>
-  FileETag MTime Size
-</IfModule>
-
-# Rewrite Rules
+# ==============================================================================
+# Edge WAF, HTTP Method Lockout & Canonical Rewrite Rules
+# ==============================================================================
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
 
-  # Force HTTPS and non-www canonical host (single-hop 301)
+  # 1. Restrict HTTP methods to static read-only verbs (blocks POST floods, PUT/DELETE/TRACE attacks)
+  RewriteCond %{REQUEST_METHOD} !^(GET|HEAD|OPTIONS)$ [NC]
+  RewriteRule .* - [R=405,L]
+
+  # 2. Block hidden dotfiles/directories (.git, .github, .env, .htaccess) while allowing /.well-known/
+  RewriteRule ^\.(?!well-known/) - [F,L]
+  RewriteRule /\. - [F,L]
+
+  # 3. Block direct public access to internal scripts, automation, and docs folders
+  RewriteRule ^(scripts|automation|docs)(/|$) - [F,L,NC]
+
+  # 4. Block common CMS & server exploit probes immediately (reduces server load during scans)
+  RewriteRule ^(wp-admin|wp-login|wp-includes|wp-content|xmlrpc\.php|phpmyadmin|pma|adminer|cgi-bin|vendor/phpunit|actuator|boaform|shell|eval-stdin) - [F,L,NC]
+
+  # 5. Edge WAF: Block SQLi, XSS, RFI, and directory traversal payloads in query strings
+  RewriteCond %{QUERY_STRING} (\.\./|\.\.\\|%2e%2e%2f|%2e%2e/|\.\.%2f) [NC,OR]
+  RewriteCond %{QUERY_STRING} (<script|%3cscript|javascript:|vbscript:|onload=|onerror=) [NC,OR]
+  RewriteCond %{QUERY_STRING} (union.*select|select.*from|insert.*into|drop.*table|benchmark\(|sleep\(|concat\(|base64_encode|eval\() [NC,OR]
+  RewriteCond %{QUERY_STRING} (GLOBALS\[|_REQUEST\[|_POST\[|_GET\[|mosConfig_|etc/passwd|boot\.ini) [NC]
+  RewriteRule .* - [F,L]
+
+  # 6. Force HTTPS and non-www canonical host (single-hop 301)
   RewriteCond %{HTTPS} off [OR]
   RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
   RewriteRule ^(.*)$ https://biharresult.live/$1 [L,R=301]
 
-  # Recover legacy deleted /sections/* and old WordPress URLs (fixes 96 GSC 404s)
+  # 7. Recover legacy deleted /sections/* and old WordPress URLs (fixes 96 GSC 404s)
   RewriteRule ^sections/latest-jobs/.*$ /central-jobs.html [L,R=301]
   RewriteRule ^sections/latest-results/.*$ /latest-result.html [L,R=301]
   RewriteRule ^sections/admit-card/.*$ /admit-card.html [L,R=301]
@@ -87,32 +127,13 @@
   RewriteRule ^posts/results/cbse-class-10th-results-2026.*$ /posts/results/cbse-class-10-12-date-sheet-2027.html [L,R=301]
   RewriteRule ^posts/results/bihar-board-class-10th-topper-list-2026.*$ /posts/results/bihar-board-10th-result-2026.html [L,R=301]
 
-  # Remove trailing slashes (except for directories)
+  # 8. Remove trailing slashes (except for directories)
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^(.+)/$ /$1 [L,R=301]
 </IfModule>
 
-# Custom Error Pages
-ErrorDocument 404 /404.html
-
-# Disable directory listing
-<IfModule mod_autoindex.c>
-  Options -Indexes
-</IfModule>
-
-# Block malicious user agents
-<IfModule mod_setenvif.c>
-  SetEnvIfNoCase User-Agent "^DotBot" bad_bot
-  SetEnvIfNoCase User-Agent "^AhrefsBot" bad_bot
-  SetEnvIfNoCase User-Agent "^SemrushBot" bad_bot
-  SetEnvIfNoCase User-Agent "^MJ12bot" bad_bot
-  Order allow,deny
-  Allow from all
-  Deny from env=bad_bot
-</IfModule>
-
-# Block access to sensitive dotfiles and directories
-<FilesMatch "(^\.env|^\.git|^\.htaccess)">
+# Block direct HTTP download of scripts, server code, configs, docs & backups
+<FilesMatch "(^\.env|^\.git|^\.htaccess|\.(ps1|sh|mjs|cjs|py|php|phtml|phar|sql|sqlite|bak|old|orig|swp|tmp|log|md|yml|yaml|lock|ini|conf|env|map))$">
   <IfModule mod_authz_core.c>
     Require all denied
   </IfModule>
@@ -122,12 +143,30 @@ ErrorDocument 404 /404.html
   </IfModule>
 </FilesMatch>
 
-# Set character encoding
+# Block vulnerability scanners, attack tools & aggressive scraper bots
+<IfModule mod_setenvif.c>
+  SetEnvIfNoCase User-Agent "(sqlmap|nikto|nmap|masscan|zgrab|wpscan|acunetix|nessus|hydra|nuclei|gobuster|dirbuster|ffuf|havij|libwww-perl|python-scrapy|DotBot|AhrefsBot|SemrushBot|MJ12bot|BLEXBot|DataForSeoBot|PetalBot)" bad_bot
+  <IfModule mod_authz_core.c>
+    <RequireAll>
+      Require all granted
+      Require not env bad_bot
+    </RequireAll>
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Allow from all
+    Deny from env=bad_bot
+  </IfModule>
+</IfModule>
+
+# Custom Error Pages
+ErrorDocument 404 /404.html
+
+# Set character encoding & MIME types
 AddDefaultCharset UTF-8
 AddCharset UTF-8 .html .xml .js .css .json
-
-# MIME Types
 AddType application/json .json
 AddType application/rss+xml .xml .rss
 AddType text/plain .txt
+AddType application/vnd.android.package-archive .apk
 AddEncoding gzip .gz

@@ -29,7 +29,8 @@ function getRootPrefix() {
 
 function resolveSiteUrl(url) {
   const raw = String(url || "").trim();
-  if (!raw || /^(?:https?:|mailto:|tel:|#|\/)/i.test(raw)) return raw;
+  if (!raw || /^(?:javascript|data|vbscript):/i.test(raw)) return "#";
+  if (/^(?:https?:|mailto:|tel:|#|\/)/i.test(raw)) return raw;
   return `${getRootPrefix()}${raw}`;
 }
 
