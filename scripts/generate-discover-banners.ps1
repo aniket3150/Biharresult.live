@@ -288,3 +288,17 @@ New-DiscoverBanner -FileName "icg-ac-01-2028-banner.png" `
     -Line1 "ICG Assistant Commandant 2026" `
     -Line2 "170 Posts | Apply 14-27 Dec 2026" `
     -SubText "GD & Technical Branch | Age 21-25 Yrs | joinindiancoastguard.cdac.in"
+
+New-DiscoverBanner -FileName "bpsc-tre-4-2026-27-banner.png" `
+    -TopColorHex "#7f1d1d" -BottomColorHex "#991b1b" -AccentColorHex "#fde047" `
+    -BadgeText "BPSC TRE 4.0 — ADVT. 15/2026 (33,320 POSTS)" `
+    -Line1 "BPSC TRE 4.0 Exam Date 2027" `
+    -Line2 "33,320 Posts | Syllabus & Admit Card" `
+    -SubText "PRT, Middle, TGT & PGT | 150 MCQs (No Negative Marking) | bpsc.bihar.gov.in"
+
+New-DiscoverBanner -FileName "bihar-stet-result-2026-banner.png" `
+    -TopColorHex "#1e3a8a" -BottomColorHex "#0f172a" -AccentColorHex "#fde047" `
+    -BadgeText "BSEB BIHAR STET 2026 RESULT & TRE 4.0" `
+    -Line1 "Bihar STET 2026 Result Date" `
+    -Line2 "Answer Key Out | Passing Marks & Cut-Off" `
+    -SubText "Objection Till 12 Dec | Normalization & TRE 4.0 Eligibility | bsebstet.org"

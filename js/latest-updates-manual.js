@@ -1,4 +1,4 @@
-﻿// Manual Latest Updates List for Homepage (Urgent Last-Date Warnings Pinned at Top!)
+﻿// Manual Latest Updates List for Homepage (Urgent Last-Date Warnings + Top Bihar Board / STET / TRE 4.0 Updates!)
 window.latestUpdatesManual = [
   {
     title: "BSEB Bihar D.El.Ed. Admission Online Form 2027–29 (2 Days Left)",
@@ -7,6 +7,14 @@ window.latestUpdatesManual = [
     date: "2026-12-08",
     urgent: true,
     badge: "⚠️ LAST DATE: 10 DEC"
+  },
+  {
+    title: "Bihar STET 2026 Answer Key OUT (₹50 Fee, Passing Marks & Normalization)",
+    url: "posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
+    updated: "2026-12-08",
+    date: "2026-12-08",
+    urgent: true,
+    badge: "⚠️ LAST DATE: 12 DEC"
   },
   {
     title: "UP Super TET 2026 Answer Key Objection (Advt. 05/2026)",
@@ -25,14 +33,6 @@ window.latestUpdatesManual = [
     badge: "⚠️ LAST DATE: 11 DEC"
   },
   {
-    title: "Bihar STET 2026 Answer Key OUT (₹50 Fee & Passing Marks)",
-    url: "posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
-    updated: "2026-12-08",
-    date: "2026-12-08",
-    urgent: true,
-    badge: "⚠️ LAST DATE: 12 DEC"
-  },
-  {
     title: "RRB Paramedical CEN 05/2026 Answer Key OUT (590 Posts, ₹50/Q)",
     url: "posts/answer-key/rrb-paramedical-cen-05-2026-answer-key.html",
     updated: "2026-12-08",
@@ -41,12 +41,25 @@ window.latestUpdatesManual = [
     badge: "⚠️ LAST DATE: 14 DEC"
   },
   {
-    title: "BPBCC Lower Division Clerk (LDC) 12 Posts Offline Form",
-    url: "posts/jobs/bpbcc-lower-division-clerk-recruitment-2026.html",
+    title: "BPSC TRE 4.0 Exam Date 2027, Admit Card & 150-MCQ Syllabus (33,320 Posts)",
+    url: "posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html",
     updated: "2026-12-08",
     date: "2026-12-08",
-    urgent: true,
-    badge: "⚠️ LAST DATE: 14 DEC"
+    badge: "TRE 4.0 • 33,320 POSTS"
+  },
+  {
+    title: "BSEB Bihar Board 10th & 12th Exam 2027 Full Subject-Wise Timetable & Admit Card",
+    url: "posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html",
+    updated: "2026-12-08",
+    date: "2026-12-08",
+    badge: "BSEB 2027 TIMETABLE"
+  },
+  {
+    title: "Bihar STET 2026 Result Date, Scorecard & BPSC TRE 4.0 Eligibility Guide",
+    url: "posts/results/bihar-stet-result-2026.html",
+    updated: "2026-12-08",
+    date: "2026-12-08",
+    badge: "STET 2026 RESULT"
   },
   {
     title: "BHEL Artisan Grade-IV Admit Card 2026 OUT (660 Posts, CBT 11 Dec)",
@@ -61,19 +74,5 @@ window.latestUpdatesManual = [
     updated: "2026-12-08",
     date: "2026-12-08",
     badge: "ADMIT CARD OUT"
-  },
-  {
-    title: "Indian Coast Guard Assistant Commandant 01/2028 (170 Posts, 14–27 Dec)",
-    url: "posts/jobs/indian-coast-guard-assistant-commandant-01-2028-batch.html",
-    updated: "2026-12-08",
-    date: "2026-12-08",
-    badge: "NEW • 170 POSTS"
-  },
-  {
-    title: "BSEB Bihar Board 10th & 12th Exam 2027 Full Timetable & Passing Marks",
-    url: "posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html",
-    updated: "2026-12-08",
-    date: "2026-12-08",
-    badge: "TIMETABLE 2027"
   }
 ];
