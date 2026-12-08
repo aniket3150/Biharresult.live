@@ -1,8 +1,41 @@
 {
   "schemaVersion": 2,
   "siteUrl": "https://biharresult.live",
-  "postCount": 151,
+  "postCount": 152,
   "posts": [
+    {
+      "id": "216",
+      "slug": "bihar-stet-2026",
+      "title": "Bihar STET Answer Key 2026",
+      "summary": "Bihar STET Answer Key 2026 — Verified BSEB (Bihar) update with official links, dates, eligibility, and notification details on BiharResult.Live.",
+      "primaryCategory": "answer-keys",
+      "categories": [
+        "answer-keys",
+        "bihar-board"
+      ],
+      "status": "Answer Key Update",
+      "lifecycleStatus": "ANSWER_KEY_RELEASED",
+      "badge": "BSEB Official Update",
+      "priority": true,
+      "publishedDate": "2026-12-08",
+      "updatedDate": "2026-12-08",
+      "applicationDeadline": "2026-09-22",
+      "organization": "Bihar School Examination Board (BSEB)",
+      "shortName": "BSEB",
+      "state": "Bihar",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/answer-key/bihar-stet-2026.html",
+      "relativeUrl": "posts/answer-key/bihar-stet-2026.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-answer-key-1200x675.png",
+      "keywords": [
+        "Bihar STET Answer Key 2026",
+        "BSEB 2026",
+        "Answer Key",
+        "Bihar Exams"
+      ],
+      "contentHash": "c8eb76ad56248d9e"
+    },
     {
       "id": "215",
       "slug": "cci-cotton-corporation-of-india-scorecard-result-2026",
@@ -1403,6 +1436,38 @@
       "contentHash": "cdcd2f37364a2394"
     },
     {
+      "id": "122",
+      "slug": "rbi-officer-grade-a-2026",
+      "title": "RBI Bank Officer Grade-A Online Form 2026",
+      "summary": "RBI Bank Officer Grade-A Online Form 2026 — Verified RBI (All India) update with official links, dates, eligibility, and notification details on BiharResult.L",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Active Update",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "RBI Official Update",
+      "priority": true,
+      "publishedDate": "2026-12-02",
+      "updatedDate": "2026-12-08",
+      "applicationDeadline": "2026-12-24",
+      "organization": "Reserve Bank of India (RBI)",
+      "shortName": "RBI",
+      "state": "All India",
+      "sector": "Banking",
+      "qualification": "Graduate",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/rbi-officer-grade-a-2026.html",
+      "relativeUrl": "posts/jobs/rbi-officer-grade-a-2026.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
+      "keywords": [
+        "RBI Bank Officer Grade-A Online Form 2026",
+        "RBI 2026",
+        "Latest Jobs",
+        "All India Exams"
+      ],
+      "contentHash": "10fd7ca04d3cf1e0"
+    },
+    {
       "id": "120",
       "slug": "upessc-prt-assistant-teacher-2026",
       "title": "UPESSC UP Primary Teacher Admit Card 2026",
@@ -1433,38 +1498,6 @@
         "All India Exams"
       ],
       "contentHash": "40cbca128b83c4ea"
-    },
-    {
-      "id": "122",
-      "slug": "rbi-officer-grade-a-2026",
-      "title": "RBI Bank Officer Grade-A Online Form 2026",
-      "summary": "RBI Bank Officer Grade-A Online Form 2026 — Verified RBI (All India) update with official links, dates, eligibility, and notification details on BiharResult.L",
-      "primaryCategory": "latest-jobs",
-      "categories": [
-        "latest-jobs"
-      ],
-      "status": "Active Update",
-      "lifecycleStatus": "ACTIVE",
-      "badge": "RBI Official Update",
-      "priority": true,
-      "publishedDate": "2026-12-02",
-      "updatedDate": "2026-12-04",
-      "applicationDeadline": "2026-12-24",
-      "organization": "Reserve Bank of India (RBI)",
-      "shortName": "RBI",
-      "state": "All India",
-      "sector": "Banking",
-      "qualification": "Graduate",
-      "canonicalUrl": "https://biharresult.live/posts/jobs/rbi-officer-grade-a-2026.html",
-      "relativeUrl": "posts/jobs/rbi-officer-grade-a-2026.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
-      "keywords": [
-        "RBI Bank Officer Grade-A Online Form 2026",
-        "RBI 2026",
-        "Latest Jobs",
-        "All India Exams"
-      ],
-      "contentHash": "233eb140dd523e61"
     },
     {
       "id": "171",
