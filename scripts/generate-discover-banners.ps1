@@ -232,3 +232,31 @@ New-DiscoverBanner -FileName "nhpc-trainee-engineer-2026-banner.png" `
     -Line1 "NHPC Trainee Engineer 2026" `
     -Line2 "E2 Grade | Rs 50,000-1,60,000" `
     -SubText "Rs 16-17 LPA CTC | SC/ST/Female Rs 0 | Last Date 26 Dec 2026 | nhpcindia.com"
+
+New-DiscoverBanner -FileName "uksssc-constable-1694-2026-banner.png" `
+    -TopColorHex "#14532d" -BottomColorHex "#15803d" -AccentColorHex "#fde047" `
+    -BadgeText "UKSSSC ADVT. 84/2026 — 1,694 POSTS" `
+    -Line1 "UKSSSC Constable & Fireman" `
+    -Line2 "Apply Starts 8 Dec | Last Date 30 Dec" `
+    -SubText "12th Pass | Police, Forest Guard, Jail Warder | Exam 4 Apr 2027 | sssc.uk.gov.in"
+
+New-DiscoverBanner -FileName "upessc-up-pgt-2026-admit-card-banner.png" `
+    -TopColorHex "#1e3a8a" -BottomColorHex "#1d4ed8" -AccentColorHex "#fde047" `
+    -BadgeText "UPESSC UP PGT ADMIT CARD 2026" `
+    -Line1 "UP PGT Exam City & Admit Card" `
+    -Line2 "Exam: 15-16 Dec | Admit Card: 12 Dec" `
+    -SubText "2 Shifts (9:30 AM & 2:30 PM) | Advt. 06/2026 | upessc.up.gov.in"
+
+New-DiscoverBanner -FileName "up-super-tet-2026-answer-key-banner.png" `
+    -TopColorHex "#991b1b" -BottomColorHex "#b91c1c" -AccentColorHex "#fde047" `
+    -BadgeText "UPESSC ADVT. 05/2026 — LAST DATE 11 DEC" `
+    -Line1 "UP Super TET Answer Key 2026" `
+    -Line2 "Objection Window Open Till 11 Dec" `
+    -SubText "3 Dec Exam Master Key | Fee Rs 100/Question | upessc.up.gov.in"
+
+New-DiscoverBanner -FileName "cci-scorecard-result-2026-banner.png" `
+    -TopColorHex "#0f172a" -BottomColorHex "#1e293b" -AccentColorHex "#fde047" `
+    -BadgeText "COTTON CORPORATION OF INDIA RESULT" `
+    -Line1 "CCI Scorecard & Result 2026" `
+    -Line2 "Download Marks PDF Till 31 Dec" `
+    -SubText "Advt. DR/CCI/2026 (Posts 101-107) | Login at cotcorp.org.in"

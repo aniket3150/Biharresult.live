@@ -82,13 +82,20 @@ function getManualLatestUpdates() {
   const data = Array.isArray(window.latestUpdatesManual) ? window.latestUpdatesManual : [];
   return data
     .filter((item) => item && item.title && item.url)
-    .map((item) => ({
+    .map((item, idx) => ({
       title: item.title,
       url: item.url,
       updated: item.updated || item.lastUpdated || item.date || "",
-      date: item.date || item.published || item.updated || item.lastUpdated || ""
+      date: item.date || item.published || item.updated || item.lastUpdated || "",
+      urgent: Boolean(item.urgent),
+      badge: item.badge || "",
+      _idx: idx
     }))
-    .sort((a, b) => parseDate(b.updated || b.date) - parseDate(a.updated || a.date));
+    .sort((a, b) => {
+      if (a.urgent !== b.urgent) return a.urgent ? -1 : 1;
+      if (a.urgent && b.urgent) return a._idx - b._idx;
+      return parseDate(b.updated || b.date) - parseDate(a.updated || a.date);
+    });
 }
 
 function slugify(value) {
@@ -123,7 +130,13 @@ function findPostByUrl(url) {
 function renderRichUpdateItem(post, showDetailLink = true) {
   const href = escapeHtml(resolveSiteUrl(post.url));
   const title = escapeHtml(post.title);
-  const status = post.status ? `<span class="status-badge ${statusClass(post.status)}">${escapeHtml(post.status)}</span>` : "";
+  const badgeText = post.badge || post.status || "";
+  const urgentStyle = post.urgent
+    ? ' style="background:#fee2e2;color:#b91c1c;border:1px solid #f87171;font-weight:700;"'
+    : "";
+  const status = badgeText
+    ? `<span class="status-badge ${statusClass(post.status)}"${urgentStyle}>${escapeHtml(badgeText)}</span>`
+    : "";
   const org = post.shortName || post.organization ? `<span>${escapeHtml(post.shortName || post.organization)}</span>` : "";
   const updated = escapeHtml(formatUpdateValue(post.lastUpdated || post.updated || post.date));
   const detailLink = showDetailLink ? `<a class="update-detail-link" href="${href}">View Details &rarr;</a>` : "";
@@ -152,7 +165,7 @@ function renderLatestUpdates() {
   const manualPosts = getManualLatestUpdates();
   if (manualPosts.length) {
     latestNode.innerHTML = manualPosts
-      .slice(0, 8)
+      .slice(0, 10)
       .map((item) => {
         const matched = findPostByUrl(item.url);
         return renderRichUpdateItem(
@@ -160,6 +173,8 @@ function renderLatestUpdates() {
             title: item.title,
             url: item.url,
             updated: item.updated,
+            urgent: item.urgent,
+            badge: item.badge || (matched ? matched.status : "Latest Update"),
             status: matched ? matched.status : "Latest Update",
             shortName: matched ? matched.shortName || matched.organization : "Official Notice"
           },
@@ -170,7 +185,7 @@ function renderLatestUpdates() {
     return;
   }
 
-  const posts = getSortedPosts().slice(0, 8);
+  const posts = getSortedPosts().slice(0, 10);
   latestNode.innerHTML = posts.map((post) => renderRichUpdateItem(post, true)).join("");
 }
 

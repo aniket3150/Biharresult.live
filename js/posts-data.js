@@ -1,5 +1,89 @@
 const postsData = [
   {
+    "id": 215,
+    "title": "Cotton Corporation of India (CCI) Result & Scorecard 2026 Out (Download Till 31 Dec)",
+    "category": "Result,PSU,CCI",
+    "status": "Scorecard Out",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-08",
+    "organization": "Cotton Corporation of India (CCI)",
+    "shortName": "CCI",
+    "state": "All India",
+    "url": "posts/results/cci-cotton-corporation-of-india-scorecard-result-2026.html",
+    "officialWebsite": "https://cotcorp.org.in/",
+    "badge": "Download Till 31 Dec",
+    "priority": true,
+    "keywords": [
+      "CCI Result 2026",
+      "Cotton Corporation of India Scorecard",
+      "cotcorp.org.in",
+      "Result"
+    ]
+  },
+  {
+    "id": 214,
+    "title": "UP Super TET 2026 Answer Key Out (Advt. 05/2026) — ⚠️ Last Date 11 Dec",
+    "category": "Answer Key,UPESSC,Teaching",
+    "status": "⚠️ Last Date 11 Dec",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-08",
+    "organization": "UP Education Service Selection Commission (UPESSC)",
+    "shortName": "UPESSC",
+    "state": "Uttar Pradesh",
+    "url": "posts/answer-key/up-super-tet-2026-answer-key-objection.html",
+    "officialWebsite": "https://upessc.up.gov.in/",
+    "badge": "⚠️ Last Date 11 Dec",
+    "priority": true,
+    "keywords": [
+      "UP Super TET 2026 Answer Key",
+      "UPESSC Advt 05/2026",
+      "upessc.up.gov.in",
+      "Answer Key"
+    ]
+  },
+  {
+    "id": 213,
+    "title": "UPESSC UP PGT 2026 Exam City Slip Out & Admit Card (12 Dec) — Exam 15–16 Dec",
+    "category": "Admit Card,UPESSC,Teaching",
+    "status": "Admit Card 12 Dec",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-08",
+    "organization": "UP Education Service Selection Commission (UPESSC)",
+    "shortName": "UPESSC",
+    "state": "Uttar Pradesh",
+    "url": "posts/admit-card/upessc-up-pgt-2026-exam-city-admit-card.html",
+    "officialWebsite": "https://upessc.up.gov.in/",
+    "badge": "Exam 15–16 Dec",
+    "priority": true,
+    "keywords": [
+      "UPESSC UP PGT Admit Card 2026",
+      "UP PGT Exam City Slip",
+      "upessc.up.gov.in",
+      "Admit Card"
+    ]
+  },
+  {
+    "id": 212,
+    "title": "UKSSSC Constable, Fireman, Forest Guard & Jail Warder Recruitment 2026: 1,694 Posts (Apply 8–30 Dec)",
+    "category": "Latest Jobs,All India Jobs,Police",
+    "status": "Apply Starts 8 Dec",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-08",
+    "organization": "Uttarakhand SSSC (UKSSSC)",
+    "shortName": "UKSSSC",
+    "state": "Uttarakhand",
+    "url": "posts/jobs/uksssc-constable-fireman-forest-guard-recruitment-2026.html",
+    "officialWebsite": "https://sssc.uk.gov.in/",
+    "badge": "1,694 Posts • 12th Pass",
+    "priority": true,
+    "keywords": [
+      "UKSSSC Constable Recruitment 2026",
+      "UKSSSC 1694 Posts",
+      "sssc.uk.gov.in",
+      "Latest Jobs"
+    ]
+  },
+  {
     "id": 211,
     "title": "NHPC Trainee Engineer & Officer Recruitment 2026 (GATE 2025/2026): ₹50,000–₹1,60,000, Last Date 26 Dec",
     "category": "Latest Jobs,All India Jobs,PSU",
