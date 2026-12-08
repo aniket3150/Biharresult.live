@@ -1,6 +1,30 @@
 ﻿// Manual Latest Updates List for Homepage (100% Internal BiharResult.Live URLs)
 window.latestUpdatesManual = [
   {
+    title: "Bihar STET 2026 Answer Key & Response Sheet OUT Today (8 Dec) — Raise Objection Till 12 Dec",
+    url: "posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
+    updated: "2026-12-08",
+    date: "2026-12-08"
+  },
+  {
+    title: "SBI SCO Rajbhasha Adhikari Recruitment 2026: 21 Regular Posts (₹48,480–₹85,920, Last Date 20 Dec)",
+    url: "posts/jobs/sbi-sco-rajbhasha-adhikari-recruitment-2026.html",
+    updated: "2026-12-08",
+    date: "2026-12-08"
+  },
+  {
+    title: "IIIT Lucknow Teaching & Non-Teaching Recruitment 2026: 51 Posts Online Form (Last Date 31 Jan)",
+    url: "posts/jobs/iiit-lucknow-teaching-non-teaching-recruitment-2026.html",
+    updated: "2026-12-08",
+    date: "2026-12-08"
+  },
+  {
+    title: "NHPC Trainee Engineer & Officer Recruitment 2026 via GATE: ₹16–17 LPA CTC (Last Date 26 Dec)",
+    url: "posts/jobs/nhpc-trainee-engineer-gate-recruitment-2026.html",
+    updated: "2026-12-08",
+    date: "2026-12-08"
+  },
+  {
     title: "NTA UGC NET December 2026 Admit Card & Exam Schedule (14–18 & 21 Dec)",
     url: "posts/admit-card/nta-ugc-net-december-2026-admit-card.html",
     updated: "2026-12-07",
@@ -19,32 +43,8 @@ window.latestUpdatesManual = [
     date: "2026-12-07"
   },
   {
-    title: "BSF Constable Tradesman Answer Key & Objection Link 2026 Out (2 Dec CBT)",
-    url: "posts/answer-key/bsf-constable-tradesman-answer-key-2026.html",
-    updated: "2026-12-07",
-    date: "2026-12-07"
-  },
-  {
-    title: "Bihar STET 2026 Answer Key & Response Sheet: Release Date 8 Dec (Objection Window 8–12 Dec)",
-    url: "posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
-    updated: "2026-12-06",
-    date: "2026-12-06"
-  },
-  {
     title: "BSSC Field Assistant Mains Exam Date & Admit Card 2026: 14 Dec CBT in Patna (Advt. 03/25)",
     url: "posts/admit-card/bssc-field-assistant-mains-admit-card-2026.html",
-    updated: "2026-12-06",
-    date: "2026-12-06"
-  },
-  {
-    title: "NLC India Nurse & Paramedical Staff Recruitment 2026: 56 Posts Online Form (Last Date 4 Jan)",
-    url: "posts/jobs/nlc-india-paramedical-staff-recruitment-2026.html",
-    updated: "2026-12-06",
-    date: "2026-12-06"
-  },
-  {
-    title: "CCL Central Coalfields Apprentice Recruitment 2026: 1,181 Posts, Zero Fee (Apply Till 22 Dec)",
-    url: "posts/jobs/ccl-central-coalfields-apprentice-recruitment-2026.html",
     updated: "2026-12-06",
     date: "2026-12-06"
   }

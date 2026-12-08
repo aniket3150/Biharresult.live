@@ -211,3 +211,24 @@ New-DiscoverBanner -FileName "csir-nml-technician-2026-banner.png" `
     -Line1 "CSIR-NML Technician Gr-II" `
     -Line2 "10th + ITI | Rs 19,900-63,200" `
     -SubText "Apply Online 15 Dec 2026 - 8 Jan 2027 | SC/ST/Female Rs 0 | nml.res.in"
+
+New-DiscoverBanner -FileName "sbi-sco-rajbhasha-2026-banner.png" `
+    -TopColorHex "#0b2a52" -BottomColorHex "#1d4ed8" -AccentColorHex "#fde047" `
+    -BadgeText "SBI SCO REGULAR — 21 POSTS" `
+    -Line1 "SBI Rajbhasha Adhikari 2026" `
+    -Line2 "JMGS-I | Basic Rs 48,480-85,920" `
+    -SubText "Apply Online Till 20 Dec 2026 | Advt. CRPD/SCO/2026-27/32 | sbi.bank.in"
+
+New-DiscoverBanner -FileName "iiit-lucknow-51-posts-2026-banner.png" `
+    -TopColorHex "#064e3b" -BottomColorHex "#047857" -AccentColorHex "#fde047" `
+    -BadgeText "IIIT LUCKNOW — 51 POSTS" `
+    -Line1 "IIIT Lucknow Recruitment 2026" `
+    -Line2 "36 Faculty + 15 Non-Teaching" `
+    -SubText "Junior Assistant, JE, Registrar & Faculty | Last Date 31 Jan 2027 | iiitl.ac.in"
+
+New-DiscoverBanner -FileName "nhpc-trainee-engineer-2026-banner.png" `
+    -TopColorHex "#581c87" -BottomColorHex "#7e22ce" -AccentColorHex "#fde047" `
+    -BadgeText "NHPC NAVRATNA PSU — GATE 2025/26" `
+    -Line1 "NHPC Trainee Engineer 2026" `
+    -Line2 "E2 Grade | Rs 50,000-1,60,000" `
+    -SubText "Rs 16-17 LPA CTC | SC/ST/Female Rs 0 | Last Date 26 Dec 2026 | nhpcindia.com"

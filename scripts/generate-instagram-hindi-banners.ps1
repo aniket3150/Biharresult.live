@@ -317,3 +317,42 @@ New-HindiMixInstagramBanner -FileName "ig-hindi-csir-nml-tech-2026.png" `
         "फीस: SC/ST/महिला ₹0 | Gen/OBC ₹500",
         "Apply Link के लिए BiharResult.Live देखें"
     )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-sbi-sco-rajbhasha-2026.png" `
+    -TopColorHex "#0b2a52" -BottomColorHex "#1d4ed8" -AccentColorHex "#fde047" `
+    -BadgeText "SBI BANKING OFFICER — 21 POSTS" `
+    -TitleLine1 "SBI राजभाषा अधिकारी भर्ती" `
+    -TitleLine2 "Basic ₹48,480–₹85,920 (JMGS-I)" `
+    -Bullets @(
+        "पद: 21 Regular Posts (Advt 2026-27/32)",
+        "अंतिम तिथि: 20 दिसंबर 2026 (Exam Jan 2027)",
+        "आयु सीमा: 23 से 32 वर्ष (31 Oct 2026 तक)",
+        "फीस: SC/ST/PwBD ₹0 | Gen/OBC ₹750",
+        "Direct Apply Link: BiharResult.Live"
+    )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-iiit-lucknow-2026.png" `
+    -TopColorHex "#064e3b" -BottomColorHex "#047857" -AccentColorHex "#fde047" `
+    -BadgeText "IIIT LUCKNOW GOVT — 51 POSTS" `
+    -TitleLine1 "IIIT लखनऊ भर्ती 2026" `
+    -TitleLine2 "36 Faculty + 15 Non-Teaching पद" `
+    -Bullets @(
+        "Non-Teaching: Jr Asst, JE, Tech, Registrar",
+        "अंतिम तिथि: 31 जनवरी 2027 (Samarth पोर्टल)",
+        "आयु: Group C 27, Group B 32, Group A 45–55",
+        "ऑफिशियल पोर्टल: iiitl.ac.in",
+        "पूरी पात्रता के लिए BiharResult.Live देखें"
+    )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-nhpc-gate-2026.png" `
+    -TopColorHex "#581c87" -BottomColorHex "#7e22ce" -AccentColorHex "#fde047" `
+    -BadgeText "NHPC NAVRATNA PSU — GATE" `
+    -TitleLine1 "NHPC Trainee Engineer भर्ती" `
+    -TitleLine2 "₹16–17 Lakh/Year CTC (E2 Grade)" `
+    -Bullets @(
+        "ब्रांच: Civil, Electrical, Mech, E&C, IT",
+        "चयन: GATE 2025 / GATE 2026 स्कोर",
+        "अंतिम तिथि: 26 दिसंबर 2026 (शाम 5 बजे)",
+        "फीस: SC/ST/महिला ₹0 | Gen/OBC ₹708",
+        "Apply Link के लिए BiharResult.Live देखें"
+    )

@@ -1,5 +1,68 @@
 const postsData = [
   {
+    "id": 211,
+    "title": "NHPC Trainee Engineer & Officer Recruitment 2026 (GATE 2025/2026): ₹50,000–₹1,60,000, Last Date 26 Dec",
+    "category": "Latest Jobs,All India Jobs,PSU",
+    "status": "Apply Till 26 Dec",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-08",
+    "organization": "NHPC Limited (Navratna PSU)",
+    "shortName": "NHPC",
+    "state": "All India",
+    "url": "posts/jobs/nhpc-trainee-engineer-gate-recruitment-2026.html",
+    "officialWebsite": "https://www.nhpcindia.com/",
+    "badge": "GATE • ₹16–17 LPA",
+    "priority": true,
+    "keywords": [
+      "NHPC Trainee Engineer Recruitment 2026",
+      "NHPC GATE 2025 2026",
+      "nhpcindia.com",
+      "Latest Jobs"
+    ]
+  },
+  {
+    "id": 210,
+    "title": "IIIT Lucknow Teaching & Non-Teaching Recruitment 2026: 51 Posts Online Form (Last Date 31 Jan 2027)",
+    "category": "Latest Jobs,All India Jobs,University",
+    "status": "Apply Till 31 Jan",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-08",
+    "organization": "IIIT Lucknow",
+    "shortName": "IIITL",
+    "state": "Uttar Pradesh",
+    "url": "posts/jobs/iiit-lucknow-teaching-non-teaching-recruitment-2026.html",
+    "officialWebsite": "https://iiitl.ac.in/",
+    "badge": "51 Posts • Central Inst.",
+    "priority": true,
+    "keywords": [
+      "IIIT Lucknow Recruitment 2026",
+      "IIITL 51 Posts Non-Teaching",
+      "iiitl.ac.in",
+      "Latest Jobs"
+    ]
+  },
+  {
+    "id": 209,
+    "title": "SBI SCO Rajbhasha Adhikari Recruitment 2026: 21 Posts (₹48,480–₹85,920, Last Date 20 Dec)",
+    "category": "Latest Jobs,All India Jobs,Banking",
+    "status": "Apply Till 20 Dec",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-08",
+    "organization": "State Bank of India (SBI)",
+    "shortName": "SBI",
+    "state": "All India",
+    "url": "posts/jobs/sbi-sco-rajbhasha-adhikari-recruitment-2026.html",
+    "officialWebsite": "https://sbi.bank.in/web/careers/current-openings",
+    "badge": "21 Regular Posts • JMGS-I",
+    "priority": true,
+    "keywords": [
+      "SBI SCO Rajbhasha Adhikari 2026",
+      "SBI 21 Posts Online Form",
+      "sbi.bank.in",
+      "Latest Jobs"
+    ]
+  },
+  {
     "id": 208,
     "title": "CSIR-NML Technician Group II Recruitment 2026: 28 Posts (10th + ITI, Pay Level-2)",
     "category": "Latest Jobs,All India Jobs,CSIR",
