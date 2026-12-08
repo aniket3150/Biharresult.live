@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "id": "180",
   "slug": "bihar-board-10th-12th-exam-date-2027-model-paper-guide",
-  "title": "Bihar Board 10th & 12th Exam 2027: BSEB Model Paper PDF, 50% OMR Pattern & Dummy Admit Card Guide",
-  "articleTitle": "Bihar Board 10th & 12th Exam 2027: BSEB Model Paper PDF, 50% OMR Pattern & Dummy Admit Card Guide",
+  "title": "Bihar Board 10th & 12th Exam 2027: Full Exam Dates, Passing Marks (33%), 50% OMR Pattern & Model Paper Guide",
+  "articleTitle": "Bihar Board 10th & 12th Exam 2027: Full Exam Dates, BSEB Model Paper PDF, 50% OMR Pattern & Passing Marks Guide",
   "summary": "Bihar Board (BSEB) Class 10th Matric & 12th Inter Exam 2027 guide: Official model paper download steps on biharboardonline.bihar.gov.in, 50% objective OMR rule, and dummy admit card correction.",
   "primaryCategory": "latest-results",
   "categories": [
@@ -14,12 +14,12 @@
     "Bihar Board",
     "Result"
   ],
-  "status": "2027 Guide",
+  "status": "Updated 8 Dec",
   "lifecycleStatus": "RESULT_DECLARED",
   "badge": "Model Paper & Pattern",
   "priority": true,
-  "publishedDate": "2026-12-04",
-  "updatedDate": "2026-12-04",
+  "publishedDate": "2026-12-08",
+  "updatedDate": "2026-12-08",
   "organization": "Bihar School Examination Board (BSEB)",
   "shortName": "BSEB",
   "state": "Bihar",
@@ -37,7 +37,7 @@
     "Bihar Result"
   ],
   "sections": [
-    "Bihar Board 2027 Exam Pattern — परीक्षा पैटर्न (Class 10th & 12th)",
+    "Bihar Board 2027 Quick Exam Calendar & Pattern (परीक्षा पैटर्न व मुख्य तिथियाँ)",
     "How to Download BSEB 10th & 12th Model Paper 2027 PDF (मॉडल पेपर कैसे डाउनलोड करें)",
     "Bihar Board Dummy Admit Card Correction Kaise Kare? (डमी एडमिट कार्ड सुधार प्रक्रिया)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
@@ -72,6 +72,11 @@
       "action": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
+    },
+    {
+      "label": "Bihar Board 10th & 12th Final Admit Card 2027 Schedule",
+      "url": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -90,7 +95,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-05"
+          "text": " 2026-12-08"
         }
       ]
     },
@@ -102,10 +107,38 @@
           "bold": true
         },
         {
-          "text": " की कक्षा 10वीं (मैट्रिक) और 12वीं (इंटरमीडिएट) वार्षिक बोर्ड परीक्षा 2027 की तैयारी कर रहे छात्रों के लिए यह संपूर्ण गाइड है। यहाँ आप "
+          "text": " ने "
         },
         {
-          "text": "50% Objective OMR परीक्षा पैटर्न",
+          "text": "कक्षा 10वीं (मैट्रिक — 17 से 26 फरवरी 2027)",
+          "bold": true
+        },
+        {
+          "text": " और "
+        },
+        {
+          "text": "12वीं (इंटरमीडिएट — 1 से 12 फरवरी 2027)",
+          "bold": true
+        },
+        {
+          "text": " वार्षिक बोर्ड परीक्षा 2027 का आधिकारिक कैलेंडर और मॉडल पैटर्न घोषित कर दिया है। यहाँ आप संपूर्ण "
+        },
+        {
+          "text": "विषयवार तिथियाँ",
+          "bold": true
+        },
+        {
+          "text": ", "
+        },
+        {
+          "text": "50% Objective OMR पैटर्न",
+          "bold": true
+        },
+        {
+          "text": ", "
+        },
+        {
+          "text": "33% न्यूनतम उत्तीर्णांक नियम",
           "bold": true
         },
         {
@@ -116,21 +149,14 @@
           "bold": true
         },
         {
-          "text": " ("
+          "text": " और "
         },
         {
-          "text": "biharboardonline.bihar.gov.in",
-          "bold": true
+          "text": "Bihar Board 10th & 12th Final Admit Card 2027 Schedule",
+          "href": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html"
         },
         {
-          "text": " से डाउनलोड करने का तरीका), और "
-        },
-        {
-          "text": "Bihar Board 2027 2nd Dummy Admit Card",
-          "href": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-2nd-dummy-admit-card-2027.html"
-        },
-        {
-          "text": " में सुधार (Correction) की पूरी प्रक्रिया हिन्दी में समझ सकते हैं।"
+          "text": " की पूरी जानकारी हिन्दी में पढ़ सकते हैं।"
         }
       ]
     },
@@ -138,32 +164,53 @@
       "type": "notice",
       "runs": [
         {
-          "text": "महत्वपूर्ण OMR नियम (Important Rule):",
+          "text": "BSEB 2027 त्वरित तिथियाँ:",
           "bold": true
         },
         {
-          "text": " 100 अंकों के थ्योरी पेपर में 100 ऑब्जेक्टिव प्रश्न (MCQs) दिए जाते हैं, जिनमें से किसी भी "
+          "text": " Inter Practical: "
         },
         {
-          "text": "50 प्रश्नों",
+          "text": "11–21 Jan 2027",
           "bold": true
         },
         {
-          "text": " का उत्तर देना होता है। यदि आप 50 से अधिक गोले भरते हैं, तो BSEB केवल "
+          "text": " | Inter Theory: "
         },
         {
-          "text": "पहले 50 उत्तरों",
+          "text": "1–12 Feb 2027",
           "bold": true
         },
         {
-          "text": " की ही जाँच करता है — इसलिए अतिरिक्त गोले न भरें।"
+          "text": " | Matric Practical: "
+        },
+        {
+          "text": "20–22 Jan 2027",
+          "bold": true
+        },
+        {
+          "text": " | Matric Theory: "
+        },
+        {
+          "text": "17–26 Feb 2027",
+          "bold": true
+        },
+        {
+          "text": "। 100 अंकों के पेपर में 100 में से केवल "
+        },
+        {
+          "text": "पहले 50 OMR उत्तरों",
+          "bold": true
+        },
+        {
+          "text": " की ही जाँच होती है — अतिरिक्त गोले न भरें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Bihar Board 2027 Exam Pattern — परीक्षा पैटर्न (Class 10th & 12th)"
+      "text": "Bihar Board 2027 Quick Exam Calendar & Pattern (परीक्षा पैटर्न व मुख्य तिथियाँ)"
     },
     {
       "type": "table",
@@ -181,6 +228,93 @@
             "runs": [
               {
                 "text": "बिहार विद्यालय परीक्षा समिति (BSEB), पटना"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Class 12th (Inter) Theory & Practical"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Theory: "
+              },
+              {
+                "text": "1–12 Feb 2027",
+                "bold": true
+              },
+              {
+                "text": " | Practical: "
+              },
+              {
+                "text": "11–21 Jan 2027",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Class 10th (Matric) Theory & Practical"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Theory: "
+              },
+              {
+                "text": "17–26 Feb 2027",
+                "bold": true
+              },
+              {
+                "text": " | Practical: "
+              },
+              {
+                "text": "20–22 Jan 2027",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Exam Shifts & Cool-Off Reading Time"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Shift 1: "
+              },
+              {
+                "text": "9:30 AM – 12:45 PM",
+                "bold": true
+              },
+              {
+                "text": " | Shift 2: "
+              },
+              {
+                "text": "2:00 PM – 5:15 PM",
+                "bold": true
+              },
+              {
+                "text": " (15 मिनट अतिरिक्त पढ़ने हेतु)"
               }
             ]
           }
@@ -234,7 +368,7 @@
           {
             "runs": [
               {
-                "text": "Exam Duration (समय अवधि)"
+                "text": "Minimum Passing Marks (उत्तीर्णांक)"
               }
             ],
             "header": true
@@ -242,29 +376,14 @@
           {
             "runs": [
               {
-                "text": "3 घंटे 15 मिनट",
+                "text": "प्रत्येक अनिवार्य विषय में न्यूनतम "
+              },
+              {
+                "text": "33% अंक",
                 "bold": true
               },
               {
-                "text": " (15 मिनट प्रश्न पत्र पढ़ने का अतिरिक्त समय शामिल)"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Negative Marking (नेगेटिव मार्किंग)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "कोई नेगेटिव मार्किंग नहीं (No Negative Marking)",
-                "bold": true
+                "text": " (कोई नेगेटिव मार्किंग नहीं)"
               }
             ]
           }
@@ -544,5 +663,5 @@
       ]
     }
   ],
-  "contentHash": "70d93475bf03f8b4"
+  "contentHash": "f4bb5320436f0f23"
 }

@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "202",
   "slug": "bihar-stet-2026-answer-key-objection-window",
-  "title": "Bihar STET 2026 Answer Key & Response Sheet: Release Date 8 Dec, Objection Window 8–12 Dec",
-  "articleTitle": "Bihar STET 2026 Answer Key & Response Sheet OUT Today (8 Dec): Objection Window 8–12 Dec",
-  "summary": "BSEB Bihar STET 2026 Provisional Answer Key & Candidate Response Sheet OUT today (8 December 2026). Download and raise online objections from 8 to 12 December 2026 at stetqrs.cbrt.co.in and bsebstet.org.",
+  "title": "Bihar STET 2026 Answer Key OUT (8 Dec): Objection Window 8–12 Dec, ₹50 Fee, Passing Marks & Normalization",
+  "articleTitle": "Bihar STET 2026 Answer Key OUT (8 Dec): ₹50 Objection Fee, Qualifying Marks & Normalization Guide",
+  "summary": "BSEB Bihar STET 2026 Provisional Answer Key & Response Sheet OUT today (8 Dec 2026) for Paper 1 & Paper 2. Check ₹50/question objection process till 12 Dec, category-wise passing marks (Gen 75, BC 68.25, EBC 63.75, SC/ST/Women 60), and normalization formula.",
   "primaryCategory": "answer-keys",
   "categories": [
     "answer-keys",
@@ -15,12 +15,12 @@
     "Bihar Board",
     "BSEB"
   ],
-  "status": "Release 8 Dec",
+  "status": "⚠️ Last Date 12 Dec",
   "lifecycleStatus": "ANSWER_KEY_RELEASED",
-  "badge": "Objection 8–12 Dec",
+  "badge": "⚠️ Last Date 12 Dec",
   "priority": true,
-  "publishedDate": "2026-12-06",
-  "updatedDate": "2026-12-06",
+  "publishedDate": "2026-12-08",
+  "updatedDate": "2026-12-08",
   "applicationDeadline": "2026-12-12",
   "organization": "Bihar School Examination Board (BSEB)",
   "shortName": "BSEB",
@@ -33,32 +33,43 @@
   "thumbnailUrl": "https://biharresult.live/assets/banners/bihar-stet-answer-key-2026-banner.png",
   "keywords": [
     "Bihar STET 2026 Answer Key",
-    "BSEB STET Response Sheet 8 Dec",
+    "BSEB STET Passing Marks 2026",
     "stetqrs.cbrt.co.in",
     "Answer Key"
   ],
   "sections": [
-    "Important Schedule (महत्वपूर्ण तिथियाँ)",
-    "How to Download Answer Key & Raise Objection (आंसर की डाउनलोड और आपत्ति दर्ज करने के चरण)",
+    "Important Schedule & Key Facts (महत्वपूर्ण तिथियाँ व मुख्य विवरण)",
+    "Category-Wise Qualifying / Passing Marks (श्रेणीवार न्यूनतम उत्तीर्णांक — कुल 150 अंक)",
+    "Marking Scheme & BSEB Normalization Formula (अंक गणना व नॉर्मलाइज़ेशन नियम)",
+    "How to Download Response Sheet & Raise Objection (आंसर की डाउनलोड और आपत्ति दर्ज करने के चरण)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
+    "applyUrl": "https://stetregistration.cbrt.co.in/",
+    "applyLabel": "BSEB STET Candidate Registration / Login Portal",
     "downloadUrl": "https://stetqrs.cbrt.co.in/",
-    "downloadLabel": "STET 2026 Answer Key & Objection Portal",
+    "downloadLabel": "STET 2026 Answer Key & Objection Portal (Direct)",
     "officialUrl": "https://bsebstet.org/",
-    "officialLabel": "BSEB STET Official Portal"
+    "officialLabel": "BSEB STET Official Portal (bsebstet.org)"
   },
   "links": [
     {
-      "label": "STET 2026 Answer Key & Objection Portal",
+      "label": "STET 2026 Answer Key & Objection Portal (Direct)",
       "action": "Click Here",
       "url": "https://stetqrs.cbrt.co.in/",
       "type": "download",
       "host": "stetqrs.cbrt.co.in"
     },
     {
-      "label": "BSEB STET Official Portal",
+      "label": "BSEB STET Candidate Registration / Login Portal",
+      "action": "Click Here",
+      "url": "https://stetregistration.cbrt.co.in/",
+      "type": "apply",
+      "host": "stetregistration.cbrt.co.in"
+    },
+    {
+      "label": "BSEB STET Official Portal (bsebstet.org)",
       "action": "Click Here",
       "url": "https://bsebstet.org/",
       "type": "official",
@@ -100,42 +111,56 @@
           "bold": true
         },
         {
-          "text": " ने "
-        },
-        {
-          "text": "Bihar STET 2026",
-          "bold": true
-        },
-        {
-          "text": " (25 अक्टूबर से 20 नवंबर 2026 के बीच आयोजित CBT परीक्षा) की "
-        },
-        {
-          "text": "प्रोविजनल आंसर की (Provisional Answer Key)",
-          "bold": true
-        },
-        {
-          "text": " एवं "
-        },
-        {
-          "text": "कैंडिडेट रिस्पॉन्स शीट (Response Sheet)",
-          "bold": true
-        },
-        {
-          "text": " जारी करने की आधिकारिक तिथि घोषित कर दी है। अभ्यर्थी "
+          "text": " ने आज "
         },
         {
           "text": "8 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": " से अपनी उत्तर कुंजी डाउनलोड कर सकेंगे और "
+          "text": " को "
+        },
+        {
+          "text": "Bihar STET 2026 — Paper 1 (माध्यमिक कक्षा 9–10)",
+          "bold": true
+        },
+        {
+          "text": " एवं "
+        },
+        {
+          "text": "Paper 2 (उच्च माध्यमिक कक्षा 11–12)",
+          "bold": true
+        },
+        {
+          "text": " की "
+        },
+        {
+          "text": "प्रोविजनल आंसर की (Provisional Answer Key)",
+          "bold": true
+        },
+        {
+          "text": " तथा "
+        },
+        {
+          "text": "व्यक्तिगत रिस्पॉन्स शीट (Candidate Response Sheet)",
+          "bold": true
+        },
+        {
+          "text": " आधिकारिक रूप से जारी कर दी है। 25 अक्टूबर से 20 नवंबर 2026 के बीच CBT परीक्षा देने वाले सभी अभ्यर्थी stetqrs.cbrt.co.in या bsebstet.org पर लॉगिन करके उत्तर कुंजी डाउनलोड कर सकते हैं और "
         },
         {
           "text": "12 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": " तक ऑनलाइन आपत्ति दर्ज कर सकेंगे।"
+          "text": " तक "
+        },
+        {
+          "text": "₹50 प्रति प्रश्न",
+          "bold": true
+        },
+        {
+          "text": " शुल्क के साथ ऑनलाइन आपत्ति दर्ज कर सकते हैं।"
         }
       ]
     },
@@ -143,25 +168,39 @@
       "type": "notice",
       "runs": [
         {
-          "text": "महत्वपूर्ण सूचना:",
+          "text": "⚠️ LAST DATE WARNING (12 DEC 2026):",
           "bold": true
         },
         {
-          "text": " Bihar STET 2026 की आंसर की एवं ऑब्जेक्शन विंडो केवल "
+          "text": " Bihar STET 2026 आंसर की डाउनलोड करने और ऑनलाइन आपत्ति दर्ज करने की विंडो केवल "
         },
         {
           "text": "8 दिसंबर से 12 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": " तक सक्रिय रहेगी। निर्धारित समय के बाद किसी भी आपत्ति पर विचार नहीं किया जाएगा।"
+          "text": " तक खुली है। लॉगिन के लिए अपना "
+        },
+        {
+          "text": "Application Number",
+          "bold": true
+        },
+        {
+          "text": " और "
+        },
+        {
+          "text": "Password (जन्म तिथि DDMMYYYY प्रारूप में)",
+          "bold": true
+        },
+        {
+          "text": " तैयार रखें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Schedule (महत्वपूर्ण तिथियाँ)"
+      "text": "Important Schedule & Key Facts (महत्वपूर्ण तिथियाँ व मुख्य विवरण)"
     },
     {
       "type": "table",
@@ -170,7 +209,7 @@
           {
             "runs": [
               {
-                "text": "Event / प्रक्रिया"
+                "text": "Particulars / विवरण"
               }
             ],
             "header": true
@@ -178,7 +217,7 @@
           {
             "runs": [
               {
-                "text": "Official Date / तिथि"
+                "text": "Official Details / आधिकारिक जानकारी"
               }
             ],
             "header": true
@@ -188,14 +227,14 @@
           {
             "runs": [
               {
-                "text": "Exam Conducted (CBT परीक्षा अवधि)"
+                "text": "Conducting Body (परीक्षा बोर्ड)"
               }
             ]
           },
           {
             "runs": [
               {
-                "text": "25 October – 20 November 2026"
+                "text": "Bihar School Examination Board (BSEB), Patna"
               }
             ]
           }
@@ -204,14 +243,57 @@
           {
             "runs": [
               {
-                "text": "Provisional Answer Key & Response Sheet Release"
+                "text": "Papers Covered (शामिल पेपर)"
               }
             ]
           },
           {
             "runs": [
               {
-                "text": "8 December 2026",
+                "text": "Paper 1",
+                "bold": true
+              },
+              {
+                "text": " (Classes 9–10 Secondary) & "
+              },
+              {
+                "text": "Paper 2",
+                "bold": true
+              },
+              {
+                "text": " (Classes 11–12 Sr. Secondary)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CBT Exam Dates (परीक्षा अवधि)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "25 October – 20 November 2026 (Multi-Shift CBT)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Answer Key & Response Sheet Release"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "8 December 2026 (OUT NOW)",
                 "bold": true
               }
             ]
@@ -221,24 +303,8 @@
           {
             "runs": [
               {
-                "text": "Online Objection Window Start (आपत्ति प्रारंभ)"
-              }
-            ]
-          },
-          {
-            "runs": [
-              {
-                "text": "8 December 2026",
+                "text": "Objection Window Last Date",
                 "bold": true
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Online Objection Last Date (आपत्ति की अंतिम तिथि)"
               }
             ]
           },
@@ -255,14 +321,51 @@
           {
             "runs": [
               {
-                "text": "Official Objection Portal"
+                "text": "Objection Fee (आपत्ति शुल्क)",
+                "bold": true
               }
             ]
           },
           {
             "runs": [
               {
-                "text": "stetqrs.cbrt.co.in / bsebstet.org"
+                "text": "₹50 per question",
+                "bold": true
+              },
+              {
+                "text": " (ऑनलाइन भुगतान — Debit/Credit Card/Net Banking/UPI)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Login Credentials"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Application Number + Password (DOB in DDMMYYYY format)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Official Portals"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "stetqrs.cbrt.co.in / stetregistration.cbrt.co.in / bsebstet.org"
               }
             ]
           }
@@ -272,7 +375,244 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Download Answer Key & Raise Objection (आंसर की डाउनलोड और आपत्ति दर्ज करने के चरण)"
+      "text": "Category-Wise Qualifying / Passing Marks (श्रेणीवार न्यूनतम उत्तीर्णांक — कुल 150 अंक)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Bihar STET 2026 में उत्तीर्ण (Qualified) होने के लिए उम्मीदवारों को कुल "
+        },
+        {
+          "text": "150 अंकों",
+          "bold": true
+        },
+        {
+          "text": " में से अपनी श्रेणी के अनुसार न्यूनतम प्रतिशत अंक प्राप्त करना अनिवार्य है:"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Category / श्रेणी"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Minimum Passing %"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Minimum Passing Marks (Out of 150)"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "General / Unreserved (सामान्य)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "50%",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "75.00 Marks",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Backward Class — BC (पिछड़ा वर्ग)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "45.5%",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "68.25 Marks",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Extremely Backward Class — EBC (अत्यंत पिछड़ा वर्ग)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "42.5%",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "63.75 Marks",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "SC / ST / Divyang (PwD) / All Women (महिला)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "40%",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "60.00 Marks",
+                "bold": true
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Marking Scheme & BSEB Normalization Formula (अंक गणना व नॉर्मलाइज़ेशन नियम)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "कुल प्रश्न एवं अंक:",
+            "bold": true
+          },
+          {
+            "text": " कुल "
+          },
+          {
+            "text": "150 वस्तुनिष्ठ प्रश्न (MCQs)",
+            "bold": true
+          },
+          {
+            "text": " — 100 अंक संबंधित विषय (Subject Specific) + 50 अंक शिक्षण कला एवं अन्य दक्षता (Art of Teaching & Other Skills)।"
+          }
+        ],
+        [
+          {
+            "text": "सही उत्तर (+1 अंक):",
+            "bold": true
+          },
+          {
+            "text": " प्रत्येक सही उत्तर पर "
+          },
+          {
+            "text": "+1 अंक",
+            "bold": true
+          },
+          {
+            "text": " दिया जाता है।"
+          }
+        ],
+        [
+          {
+            "text": "नेगेटिव मार्किंग (0 अंक):",
+            "bold": true
+          },
+          {
+            "text": " गलत उत्तर या छोड़े गए प्रश्न पर "
+          },
+          {
+            "text": "कोई नेगेटिव मार्किंग नहीं (No Negative Marking)",
+            "bold": true
+          },
+          {
+            "text": " है। इस प्रकार Raw Score = कुल सही उत्तर × 1।"
+          }
+        ],
+        [
+          {
+            "text": "महत्वपूर्ण Normalization चेतावनी:",
+            "bold": true
+          },
+          {
+            "text": " चूँकि Paper 1 और Paper 2 की CBT परीक्षा अनेक शिफ्टों में आयोजित हुई है, इसलिए BSEB अंतिम परिणाम में "
+          },
+          {
+            "text": "Normalization (नॉर्मलाइज़ेशन)",
+            "bold": true
+          },
+          {
+            "text": " लागू करेगा। अंतिम चयन/योग्यता स्थिति आपके "
+          },
+          {
+            "text": "Normalized Score",
+            "bold": true
+          },
+          {
+            "text": " पर निर्भर करेगी, केवल Raw Score पर नहीं। उदाहरण के लिए, यदि सामान्य वर्ग के किसी अभ्यर्थी का Raw Score 75–76 के करीब है और उसकी शिफ्ट अपेक्षाकृत सरल थी, तो नॉर्मलाइज़ेशन में स्कोर थोड़ा कम होने पर अंतिम परिणाम 75 से नीचे जा सकता है; वहीं कठिन शिफ्ट वाले अभ्यर्थियों को नॉर्मलाइज़ेशन का लाभ मिलता है।"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How to Download Response Sheet & Raise Objection (आंसर की डाउनलोड और आपत्ति दर्ज करने के चरण)"
     },
     {
       "type": "list",
@@ -302,18 +642,18 @@
             "text": "अपना "
           },
           {
-            "text": "Roll Number / Application ID",
+            "text": "Application Number",
             "bold": true
           },
           {
             "text": " तथा "
           },
           {
-            "text": "Date of Birth (जन्म तिथि)",
+            "text": "Password (जन्म तिथि DDMMYYYY फॉर्मेट में)",
             "bold": true
           },
           {
-            "text": " दर्ज करके लॉगिन करें।"
+            "text": " दर्ज कर लॉगिन करें।"
           }
         ],
         [
@@ -321,30 +661,63 @@
             "text": "स्क्रीन पर अपनी "
           },
           {
-            "text": "Response Sheet",
+            "text": "Candidate Response Sheet",
             "bold": true
           },
           {
-            "text": " और "
+            "text": " एवं "
           },
           {
             "text": "Provisional Answer Key PDF",
             "bold": true
           },
           {
-            "text": " डाउनलोड कर लें।"
+            "text": " डाउनलोड करके अपने सही उत्तरों की गणना करें।"
           }
         ],
         [
           {
-            "text": "यदि किसी प्रश्न के उत्तर में त्रुटि लगे, तो "
+            "text": "यदि किसी प्रश्न के आधिकारिक उत्तर में त्रुटि दिखे, तो "
           },
           {
             "text": "Raise Objection",
             "bold": true
           },
           {
-            "text": " विकल्प पर क्लिक करें, प्रामाणिक संदर्भ (NCERT / मानक पुस्तक का प्रमाण) अपलोड करें और निर्धारित ऑनलाइन शुल्क का भुगतान कर सबमिट करें।"
+            "text": " टैब पर क्लिक करें, प्रश्न संख्या चुनें, NCERT / मानक पाठ्यपुस्तक का प्रामाणिक साक्ष्य (PDF/Image) अपलोड करें और "
+          },
+          {
+            "text": "₹50 प्रति प्रश्न",
+            "bold": true
+          },
+          {
+            "text": " शुल्क जमा करके "
+          },
+          {
+            "text": "12 दिसंबर 2026",
+            "bold": true
+          },
+          {
+            "text": " से पहले सबमिट करें।"
+          }
+        ],
+        [
+          {
+            "text": "आपत्तियों की समीक्षा के बाद BSEB विषय विशेषज्ञों की समिति "
+          },
+          {
+            "text": "Final Answer Key",
+            "bold": true
+          },
+          {
+            "text": " और उसके आधार पर "
+          },
+          {
+            "text": "Bihar STET 2026 Result / Scorecard",
+            "bold": true
+          },
+          {
+            "text": " जारी करेगी।"
           }
         ]
       ]
@@ -357,47 +730,122 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "When will BSEB release the Bihar STET 2026 Answer Key?"
+      "text": "What is the last date and objection fee for Bihar STET 2026 Answer Key?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "बिहार विद्यालय परीक्षा समिति (BSEB) द्वारा "
+          "text": "ऑनलाइन आपत्ति की अंतिम तिथि "
         },
         {
-          "text": "Bihar STET 2026",
+          "text": "12 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": " की प्रोविजनल आंसर की एवं रिस्पॉन्स शीट "
+          "text": " है और प्रत्येक प्रश्न पर आपत्ति शुल्क "
         },
         {
-          "text": "8 दिसंबर 2026",
+          "text": "₹50",
           "bold": true
         },
         {
-          "text": " को जारी की जाएगी।"
+          "text": " है।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 3,
-      "text": "What is the last date to raise objections for Bihar STET 2026?"
+      "text": "What are the category-wise passing marks for Bihar STET 2026 (out of 150)?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "अभ्यर्थी "
+          "text": "General के लिए "
         },
         {
-          "text": "8 दिसंबर से 12 दिसंबर 2026",
+          "text": "75 अंक (50%)",
           "bold": true
         },
         {
-          "text": " तक ऑनलाइन पोर्टल stetqrs.cbrt.co.in पर अपनी आपत्ति दर्ज कर सकते हैं।"
+          "text": ", BC के लिए "
+        },
+        {
+          "text": "68.25 अंक (45.5%)",
+          "bold": true
+        },
+        {
+          "text": ", EBC के लिए "
+        },
+        {
+          "text": "63.75 अंक (42.5%)",
+          "bold": true
+        },
+        {
+          "text": " तथा SC/ST/PwD/महिला के लिए "
+        },
+        {
+          "text": "60 अंक (40%)",
+          "bold": true
+        },
+        {
+          "text": " न्यूनतम उत्तीर्णांक हैं।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Is there negative marking or normalization in Bihar STET 2026?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "परीक्षा में "
+        },
+        {
+          "text": "कोई नेगेटिव मार्किंग नहीं",
+          "bold": true
+        },
+        {
+          "text": " है, लेकिन बहु-शिफ्ट CBT के कारण अंतिम स्कोरकार्ड में "
+        },
+        {
+          "text": "BSEB Normalization",
+          "bold": true
+        },
+        {
+          "text": " लागू किया जाएगा।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What credentials are required to download the Bihar STET 2026 Response Sheet?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "लॉगिन के लिए "
+        },
+        {
+          "text": "Application Number",
+          "bold": true
+        },
+        {
+          "text": " और "
+        },
+        {
+          "text": "Password (DOB — DDMMYYYY)",
+          "bold": true
+        },
+        {
+          "text": " आवश्यक है।"
         }
       ]
     },
@@ -413,7 +861,7 @@
           {
             "runs": [
               {
-                "text": "STET 2026 Answer Key & Objection Portal"
+                "text": "STET 2026 Answer Key & Objection Portal (Direct)"
               }
             ],
             "header": true
@@ -425,7 +873,7 @@
                 "href": "https://stetqrs.cbrt.co.in/"
               },
               {
-                "text": " Active 8–12 Dec 2026"
+                "text": " ⚠️ Active 8–12 Dec"
               }
             ]
           }
@@ -434,7 +882,25 @@
           {
             "runs": [
               {
-                "text": "BSEB STET Official Portal"
+                "text": "BSEB STET Candidate Registration / Login Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://stetregistration.cbrt.co.in/"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BSEB STET Official Portal (bsebstet.org)"
               }
             ],
             "header": true
@@ -482,5 +948,5 @@
       ]
     }
   ],
-  "contentHash": "1e7c545ecf0e2b0a"
+  "contentHash": "ddfdede974da37b5"
 }

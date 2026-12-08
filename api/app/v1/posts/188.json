@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "id": "188",
   "slug": "bihar-board-10th-12th-final-admit-card-2027-exam-schedule",
-  "title": "Bihar Board 10th & 12th Final Admit Card 2027, Practical & Theory Exam Schedule (BSEB)",
-  "articleTitle": "Bihar Board 10th & 12th Final Admit Card 2027, Practical & Theory Exam Schedule (BSEB)",
+  "title": "Bihar Board 10th & 12th Exam 2027: Full Subject-Wise Timetable (1–12 Feb & 17–26 Feb), Practicals & Admit Card",
+  "articleTitle": "Bihar Board 10th & 12th Exam 2027: Full Subject-Wise Time Table, Final Admit Card, Practical & Passing Marks (BSEB)",
   "summary": "Bihar Board (BSEB) Class 10th Matric & 12th Inter 2027 Official Exam Schedule & Final Admit Card Dates: Inter Practical 11–21 Jan, Theory 1–12 Feb; Matric 17–26 Feb 2027.",
   "primaryCategory": "admit-cards",
   "categories": [
@@ -14,12 +14,12 @@
     "Admit Card",
     "Bihar Board"
   ],
-  "status": "2027 Schedule Out",
-  "lifecycleStatus": "UPCOMING",
+  "status": "Full Timetable 2027",
+  "lifecycleStatus": "ADMIT_CARD_RELEASED",
   "badge": "Inter 1 Feb / Matric 17 Feb",
   "priority": true,
-  "publishedDate": "2026-12-05",
-  "updatedDate": "2026-12-05",
+  "publishedDate": "2026-12-08",
+  "updatedDate": "2026-12-08",
   "organization": "Bihar School Examination Board (BSEB)",
   "shortName": "BSEB",
   "state": "Bihar",
@@ -37,9 +37,9 @@
     "Admit Card"
   ],
   "sections": [
-    "Bihar Board Class 12th (Intermediate) 2027 Schedule (इंटर समय-सारणी)",
-    "Bihar Board Class 10th (Matric) 2027 Schedule (मैट्रिक समय-सारणी)",
-    "Eligibility Criteria (पात्रता मानदंड) & Exam Day Guidelines",
+    "Bihar Board Class 12th (Intermediate) 2027 Schedule & Subject-Wise Time Table",
+    "Bihar Board Class 10th (Matric) 2027 Schedule & Subject-Wise Time Table",
+    "Passing Marks, 50% OMR Pattern & Exam Day Guidelines (उत्तीर्णांक व परीक्षा नियम)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
@@ -90,7 +90,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-05"
+          "text": " 2026-12-08"
         }
       ]
     },
@@ -109,21 +109,28 @@
           "bold": true
         },
         {
-          "text": " के लिए प्रैक्टिकल परीक्षा, थ्योरी परीक्षा और "
+          "text": " के लिए "
+        },
+        {
+          "text": "संपूर्ण विषयवार टाइम-टेबल (Subject-Wise Date Sheet)",
+          "bold": true
+        },
+        {
+          "text": ", प्रैक्टिकल परीक्षा तिथियाँ, शिफ्ट टाइमिंग, 15 मिनट कूल-ऑफ नियम और "
         },
         {
           "text": "फाइनल एडमिट कार्ड (Final Admit Card)",
           "bold": true
         },
         {
-          "text": " की तिथियाँ जारी कर दी हैं। नीचे दोनों कक्षाओं की संपूर्ण समय-सारणी और एडमिट कार्ड प्राप्त करने की प्रक्रिया हिन्दी में दी गई है। मॉडल पेपर के लिए "
+          "text": " कार्यक्रम जारी कर दिया है। मॉडल पेपर PDF और 50% OMR नियम के लिए "
         },
         {
-          "text": "BSEB 2027 Model Paper व 50% OMR पैटर्न गाइड",
+          "text": "BSEB 2027 Model Paper व OMR गाइड",
           "href": "https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html"
         },
         {
-          "text": " देखें।"
+          "text": " भी देखें।"
         }
       ]
     },
@@ -131,25 +138,32 @@
       "type": "notice",
       "runs": [
         {
-          "text": "महत्वपूर्ण नियम (Admit Card Distribution):",
+          "text": "महत्वपूर्ण नियम (Admit Card & Entry Gate):",
           "bold": true
         },
         {
-          "text": " छात्र अपना फाइनल बोर्ड एडमिट कार्ड स्वयं सीधे डाउनलोड नहीं कर सकते। स्कूल/कॉलेज के प्रधानाचार्य (Principal) आधिकारिक पोर्टल से एडमिट कार्ड डाउनलोड करके "
+          "text": " छात्र अपना फाइनल एडमिट कार्ड स्वयं डाउनलोड नहीं कर सकते — स्कूल/कॉलेज प्रधानाचार्य द्वारा "
         },
         {
           "text": "हस्ताक्षर व मुहर (Sign & Stamp)",
           "bold": true
         },
         {
-          "text": " लगाकर छात्रों को वितरित करेंगे।"
+          "text": " के साथ वितरित किया जाएगा। परीक्षा केंद्र का मुख्य द्वार प्रत्येक पाली प्रारंभ होने से "
+        },
+        {
+          "text": "30 मिनट पूर्व बंद",
+          "bold": true
+        },
+        {
+          "text": " कर दिया जाएगा।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Bihar Board Class 12th (Intermediate) 2027 Schedule (इंटर समय-सारणी)"
+      "text": "Bihar Board Class 12th (Intermediate) 2027 Schedule & Subject-Wise Time Table"
     },
     {
       "type": "table",
@@ -230,7 +244,7 @@
           {
             "runs": [
               {
-                "text": "Exam Shifts (परीक्षा पाली)"
+                "text": "Exam Shifts & Cool-Off Time"
               }
             ],
             "header": true
@@ -238,7 +252,213 @@
           {
             "runs": [
               {
-                "text": "प्रथम पाली: 9:30 AM – 12:45 PM | द्वितीय पाली: 2:00 PM – 5:15 PM"
+                "text": "प्रथम पाली: "
+              },
+              {
+                "text": "9:30 AM – 12:45 PM",
+                "bold": true
+              },
+              {
+                "text": " (9:30–9:45 प्रश्न पत्र पठन) | द्वितीय पाली: "
+              },
+              {
+                "text": "2:00 PM – 5:15 PM",
+                "bold": true
+              },
+              {
+                "text": " (2:00–2:15 प्रश्न पत्र पठन)"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Exam Date (तिथि)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "1st Shift (9:30 AM – 12:45 PM)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "2nd Shift (2:00 PM – 5:15 PM)"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "01 Feb 2027",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Biology (Science)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Philosophy / Economics (Arts & Commerce)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "02 Feb 2027",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Mathematics (Science & Arts)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Political Science (Arts)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "03 Feb 2027",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Physics (Science)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Geography (Arts) / Business Studies (Commerce)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "04 Feb 2027",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "English (Science & Commerce)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Hindi (Arts)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "05 Feb 2027",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Chemistry (Science)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "English (Arts)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "06 Feb 2027",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Hindi (Science & Commerce)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "History (Arts)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "08 – 12 Feb 2027",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Accountancy, Computer Science, Agriculture, Sociology, Psychology, Languages & Vocational Trades"
               }
             ]
           }
@@ -248,7 +468,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Bihar Board Class 10th (Matric) 2027 Schedule (मैट्रिक समय-सारणी)"
+      "text": "Bihar Board Class 10th (Matric) 2027 Schedule & Subject-Wise Time Table"
     },
     {
       "type": "table",
@@ -311,7 +531,7 @@
           {
             "runs": [
               {
-                "text": "Exam Shifts (परीक्षा पाली)"
+                "text": "Exam Shifts & Cool-Off Time"
               }
             ],
             "header": true
@@ -319,7 +539,180 @@
           {
             "runs": [
               {
-                "text": "प्रथम पाली: 9:30 AM – 12:45 PM | द्वितीय पाली: 2:00 PM – 5:15 PM"
+                "text": "प्रथम पाली: "
+              },
+              {
+                "text": "9:30 AM – 12:45 PM",
+                "bold": true
+              },
+              {
+                "text": " | द्वितीय पाली: "
+              },
+              {
+                "text": "2:00 PM – 5:15 PM",
+                "bold": true
+              },
+              {
+                "text": " (15 मिनट अतिरिक्त Reading Time)"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Exam Date (तिथि)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Subject / विषय (Both Shifts — as per Admit Card)"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "17 Feb 2027",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Mother Tongue (मातृभाषा — Hindi, Urdu, Bengali, Maithili)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "18 Feb 2027",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Mathematics (गणित)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "19 Feb 2027",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Second Indian Language (द्वितीय भारतीय भाषा — Sanskrit, Arabic, Persian, Bhojpuri)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "22 Feb 2027",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Social Science (सामाजिक विज्ञान)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "23 Feb 2027",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Science (विज्ञान)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "24 Feb 2027",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "English (General / सामान्य अंग्रेज़ी)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "25 Feb 2027",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Elective Subjects (ऐच्छिक विषय — Higher Maths, Economics, Commerce, Sanskrit आदि)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "26 Feb 2027",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Vocational Elective Subjects (व्यावसायिक ऐच्छिक विषय — Security, Beautician, Retail Management आदि)"
               }
             ]
           }
@@ -329,7 +722,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Eligibility Criteria (पात्रता मानदंड) & Exam Day Guidelines"
+      "text": "Passing Marks, 50% OMR Pattern & Exam Day Guidelines (उत्तीर्णांक व परीक्षा नियम)"
     },
     {
       "type": "list",
@@ -337,20 +730,54 @@
       "items": [
         [
           {
-            "text": "सेंट-अप परीक्षा (Sent-Up Exam):",
+            "text": "न्यूनतम उत्तीर्णांक (Passing Marks):",
             "bold": true
           },
           {
-            "text": " केवल वे छात्र जिन्होंने अपने स्कूल/कॉलेज की Sent-Up परीक्षा उत्तीर्ण की है और शुल्क जमा किया है, उन्हें फाइनल एडमिट कार्ड जारी किया जाएगा।"
+            "text": " मैट्रिक और इंटर के प्रत्येक अनिवार्य विषय में उत्तीर्ण होने के लिए न्यूनतम "
+          },
+          {
+            "text": "33% अंक",
+            "bold": true
+          },
+          {
+            "text": " (थ्योरी व प्रैक्टिकल में अलग-अलग निर्धारित न्यूनतम अंक सहित) प्राप्त करना आवश्यक है।"
           }
         ],
         [
           {
-            "text": "अभिलेख जाँच:",
+            "text": "50% Objective OMR नियम:",
             "bold": true
           },
           {
-            "text": " स्कूल से एडमिट कार्ड मिलने पर अपना नाम, रोल नंबर, रोल कोड, परीक्षा केंद्र, विषय और फोटो ध्यान से जाँचें तथा उस पर प्रधानाचार्य की मुहर व हस्ताक्षर अवश्य देख लें।"
+            "text": " 100 अंकों के प्रश्न पत्र में 50% ऑब्जेक्टिव प्रश्न (OMR शीट पर) और 50% सब्जेक्टिव प्रश्न पूछे जाते हैं; कोई नेगेटिव मार्किंग नहीं होती।"
+          }
+        ],
+        [
+          {
+            "text": "15 मिनट कूल-ऑफ समय:",
+            "bold": true
+          },
+          {
+            "text": " प्रत्येक पाली के शुरुआती 15 मिनट (9:30–9:45 AM / 2:00–2:15 PM) केवल प्रश्न पत्र पढ़ने के लिए हैं; इस दौरान उत्तर लिखना वर्जित है।"
+          }
+        ],
+        [
+          {
+            "text": "सेंट-अप परीक्षा (Sent-Up Exam):",
+            "bold": true
+          },
+          {
+            "text": " केवल Sent-Up परीक्षा में उत्तीर्ण और शुल्क जमा करने वाले छात्रों को ही स्कूल से प्रधानाचार्य की मुहर व हस्ताक्षर वाला फाइनल एडमिट कार्ड मिलेगा।"
+          }
+        ],
+        [
+          {
+            "text": "जूता-मोजा एवं इलेक्ट्रॉनिक उपकरण:",
+            "bold": true
+          },
+          {
+            "text": " परीक्षा केंद्र पर मोबाइल, स्मार्टवॉच, कैलकुलेटर पूर्णतः वर्जित हैं; बिहार बोर्ड के वार्षिक निर्देशानुसार केवल चप्पल पहनकर तथा 30 मिनट पूर्व केंद्र पर पहुँचें।"
           }
         ]
       ]
@@ -526,5 +953,5 @@
       ]
     }
   ],
-  "contentHash": "06f5fd3ffb57f8f0"
+  "contentHash": "861b9f3592c916db"
 }
