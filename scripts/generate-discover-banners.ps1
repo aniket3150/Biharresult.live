@@ -260,3 +260,31 @@ New-DiscoverBanner -FileName "cci-scorecard-result-2026-banner.png" `
     -Line1 "CCI Scorecard & Result 2026" `
     -Line2 "Download Marks PDF Till 31 Dec" `
     -SubText "Advt. DR/CCI/2026 (Posts 101-107) | Login at cotcorp.org.in"
+
+New-DiscoverBanner -FileName "bhel-artisan-admit-2026-banner.png" `
+    -TopColorHex "#1e3a8a" -BottomColorHex "#1d4ed8" -AccentColorHex "#fde047" `
+    -BadgeText "BHEL ADVT. 01/2026 — 660 POSTS" `
+    -Line1 "BHEL Artisan Admit Card 2026" `
+    -Line2 "CBT Exam: 11 Dec | Hall Ticket Out" `
+    -SubText "Fitter, Welder, Machinist, Electrician & More | Download at careers.bhel.in"
+
+New-DiscoverBanner -FileName "bel-pe-admit-2026-banner.png" `
+    -TopColorHex "#0f172a" -BottomColorHex "#0369a1" -AccentColorHex "#fde047" `
+    -BadgeText "BEL PROBATIONARY ENGINEER — 350 POSTS" `
+    -Line1 "BEL Engineer Admit Card 2026" `
+    -Line2 "CBT Exam: 22 Dec | E-II Grade PSU" `
+    -SubText "Electronics (200) & Mechanical (150) | Pay Rs 40k-1.40L | bel-india.in"
+
+New-DiscoverBanner -FileName "rrb-paramedical-key-2026-banner.png" `
+    -TopColorHex "#7c2d12" -BottomColorHex "#b45309" -AccentColorHex "#fde047" `
+    -BadgeText "RRB CEN 05/2026 — 590 POSTS" `
+    -Line1 "RRB Paramedical Answer Key" `
+    -Line2 "Response Sheet Out | Last Date 14 Dec" `
+    -SubText "23 & 25 Nov CBT | Objection Fee Rs 50/Q | Download at rrbcdg.gov.in"
+
+New-DiscoverBanner -FileName "icg-ac-01-2028-banner.png" `
+    -TopColorHex "#064e3b" -BottomColorHex "#047857" -AccentColorHex "#fde047" `
+    -BadgeText "INDIAN COAST GUARD — 01/2028 BATCH" `
+    -Line1 "ICG Assistant Commandant 2026" `
+    -Line2 "170 Posts | Apply 14-27 Dec 2026" `
+    -SubText "GD & Technical Branch | Age 21-25 Yrs | joinindiancoastguard.cdac.in"
