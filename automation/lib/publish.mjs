@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { REPO_ROOT, escapeHtml, todayIso } from "./utils.mjs";
 
-const VERSION = "20261208f";
+const VERSION = "20261208g";
 
 function renderTable(rows) {
   if (!Array.isArray(rows) || !rows.length) return "";

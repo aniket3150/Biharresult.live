@@ -387,7 +387,7 @@ main section {
   margin: 0;
 }
 
-.section-title span,
+.section-title span:not(.live-dot),
 .section-kicker {
   font-size: 0.74rem;
   font-weight: 700;
@@ -2530,9 +2530,19 @@ body {
   }
 
   .home-top-grid .section-title {
-    font-size: 0.8rem;
-    line-height: 1.2;
+    font-size: 0.82rem;
+    line-height: 1.22;
     margin: 0;
+    justify-content: flex-start;
+    gap: 0.28rem;
+  }
+
+  .home-top-grid .section-title .live-dot {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    margin: 0;
+    flex-shrink: 0;
   }
 
   .home-top-grid .section-kicker {
@@ -2540,22 +2550,19 @@ body {
   }
 
   .home-top-grid .update-item {
-    gap: 0.12rem;
+    gap: 0.14rem;
   }
 
   .home-top-grid .update-item-top {
-    gap: 0.14rem 0.25rem;
+    gap: 0.16rem 0.25rem;
   }
 
   .home-top-grid .update-item-title,
   .home-top-grid .category-panel-list a {
-    font-size: 0.72rem;
-    line-height: 1.26;
-    overflow-wrap: anywhere;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
+    font-size: 0.73rem;
+    line-height: 1.28;
+    overflow-wrap: break-word;
+    display: block;
   }
 
   .home-top-grid .updates-list li,
@@ -2614,13 +2621,10 @@ body {
   }
 
   .category-panel-list a {
-    font-size: 0.72rem;
-    line-height: 1.26;
-    overflow-wrap: anywhere;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
+    font-size: 0.73rem;
+    line-height: 1.28;
+    overflow-wrap: break-word;
+    display: block;
   }
 
   .category-panel-list .meta-row {
