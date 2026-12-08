@@ -1,22 +1,118 @@
 (function () {
   const MEASUREMENT_ID = "G-SY60ETQTXP";
-  let scheduled = false;
+  let oneSignalScheduled = false;
 
-  function loadAnalytics() {
-    if (window.__brAnalyticsLoaded) return;
-    window.__brAnalyticsLoaded = true;
+  function ensureGtag() {
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function gtag() {
       window.dataLayer.push(arguments);
     };
+  }
+
+  function trackEvent(name, params) {
+    ensureGtag();
+    try {
+      window.gtag("event", name, params || {});
+    } catch (_) {
+      // Ignore analytics transport errors
+    }
+  }
+
+  function loadAnalytics() {
+    if (window.__brAnalyticsLoaded) return;
+    window.__brAnalyticsLoaded = true;
+    ensureGtag();
 
     window.gtag("js", new Date());
-    window.gtag("config", MEASUREMENT_ID);
+    window.gtag("config", MEASUREMENT_ID, {
+      send_page_view: true,
+      transport_type: "beacon"
+    });
 
     const script = document.createElement("script");
     script.async = true;
     script.src = `https://www.googletagmanager.com/gtag/js?id=${MEASUREMENT_ID}`;
     document.head.appendChild(script);
+  }
+
+  function setupConversionTracking() {
+    if (window.__brEventsBound) return;
+    window.__brEventsBound = true;
+
+    document.addEventListener(
+      "click",
+      (event) => {
+        const link = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+        if (!link) return;
+
+        const href = link.getAttribute("href") || "";
+        const lowerHref = href.toLowerCase();
+        const label = (link.textContent || "").trim().slice(0, 120);
+        const pagePath = window.location.pathname;
+
+        // 1. Track WhatsApp / Telegram / Instagram / Android App joins (Key Events for retention)
+        if (lowerHref.includes("whatsapp.com/channel")) {
+          trackEvent("community_join_click", { channel: "whatsapp", page_path: pagePath, link_text: label });
+          return;
+        }
+        if (lowerHref.includes("t.me/biharresultlive")) {
+          trackEvent("community_join_click", { channel: "telegram", page_path: pagePath, link_text: label });
+          return;
+        }
+        if (lowerHref.includes("instagram.com/biharresult.live")) {
+          trackEvent("community_join_click", { channel: "instagram", page_path: pagePath, link_text: label });
+          return;
+        }
+        if (lowerHref.includes("download-app.html") || lowerHref.endsWith(".apk")) {
+          trackEvent("app_download_click", { page_path: pagePath, link_url: href, link_text: label });
+          return;
+        }
+
+        // 2. Track Urgent Last-Date Alert clicks
+        if (link.classList.contains("urgent-last-date-link") || link.closest(".urgent-last-date")) {
+          trackEvent("urgent_last_date_click", { page_path: pagePath, link_url: href, link_text: label });
+        }
+
+        // 3. Track Official Government / Exam Portal outbound clicks
+        if (
+          link.classList.contains("imp-click-link") ||
+          (/^https?:\/\//i.test(href) && !lowerHref.includes("biharresult.live"))
+        ) {
+          let rowLabel = label;
+          const row = link.closest("tr");
+          if (row) {
+            const th = row.querySelector("th");
+            if (th && th.textContent) rowLabel = th.textContent.trim().slice(0, 120);
+          }
+          trackEvent("official_link_click", {
+            page_path: pagePath,
+            link_url: href,
+            link_label: rowLabel
+          });
+        }
+      },
+      { passive: true }
+    );
+
+    // 4. Track debounced on-site search queries to discover high-demand exams
+    let searchTimer = null;
+    document.addEventListener(
+      "input",
+      (event) => {
+        const input = event.target;
+        if (!input || input.id !== "search-input") return;
+        const term = String(input.value || "").trim();
+        window.clearTimeout(searchTimer);
+        if (term.length < 3) return;
+        searchTimer = window.setTimeout(() => {
+          trackEvent("site_search", {
+            search_term: term.slice(0, 80),
+            page_path: window.location.pathname
+          });
+        }, 900);
+      },
+      { passive: true }
+    );
   }
 
   function loadOneSignal() {
@@ -34,31 +130,34 @@
     document.head.appendChild(osScript);
   }
 
-  function scheduleAnalytics() {
-    if (scheduled) return;
-    scheduled = true;
+  function scheduleOneSignal() {
+    if (oneSignalScheduled) return;
+    oneSignalScheduled = true;
 
     const runner = () => {
       if (typeof window.requestIdleCallback === "function") {
-        window.requestIdleCallback(() => {
-          loadAnalytics();
-          loadOneSignal();
-        }, { timeout: 4000 });
+        window.requestIdleCallback(loadOneSignal, { timeout: 4000 });
         return;
       }
-      window.setTimeout(() => {
-        loadAnalytics();
-        loadOneSignal();
-      }, 1200);
+      window.setTimeout(loadOneSignal, 1500);
     };
 
     if (document.readyState === "complete") {
       runner();
       return;
     }
-
     window.addEventListener("load", runner, { once: true, passive: true });
   }
 
-  scheduleAnalytics();
+  // Load GA4 early (captures fast mobile visits accurately) & defer OneSignal after load
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", () => {
+      loadAnalytics();
+      setupConversionTracking();
+    }, { once: true });
+  } else {
+    loadAnalytics();
+    setupConversionTracking();
+  }
+  scheduleOneSignal();
 })();

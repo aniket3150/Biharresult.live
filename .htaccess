@@ -58,6 +58,9 @@ LimitRequestBody 1048576
   <FilesMatch "\.(css|js)$">
     Header set Cache-Control "public, max-age=2592000, immutable"
   </FilesMatch>
+  <FilesMatch "^(posts-data|latest-updates-manual|analytics)\.js$">
+    Header set Cache-Control "public, max-age=300, must-revalidate"
+  </FilesMatch>
   <FilesMatch "\.(jpg|jpeg|png|gif|ico|webp|svg)$">
     Header set Cache-Control "public, max-age=2592000, immutable"
   </FilesMatch>
@@ -112,6 +115,10 @@ LimitRequestBody 1048576
   RewriteCond %{HTTPS} off [OR]
   RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
   RewriteRule ^(.*)$ https://biharresult.live/$1 [L,R=301]
+
+  # 6b. Consolidate /index.html to canonical / (prevents duplicate homepage analytics & PageRank split)
+  RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+  RewriteRule ^index\.html$ https://biharresult.live/ [R=301,L]
 
   # 7. Recover legacy deleted /sections/* and old WordPress URLs (fixes 96 GSC 404s)
   RewriteRule ^sections/latest-jobs/.*$ /central-jobs.html [L,R=301]

@@ -683,17 +683,44 @@ function setupArticleEnhancements() {
       <h2>Latest Updates</h2>
       <ul class="sidebar-list">
         ${fallback
-          .map(
-            (p) => `
-          <li>
-            <a href="${escapeHtml(resolveSiteUrl(p.url))}">${escapeHtml(p.title)}</a>
+          .map((p) => {
+            const urgent = isUrgentLastDate(p);
+            const cls = urgent ? ' class="urgent-last-date"' : "";
+            const linkStyle = urgent ? ' class="urgent-last-date-link" style="color:#dc2626;font-weight:700;"' : "";
+            return `
+          <li${cls}>
+            <a href="${escapeHtml(resolveSiteUrl(p.url))}"${linkStyle}>${escapeHtml(p.title)}</a>
             <small>${escapeHtml(p.shortName || p.organization || "BiharResult.Live")} &bull; ${escapeHtml(formatDate(p.lastUpdated || p.date))}</small>
-          </li>`
-          )
+          </li>`;
+          })
           .join("")}
       </ul>
     `;
     sidebar.appendChild(relCard);
+  }
+
+  // Inject mobile-friendly Instant Alert Retention Strip (WhatsApp / Telegram / Android App)
+  if (!article.querySelector(".alert-retention-strip")) {
+    const strip = document.createElement("section");
+    strip.className = "alert-retention-strip";
+    strip.setAttribute("aria-label", "Instant Exam Alerts");
+    strip.innerHTML = `
+      <div class="alert-retention-text">
+        <strong>Never Miss a Last Date, Admit Card or Result!</strong>
+        <span>रोज़ाना सत्यापित सरकारी नौकरी, एडमिट कार्ड और रिजल्ट अलर्ट तुरंत पाने के लिए जुड़ें:</span>
+      </div>
+      <div class="alert-retention-actions">
+        <a class="ret-btn ret-wa" href="https://whatsapp.com/channel/0029Vb9gUBXGE56kppWg8C40" target="_blank" rel="noopener noreferrer">Join WhatsApp</a>
+        <a class="ret-btn ret-tg" href="https://t.me/biharresultlive" target="_blank" rel="noopener noreferrer">Join Telegram</a>
+        <a class="ret-btn ret-app" href="${escapeHtml(resolveSiteUrl("download-app.html"))}">Android App</a>
+      </div>
+    `;
+    const disclaimer = article.querySelector(".disclaimer-box");
+    if (disclaimer) {
+      article.insertBefore(strip, disclaimer);
+    } else {
+      article.appendChild(strip);
+    }
   }
 
   setupArticleAgeCalculator(article, currentPost);
