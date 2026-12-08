@@ -1,0 +1,164 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/bhel-artisan-various-trade-post-2026/",
+    "officialUrlHint": "https://careers.bhel.in/ar_2027/Artisan_Detailed%20AD.pdf",
+    "title": "BHEL Artisan Various Trade Post Admit Card 2026",
+    "slug": "bhel-artisan-various-trade-post-2026",
+    "publishedDate": "2026-12-08",
+    "modifiedDate": "2026-12-08",
+    "excerpt": "BHEL Artisan Various Trade Post Admit Card 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": "01/2026",
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Apply Online Start Date",
+          "21 October 2026"
+        ],
+        [
+          "Apply Online Last Date",
+          "18 November 2026"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "18 November 2026"
+        ],
+        [
+          "Exam Date",
+          "11 December 2026"
+        ],
+        [
+          "Exam City Details",
+          "02 December 2026"
+        ],
+        [
+          "Admit Card",
+          "08 December 2026 Available Now"
+        ],
+        [
+          "Result Declared Date",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General / OBC / EWS",
+          "₹ 1072/-"
+        ],
+        [
+          "For SC / ST / PH",
+          "₹ 472/-"
+        ],
+        [
+          "Processing Fee",
+          "₹ 400/- +GST"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "N/A"
+        ],
+        [
+          "Maximum Age",
+          "27 Years"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "01 October 2026",
+      "totalVacancies": "660 Posts",
+      "vacancyDetails": [
+        [
+          "Fitter",
+          "278"
+        ],
+        [
+          "Welder",
+          "104"
+        ],
+        [
+          "Machinist",
+          "101"
+        ],
+        [
+          "Electrician",
+          "90"
+        ],
+        [
+          "Turner",
+          "52"
+        ],
+        [
+          "Electronics Mechanic",
+          "23"
+        ],
+        [
+          "Foundryman",
+          "12"
+        ],
+        [
+          "BHEL Artisan Various Trade Post",
+          "Candidates must have passed Class 10th and possess a National Trade Certificate (NTC/ITI) and National Apprenticeship Certificate (NAC) in the relevant trade, with at least 60% marks for General/OBC candidates and 55% for SC/ST candidates in both NTC/ITI and NAC. Knowledge of the regional language is desirable for Tamil Nadu, Telangana/Andhra Pradesh, and Karnataka units, while Hindi is desirable for other units."
+        ]
+      ],
+      "eligibility": [],
+      "selectionProcess": [
+        "Online Examination Medical Examination Document Verification"
+      ],
+      "officialLinks": {
+        "applyUrl": null,
+        "notificationPdfUrl": "https://careers.bhel.in/ar_2027/Artisan_Detailed%20AD.pdf",
+        "admitCardUrl": "https://cdn.digialm.com/EForms/configuredHtml/33192/102813/o0zKIYO3CqWa8uMPmN/login.html",
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://careers.bhel.in/index.jsp",
+        "allCandidates": [
+          {
+            "label": "Download Admit Card",
+            "url": "https://cdn.digialm.com/EForms/configuredHtml/33192/102813/o0zKIYO3CqWa8uMPmN/login.html",
+            "isPdf": false
+          },
+          {
+            "label": "Check Official Notification",
+            "url": "https://careers.bhel.in/ar_2027/Artisan_Detailed%20AD.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "BHEL Official Website",
+            "url": "https://careers.bhel.in/index.jsp",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": "01/2026"
+    },
+    "folder": "admit-card",
+    "category": "Admit Card",
+    "breadcrumbName": "Admit Card",
+    "breadcrumbUrl": "admit-card.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": null,
+    "officialUrl": "https://careers.bhel.in/ar_2027/Artisan_Detailed%20AD.pdf",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-08T07:00:54.437Z",
+    "reasons": [
+      "Official URL domain not on allowlist: https://careers.bhel.in/ar_2027/Artisan_Detailed%20AD.pdf"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official URL domain not on allowlist: https://careers.bhel.in/ar_2027/Artisan_Detailed%20AD.pdf"
+  ]
+}

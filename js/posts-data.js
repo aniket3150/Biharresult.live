@@ -1,5 +1,26 @@
 const postsData = [
   {
+    "id": 216,
+    "title": "Bihar STET Answer Key 2026",
+    "category": "Answer Key,BSEB",
+    "status": "Answer Key Update",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-08",
+    "organization": "Bihar School Examination Board (BSEB)",
+    "shortName": "BSEB",
+    "state": "Bihar",
+    "url": "posts/answer-key/bihar-stet-2026.html",
+    "officialWebsite": "https://bsebstet.org/",
+    "badge": "BSEB Official Update",
+    "priority": true,
+    "keywords": [
+      "Bihar STET Answer Key 2026",
+      "BSEB 2026",
+      "Answer Key",
+      "Bihar Exams"
+    ]
+  },
+  {
     "id": 215,
     "title": "Cotton Corporation of India (CCI) Result & Scorecard 2026 Out (Download Till 31 Dec)",
     "category": "Result,PSU,CCI",
@@ -1979,7 +2000,7 @@ const postsData = [
     "category": "Latest Jobs,RBI",
     "status": "Active Update",
     "date": "2026-12-02",
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-08",
     "organization": "Reserve Bank of India (RBI)",
     "shortName": "RBI",
     "state": "All India",
