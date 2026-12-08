@@ -3018,6 +3018,186 @@ a.urgent-last-date-link:hover {
   }
 }
 
+/* ==============================================================================
+   Eye-Catchy High-Authority Exam Portal Polish (Live Pulse, Ticker, Gradient Headers)
+   ============================================================================== */
+@keyframes brLivePulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.75); }
+  60% { box-shadow: 0 0 0 6px rgba(74, 222, 128, 0); }
+}
+
+@keyframes brUrgentGlow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.45); }
+  55% { box-shadow: 0 0 0 4px rgba(220, 38, 38, 0); }
+}
+
+@keyframes brTickerScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Breaking-News Red-Navy Top Ticker */
+.top-bar {
+  background: linear-gradient(90deg, #991b1b 0%, #b91c1c 38%, #0f294d 100%);
+  color: #ffffff;
+  border-bottom: 2px solid #facc15;
+}
+
+.top-bar strong {
+  display: inline-block;
+  background: #facc15;
+  color: #7f1d1d;
+  padding: 0.06rem 0.42rem;
+  border-radius: 4px;
+  font-weight: 800;
+  margin-right: 0.45rem;
+  letter-spacing: 0.02em;
+}
+
+.announcement-ticker {
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+}
+
+.ticker-content {
+  display: inline-block;
+  padding-left: 8%;
+  animation: brTickerScroll 28s linear infinite;
+}
+
+.announcement-ticker:hover .ticker-content,
+.announcement-ticker:active .ticker-content {
+  animation-play-state: paused;
+}
+
+/* Glossy High-Impact Hot Tiles */
+.hot-tile {
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  position: relative;
+  overflow: hidden;
+}
+
+.hot-tile::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0) 52%);
+  pointer-events: none;
+}
+
+.hot-tile.t-rose {
+  border-color: rgba(254, 240, 138, 0.65);
+  animation: brUrgentGlow 2.2s ease-in-out infinite;
+}
+
+.hot-tile strong {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.22);
+}
+
+.hot-tile span {
+  font-weight: 700;
+  color: #fef9c3;
+}
+
+/* Pulsing Live Dot & Urgent Red Badges */
+.live-dot.green {
+  background: #4ade80;
+  animation: brLivePulse 1.8s ease-out infinite;
+}
+
+.status-badge.status-urgent-last-date {
+  background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%) !important;
+  color: #ffffff !important;
+  border: 1px solid #991b1b !important;
+  box-shadow: 0 1px 5px rgba(220, 38, 38, 0.35);
+  animation: brUrgentGlow 2.4s ease-in-out infinite;
+  letter-spacing: 0.015em;
+}
+
+.updates-list li.urgent-last-date,
+.category-panel-list li.urgent-last-date {
+  background: linear-gradient(90deg, #fee2e2 0%, #fff5f5 100%);
+  border: 1px solid #fecaca;
+  border-left: 4px solid #dc2626 !important;
+  box-shadow: 0 1px 4px rgba(220, 38, 38, 0.09);
+}
+
+/* Bold Colored Header Bars on Top Homepage Boxes (Latest Updates & Latest Result) */
+.home-latest-card,
+.mobile-top-result-card {
+  overflow: hidden;
+}
+
+.home-latest-card .section-head {
+  background: linear-gradient(135deg, #991b1b 0%, #c81e1e 100%);
+  color: #ffffff;
+  border-bottom: 2px solid #facc15;
+  margin: -1.15rem -1.15rem 0.7rem;
+  padding: 0.65rem 1rem;
+}
+
+.home-latest-card .section-title {
+  color: #ffffff;
+}
+
+.home-latest-card .section-kicker {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fef08a;
+  border: 1px solid rgba(254, 240, 138, 0.35);
+}
+
+.mobile-top-result-card .section-head {
+  background: linear-gradient(135deg, #065f46 0%, #059669 100%);
+  color: #ffffff;
+  border-bottom: 2px solid #fde047;
+  margin: -0.42rem -0.38rem 0.4rem;
+  padding: 0.42rem 0.5rem;
+}
+
+.mobile-top-result-card .section-title {
+  color: #ffffff;
+}
+
+/* Crisp Scannable Links Inside Homepage Lists */
+.home-top-grid .updates-list li:not(.urgent-last-date) .update-item-title::before,
+.home-top-grid .category-panel-list li:not(.urgent-last-date) > a::before,
+.category-panel-list li:not(.urgent-last-date) > a::before {
+  content: "▸ ";
+  color: #1d4ed8;
+  font-weight: 800;
+}
+
+.home-top-grid .updates-list li:not(.urgent-last-date) .update-item-title,
+.home-top-grid .category-panel-list li:not(.urgent-last-date) > a {
+  color: #0f294d;
+  font-weight: 650;
+}
+
+@media (max-width: 767px) {
+  .home-latest-card .section-head {
+    margin: -0.42rem -0.38rem 0.38rem;
+    padding: 0.42rem 0.48rem;
+  }
+
+  .mobile-top-result-card .section-head {
+    margin: -0.42rem -0.38rem 0.38rem;
+    padding: 0.42rem 0.48rem;
+  }
+
+  .home-latest-card,
+  .mobile-top-result-card {
+    border-top: 0;
+  }
+
+  .home-top-grid .section-title {
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.01em;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
