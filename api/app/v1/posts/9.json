@@ -3,8 +3,8 @@
   "id": "9",
   "slug": "patna-university-result-2026",
   "title": "Patna University Result 2026: Official Results and Notices",
-  "articleTitle": "Patna University Result 2026: Official Results and Notices",
-  "summary": "Check Patna University Result 2026 for UG (BA, BSc, BCom), PG, and Semester exams online at pup.ac.in. Get step-by-step marksheet download steps, course-wise notices, and official links.",
+  "articleTitle": "Patna University Result 2026–27 (UG BA/BSc/BCom, PG & Semester): Direct Check Link @pup.ac.in",
+  "summary": "Check Patna University (PU) Result 2026–27 for UG CBCS (BA, BSc, BCom Sem 1–6), PG (MA, MSc, MCom), LLB, B.Ed, and Vocational exams online at pup.ac.in. Step-by-step marksheet download, CGPA & scrutiny guide.",
   "primaryCategory": "university",
   "categories": [
     "university"
@@ -22,7 +22,7 @@
   "shortName": "PU",
   "state": "Bihar",
   "sector": "University & Entrance",
-  "qualification": "Check Official Notice",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/university/patna-university-result-2026.html",
   "relativeUrl": "posts/university/patna-university-result-2026.html",
   "officialWebsite": "https://pup.ac.in/",
@@ -34,26 +34,38 @@
     "PG"
   ],
   "sections": [
-    "How to Check a Patna University Result",
+    "Course-Wise Result Portal Guide (कोर्स-वार रिजल्ट विवरण)",
+    "How to Check & Download Patna University Result 2026 (मार्कशीट कैसे डाउनलोड करें)",
+    "Pending Result, Absent Mark & Scrutiny Guide (पेंडिंग रिजल्ट व स्क्रूटनी नियम)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Official Links"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
+    "downloadUrl": "https://pup.ac.in/RETAUSF.aspx",
+    "downloadLabel": "PU UG Self-Finance / Entrance Result Portal",
     "officialUrl": "https://pup.ac.in/",
-    "officialLabel": "Patna University official website"
+    "officialLabel": "Patna University Official Website & Results"
   },
   "links": [
     {
-      "label": "Patna University official website",
+      "label": "Patna University Official Website & Results",
+      "action": "Click Here",
       "url": "https://pup.ac.in/",
       "type": "official",
       "host": "pup.ac.in"
     },
     {
-      "label": "Patna University UG self-finance entrance results",
+      "label": "PU UG Self-Finance / Entrance Result Portal",
+      "action": "Click Here",
       "url": "https://pup.ac.in/RETAUSF.aspx",
-      "type": "other",
+      "type": "download",
       "host": "pup.ac.in"
+    },
+    {
+      "label": "Check All Bihar University Updates (PPU, PU, LNMU, BRABU)",
+      "action": "Click Here",
+      "url": "https://biharresult.live/university.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -61,11 +73,18 @@
       "type": "paragraph",
       "runs": [
         {
+          "text": "Published:",
+          "bold": true
+        },
+        {
+          "text": " 2026-05-07 | "
+        },
+        {
           "text": "Updated:",
           "bold": true
         },
         {
-          "text": " 30 November 2026"
+          "text": " 2026-12-08"
         }
       ]
     },
@@ -73,7 +92,32 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Patna University publishes examination results and notices separately by programme, semester, and session. Students should choose the correct course and session and confirm any follow-up instructions on the university site."
+          "text": "पटना विश्वविद्यालय (Patna University — PU)",
+          "bold": true
+        },
+        {
+          "text": " द्वारा स्नातक "
+        },
+        {
+          "text": "UG CBCS 4-Year (BA, BSc, BCom Semester 1, 2, 3, 4, 5, 6)",
+          "bold": true
+        },
+        {
+          "text": ", स्नातकोत्तर "
+        },
+        {
+          "text": "PG (MA, MSc, MCom)",
+          "bold": true
+        },
+        {
+          "text": ", "
+        },
+        {
+          "text": "LLB, B.Ed, BBA, BCA",
+          "bold": true
+        },
+        {
+          "text": " तथा वोकेशनल/सेल्फ-फाइनेंस परीक्षाओं के परिणाम कोर्स और सत्र (Session) के अनुसार आधिकारिक वेबसाइट pup.ac.in पर जारी किए जाते हैं। छात्र नीचे दिए गए सीधे लिंक और चरणबद्ध निर्देशों की मदद से अपनी प्रोविजनल मार्कशीट PDF डाउनलोड कर सकते हैं।"
         }
       ]
     },
@@ -81,15 +125,174 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Result links are course- and session-specific. Check the official Patna University page for the latest update.",
+          "text": "महत्वपूर्ण जानकारी:",
           "bold": true
+        },
+        {
+          "text": " पटना विश्वविद्यालय में प्रत्येक पाठ्यक्रम (Regular / Self-Finance / CBCS Semester) का रिजल्ट लिंक अलग होता है। ऑनलाइन डाउनलोड की गई मार्कशीट प्रोविजनल होती है; मूल अंकपत्र (Original Marksheet) व प्रमाण-पत्र छात्र अपने संबंधित कॉलेज (Patna College, Science College, Magadh Mahila College, BN College, Vanijya Mahavidyalaya आदि) से प्राप्त करेंगे।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Check a Patna University Result"
+      "text": "Course-Wise Result Portal Guide (कोर्स-वार रिजल्ट विवरण)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Programme / Course (पाठ्यक्रम)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Exam Pattern & Sessions"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Required Login Details"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "UG CBCS (BA / BSc / BCom)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Semester 1, 2, 3, 4, 5 & 6 (2023–27, 2024–28, 2025–29)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "University Roll Number & Course/Semester Selection"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "UG Vocational / Self-Finance",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "BBA, BCA, BMC, BSW, Biotechnology, Functional English"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Roll Number / Registration Number on pup.ac.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "PG Regular & Self-Finance",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "MA, MSc, MCom, MBA, MCA, M.Ed (Sem 1–4)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "University Roll Number & Exam Session"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Professional Courses",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "LLB, LLM, B.Ed, BFA, BLIS / MLIS"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Roll Number / Merit List PDF Notice"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Entrance / Admission Merit Lists",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "UG / PG / Self-Finance Admission Cut-off & Allotment"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Application ID & Password on PU Admission Portal"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How to Check & Download Patna University Result 2026 (मार्कशीट कैसे डाउनलोड करें)"
     },
     {
       "type": "list",
@@ -97,32 +300,102 @@
       "items": [
         [
           {
-            "text": "Open the official university result or examination page."
+            "text": "पटना विश्वविद्यालय के आधिकारिक पोर्टल https://pup.ac.in/ पर जाएँ।"
           }
         ],
         [
           {
-            "text": "Select the result for your course, semester, and session."
+            "text": "होमपेज पर "
+          },
+          {
+            "text": "“Examination → Results”",
+            "bold": true
+          },
+          {
+            "text": " या नवीनतम "
+          },
+          {
+            "text": "Notices / Announcements",
+            "bold": true
+          },
+          {
+            "text": " सेक्शन खोलें।"
           }
         ],
         [
           {
-            "text": "Enter the registration or roll details requested by the portal."
+            "text": "अपने कोर्स (BA/BSc/BCom/PG/Vocational), सेमेस्टर और सत्र (Session) के अनुरूप रिजल्ट लिंक चुनें।"
           }
         ],
         [
           {
-            "text": "Save the result and check the notice page for scrutiny or marksheet instructions."
+            "text": "अपना "
+          },
+          {
+            "text": "University Roll Number",
+            "bold": true
+          },
+          {
+            "text": " (जैसा एडमिट कार्ड पर अंकित है) दर्ज करें और "
+          },
+          {
+            "text": "Submit / Show Marksheet",
+            "bold": true
+          },
+          {
+            "text": " पर क्लिक करें।"
+          }
+        ],
+        [
+          {
+            "text": "अपनी मार्कशीट पर नाम, रजिस्ट्रेशन नंबर, विषय-वार अंक, SGPA/CGPA और "
+          },
+          {
+            "text": "Pass / Promoted / Fail",
+            "bold": true
+          },
+          {
+            "text": " स्टेटस जाँचें तथा PDF सेव करके प्रिंटआउट लें।"
           }
         ]
       ]
     },
     {
-      "type": "paragraph",
-      "runs": [
-        {
-          "text": "Entrance-test merit lists, semester results, and annual results are separate notices. Check the title and session before using a result link."
-        }
+      "type": "heading",
+      "level": 2,
+      "text": "Pending Result, Absent Mark & Scrutiny Guide (पेंडिंग रिजल्ट व स्क्रूटनी नियम)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Pending / Absent सुधार:",
+            "bold": true
+          },
+          {
+            "text": " यदि परीक्षा देने के बावजूद मार्कशीट में Absent या Pending दिख रहा है, तो एडमिट कार्ड की कॉपी और कॉलेज से सत्यापित Attendance Memo के साथ कॉलेज परीक्षा विभाग के माध्यम से Controller of Examinations (PU) में आवेदन दें।"
+          }
+        ],
+        [
+          {
+            "text": "Scrutiny / Re-totalling:",
+            "bold": true
+          },
+          {
+            "text": " परिणाम घोषित होने के बाद विश्वविद्यालय द्वारा निर्धारित तिथि के भीतर छात्र प्रति पेपर तय शुल्क के साथ स्क्रूटनी (अंकों की पुनः गणना) के लिए ऑनलाइन या ऑफलाइन आवेदन कर सकते हैं।"
+          }
+        ],
+        [
+          {
+            "text": "CBCS Passing Criteria:",
+            "bold": true
+          },
+          {
+            "text": " 4-वर्षीय CBCS प्रणाली में प्रत्येक पेपर में CIA (आंतरिक मूल्यांकन) और ESE (अंतिम परीक्षा) दोनों में न्यूनतम निर्धारित अंक लाना अनिवार्य है।"
+          }
+        ]
       ]
     },
     {
@@ -133,73 +406,132 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Where are Patna University results published?"
+      "text": "How can I download Patna University UG/PG Semester Marksheet 2026?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "Use the Examination Results section linked from the official Patna University website."
+          "text": "pup.ac.in के Examination Results सेक्शन में अपना कोर्स व सेमेस्टर चुनकर "
+        },
+        {
+          "text": "University Roll Number",
+          "bold": true
+        },
+        {
+          "text": " डालें और मार्कशीट PDF डाउनलोड करें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 3,
-      "text": "Can I use one result link for every course?"
+      "text": "What should I do if my Patna University result shows Pending or Absent?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "No. Select the notice for your course, examination, and session."
+          "text": "अपने कॉलेज के परीक्षा विभाग से फॉरवर्ड कराकर एडमिट कार्ड व अटेंडेंस प्रूफ के साथ पटना विश्वविद्यालय के परीक्षा नियंत्रक कार्यालय में सुधार आवेदन जमा करें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 3,
-      "text": "Where can I check admission entrance results?"
+      "text": "Where can I check Patna University UG/PG entrance merit lists?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "Use the university admission portal and the relevant merit-list notice."
+          "text": "प्रवेश मेरिट लिस्ट और कट-ऑफ pup.ac.in के Admission Portal पर अलग से जारी किए जाते हैं।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Official Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
-      "type": "list",
-      "ordered": false,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Patna University official website",
-            "href": "https://pup.ac.in/"
+            "runs": [
+              {
+                "text": "Patna University Official Website & Results"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://pup.ac.in/"
+              },
+              {
+                "text": " pup.ac.in"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Patna University UG self-finance entrance results",
-            "href": "https://pup.ac.in/RETAUSF.aspx"
+            "runs": [
+              {
+                "text": "PU UG Self-Finance / Entrance Result Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://pup.ac.in/RETAUSF.aspx"
+              },
+              {
+                "text": " Self-Finance & Entrance"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check All Bihar University Updates (PPU, PU, LNMU, BRABU)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/university.html"
+              }
+            ]
           }
         ]
-      ]
+      ],
+      "links": true
     },
     {
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an informational website. Confirm current details with the issuing authority."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और पटना विश्वविद्यालय (PU) से संबद्ध नहीं है। अंतिम अंकपत्र, स्क्रूटनी तिथि व परीक्षा सूचनाओं की पुष्टि सदैव आधिकारिक वेबसाइट pup.ac.in से करें।"
         }
       ]
     }
   ],
-  "contentHash": "a8ec6e51a8dcfee4"
+  "contentHash": "afbd935b23c1ae8d"
 }
