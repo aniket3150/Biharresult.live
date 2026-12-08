@@ -58,7 +58,10 @@ LimitRequestBody 1048576
   <FilesMatch "\.(css|js)$">
     Header set Cache-Control "public, max-age=2592000, immutable"
   </FilesMatch>
-  <FilesMatch "^(posts-data|latest-updates-manual|analytics)\.js$">
+  <FilesMatch "^(posts-data|latest-updates-manual|analytics|main)\.js$">
+    Header set Cache-Control "public, max-age=300, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "^style\.css$">
     Header set Cache-Control "public, max-age=300, must-revalidate"
   </FilesMatch>
   <FilesMatch "\.(jpg|jpeg|png|gif|ico|webp|svg)$">
