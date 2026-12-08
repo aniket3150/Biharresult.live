@@ -1,12 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>BiharResult.Live — Latest Sarkari Result, Govt Jobs, Admit Card &amp; Exam Updates</title>
     <link>https://biharresult.live/</link>
     <description>Verified Pan-India Sarkari Result, Bihar Board, BPSC, BSSC, SSC, UPSC, Railway RRB, UP Police, Admit Cards, Answer Keys, and Scholarships in Hindi &amp; English.</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:13:45 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:50:18 GMT</lastBuildDate>
     <atom:link href="https://biharresult.live/rss.xml" rel="self" type="application/rss+xml" />
+    <image>
+      <url>https://biharresult.live/assets/banners/discover-default-1200x675.png</url>
+      <title>BiharResult.Live</title>
+      <link>https://biharresult.live/</link>
+    </image>
     <item>
       <title>Cotton Corporation of India (CCI) Result &amp; Scorecard 2026 Out (Download Till 31 Dec)</title>
       <link>https://biharresult.live/posts/results/cci-cotton-corporation-of-india-scorecard-result-2026.html</link>
@@ -14,6 +19,8 @@
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0530</pubDate>
       <category>Result,PSU,CCI</category>
       <description>Cotton Corporation of India (CCI) Result &amp; Scorecard 2026 Out (Download Till 31 Dec) — Scorecard Out (Cotton Corporation of India (CCI), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/cci-scorecard-result-2026-banner.png" length="71753" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/cci-scorecard-result-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>UP Super TET 2026 Answer Key Out (Advt. 05/2026) — ⚠️ Last Date 11 Dec</title>
@@ -22,6 +29,8 @@
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0530</pubDate>
       <category>Answer Key,UPESSC,Teaching</category>
       <description>UP Super TET 2026 Answer Key Out (Advt. 05/2026) — ⚠️ Last Date 11 Dec — ⚠️ Last Date 11 Dec (UP Education Service Selection Commission (UPESSC), Uttar Pradesh). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/up-super-tet-2026-answer-key-banner.png" length="80890" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/up-super-tet-2026-answer-key-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>UPESSC UP PGT 2026 Exam City Slip Out &amp; Admit Card (12 Dec) — Exam 15–16 Dec</title>
@@ -30,6 +39,8 @@
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0530</pubDate>
       <category>Admit Card,UPESSC,Teaching</category>
       <description>UPESSC UP PGT 2026 Exam City Slip Out &amp; Admit Card (12 Dec) — Exam 15–16 Dec — Admit Card 12 Dec (UP Education Service Selection Commission (UPESSC), Uttar Pradesh). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/upessc-up-pgt-2026-admit-card-banner.png" length="134020" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/upessc-up-pgt-2026-admit-card-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>UKSSSC Constable, Fireman, Forest Guard &amp; Jail Warder Recruitment 2026: 1,694 Posts (Apply 8–30 Dec)</title>
@@ -38,6 +49,8 @@
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0530</pubDate>
       <category>Latest Jobs,All India Jobs,Police</category>
       <description>UKSSSC Constable, Fireman, Forest Guard &amp; Jail Warder Recruitment 2026: 1,694 Posts (Apply 8–30 Dec) — Apply Starts 8 Dec (Uttarakhand SSSC (UKSSSC), Uttarakhand). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/uksssc-constable-1694-2026-banner.png" length="99669" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/uksssc-constable-1694-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>NHPC Trainee Engineer &amp; Officer Recruitment 2026 (GATE 2025/2026): ₹50,000–₹1,60,000, Last Date 26 Dec</title>
@@ -46,6 +59,8 @@
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0530</pubDate>
       <category>Latest Jobs,All India Jobs,PSU</category>
       <description>NHPC Trainee Engineer &amp; Officer Recruitment 2026 (GATE 2025/2026): ₹50,000–₹1,60,000, Last Date 26 Dec — Apply Till 26 Dec (NHPC Limited (Navratna PSU), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/nhpc-trainee-engineer-2026-banner.png" length="128567" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/nhpc-trainee-engineer-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>IIIT Lucknow Teaching &amp; Non-Teaching Recruitment 2026: 51 Posts Online Form (Last Date 31 Jan 2027)</title>
@@ -54,6 +69,8 @@
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0530</pubDate>
       <category>Latest Jobs,All India Jobs,University</category>
       <description>IIIT Lucknow Teaching &amp; Non-Teaching Recruitment 2026: 51 Posts Online Form (Last Date 31 Jan 2027) — Apply Till 31 Jan (IIIT Lucknow, Uttar Pradesh). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/iiit-lucknow-51-posts-2026-banner.png" length="111872" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/iiit-lucknow-51-posts-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>SBI SCO Rajbhasha Adhikari Recruitment 2026: 21 Posts (₹48,480–₹85,920, Last Date 20 Dec)</title>
@@ -62,6 +79,8 @@
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0530</pubDate>
       <category>Latest Jobs,All India Jobs,Banking</category>
       <description>SBI SCO Rajbhasha Adhikari Recruitment 2026: 21 Posts (₹48,480–₹85,920, Last Date 20 Dec) — Apply Till 20 Dec (State Bank of India (SBI), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/sbi-sco-rajbhasha-2026-banner.png" length="170901" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/sbi-sco-rajbhasha-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>CSIR-NML Technician Group II Recruitment 2026: 28 Posts (10th + ITI, Pay Level-2)</title>
@@ -70,6 +89,8 @@
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
       <category>Latest Jobs,All India Jobs,CSIR</category>
       <description>CSIR-NML Technician Group II Recruitment 2026: 28 Posts (10th + ITI, Pay Level-2) — Apply 15 Dec – 8 Jan (CSIR - National Metallurgical Laboratory (NML), Jharkhand). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/csir-nml-technician-2026-banner.png" length="81995" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/csir-nml-technician-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>IBPS SO Mains Result 2026 (CRP SPL-XVI) Declared: Download Scorecard &amp; Interview Schedule</title>
@@ -78,6 +99,8 @@
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
       <category>Result,Banking,IBPS</category>
       <description>IBPS SO Mains Result 2026 (CRP SPL-XVI) Declared: Download Scorecard &amp; Interview Schedule — Result Out (Institute of Banking Personnel Selection (IBPS), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/ibps-so-mains-result-2026-banner.png" length="111455" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/ibps-so-mains-result-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>NTA UGC NET December 2026 Admit Card &amp; Exam Schedule (14–18 &amp; 21 Dec)</title>
@@ -86,6 +109,8 @@
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
       <category>Admit Card,NTA,UGC NET</category>
       <description>NTA UGC NET December 2026 Admit Card &amp; Exam Schedule (14–18 &amp; 21 Dec) — Admit Card Out (National Testing Agency (NTA), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/nta-ugc-net-dec-2026-banner.png" length="155678" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/nta-ugc-net-dec-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>RPSC RAS Pre Answer Key 2026</title>
@@ -94,6 +119,8 @@
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
       <category>Answer Key,RPSC</category>
       <description>RPSC RAS Pre Answer Key 2026 — Answer Key Update (Rajasthan Public Service Commission (RPSC), Rajasthan). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/discover-answer-key-1200x675.png" length="111440" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/discover-answer-key-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>NLC India Nurse &amp; Paramedical Staff Recruitment 2026: 56 Posts Online Form (Last Date 4 Jan 2027)</title>
@@ -102,6 +129,8 @@
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0530</pubDate>
       <category>Latest Jobs,All India Jobs,PSU</category>
       <description>NLC India Nurse &amp; Paramedical Staff Recruitment 2026: 56 Posts Online Form (Last Date 4 Jan 2027) — Apply Till 4 Jan (NLC India Limited (NLCIL), Tamil Nadu). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/nlc-india-paramedical-2026-banner.png" length="87845" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/nlc-india-paramedical-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>BSSC Field Assistant Mains Exam Date &amp; Admit Card 2026: 14 Dec CBT (Advt. 03/25)</title>
@@ -110,6 +139,8 @@
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0530</pubDate>
       <category>Admit Card,BSSC,Bihar</category>
       <description>BSSC Field Assistant Mains Exam Date &amp; Admit Card 2026: 14 Dec CBT (Advt. 03/25) — Exam 14 Dec (Bihar Staff Selection Commission (BSSC), Bihar). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/bssc-field-assistant-mains-2026-banner.png" length="63992" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/bssc-field-assistant-mains-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>Bihar STET 2026 Answer Key &amp; Response Sheet: Release Date 8 Dec, Objection Window 8–12 Dec</title>
@@ -118,6 +149,8 @@
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0530</pubDate>
       <category>Answer Key,Bihar Board,BSEB</category>
       <description>Bihar STET 2026 Answer Key &amp; Response Sheet: Release Date 8 Dec, Objection Window 8–12 Dec — Release 8 Dec (Bihar School Examination Board (BSEB), Bihar). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/bihar-stet-answer-key-2026-banner.png" length="136064" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/bihar-stet-answer-key-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>BSF Constable Tradesman Answer Key &amp; Response Sheet 2026: 2 Dec CBT Download Steps</title>
@@ -126,6 +159,8 @@
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0530</pubDate>
       <category>Answer Key,BSF,Defence</category>
       <description>BSF Constable Tradesman Answer Key &amp; Response Sheet 2026: 2 Dec CBT Download Steps — Answer Key Update (Border Security Force (BSF), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/bsf-tradesman-key-2026-banner.png" length="71342" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/bsf-tradesman-key-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>IOCL Panipat Refinery Apprentice Recruitment 2026: 324 Posts, Zero Fee, Last Date 20 Dec</title>
@@ -134,6 +169,8 @@
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0530</pubDate>
       <category>Latest Jobs,All India Jobs,IOCL</category>
       <description>IOCL Panipat Refinery Apprentice Recruitment 2026: 324 Posts, Zero Fee, Last Date 20 Dec — Apply Till 20 Dec (Indian Oil Corporation Limited (IOCL), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/iocl-panipat-2026-banner.png" length="82941" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/iocl-panipat-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>CCL Central Coalfields Apprentice Recruitment 2026: 1,181 Posts, Zero Fee, Apply Till 22 Dec</title>
@@ -142,6 +179,8 @@
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0530</pubDate>
       <category>Latest Jobs,All India Jobs,CCL</category>
       <description>CCL Central Coalfields Apprentice Recruitment 2026: 1,181 Posts, Zero Fee, Apply Till 22 Dec — Apply Till 22 Dec (Central Coalfields Limited (CCL), Jharkhand). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/ccl-apprentice-2026-banner.png" length="63651" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/ccl-apprentice-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>online Counselling Portal of DCECE[PM]-2026</title>
@@ -150,6 +189,8 @@
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0530</pubDate>
       <category>Admission,BCECEB</category>
       <description>online Counselling Portal of DCECE[PM]-2026 — Admission Update (BCECEB Bihar, Bihar). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/discover-admission-1200x675.png" length="114376" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/discover-admission-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>KVS NVS Teaching &amp; Non-Teaching Final Result 2026 – Out</title>
@@ -158,6 +199,8 @@
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0530</pubDate>
       <category>Result,CBSE</category>
       <description>KVS NVS Teaching &amp; Non-Teaching Final Result 2026 – Out — Result Update (Central Board of Secondary Education (CBSE), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/discover-results-1200x675.png" length="146551" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/discover-results-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>Rajasthan RSSB CET 10+2 (Senior Secondary) 2026 Question Paper, Answer Key &amp; Correction (5–11 Dec)</title>
@@ -166,6 +209,8 @@
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0530</pubDate>
       <category>Answer Key,RSSB</category>
       <description>Rajasthan RSSB CET 10+2 (Senior Secondary) 2026 Question Paper, Answer Key &amp; Correction (5–11 Dec) — Question Paper Out (Rajasthan Staff Selection Board (RSSB), Rajasthan). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/discover-answer-key-1200x675.png" length="111440" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/discover-answer-key-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>Union Bank of India (UBI) Specialist Officer Result 2026 Out: 395 Posts Shortlist &amp; 7 Dec Document Upload</title>
@@ -174,6 +219,8 @@
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0530</pubDate>
       <category>Result,Banking</category>
       <description>Union Bank of India (UBI) Specialist Officer Result 2026 Out: 395 Posts Shortlist &amp; 7 Dec Document Upload — Result Out (Union Bank of India (UBI), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/discover-results-1200x675.png" length="146551" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/discover-results-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>IBPS Clerk Mains 2026 (CRP CSA-XVI): 27 December Exam Date, 160-Question Pattern &amp; Call Letter</title>
@@ -182,6 +229,8 @@
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0530</pubDate>
       <category>Admit Card,Banking</category>
       <description>IBPS Clerk Mains 2026 (CRP CSA-XVI): 27 December Exam Date, 160-Question Pattern &amp; Call Letter — Exam 27 Dec (Institute of Banking Personnel Selection (IBPS), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/ibps-clerk-mains-2026-banner.png" length="130802" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/ibps-clerk-mains-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>UPSSSC Excise Constable (Aabkari Sipahi) PET Admit Card 2026 Out: 7–8 Dec Lucknow Schedule</title>
@@ -190,6 +239,8 @@
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0530</pubDate>
       <category>Admit Card,UPSSSC</category>
       <description>UPSSSC Excise Constable (Aabkari Sipahi) PET Admit Card 2026 Out: 7–8 Dec Lucknow Schedule — Admit Card Out (Uttar Pradesh Subordinate Services Selection Commission (UPSSSC), Uttar Pradesh). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/upsssc-excise-pet-2026-banner.png" length="82378" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/upsssc-excise-pet-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>RRC NCR Prayagraj Group C &amp; D Recruitment 2026 Online Form: Apply by 31 December</title>
@@ -198,6 +249,8 @@
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0530</pubDate>
       <category>Latest Jobs,Railway</category>
       <description>RRC NCR Prayagraj Group C &amp; D Recruitment 2026 Online Form: Apply by 31 December — Apply Online (Railway Recruitment Cell (RRC), North Central Railway, Uttar Pradesh). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/rrc-ncr-2026-banner.png" length="139742" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/rrc-ncr-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>National Seeds Corporation (NSC) Recruitment 2026: 177 Posts Online Form (9 Dec – 8 Jan)</title>
@@ -206,6 +259,8 @@
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0530</pubDate>
       <category>Latest Jobs,All India Jobs</category>
       <description>National Seeds Corporation (NSC) Recruitment 2026: 177 Posts Online Form (9 Dec – 8 Jan) — Apply Online (National Seeds Corporation Limited (NSCL), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/nsc-177-posts-2026-banner.png" length="65485" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/nsc-177-posts-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>SSC Exam Calendar 2027: CGL, CHSL, MTS, GD Constable, CPO Eligibility &amp; OTR Guide</title>
@@ -214,6 +269,8 @@
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0530</pubDate>
       <category>Latest Jobs,SSC</category>
       <description>SSC Exam Calendar 2027: CGL, CHSL, MTS, GD Constable, CPO Eligibility &amp; OTR Guide — 2027 Calendar (Staff Selection Commission (SSC), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/ssc-calendar-2027-discover.png" length="100504" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/ssc-calendar-2027-discover.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>NTA NEET UG 2027 Application Form, Eligibility, Age Limit, 720-Mark Exam Pattern &amp; Syllabus</title>
@@ -222,6 +279,8 @@
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0530</pubDate>
       <category>Admission,NEET</category>
       <description>NTA NEET UG 2027 Application Form, Eligibility, Age Limit, 720-Mark Exam Pattern &amp; Syllabus — 2027 Guide (National Testing Agency (NTA), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/neet-ug-2027-discover.png" length="117429" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/neet-ug-2027-discover.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>Bihar Board 10th &amp; 12th Final Admit Card 2027, Practical &amp; Theory Exam Schedule (BSEB)</title>
@@ -230,6 +289,8 @@
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0530</pubDate>
       <category>Admit Card,Bihar Board</category>
       <description>Bihar Board 10th &amp; 12th Final Admit Card 2027, Practical &amp; Theory Exam Schedule (BSEB) — 2027 Schedule Out (Bihar School Examination Board (BSEB), Bihar). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/bihar-board-2027-discover.png" length="100158" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/bihar-board-2027-discover.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>RBI Officers Grade &apos;A&apos; (General) Recruitment 2026 Online Form: 40 Posts, Apply by 24 Dec</title>
@@ -238,6 +299,8 @@
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0530</pubDate>
       <category>Latest Jobs,Banking</category>
       <description>RBI Officers Grade &apos;A&apos; (General) Recruitment 2026 Online Form: 40 Posts, Apply by 24 Dec — Apply Online (Reserve Bank of India (RBI), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/rbi-grade-a-2026-banner.png" length="115616" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/rbi-grade-a-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
     <item>
       <title>CRPF Tradesman &amp; Pioneer PET/PST Admit Card 2026 Out: 9,195 Posts, Physical Test From 14 Dec</title>
@@ -246,6 +309,108 @@
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0530</pubDate>
       <category>Admit Card,CRPF</category>
       <description>CRPF Tradesman &amp; Pioneer PET/PST Admit Card 2026 Out: 9,195 Posts, Physical Test From 14 Dec — Admit Card Out (Central Reserve Police Force (CRPF), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/discover-admit-card-1200x675.png" length="180158" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/discover-admit-card-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
+    </item>
+    <item>
+      <title>UP Police Sub Inspector (SI) Recruitment 2026 Online Form: 1,668 Posts, Apply From 5 Dec</title>
+      <link>https://biharresult.live/posts/jobs/up-police-si-recruitment-2026-online-form.html</link>
+      <guid isPermaLink="true">https://biharresult.live/posts/jobs/up-police-si-recruitment-2026-online-form.html</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0530</pubDate>
+      <category>Latest Jobs,UP Police</category>
+      <description>UP Police Sub Inspector (SI) Recruitment 2026 Online Form: 1,668 Posts, Apply From 5 Dec — Apply Online (Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB), Uttar Pradesh). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/up-police-si-2026-banner.png" length="157736" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/up-police-si-2026-banner.png" medium="image" type="image/png" width="1200" height="675" />
+    </item>
+    <item>
+      <title>CISF ASI Paramedical Staff Exam Date 2026</title>
+      <link>https://biharresult.live/posts/admit-card/cisf-asi-paramedical-staff-2026.html</link>
+      <guid isPermaLink="true">https://biharresult.live/posts/admit-card/cisf-asi-paramedical-staff-2026.html</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0530</pubDate>
+      <category>Admit Card,CISF</category>
+      <description>CISF ASI Paramedical Staff Exam Date 2026 — Admit Card Update (Central Industrial Security Force (CISF), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/discover-admit-card-1200x675.png" length="180158" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/discover-admit-card-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
+    </item>
+    <item>
+      <title>UPSC NDA 1 2027 Syllabus, Exam Pattern (900 Written + 900 SSB), Age Limit &amp; Eligibility</title>
+      <link>https://biharresult.live/posts/jobs/upsc-nda-1-2027-syllabus-exam-pattern-eligibility-age-limit.html</link>
+      <guid isPermaLink="true">https://biharresult.live/posts/jobs/upsc-nda-1-2027-syllabus-exam-pattern-eligibility-age-limit.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0530</pubDate>
+      <category>Latest Jobs,UPSC</category>
+      <description>UPSC NDA 1 2027 Syllabus, Exam Pattern (900 Written + 900 SSB), Age Limit &amp; Eligibility — Syllabus Guide (Union Public Service Commission (UPSC), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/discover-jobs-1200x675.png" length="153411" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/discover-jobs-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
+    </item>
+    <item>
+      <title>CTET December 2026 Admit Card, Shift Timings (12–13 Dec), Exam Pattern &amp; Qualifying Marks</title>
+      <link>https://biharresult.live/posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html</link>
+      <guid isPermaLink="true">https://biharresult.live/posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0530</pubDate>
+      <category>Admit Card,CBSE</category>
+      <description>CTET December 2026 Admit Card, Shift Timings (12–13 Dec), Exam Pattern &amp; Qualifying Marks — Exam Day Guide (Central Board of Secondary Education (CBSE), All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/discover-admit-card-1200x675.png" length="180158" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/discover-admit-card-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
+    </item>
+    <item>
+      <title>UP TET 2026 Syllabus, Paper 1 &amp; Paper 2 Exam Pattern, Qualifying Marks &amp; Validity</title>
+      <link>https://biharresult.live/posts/jobs/up-tet-2026-syllabus-exam-pattern-qualifying-marks.html</link>
+      <guid isPermaLink="true">https://biharresult.live/posts/jobs/up-tet-2026-syllabus-exam-pattern-qualifying-marks.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0530</pubDate>
+      <category>Latest Jobs,UPTET</category>
+      <description>UP TET 2026 Syllabus, Paper 1 &amp; Paper 2 Exam Pattern, Qualifying Marks &amp; Validity — Syllabus Guide (Uttar Pradesh Education Service Selection Commission (UPESSC), Uttar Pradesh). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/discover-jobs-1200x675.png" length="153411" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/discover-jobs-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
+    </item>
+    <item>
+      <title>Bihar Board 10th &amp; 12th Exam 2027: BSEB Model Paper PDF, 50% OMR Pattern &amp; Dummy Admit Card Guide</title>
+      <link>https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html</link>
+      <guid isPermaLink="true">https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0530</pubDate>
+      <category>Bihar Board,Result</category>
+      <description>Bihar Board 10th &amp; 12th Exam 2027: BSEB Model Paper PDF, 50% OMR Pattern &amp; Dummy Admit Card Guide — 2027 Guide (Bihar School Examination Board (BSEB), Bihar). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/discover-results-1200x675.png" length="146551" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/discover-results-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
+    </item>
+    <item>
+      <title>BPSC AEDO Syllabus 2026 &amp; Exam Pattern: 935 Posts Prelims, Mains, Negative Marking &amp; Selection</title>
+      <link>https://biharresult.live/posts/jobs/bpsc-aedo-2026-syllabus-exam-pattern-selection-process.html</link>
+      <guid isPermaLink="true">https://biharresult.live/posts/jobs/bpsc-aedo-2026-syllabus-exam-pattern-selection-process.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0530</pubDate>
+      <category>Latest Jobs,BPSC</category>
+      <description>BPSC AEDO Syllabus 2026 &amp; Exam Pattern: 935 Posts Prelims, Mains, Negative Marking &amp; Selection — Syllabus Guide (Bihar Public Service Commission (BPSC), Bihar). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/discover-jobs-1200x675.png" length="153411" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/discover-jobs-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
+    </item>
+    <item>
+      <title>Bihar D.El.Ed. 2027 Syllabus, Exam Pattern, Qualifying Marks &amp; Documents Guide</title>
+      <link>https://biharresult.live/posts/admission/bihar-deled-2027-syllabus-exam-pattern-documents-guide.html</link>
+      <guid isPermaLink="true">https://biharresult.live/posts/admission/bihar-deled-2027-syllabus-exam-pattern-documents-guide.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0530</pubDate>
+      <category>Admission,Bihar Board</category>
+      <description>Bihar D.El.Ed. 2027 Syllabus, Exam Pattern, Qualifying Marks &amp; Documents Guide — Syllabus Guide (Bihar School Examination Board (BSEB), Bihar). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/discover-admission-1200x675.png" length="114376" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/discover-admission-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
+    </item>
+    <item>
+      <title>Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination</title>
+      <link>https://biharresult.live/posts/jobs/public-notice-corrigendum-to-the-information-bulletin-of-ugc-net-december-2026-e.html</link>
+      <guid isPermaLink="true">https://biharresult.live/posts/jobs/public-notice-corrigendum-to-the-information-bulletin-of-ugc-net-december-2026-e.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0530</pubDate>
+      <category>Latest Jobs,OFFICIAL</category>
+      <description>Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination — Active Update (Official Authority, All India). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/discover-jobs-1200x675.png" length="153411" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/discover-jobs-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
+    </item>
+    <item>
+      <title>MPESB MP Police Constable GD Admit Card 2026 Out: 7,500 Posts, Exam From 9 December</title>
+      <link>https://biharresult.live/posts/admit-card/mpesb-mp-police-constable-gd-admit-card-2026.html</link>
+      <guid isPermaLink="true">https://biharresult.live/posts/admit-card/mpesb-mp-police-constable-gd-admit-card-2026.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0530</pubDate>
+      <category>Admit Card,MPESB</category>
+      <description>MPESB MP Police Constable GD Admit Card 2026 Out: 7,500 Posts, Exam From 9 December — Admit Card Out (Madhya Pradesh Employees Selection Board (MPESB), Madhya Pradesh). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.</description>
+      <enclosure url="https://biharresult.live/assets/banners/discover-admit-card-1200x675.png" length="180158" type="image/png" />
+      <media:content url="https://biharresult.live/assets/banners/discover-admit-card-1200x675.png" medium="image" type="image/png" width="1200" height="675" />
     </item>
   </channel>
 </rss>
