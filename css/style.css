@@ -2532,6 +2532,55 @@ body {
   }
 }
 
+/* Urgent Last Date Notice Highlighting (Red Alert) */
+.updates-list li.urgent-last-date,
+.category-panel-list li.urgent-last-date {
+  background: #fef2f2;
+  border-left: 4px solid #dc2626 !important;
+  border-radius: 6px;
+  padding: 0.55rem 0.65rem !important;
+  margin-bottom: 0.35rem;
+}
+
+.updates-list li.urgent-last-date:hover,
+.category-panel-list li.urgent-last-date:hover {
+  background: #fee2e2;
+}
+
+.urgent-last-date > a,
+.urgent-last-date .update-item-title,
+a.urgent-last-date-link {
+  color: #dc2626 !important;
+  font-weight: 700 !important;
+}
+
+.urgent-last-date > a:hover,
+.urgent-last-date .update-item-title:hover,
+a.urgent-last-date-link:hover {
+  color: #991b1b !important;
+  text-decoration: underline;
+}
+
+.status-badge.status-urgent-last-date {
+  background: #dc2626 !important;
+  color: #ffffff !important;
+  border: 1px solid #b91c1c !important;
+  font-weight: 700 !important;
+}
+
+.notice-box.notice-box-urgent,
+.post-header .notice-box.notice-box-urgent {
+  border: 1px solid #f87171;
+  border-left: 5px solid #dc2626;
+  background: linear-gradient(90deg, #fef2f2 0%, #fee2e2 100%);
+  color: #b91c1c;
+}
+
+.notice-box.notice-box-urgent strong,
+.post-header .notice-box.notice-box-urgent strong {
+  color: #991b1b;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

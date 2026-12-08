@@ -128,25 +128,37 @@ function findPostByUrl(url) {
   return getSortedPosts().find((p) => p.url === clean || clean.endsWith(p.url));
 }
 
+function isUrgentLastDate(post) {
+  if (!post) return false;
+  if (post.urgent) return true;
+  const text = `${post.title || ""} ${post.badge || ""} ${post.status || ""}`;
+  return /last\s*date|⚠️|अंतिम\s*तिथि/i.test(text);
+}
+
 function renderRichUpdateItem(post, showDetailLink = true) {
   const href = escapeHtml(resolveSiteUrl(post.url));
   const title = escapeHtml(post.title);
   const badgeText = post.badge || post.status || "";
-  const urgentStyle = post.urgent
-    ? ' style="background:#fee2e2;color:#b91c1c;border:1px solid #f87171;font-weight:700;"'
+  const isUrgent = isUrgentLastDate(post);
+  const liClass = isUrgent ? ' class="urgent-last-date"' : "";
+  const titleClass = isUrgent ? "update-item-title urgent-last-date-link" : "update-item-title";
+  const titleStyle = isUrgent ? ' style="color:#dc2626;font-weight:700;"' : "";
+  const urgentStyle = isUrgent
+    ? ' style="background:#dc2626;color:#ffffff;border:1px solid #b91c1c;font-weight:700;"'
     : "";
+  const badgeClass = isUrgent ? `status-badge status-urgent-last-date` : `status-badge ${statusClass(post.status)}`;
   const status = badgeText
-    ? `<span class="status-badge ${statusClass(post.status)}"${urgentStyle}>${escapeHtml(badgeText)}</span>`
+    ? `<span class="${badgeClass}"${urgentStyle}>${escapeHtml(badgeText)}</span>`
     : "";
   const org = post.shortName || post.organization ? `<span>${escapeHtml(post.shortName || post.organization)}</span>` : "";
   const updated = escapeHtml(formatUpdateValue(post.lastUpdated || post.updated || post.date));
   const detailLink = showDetailLink ? `<a class="update-detail-link" href="${href}">View Details &rarr;</a>` : "";
 
   return `
-    <li data-status-group="${escapeHtml(statusGroup(post.status))}" data-search-text="${escapeHtml(`${post.title} ${post.organization || ""} ${post.shortName || ""} ${post.category || ""} ${post.status || ""}`.toLowerCase())}">
+    <li${liClass} data-status-group="${escapeHtml(statusGroup(post.status))}" data-search-text="${escapeHtml(`${post.title} ${post.organization || ""} ${post.shortName || ""} ${post.category || ""} ${post.status || ""}`.toLowerCase())}">
       <div class="update-item">
         <div class="update-item-top">
-          <a class="update-item-title" href="${href}">${title}</a>
+          <a class="${titleClass}" href="${href}"${titleStyle}>${title}</a>
           ${status}
         </div>
         <div class="meta-row">
@@ -196,18 +208,25 @@ function renderPriorityUpdates() {
 
   const posts = getSortedPosts()
     .filter((post) => Boolean(post.priority) && statusGroup(post.status) !== "closed")
+    .sort((a, b) => Number(isUrgentLastDate(b)) - Number(isUrgentLastDate(a)))
     .slice(0, 6);
 
   node.innerHTML = posts
     .map((post) => {
       const href = escapeHtml(resolveSiteUrl(post.url));
       const badge = post.badge || post.status || "Notice";
+      const isUrgent = isUrgentLastDate(post);
+      const liClass = isUrgent ? ' class="urgent-last-date"' : "";
+      const titleClass = isUrgent ? "update-item-title urgent-last-date-link" : "update-item-title";
+      const titleStyle = isUrgent ? ' style="color:#dc2626;font-weight:700;"' : "";
+      const badgeClass = isUrgent ? "status-badge status-urgent-last-date" : `status-badge ${statusClass(post.status)}`;
+      const badgeStyle = isUrgent ? ' style="background:#dc2626;color:#ffffff;border:1px solid #b91c1c;font-weight:700;"' : "";
       return `
-        <li>
+        <li${liClass}>
           <div class="update-item">
             <div class="update-item-top">
-              <a class="update-item-title" href="${href}">${escapeHtml(post.title)}</a>
-              <span class="status-badge ${statusClass(post.status)}">${escapeHtml(badge)}</span>
+              <a class="${titleClass}" href="${href}"${titleStyle}>${escapeHtml(post.title)}</a>
+              <span class="${badgeClass}"${badgeStyle}>${escapeHtml(badge)}</span>
             </div>
             <div class="meta-row">
               <span>${escapeHtml(post.shortName || post.organization || "Bihar Update")}</span>
@@ -323,11 +342,16 @@ function renderCategoryLists() {
       block.innerHTML = filtered
         .map((post) => {
           const href = escapeHtml(resolveSiteUrl(post.url));
-          const status = post.status ? `<span class="status-badge ${statusClass(post.status)}">${escapeHtml(post.status)}</span>` : "";
+          const isUrgent = isUrgentLastDate(post);
+          const liClass = isUrgent ? ' class="urgent-last-date"' : "";
+          const linkAttrs = isUrgent ? ' class="urgent-last-date-link" style="color:#dc2626;font-weight:700;"' : "";
+          const badgeClass = isUrgent ? "status-badge status-urgent-last-date" : `status-badge ${statusClass(post.status)}`;
+          const badgeStyle = isUrgent ? ' style="background:#dc2626;color:#ffffff;border:1px solid #b91c1c;font-weight:700;"' : "";
+          const status = post.status ? `<span class="${badgeClass}"${badgeStyle}>${escapeHtml(post.status)}</span>` : "";
           const stateTag = post.state ? `<span class="state-pill">${escapeHtml(post.state)}</span>` : "";
           return `
-            <li>
-              <a href="${href}">${escapeHtml(post.title)}</a>
+            <li${liClass}>
+              <a href="${href}"${linkAttrs}>${escapeHtml(post.title)}</a>
               <div class="meta-row">
                 ${stateTag}
                 <span>${escapeHtml(formatDate(post.lastUpdated || post.date))}</span>
@@ -1031,6 +1055,19 @@ function setupStandaloneAgeCalculator() {
   });
 }
 
+function highlightUrgentNoticeBoxes() {
+  document.querySelectorAll(".notice-box").forEach((box) => {
+    const text = box.textContent || "";
+    if (/last\s*date|अंतिम\s*तिथि|⚠️/i.test(text)) {
+      box.classList.add("notice-box-urgent");
+      box.style.border = "1px solid #f87171";
+      box.style.borderLeft = "5px solid #dc2626";
+      box.style.background = "linear-gradient(90deg, #fef2f2 0%, #fee2e2 100%)";
+      box.style.color = "#b91c1c";
+    }
+  });
+}
+
 function updateYear() {
   document.querySelectorAll(".current-year").forEach((node) => {
     node.textContent = String(new Date().getFullYear());
@@ -1044,6 +1081,7 @@ document.addEventListener("DOMContentLoaded", () => {
   renderPriorityUpdates();
   renderCategoryLists();
   renderDynamicImportantLinks();
+  highlightUrgentNoticeBoxes();
   setupSearch();
   setupFullSearchPage();
   setupStandaloneAgeCalculator();
