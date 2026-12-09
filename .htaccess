@@ -123,7 +123,11 @@ LimitRequestBody 1048576
   RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
   RewriteRule ^index\.html$ https://biharresult.live/ [R=301,L]
 
-  # 7. Recover legacy deleted /sections/* and old WordPress URLs (fixes 96 GSC 404s)
+  # 7. Recover legacy deleted /sections/*, /results.html, /undefined, and old GSC 404 URLs
+  RewriteRule ^results\.html$ /latest-result.html [L,R=301,NC]
+  RewriteRule ^(?:.*/)?undefined/?$ / [L,R=301,NC]
+  RewriteRule ^posts/jobs/csbc-constable-operator-online-form-2026\.html$ /latest-jobs.html [L,R=301,NC]
+  RewriteRule ^posts/admit-card/bpsc-exam-calendar-2026\.html$ /state-exams.html [L,R=301,NC]
   RewriteRule ^sections/latest-jobs/.*$ /central-jobs.html [L,R=301]
   RewriteRule ^sections/latest-results/.*$ /latest-result.html [L,R=301]
   RewriteRule ^sections/admit-card/.*$ /admit-card.html [L,R=301]
