@@ -1,5 +1,88 @@
 const postsData = [
   {
+    "id": 226,
+    "title": "SSC CHSL Tier-1 Admit Card 2026 Out (2,536 Posts) — Exam 3–31 Dec at ssc.gov.in",
+    "category": "Admit Card,SSC,Central Exams",
+    "status": "Admit Card Live",
+    "date": "2026-12-09",
+    "lastUpdated": "2026-12-09",
+    "organization": "Staff Selection Commission (SSC)",
+    "shortName": "SSC",
+    "state": "All India",
+    "url": "posts/admit-card/ssc-chsl-tier-1-admit-card-2026.html",
+    "officialWebsite": "https://ssc.gov.in/",
+    "badge": "2,536 Posts • 3–31 Dec",
+    "priority": true,
+    "keywords": [
+      "SSC CHSL Tier 1 Admit Card 2026",
+      "SSC CHSL Exam City Slip",
+      "ssc.gov.in",
+      "Admit Card"
+    ]
+  },
+  {
+    "id": 225,
+    "title": "IBPS RRB Clerk (Office Assistant) Prelims Admit Card 2026 Out — Exam 12 & 13 Dec",
+    "category": "Admit Card,Banking,IBPS",
+    "status": "Exam 12–13 Dec",
+    "date": "2026-12-09",
+    "lastUpdated": "2026-12-09",
+    "organization": "Institute of Banking Personnel Selection (IBPS)",
+    "shortName": "IBPS RRB",
+    "state": "All India",
+    "url": "posts/admit-card/ibps-rrb-clerk-office-assistant-admit-card-2026.html",
+    "officialWebsite": "https://www.ibps.in/",
+    "badge": "Call Letter Out • 12–13 Dec",
+    "priority": true,
+    "keywords": [
+      "IBPS RRB Clerk Admit Card 2026",
+      "IBPS Office Assistant Call Letter",
+      "CRP RRBs XV",
+      "ibps.in"
+    ]
+  },
+  {
+    "id": 224,
+    "title": "BSSC Sports Trainer (Advt. 08/25) 15 Dec CBT Exam Postponed — Official Notice",
+    "category": "Admit Card,BSSC,Bihar Board",
+    "status": "Exam Postponed",
+    "date": "2026-12-09",
+    "lastUpdated": "2026-12-09",
+    "organization": "Bihar Staff Selection Commission (BSSC)",
+    "shortName": "BSSC",
+    "state": "Bihar",
+    "url": "posts/admit-card/bssc-sports-trainer-exam-postponed-notice-2026.html",
+    "officialWebsite": "https://bssc.bihar.gov.in/",
+    "badge": "⚠️ 15 Dec Postponed",
+    "priority": true,
+    "keywords": [
+      "BSSC Sports Trainer Postponed 2026",
+      "BSSC Advt 08/25 Notice",
+      "bssc.bihar.gov.in"
+    ]
+  },
+  {
+    "id": 223,
+    "title": "BPSC District Arts & Culture Officer Recruitment 2026 (Advt. 26/2026): Pay ₹35,400–₹1,12,400",
+    "category": "Latest Jobs,BPSC,Bihar Jobs",
+    "status": "Apply 23 Dec–22 Jan",
+    "date": "2026-12-09",
+    "lastUpdated": "2026-12-09",
+    "organization": "Bihar Public Service Commission (BPSC)",
+    "shortName": "BPSC",
+    "state": "Bihar",
+    "url": "posts/jobs/bpsc-district-arts-culture-officer-recruitment-2026.html",
+    "officialWebsite": "https://bpsc.bihar.gov.in/",
+    "badge": "Level-6 • Fee ₹100",
+    "priority": true,
+    "keywords": [
+      "BPSC District Arts and Culture Officer 2026",
+      "BPSC Advt 26/2026",
+      "bpsc.bihar.gov.in",
+      "Bihar Jobs"
+    ]
+  },
+  {
     "id": 222,
     "title": "IBPS SO XVI Mains Result 2026 – Out",
     "category": "Result,IBPS",

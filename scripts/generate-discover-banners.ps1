@@ -302,3 +302,31 @@ New-DiscoverBanner -FileName "bihar-stet-result-2026-banner.png" `
     -Line1 "Bihar STET 2026 Result Date" `
     -Line2 "Answer Key Out | Passing Marks & Cut-Off" `
     -SubText "Objection Till 12 Dec | Normalization & TRE 4.0 Eligibility | bsebstet.org"
+
+New-DiscoverBanner -FileName "bpsc-arts-culture-2026-banner.png" `
+    -TopColorHex "#7c2d12" -BottomColorHex "#9a3412" -AccentColorHex "#fde047" `
+    -BadgeText "BPSC ADVT. 26/2026 — BIHAR GOVT JOB" `
+    -Line1 "BPSC District Arts & Culture" `
+    -Line2 "Officer 2026 | Pay Rs 35.4k-1.12L" `
+    -SubText "Apply 23 Dec 2026 - 22 Jan 2027 | Fee Rs 100 | bpsc.bihar.gov.in"
+
+New-DiscoverBanner -FileName "bssc-sports-trainer-postponed-2026-banner.png" `
+    -TopColorHex "#991b1b" -BottomColorHex "#b91c1c" -AccentColorHex "#fde047" `
+    -BadgeText "BSSC ADVT. 08/25 — OFFICIAL NOTICE" `
+    -Line1 "BSSC Sports Trainer Exam" `
+    -Line2 "15 Dec 2026 CBT Postponed" `
+    -SubText "New Exam Date Soon at bssc.bihar.gov.in | Check Official Update"
+
+New-DiscoverBanner -FileName "ibps-rrb-clerk-admit-2026-banner.png" `
+    -TopColorHex "#064e3b" -BottomColorHex "#047857" -AccentColorHex "#fde047" `
+    -BadgeText "IBPS CRP RRBs-XV — ADMIT CARD OUT" `
+    -Line1 "IBPS RRB Clerk Admit Card" `
+    -Line2 "Prelims Exam: 12 & 13 Dec 2026" `
+    -SubText "Office Assistant (Multipurpose) Call Letter Download at ibps.in"
+
+New-DiscoverBanner -FileName "ssc-chsl-tier1-admit-2026-banner.png" `
+    -TopColorHex "#0f172a" -BottomColorHex "#1d4ed8" -AccentColorHex "#fde047" `
+    -BadgeText "SSC CHSL 2026 — 2,536 POSTS" `
+    -Line1 "SSC CHSL Tier-1 Admit Card" `
+    -Line2 "Exam Live: 3-31 Dec 2026" `
+    -SubText "LDC, JSA & DEO | Download Date-Wise Hall Ticket at ssc.gov.in"
