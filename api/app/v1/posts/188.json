@@ -24,7 +24,7 @@
   "shortName": "BSEB",
   "state": "Bihar",
   "sector": "Board Exams",
-  "qualification": "12th Pass",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html",
   "relativeUrl": "posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html",
   "officialWebsite": "https://biharboardonline.bihar.gov.in/",
@@ -62,9 +62,21 @@
       "type": "internal"
     },
     {
-      "label": "Bihar Board Dedicated Hub",
+      "label": "Bihar Board Dedicated Hub (BSEB 2027 & STET)",
       "action": "Click Here",
       "url": "https://biharresult.live/bihar-board.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar STET 2026 Answer Key & Result Guide",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC TRE 4.0 Exam Date 2027 & Syllabus (33,320 Posts)",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html",
       "type": "internal"
     },
     {
@@ -905,7 +917,7 @@
           {
             "runs": [
               {
-                "text": "Bihar Board Dedicated Hub"
+                "text": "Bihar Board Dedicated Hub (BSEB 2027 & STET)"
               }
             ],
             "header": true
@@ -915,6 +927,48 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/bihar-board.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Bihar STET 2026 Answer Key & Result Guide"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html"
+              },
+              {
+                "text": " ⚠️ Last Date 12 Dec"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BPSC TRE 4.0 Exam Date 2027 & Syllabus (33,320 Posts)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html"
+              },
+              {
+                "text": " Advt. 15/2026"
               }
             ]
           }
@@ -953,5 +1007,5 @@
       ]
     }
   ],
-  "contentHash": "861b9f3592c916db"
+  "contentHash": "43162cbac70e1654"
 }

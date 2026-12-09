@@ -81,6 +81,18 @@
       "url": "https://secondary.biharboardonline.com/",
       "type": "official",
       "host": "secondary.biharboardonline.com"
+    },
+    {
+      "label": "Bihar STET 2026 Result Date & Scorecard Guide",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/results/bihar-stet-result-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC TRE 4.0 Exam Date 2027 & Syllabus (33,320 Posts)",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -931,6 +943,48 @@
               }
             ]
           }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Bihar STET 2026 Result Date & Scorecard Guide"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/bihar-stet-result-2026.html"
+              },
+              {
+                "text": " Expected Soon After 12 Dec"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BPSC TRE 4.0 Exam Date 2027 & Syllabus (33,320 Posts)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html"
+              },
+              {
+                "text": " Next Step for STET Qualified"
+              }
+            ]
+          }
         ]
       ],
       "links": true
@@ -948,5 +1002,5 @@
       ]
     }
   ],
-  "contentHash": "ddfdede974da37b5"
+  "contentHash": "ae1ac902dfd016f1"
 }

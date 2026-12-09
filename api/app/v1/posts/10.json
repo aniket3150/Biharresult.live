@@ -2,123 +2,90 @@
   "schemaVersion": 2,
   "id": "10",
   "slug": "bihar-stet-result-2026",
-  "title": "Bihar STET 2025 Result: Official BSEB Result Link",
-  "articleTitle": "Bihar STET 2025 Result: Official BSEB Result Link",
-  "summary": "BSEB's STET portal lists the STET 2025 result link. Open the official portal and follow its instructions to view or download your result.",
+  "title": "Bihar STET 2026 Result Date, Scorecard, Passing Marks & BPSC TRE 4.0 Eligibility",
+  "articleTitle": "Bihar STET Result 2026 Date, Scorecard, Passing Marks & BPSC TRE 4.0 Eligibility",
+  "summary": "Bihar STET 2026 Result Date & Scorecard latest update (8 Dec 2026): Provisional Answer Key out at bsebstet.org (objection till 12 Dec), expected final result timeline, category-wise qualifying marks (50%/45.5%/42.5%/40%), normalization & BPSC TRE 4.0 certificate validity.",
   "primaryCategory": "latest-results",
   "categories": [
     "latest-results",
     "bihar-board"
   ],
   "tags": [
-    "Result"
+    "Result",
+    "Bihar Board",
+    "BSEB"
   ],
-  "status": "Result Link",
-  "lifecycleStatus": "RESULT_DECLARED",
-  "badge": "Official BSEB result portal",
-  "priority": false,
-  "publishedDate": "2026-02-18",
-  "updatedDate": "2026-11-30",
-  "organization": "Bihar School Examination Board",
-  "shortName": "STET",
+  "status": "Result Expected Soon",
+  "lifecycleStatus": "UPCOMING",
+  "badge": "STET 2026 + TRE 4.0",
+  "priority": true,
+  "publishedDate": "2026-12-08",
+  "updatedDate": "2026-12-08",
+  "applicationDeadline": "2026-12-12",
+  "organization": "Bihar School Examination Board (BSEB)",
+  "shortName": "BSEB STET",
   "state": "Bihar",
   "sector": "Teaching",
   "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/results/bihar-stet-result-2026.html",
   "relativeUrl": "posts/results/bihar-stet-result-2026.html",
   "officialWebsite": "https://bsebstet.org/",
-  "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
+  "thumbnailUrl": "https://biharresult.live/assets/banners/bihar-stet-result-2026-banner.png",
   "keywords": [
-    "Bihar STET Result 2025",
-    "BSEB STET 2025 result link",
-    "Secondary Teacher Eligibility Test result",
+    "Bihar STET Result 2026",
+    "Bihar STET 2026 Result Date",
+    "STET Passing Marks Normalization",
+    "BPSC TRE 4.0 STET Eligibility",
     "bsebstet.org"
   ],
   "sections": [
-    "Result Summary",
-    "How to View the STET 2025 Result",
-    "Official Link",
+    "Bihar STET 2026 Result Timeline & Highlights (मुख्य तिथियाँ)",
+    "Category-Wise Qualifying Marks & Normalization (उत्तीर्णांक — 150 अंकों में से)",
+    "How to Check Bihar STET 2026 Scorecard (रिजल्ट कैसे चेक करें)",
+    "Related High-Demand Bihar Guides",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Browse More in This Topic",
-    "Related Posts"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "downloadUrl": "https://bsebstet.org/",
-    "downloadLabel": "BSEB STET portal and result link",
+    "downloadLabel": "BSEB Bihar STET Official Portal (Result / Scorecard)",
     "officialUrl": "https://bsebstet.org/",
-    "officialLabel": "BSEB STET portal and result link"
+    "officialLabel": "BSEB Bihar STET Official Portal (Result / Scorecard)"
   },
   "links": [
     {
-      "label": "BSEB STET portal and result link",
-      "action": "Open Official STET Portal",
+      "label": "BSEB Bihar STET Official Portal (Result / Scorecard)",
+      "action": "Click Here",
       "url": "https://bsebstet.org/",
       "type": "download",
       "host": "bsebstet.org"
     },
     {
-      "label": "Check Latest Results 2026 Updates",
-      "url": "https://biharresult.live/latest-result.html",
+      "label": "Bihar STET 2026 Answer Key & Objection Portal",
+      "action": "Click Here",
+      "url": "https://stetqrs.cbrt.co.in/",
+      "type": "download",
+      "host": "stetqrs.cbrt.co.in"
+    },
+    {
+      "label": "Check BPSC TRE 4.0 Exam Date 2027 & Syllabus",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html",
       "type": "internal"
     },
     {
-      "label": "View Bihar Latest Results Section",
-      "url": "https://biharresult.live/index.html#latest-results",
+      "label": "Bihar STET 2026 Answer Key & Objection Portal (₹50/प्रश्न)",
+      "url": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
       "type": "internal"
     },
     {
-      "label": "Check Bihar Board 2026 Updates",
+      "label": "Bihar Board 10th & 12th Exam 2027 Full Subject-Wise Timetable (1–12 Feb & 17–26 Feb)",
+      "url": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Board (BSEB) 2027 All Updates Hub",
       "url": "https://biharresult.live/bihar-board.html",
-      "type": "internal"
-    },
-    {
-      "label": "Bihar Answer Key Updates",
-      "url": "https://biharresult.live/answer-key.html",
-      "type": "internal"
-    },
-    {
-      "label": "Bihar Exam Syllabus 2026",
-      "url": "https://biharresult.live/syllabus.html",
-      "type": "internal"
-    },
-    {
-      "label": "Download Bihar Admit Card 2026",
-      "url": "https://biharresult.live/admit-card.html",
-      "type": "internal"
-    },
-    {
-      "label": "Bihar University Result Updates",
-      "url": "https://biharresult.live/university.html",
-      "type": "internal"
-    },
-    {
-      "label": "Bihar Board 10th Result 2026",
-      "url": "https://biharresult.live/posts/results/bihar-board-10th-result-2026.html",
-      "type": "internal"
-    },
-    {
-      "label": "Bihar Board 12th Result 2026",
-      "url": "https://biharresult.live/posts/results/bihar-board-12th-result-2026.html",
-      "type": "internal"
-    },
-    {
-      "label": "OFSS Bihar 11th Merit List 2026",
-      "url": "https://biharresult.live/posts/results/ofss-bihar-11th-merit-list-2026-download.html",
-      "type": "internal"
-    },
-    {
-      "label": "BCECE Senior Resident / Tutor Provisional List 2026",
-      "url": "https://biharresult.live/posts/results/bcece-senior-resident-tutor-provisional-list-2026.html",
-      "type": "internal"
-    },
-    {
-      "label": "BSSC Block / Sub Statistical Officer Not Eligible List 2026",
-      "url": "https://biharresult.live/posts/results/bssc-block-sub-statistical-officer-not-eligible-list-2026.html",
-      "type": "internal"
-    },
-    {
-      "label": "Bihar Board Class 10th, 12th Compartmental Result 2026",
-      "url": "https://biharresult.live/posts/answer-key/bihar-board-class-10th-12th-compartmental-result-2026.html",
       "type": "internal"
     }
   ],
@@ -127,106 +94,92 @@
       "type": "paragraph",
       "runs": [
         {
+          "text": "Published:",
+          "bold": true
+        },
+        {
+          "text": " 2026-02-18 | "
+        },
+        {
           "text": "Updated:",
           "bold": true
         },
         {
-          "text": " 30 November 2026. The Bihar School Examination Board's STET portal currently lists a link to view or download the STET 2025 result. Use that official portal and follow its instructions."
+          "text": " 2026-12-08"
         }
       ]
     },
     {
-      "type": "badge",
-      "text": "STET 2025 result link listed"
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "बिहार विद्यालय परीक्षा समिति (BSEB)",
+          "bold": true
+        },
+        {
+          "text": " द्वारा 25 अक्टूबर से 20 नवंबर 2026 के बीच आयोजित "
+        },
+        {
+          "text": "Bihar STET 2026 (Paper-I माध्यमिक कक्षा 9–10 एवं Paper-II उच्च माध्यमिक कक्षा 11–12)",
+          "bold": true
+        },
+        {
+          "text": " की प्रोविजनल उत्तर कुंजी "
+        },
+        {
+          "text": "8 दिसंबर 2026",
+          "bold": true
+        },
+        {
+          "text": " को जारी हो चुकी है। ऑनलाइन आपत्ति विंडो "
+        },
+        {
+          "text": "12 दिसंबर 2026",
+          "bold": true
+        },
+        {
+          "text": " को बंद होने के बाद विशेषज्ञ समिति द्वारा फाइनल आंसर की और "
+        },
+        {
+          "text": "Bihar STET 2026 Result & Scorecard",
+          "bold": true
+        },
+        {
+          "text": " आधिकारिक वेबसाइट bsebstet.org पर जारी किया जाएगा।"
+        }
+      ]
     },
     {
       "type": "notice",
       "runs": [
         {
-          "text": "Cycle note:",
+          "text": "⚠️ महत्वपूर्ण चेतावनी (Last Date 12 Dec 2026):",
           "bold": true
         },
         {
-          "text": " This page is about the STET 2025 result. It does not provide a result date or status for a different STET cycle."
+          "text": " यदि अभी तक आपने अपनी रिस्पॉन्स शीट डाउनलोड नहीं की है या गलत उत्तर पर आपत्ति दर्ज नहीं की है, तो "
+        },
+        {
+          "text": "12 दिसंबर 2026",
+          "bold": true
+        },
+        {
+          "text": " से पहले "
+        },
+        {
+          "text": "Bihar STET 2026 Answer Key & Objection Portal (₹50/प्रश्न)",
+          "bold": true,
+          "href": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html"
+        },
+        {
+          "text": " पर प्रक्रिया पूरी कर लें।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Result Summary"
-    },
-    {
-      "type": "paragraph",
-      "runs": [
-        {
-          "text": "Board",
-          "bold": true
-        },
-        {
-          "text": "Bihar School Examination Board (BSEB)"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "runs": [
-        {
-          "text": "Examination",
-          "bold": true
-        },
-        {
-          "text": "Secondary Teacher Eligibility Test (STET) 2025"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "runs": [
-        {
-          "text": "Official result page",
-          "bold": true
-        },
-        {
-          "text": "bsebstet.org"
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "How to View the STET 2025 Result"
-    },
-    {
-      "type": "list",
-      "ordered": true,
-      "items": [
-        [
-          {
-            "text": "Open the official BSEB STET portal using the link below."
-          }
-        ],
-        [
-          {
-            "text": "Select “Click here to View/Download STET - 2025 Result”."
-          }
-        ],
-        [
-          {
-            "text": "Follow the candidate portal's on-screen instructions to access the result."
-          }
-        ],
-        [
-          {
-            "text": "Review the result details and save the scorecard if the portal provides a download option."
-          }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Official Link"
+      "text": "Bihar STET 2026 Result Timeline & Highlights (मुख्य तिथियाँ)"
     },
     {
       "type": "table",
@@ -235,7 +188,7 @@
           {
             "runs": [
               {
-                "text": "BSEB STET portal and result link"
+                "text": "Event / प्रक्रिया"
               }
             ],
             "header": true
@@ -243,8 +196,552 @@
           {
             "runs": [
               {
-                "text": "Open Official STET Portal",
+                "text": "Official Date / Status"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Conducting Board"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Bihar School Examination Board (BSEB), Patna"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CBT Examination Conducted"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "25 October – 20 November 2026 (Multi-Shift CBT)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Provisional Answer Key & Response Sheet"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "08 December 2026 (Released)",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Objection Window Last Date"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "12 December 2026",
+                "bold": true
+              },
+              {
+                "text": " (Fee: ₹50 per question)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Final Answer Key & STET 2026 Result"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Expected Shortly After 12 December 2026",
+                "bold": true
+              },
+              {
+                "text": " (Official date at bsebstet.org)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "STET Certificate Validity"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Lifetime (आजीवन वैध)",
+                "bold": true
+              },
+              {
+                "text": " — Mandatory for BPSC TRE 4.0 (TGT / PGT)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Previous Cycle Portal (STET 2025)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "STET 2025 Result link also remains accessible on bsebstet.org"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Category-Wise Qualifying Marks & Normalization (उत्तीर्णांक — 150 अंकों में से)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Category (श्रेणी)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Minimum Qualifying %"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Minimum Marks (Out of 150)"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "General (सामान्य / UR)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "50%"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "75.00 Marks",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Backward Class (BC)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "45.5%"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "68.25 Marks",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Extremely Backward Class (EBC)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "42.5%"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "63.75 Marks",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "SC / ST / PwD / All Women (महिला)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "40%"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "60.00 Marks",
+                "bold": true
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Normalization Rule (नॉर्मलाइजेशन नियम):",
+          "bold": true
+        },
+        {
+          "text": " चूँकि परीक्षा कई शिफ्टों में हुई थी, इसलिए BSEB कठिन और आसान शिफ्ट के अंतर को संतुलित करने के लिए "
+        },
+        {
+          "text": "Z-Score Normalization",
+          "bold": true
+        },
+        {
+          "text": " लागू करता है। रिजल्ट स्टेटस (Qualified / Not Qualified) आपके "
+        },
+        {
+          "text": "Normalized Score",
+          "bold": true
+        },
+        {
+          "text": " के आधार पर तय होता है, न कि केवल रॉ स्कोर पर।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How to Check Bihar STET 2026 Scorecard (रिजल्ट कैसे चेक करें)"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "रिजल्ट घोषित होने पर आधिकारिक वेबसाइट https://bsebstet.org/ पर जाएँ।"
+          }
+        ],
+        [
+          {
+            "text": "होमपेज पर "
+          },
+          {
+            "text": "“Click Here to View / Download Bihar STET 2026 Result / Scorecard”",
+            "bold": true
+          },
+          {
+            "text": " लिंक पर क्लिक करें।"
+          }
+        ],
+        [
+          {
+            "text": "अपना "
+          },
+          {
+            "text": "Application Number",
+            "bold": true
+          },
+          {
+            "text": " तथा "
+          },
+          {
+            "text": "Date of Birth (DDMMYYYY)",
+            "bold": true
+          },
+          {
+            "text": " दर्ज कर लॉगिन करें।"
+          }
+        ],
+        [
+          {
+            "text": "अपना स्कोरकार्ड (Raw Score, Normalized Score एवं Qualified Status) डाउनलोड करके प्रिंट सुरक्षित रखें — यही दस्तावेज "
+          },
+          {
+            "text": "BPSC TRE 4.0",
+            "bold": true
+          },
+          {
+            "text": " व आगामी शिक्षक भर्तियों में काम आएगा।"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Related High-Demand Bihar Guides"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Bihar STET 2026 Answer Key OUT — Direct Link & ₹50 Objection Steps (Last Date 12 Dec)",
+            "bold": true,
+            "href": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC TRE 4.0 Exam Date 2027, Admit Card & 150-MCQ Syllabus (33,320 Posts)",
+            "bold": true,
+            "href": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Board 10th & 12th Exam 2027 Full Subject-Wise Timetable (1–12 Feb & 17–26 Feb)",
+            "bold": true,
+            "href": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Board (BSEB) 2027 All Updates Hub",
+            "bold": true,
+            "href": "https://biharresult.live/bihar-board.html"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "When will Bihar STET 2026 Result be declared by BSEB?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "12 दिसंबर 2026 को आपत्ति विंडो बंद होने और अंतिम उत्तर कुंजी तैयार होने के तुरंत बाद "
+        },
+        {
+          "text": "Bihar STET 2026 Result",
+          "bold": true
+        },
+        {
+          "text": " आधिकारिक पोर्टल bsebstet.org पर जारी किया जाएगा।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What are the minimum qualifying marks for Bihar STET 2026?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "150 में से General के लिए "
+        },
+        {
+          "text": "75 (50%)",
+          "bold": true
+        },
+        {
+          "text": ", BC के लिए "
+        },
+        {
+          "text": "68.25 (45.5%)",
+          "bold": true
+        },
+        {
+          "text": ", EBC के लिए "
+        },
+        {
+          "text": "63.75 (42.5%)",
+          "bold": true
+        },
+        {
+          "text": " तथा SC/ST/PwD/महिला के लिए "
+        },
+        {
+          "text": "60 (40%)",
+          "bold": true
+        },
+        {
+          "text": " अंक अनिवार्य हैं।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Is Bihar STET 2026 certificate valid for BPSC TRE 4.0 and lifetime?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "हाँ, Bihar STET प्रमाण-पत्र "
+        },
+        {
+          "text": "आजीवन (Lifetime)",
+          "bold": true
+        },
+        {
+          "text": " मान्य होता है और यह बिहार माध्यमिक (9–10) व उच्च माध्यमिक (11–12) शिक्षक भर्ती (BPSC TRE 4.0 एवं आगे) के लिए आवश्यक योग्यता है।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "BSEB Bihar STET Official Portal (Result / Scorecard)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
                 "href": "https://bsebstet.org/"
+              },
+              {
+                "text": " bsebstet.org"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Bihar STET 2026 Answer Key & Objection Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://stetqrs.cbrt.co.in/"
+              },
+              {
+                "text": " Open Till 12 Dec 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check BPSC TRE 4.0 Exam Date 2027 & Syllabus"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html"
+              },
+              {
+                "text": " 33,320 Posts"
               }
             ]
           }
@@ -253,139 +750,17 @@
       "links": true
     },
     {
-      "type": "heading",
-      "level": 2,
-      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
-    },
-    {
-      "type": "paragraph",
+      "type": "disclaimer",
       "runs": [
         {
-          "text": "This page covers the BSEB Secondary Teacher Eligibility Test (STET) 2025 result. The official portal labels the result link for the 2025 examination."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "runs": [
-        {
-          "text": "Open the BSEB STET portal at bsebstet.org and select its STET 2025 result link."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "runs": [
-        {
-          "text": "No. The official link referenced here is specifically for STET 2025. Check the BSEB portal for notices about other examination cycles."
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Browse More in This Topic"
-    },
-    {
-      "type": "paragraph",
-      "runs": [
-        {
-          "text": "Check Latest Results 2026 Updates",
-          "href": "https://biharresult.live/latest-result.html"
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
         },
         {
-          "text": " "
-        },
-        {
-          "text": "View Bihar Latest Results Section",
-          "href": "https://biharresult.live/index.html#latest-results"
-        },
-        {
-          "text": " "
-        },
-        {
-          "text": "Check Bihar Board 2026 Updates",
-          "href": "https://biharresult.live/bihar-board.html"
-        },
-        {
-          "text": " "
-        },
-        {
-          "text": "Bihar Answer Key Updates",
-          "href": "https://biharresult.live/answer-key.html"
-        },
-        {
-          "text": " "
-        },
-        {
-          "text": "Bihar Exam Syllabus 2026",
-          "href": "https://biharresult.live/syllabus.html"
-        },
-        {
-          "text": " "
-        },
-        {
-          "text": "Download Bihar Admit Card 2026",
-          "href": "https://biharresult.live/admit-card.html"
-        },
-        {
-          "text": " "
-        },
-        {
-          "text": "Bihar University Result Updates",
-          "href": "https://biharresult.live/university.html"
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Related Posts"
-    },
-    {
-      "type": "paragraph",
-      "runs": [
-        {
-          "text": "Bihar Board 10th Result 2026",
-          "href": "https://biharresult.live/posts/results/bihar-board-10th-result-2026.html"
-        },
-        {
-          "text": " "
-        },
-        {
-          "text": "Bihar Board 12th Result 2026",
-          "href": "https://biharresult.live/posts/results/bihar-board-12th-result-2026.html"
-        },
-        {
-          "text": " "
-        },
-        {
-          "text": "OFSS Bihar 11th Merit List 2026",
-          "href": "https://biharresult.live/posts/results/ofss-bihar-11th-merit-list-2026-download.html"
-        },
-        {
-          "text": " "
-        },
-        {
-          "text": "BCECE Senior Resident / Tutor Provisional List 2026",
-          "href": "https://biharresult.live/posts/results/bcece-senior-resident-tutor-provisional-list-2026.html"
-        },
-        {
-          "text": " "
-        },
-        {
-          "text": "BSSC Block / Sub Statistical Officer Not Eligible List 2026",
-          "href": "https://biharresult.live/posts/results/bssc-block-sub-statistical-officer-not-eligible-list-2026.html"
-        },
-        {
-          "text": " "
-        },
-        {
-          "text": "Bihar Board Class 10th, 12th Compartmental Result 2026",
-          "href": "https://biharresult.live/posts/answer-key/bihar-board-class-10th-12th-compartmental-result-2026.html"
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और BSEB से संबद्ध नहीं है। अंतिम परिणाम तिथि एवं स्कोरकार्ड की पुष्टि सदैव bsebstet.org से करें।"
         }
       ]
     }
   ],
-  "contentHash": "466083a8b3e38e1b"
+  "contentHash": "e0feae18cfcdbf8d"
 }
