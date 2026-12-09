@@ -1,5 +1,26 @@
 const postsData = [
   {
+    "id": 222,
+    "title": "IBPS SO XVI Mains Result 2026 – Out",
+    "category": "Result,IBPS",
+    "status": "Result Update",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-09",
+    "organization": "Institute of Banking Personnel Selection (IBPS)",
+    "shortName": "IBPS",
+    "state": "All India",
+    "url": "posts/results/ibps-so-xvi-2026.html",
+    "officialWebsite": "https://www.ibps.in/",
+    "badge": "IBPS Official Update",
+    "priority": true,
+    "keywords": [
+      "IBPS SO XVI Mains Result 2026 – Out",
+      "IBPS 2026",
+      "Result",
+      "All India Exams"
+    ]
+  },
+  {
     "id": 221,
     "title": "BPSC TRE 4.0 Exam Date 2027, Admit Card & 150-MCQ Syllabus (33,320 Posts, Advt. 15/2026)",
     "category": "Admit Card,BPSC,Latest Jobs,Bihar Board",
@@ -1222,9 +1243,9 @@ const postsData = [
     "id": 164,
     "title": "Supreme Court SPA Admit Card 2026",
     "category": "Admit Card,SCI",
-    "status": "Admit Card Update",
+    "status": "Answer Key Update",
     "date": "2026-12-02",
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-09",
     "organization": "Supreme Court of India (SCI)",
     "shortName": "SCI",
     "state": "All India",

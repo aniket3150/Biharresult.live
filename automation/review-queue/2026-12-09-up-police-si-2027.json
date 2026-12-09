@@ -1,0 +1,136 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/up-police-si-2027/",
+    "officialUrlHint": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+    "title": "UP Police SI Online Form 2026 (1668 Posts)",
+    "slug": "up-police-si-2027",
+    "publishedDate": "2026-12-08",
+    "modifiedDate": "2026-12-08",
+    "excerpt": "UP Police SI Online Form 2026 (1668 Posts) — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": "25/2026",
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "05 December 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "04 January 2027"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "04 January 2027"
+        ],
+        [
+          "Exam Date",
+          "Notify Later"
+        ],
+        [
+          "Admit Card",
+          "Before Exam"
+        ],
+        [
+          "Result Date",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General/ EWS/ OBC",
+          "₹ 500/-"
+        ],
+        [
+          "For SC / ST",
+          "₹ 400/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "21 Years"
+        ],
+        [
+          "Maximum Age",
+          "28 Years"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "1 July 2026",
+      "totalVacancies": "1668 Posts",
+      "vacancyDetails": [
+        [
+          "UP Police Sub Inspector SI",
+          "Candidates must hold a Graduation (Bachelor’s) degree from a recognized university or institution in India or an equivalent qualification recognized by the Government. Important points : It is mandatory to upload the graduation mark sheet. If the graduation degree (certificate) is not available, then the provisional graduation degree must be uploaded. If the provisional graduation degree is also not available, the candidate should upload their mark sheets in its place. During document verification and physical standard test, it will be mandatory for the candidates to present the original graduation degree (certificate) along with the graduation mark sheets. Preference Qualification (Not Mandatory) : Passing the “O” Level Computer Examination conducted by NIELIT (formerly DOEACC) or an equivalent, recognized certification A minimum of two years of service in the Territorial Army. A “B” certificate from the National Cadet Corps (NCC). All candidates must read the official information completely before applying."
+        ]
+      ],
+      "eligibility": [],
+      "selectionProcess": [
+        "Written Exam Physical Efficiency Test (PET) Physical Standard Test (PST) Document Verification Medical Test"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://www.upprpb.in/#/auth/landing",
+        "notificationPdfUrl": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://uppbpb.gov.in/Home/Index",
+        "allCandidates": [
+          {
+            "label": "Apply Online",
+            "url": "https://www.upprpb.in/#/auth/landing",
+            "isPdf": false
+          },
+          {
+            "label": "Download Official Notification",
+            "url": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "UP Police Official Website",
+            "url": "https://uppbpb.gov.in/Home/Index",
+            "isPdf": false
+          },
+          {
+            "label": "04 January 2027",
+            "url": "https://uppbpb.gov.in/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": "25/2026"
+    },
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": null,
+    "officialUrl": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+    "verifiedLinks": {
+      "notificationPdfUrl": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+      "officialWebsiteUrl": "https://uppbpb.gov.in/Home/Index"
+    },
+    "verifiedAt": "2026-12-09T05:23:44.533Z",
+    "reasons": [
+      "Discovered via secondary source without recognized authority directory match (routed for human review)"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Discovered via secondary source without recognized authority directory match (routed for human review)"
+  ]
+}

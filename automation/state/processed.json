@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-08T07:01:03.866Z",
+  "lastRunAt": "2026-12-09T05:23:46.023Z",
   "processedUrls": [
     "https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/kaagaz_20260502_160639877178_bpsc-20260502-zjmn51.pdf",
     "https://cuet.nta.nic.in",
@@ -56,7 +56,9 @@
     "https://admissions.nic.in/bihar/applicant/root/home.aspx",
     "https://sarkariresult.com.cm/rpsc-ras-2026",
     "https://sarkariresult.com.cm/bihar-stet-2026",
-    "https://sarkariresult.com.cm/rbi-officer-grade-a-2026"
+    "https://sarkariresult.com.cm/rbi-officer-grade-a-2026",
+    "https://sarkariresult.com.cm/ibps-so-xvi-2026",
+    "https://sarkariresult.com.cm/supreme-court-spa-2026"
   ],
   "processedSlugs": [
     "important-notice-regarding-introduction-of-5th-answer-option-e-in-mcq-based-exam",
@@ -108,7 +110,8 @@
     "kvs-nvs-teaching-non-teaching-2026",
     "online-counselling-portal-of-dcece-pm-2026",
     "rpsc-ras-2026",
-    "bihar-stet-2026"
+    "bihar-stet-2026",
+    "ibps-so-xvi-2026"
   ],
   "processedAdvtNos": [
     "05/2026",
@@ -119,68 +122,68 @@
   ],
   "sourceStats": {
     "biharhelp-wp-api": {
-      "lastChecked": "2026-12-08T07:00:18.453Z",
+      "lastChecked": "2026-12-09T05:22:48.213Z",
       "lastSuccess": "2026-12-02T06:39:34.173Z",
-      "errorCount": 7,
+      "errorCount": 8,
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "bpsc-notices": {
-      "lastChecked": "2026-12-08T07:00:21.026Z",
-      "lastSuccess": "2026-12-08T07:00:21.026Z",
+      "lastChecked": "2026-12-09T05:22:50.713Z",
+      "lastSuccess": "2026-12-09T05:22:50.713Z",
       "errorCount": 0,
       "lastError": null
     },
     "ssc-official": {
-      "lastChecked": "2026-12-08T07:00:24.430Z",
-      "lastSuccess": "2026-12-08T07:00:24.430Z",
+      "lastChecked": "2026-12-09T05:22:54.258Z",
+      "lastSuccess": "2026-12-09T05:22:54.258Z",
       "errorCount": 0,
       "lastError": null
     },
     "upsc-official": {
-      "lastChecked": "2026-12-08T07:00:27.338Z",
+      "lastChecked": "2026-12-09T05:22:57.680Z",
       "lastSuccess": null,
-      "errorCount": 8,
+      "errorCount": 9,
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "nta-official": {
-      "lastChecked": "2026-12-08T07:00:29.237Z",
-      "lastSuccess": "2026-12-08T07:00:29.237Z",
+      "lastChecked": "2026-12-09T05:22:59.835Z",
+      "lastSuccess": "2026-12-09T05:22:59.835Z",
       "errorCount": 0,
       "lastError": null
     },
     "bssc-notices": {
-      "lastChecked": "2026-12-08T07:00:32.935Z",
+      "lastChecked": "2026-12-09T05:23:03.504Z",
       "lastSuccess": null,
-      "errorCount": 8,
+      "errorCount": 9,
       "lastError": "fetch failed"
     },
     "bpssc-notices": {
-      "lastChecked": "2026-12-08T07:00:41.947Z",
-      "lastSuccess": "2026-12-08T07:00:41.947Z",
+      "lastChecked": "2026-12-09T05:23:11.826Z",
+      "lastSuccess": "2026-12-09T05:23:11.826Z",
       "errorCount": 0,
       "lastError": null
     },
     "csbc-notices": {
-      "lastChecked": "2026-12-08T07:00:44.780Z",
-      "lastSuccess": "2026-12-08T07:00:44.780Z",
+      "lastChecked": "2026-12-09T05:23:14.713Z",
+      "lastSuccess": "2026-12-09T05:23:14.713Z",
       "errorCount": 0,
       "lastError": null
     },
     "bceceb-notices": {
-      "lastChecked": "2026-12-08T07:00:47.633Z",
-      "lastSuccess": "2026-12-08T07:00:47.633Z",
+      "lastChecked": "2026-12-09T05:23:17.575Z",
+      "lastSuccess": "2026-12-09T05:23:17.575Z",
       "errorCount": 0,
       "lastError": null
     },
     "cbse-notices": {
-      "lastChecked": "2026-12-08T07:00:51.839Z",
+      "lastChecked": "2026-12-09T05:23:21.960Z",
       "lastSuccess": null,
-      "errorCount": 8,
+      "errorCount": 9,
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "sarkariresult-wp-api": {
-      "lastChecked": "2026-12-08T07:00:06.601Z",
-      "lastSuccess": "2026-12-08T07:00:06.601Z",
+      "lastChecked": "2026-12-09T05:22:36.603Z",
+      "lastSuccess": "2026-12-09T05:22:36.603Z",
       "errorCount": 0,
       "lastError": null
     }

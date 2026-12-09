@@ -1,0 +1,1377 @@
+{
+  "candidate": {
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "sourceUrl": "https://sarkariresult.com.cm/up-anganwadi-bharti-2026/",
+    "officialUrlHint": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796450441_5dd21891.pdf",
+    "title": "UP Anganwadi Bharti Online Form 2026 (Updated)",
+    "slug": "up-anganwadi-bharti-2026",
+    "publishedDate": "2026-12-09",
+    "modifiedDate": "2026-12-09",
+    "excerpt": "UP Anganwadi Bharti Online Form 2026 (Updated) — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Notification Date",
+          "November 2025"
+        ],
+        [
+          "Application Start",
+          "November 2025"
+        ],
+        [
+          "Last Date for Apply",
+          "District Wise"
+        ],
+        [
+          "Form Complete Last Date",
+          "District Wise"
+        ]
+      ],
+      "applicationFee": [],
+      "ageLimit": [
+        [
+          "For Minimum Age",
+          "18 years"
+        ],
+        [
+          "For Maximum Age",
+          "35 years"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "01 July 2025",
+      "totalVacancies": "60000",
+      "vacancyDetails": [],
+      "eligibility": [],
+      "selectionProcess": [
+        "Merit List"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://upanganwadibharti.in/users/registration.php",
+        "notificationPdfUrl": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796450441_5dd21891.pdf",
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796450441_5dd21891.pdf",
+        "allCandidates": [
+          {
+            "label": "Mahoba (Worker)",
+            "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796450441_5dd21891.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Pratapgarh (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795850080.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Lalitpur (Worker)",
+            "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796211903_5b8f6ea2.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Meerut (Worker)",
+            "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796207818_6b6708f7.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Raebarelly (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795875382",
+            "isPdf": false
+          },
+          {
+            "label": "Sultanpur (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795865565.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sambhal (Worker)",
+            "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1795849969_54e07495.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Amroha JP Nagar (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795687834.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Jhansi (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795782732.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Mirzapur (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795602456.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ballia (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795243951.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ghazipur (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795275111.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ghazipur (Worker)",
+            "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1795004404_769021a7.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sant Kabir Nagar (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793956980.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Lucknow (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1794462868.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Lucknow (Worker)",
+            "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1794462703_81c8fc5a.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Pilibhit (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1794483396.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Pilibhit (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1794483262_764d0c2f.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Hardoi (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793878155.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Hardoi (Worker)",
+            "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1793786155_897410f7.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ballia (Worker)",
+            "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1793788125_fe3d1005.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Badaun (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1793693933_c0a05fe7.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kaasganj (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1791979147_52412659.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Moradabad (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1791369946.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Moradabad (Worker)",
+            "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1791371812_936656e4.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kaushambi (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1790765630_c3e6e85e.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Hamirpur (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1790596741.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Siddharth Nagar (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1790421837.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Hathras (Helper)",
+            "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1790140236_75c62955.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Shahjahanpur (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1789639672.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Gorakhpur (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1789370936_d7a780cb.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Gorakhpur (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1789370537.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Gonda (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1789130301_94035e97.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Jalaun (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1788958319.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Jalaun (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1788958383_41995cb1.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bareilly (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1788852125.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Gautam Buddha Nagar (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1788845599.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Gautam Buddha Nagar (Worker)",
+            "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1788845526_43e2a414.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kannauj (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1788782623.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Amroha J.P Nagar (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1788441669_4a5e701d.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Balrampur (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1788411232.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Balrampur (Worker)",
+            "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1788411165_47190b41.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Banda (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1787410043_b7deac22.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Amethi (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1788779086_51bd336d.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Fatehpur (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1787834173_83556bc9.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Fatehpur (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1787833254.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Hamirpur (Worker)",
+            "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1787817543_42faee29.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Azamgarh (Worker)",
+            "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1787396577_14921f9e.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Mathura (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1787989107.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kushinagar (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1787223480.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Jhansi (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1787056888_a08078f1.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Chitrakoot (Worker)",
+            "url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1786973000_5c73bd7b.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Chitrakoot (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1786969202.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kanpur Nagar (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1786623889.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Lalitpur (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1786692361.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Muzaffar Nagar (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1786532208_015e38f4.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Maharajganj (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1786463182.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Maharajganj (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1786456852_59363cf0.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Azamgarh (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1785241909.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Etawah (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1786189080_de157851.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sonbhadra (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1785932313_62469455.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bareilly (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1785911481_6ace88ad.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ambedkar Nagar (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy_1785751140_907491a9.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ambedkar Nagar (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1785751140_907491a9.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bhadohi (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1784625623.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sant Kabir Nagar (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1785308758_56a80158.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Farrukhabad (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1785318892.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kushinagar (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1785413759_0fd19a77.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Hapur (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1785239793_f72da20a.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Hapur (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1785239329.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Eta (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1785244852_d03debe9.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Eta (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1785244909.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sitapur (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1785133026_befd4efe.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sitapur (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1785133195.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Lakhimpur Khiri (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1784959724_946b70b5.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bulandshahar (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1784897506_0da337e4.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Firozabad (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1784785976_69b83996.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Basti (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1784727231.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Basti (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1784727118_48f7dc0d.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Saharanpur (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1784708678_a0830993.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Meerut (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1784808567.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ayodhya (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1784634634_c02c225b.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Unnao (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1784632908_d629e489.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ghaziabad (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1784281689.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ghaziabad (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1784280600_a49885d4.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Raebareli (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1784210111_04e82bec.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Barabanki (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1784113781_5c84a50e.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sultanpur (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1784035567_48325048.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Shahjahanpur (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1783933157_ae972eb6.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Varanasi (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1782907362_b87d5013.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Deoria (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1783689382.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Mainpuri (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1783679774.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Deoria (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1783689125_894137f3.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Mainpuri (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1783679674_97fa1778.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Siddharth Nagar (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1783511477_2ff14972.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sambhal (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1783431891.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Auraiya (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1783427261.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Auraiya (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1783423589_8e0eed09.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Pratapgarh (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1782820903_9539382b.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Shravasti (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1783351968.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Shravasti (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1783351885_36bfa6fe.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Chandauli (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1783345095.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Chandauli (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1783344875_71947ae1.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bhadohi (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1782885193_96ed2371.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Mathura (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1782734331_33bc985a.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Moradabad (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1782985129_add3aefa.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Agra (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1782832962_b0fcfe94.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Aligarh (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1782814735_13281445.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Farrukhabad (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1782725734_899e8a3c.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Meerut (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1782556279_65a8fcb8.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bag pat (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1782540044_8000a0a2.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bag pat (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1782539760.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kannauj (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1782461846_c498dc25.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bijnor (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1782388316_abf7ba1d.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bijnor (Helper)",
+            "url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1782388222.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kanpur (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1782386079_9c6b452f.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Lalitpur (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1781880246_8cd2648c.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Hathras (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1779102097_73064dbd.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Balrampur (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1778216428_9f1b254b.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Lucknow (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1777100050_b11d7136.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Prayagraj (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1776845136_86dfdccb.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Mau (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1776331334_ce05f484.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sambhal (Helper)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1776155398_7fad2531.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Azamgarh (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1773921196_50f81d57.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Hardoi (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1773742460.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bijnor (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1773149754.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bhadoi (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1773143400.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sant Kabir Nagar (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1772882150.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Banda (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1772797553.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Gorakhpur (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1771230480.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bahraich (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1771319724_8b10f0ed.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Mirzapur (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1770722673.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Saharanpur (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1770813143.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ballia (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1769845211.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Chitrakoot (Worker)",
+            "url": "https://upanganwadibharti.in/workernew/uploadOrder/ordercopy_1769959948_1b1def37.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Jalaun (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1769845235.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Fatehpur (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1769843726.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Unnao (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1769691740.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Muzaffarnagar (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1769674380.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Lucknow (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1768989730.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Jaunpur (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1768829404.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Firozabad (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1768288276.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kushinagar (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1767967662.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Azamgarh (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1766392539.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Etah (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1766480521.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Maharaj Ganj (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1766140648.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Aligarh (Helper)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1766399497.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kanpur Nagar (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1766131604.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ghazipur (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1765899418.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Rae Bareli (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1764769456.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Budaun (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763991744.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Budaun (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1763991575.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kashganj (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763800041.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kashganj (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1763980409.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ayodhya (Worker)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1764251460.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ayodhya (Helper)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1764251913.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Meerut (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1764652597.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Amethi (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1764588415.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kanpur Dehat (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1764249460.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kanpur Dehat (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1764251190.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Firozabad (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1764158972-1.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Mathura (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1763803791.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sultanpur (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1763806754.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Hamirpur (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763725239.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Unnao (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763724030.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sant. Kabir Nagar (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763731316.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Hathras (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763549135.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Prayagraj (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763647484.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Banda (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763185658.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Lucknow (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763560047.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Barabanki (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1763632288.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sultanpur (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763531722.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kaushambi (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763466194.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Shravasti (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763528873.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Etawah (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1763533198.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Basti (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1763379809.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Farrukhabad (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1763381260.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Muzaffarnagar (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763378629.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Jalaun (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763388029.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bareilly (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763450032.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sonbhadra (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1763276479.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sidharthnagar (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763459008.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Hardoi (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763355388.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Fatehpur (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763213429.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Chitrakoot (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763224100.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Chitrakoot (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1763223739.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Moradabad (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763265553.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bahraich (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763120145.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kanpur Nagar (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763119218.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Mainpuri (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763115833.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Mau (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1763196264.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Varanasi (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763018138.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sonbhadra (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763030192.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Maharaj Ganj (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763036630.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Mirzapur (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763045875.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sambal (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1763045817.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sambal (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763045673.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ballia (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763284884.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kannauj (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763209400.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Barabanki (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763206134.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bareilly (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1763193103.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Shahjahanpur (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763128068.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Saharanpur (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763116436-1.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Rampur (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763037833.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Pratapgarh (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762856463.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bijnor (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762863929.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bhadohi (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763009373.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Azamgarh (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763012574.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Mau (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763101453.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Jaunpur (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763100433.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bulandshahar (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763098978.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Bulandshahar (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1763099124.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Farrukhabad (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763045151.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Kushinagar (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763204019.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Meerut (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763012670.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Agra (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1763042716.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Agra (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1763113557.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Chandauli (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762947618.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Chandauli (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762947957.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Gonda (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762948763.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Gautam Buddha Nagar (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762874511.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Gautam Buddha Nagar (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762874451.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Balrampur (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762955045.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Aligarh (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762942341.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Pilibhit (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762944596.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Jhansi (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762950673.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Gorakhpur (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762951933.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Etah (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762868950.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Etah (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762868486.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ambedkar Nagar (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762940440.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ambedkar Nagar (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762940298.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Auraiya (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762864479.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ghaziabad (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762859856.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Ghaziabad (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762859924.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Mahoba (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762924238.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Mahoba (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762870909.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Basti (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762862058.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Lalitpur (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762761369.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Deoria (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762856972.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Baghpat (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762868515.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sitapur (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762778126.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Sitapur (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762778311.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Lakhimpur Kheri (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762781827.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Lakhimpur Kheri (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762782272.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Shamli (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762767994.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Baghpat (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762773677.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Deoria (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762770355.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Gonda (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762592166.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Pratapgarh (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762432618.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Lalitpur (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762431282.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Hapur (Helper)",
+            "url": "https://upanganwadibharti.in/helper/uploadOrder/ordercopy1762923775.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Auraiya (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762509147.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Amroha (J.P Nagar) (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762333703.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Siddhartha Nagar (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762432952.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Hapur (Worker)",
+            "url": "https://upanganwadibharti.in/worker/uploadOrder/ordercopy1762271840.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Apply Online",
+            "url": "https://upanganwadibharti.in/users/registration.php",
+            "isPdf": false
+          },
+          {
+            "label": "Apply Online",
+            "url": "https://upanganwadibharti.in/users/login.php",
+            "isPdf": false
+          },
+          {
+            "label": "Official Notification",
+            "url": "http://upanganwadibharti.in/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html"
+  },
+  "verification": {
+    "verified": false,
+    "verificationStatus": "UNVERIFIED",
+    "authority": null,
+    "officialUrl": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796450441_5dd21891.pdf",
+    "verifiedLinks": {},
+    "verifiedAt": "2026-12-09T05:23:24.144Z",
+    "reasons": [
+      "Official URL domain not on allowlist: https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796450441_5dd21891.pdf"
+    ]
+  },
+  "classification": "NEW",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official URL domain not on allowlist: https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796450441_5dd21891.pdf"
+  ]
+}
