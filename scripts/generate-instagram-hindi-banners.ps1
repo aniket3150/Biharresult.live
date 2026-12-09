@@ -356,3 +356,68 @@ New-HindiMixInstagramBanner -FileName "ig-hindi-nhpc-gate-2026.png" `
         "फीस: SC/ST/महिला ₹0 | Gen/OBC ₹708",
         "Apply Link के लिए BiharResult.Live देखें"
     )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-tre4-stet-bseb-2027.png" `
+    -TopColorHex "#7f1d1d" -BottomColorHex "#991b1b" -AccentColorHex "#fde047" `
+    -BadgeText "BIHAR MEGA ALERT — 9 DEC 2026" `
+    -TitleLine1 "BPSC TRE 4.0 • STET • BSEB" `
+    -TitleLine2 "33,320 शिक्षक | Answer Key | Timetable" `
+    -Bullets @(
+        "BPSC TRE 4.0: 33,320 पद (Exam Jan 2027+)",
+        "Bihar STET 2026 Key OUT: आपत्ति 12 Dec तक",
+        "STET फीस: ₹50/प्रश्न | Gen 50% / Women 40%",
+        "BSEB 2027: Inter 1–12 Feb | Matric 17–26 Feb",
+        "पूरी जानकारी व लिंक: BiharResult.Live"
+    )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-bpsc-arts-bssc-2026.png" `
+    -TopColorHex "#7c2d12" -BottomColorHex "#9a3412" -AccentColorHex "#fde047" `
+    -BadgeText "BIHAR BPSC & BSSC — 9 DEC UPDATE" `
+    -TitleLine1 "BPSC Arts Officer & BSSC" `
+    -TitleLine2 "नई भर्ती ₹1.12L वेतन | परीक्षा स्थगित!" `
+    -Bullets @(
+        "BPSC Advt 26/2026: District Arts Officer",
+        "वेतन: Level-6 (₹35,400–₹1,12,400) | फीस ₹100",
+        "आवेदन तिथि: 23 Dec 2026 से 22 Jan 2027",
+        "BSSC Sports Trainer (08/25): 15 Dec CBT स्थगित",
+        "Official Notice PDF: BiharResult.Live"
+    )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-ibps-rrb-clerk-2026.png" `
+    -TopColorHex "#064e3b" -BottomColorHex "#047857" -AccentColorHex "#fde047" `
+    -BadgeText "IBPS CRP RRBs-XV — ADMIT CARD" `
+    -TitleLine1 "IBPS RRB Clerk Admit Card" `
+    -TitleLine2 "Prelims Exam: 12 & 13 Dec 2026" `
+    -Bullets @(
+        "पद: Office Assistant (Multipurpose) Prelims",
+        "परीक्षा तिथि: 12 और 13 दिसंबर 2026",
+        "पैटर्न: 80 प्रश्न | 45 मिनट | -0.25 निगेटिव",
+        "लॉगिन: Registration No + DOB (DD-MM-YY)",
+        "Direct Download Link: BiharResult.Live"
+    )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-ssc-chsl-tier1-2026.png" `
+    -TopColorHex "#0f172a" -BottomColorHex "#1d4ed8" -AccentColorHex "#fde047" `
+    -BadgeText "SSC CHSL 2026 — 2,536 POSTS" `
+    -TitleLine1 "SSC CHSL Tier-1 Admit Card" `
+    -TitleLine2 "Exam Live: 3 से 31 दिसंबर 2026" `
+    -Bullets @(
+        "पद: 2,536 (LDC, JSA & DEO — 10+2 Level)",
+        "आवेदक: ~15.71 लाख | 18 दिन CBT परीक्षा",
+        "एडमिट कार्ड: परीक्षा से 2–3 दिन पहले लाइव",
+        "पोर्टल: ssc.gov.in (OTR Login से डाउनलोड)",
+        "City Slip व Direct Link: BiharResult.Live"
+    )
+
+New-HindiMixInstagramBanner -FileName "ig-hindi-bhel-bel-rrb-icg-2026.png" `
+    -TopColorHex "#1e3a8a" -BottomColorHex "#0369a1" -AccentColorHex "#fde047" `
+    -BadgeText "ALL-INDIA PSU, RAILWAY & DEFENCE" `
+    -TitleLine1 "BHEL • BEL • RRB • ICG 2026" `
+    -TitleLine2 "Admit Card, Answer Key & New Form" `
+    -Bullets @(
+        "BHEL Artisan (660 पद): Admit Card OUT (11 Dec)",
+        "BEL Engineer (350 पद): Admit Card OUT (22 Dec)",
+        "RRB Paramedical Key (590): Last Date 14 Dec",
+        "Coast Guard AC (170 पद): Apply 14–27 Dec",
+        "सभी Direct Official Links: BiharResult.Live"
+    )
