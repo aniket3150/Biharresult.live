@@ -1,7 +1,7 @@
 const postsData = [
   {
     "id": 240,
-    "title": "BRABU Muzaffarpur Result, Admit Card & UMIS Portal 2026â€“27 (UG CBCS & PG @ result.brabu.ac.in)",
+    "title": "BRABU Muzaffarpur Result, Admit Card & UMIS Portal 2026–27 (UG CBCS & PG @ result.brabu.ac.in)",
     "category": "University,Result,Admit Card,Bihar",
     "status": "Portal Live",
     "date": "2026-12-10",
@@ -23,9 +23,9 @@ const postsData = [
   },
   {
     "id": 239,
-    "title": "Magadh University Result & Admit Card 2026 (UG Sem 2 Result & Sem 3 Session 2025â€“29 @ magadhonline.in)",
+    "title": "Magadh University Result & Admit Card 2026 (UG Sem 2 Result & Sem 3 Session 2025–29 @ magadhonline.in)",
     "category": "University,Admit Card,Result,Bihar",
-    "status": "UG Sem 2â€“3 Live",
+    "status": "UG Sem 2–3 Live",
     "date": "2026-12-10",
     "lastUpdated": "2026-12-10",
     "organization": "Magadh University (Bodh Gaya)",
@@ -66,7 +66,7 @@ const postsData = [
   },
   {
     "id": 237,
-    "title": "Purnea University Exam Form, Samarth Admit Card & Result 2026 (UG Sem 5 & 7th Sem 2023â€“27)",
+    "title": "Purnea University Exam Form, Samarth Admit Card & Result 2026 (UG Sem 5 & 7th Sem 2023–27)",
     "category": "University,Admit Card,Result,Bihar",
     "status": "Sem 5 & 7 Active",
     "date": "2026-12-10",
@@ -139,7 +139,7 @@ const postsData = [
     "shortName": "TMBU Bhagalpur",
     "state": "Bihar",
     "url": "posts/university/tmbu-bhagalpur-merit-list-result-2026.html",
-    "officialWebsite": "https://tmbuniv.ac.in/",
+    "officialWebsite": "https://www.tmbuniv.ac.in/",
     "badge": "TMBU Result & Merit List",
     "priority": false,
     "keywords": [
@@ -172,9 +172,9 @@ const postsData = [
   },
   {
     "id": 232,
-    "title": "UP Police Constable Recruitment 2026â€“27 Notification Out (2,954 Posts) â€” Apply 11 Decâ€“10 Jan",
+    "title": "UP Police Constable Recruitment 2026–27 Notification Out (2,954 Posts) — Apply 11 Dec–10 Jan",
     "category": "Jobs,Latest Jobs,Police,State Exams",
-    "status": "Apply 11 Decâ€“10 Jan",
+    "status": "Apply 11 Dec–10 Jan",
     "date": "2026-12-10",
     "lastUpdated": "2026-12-10",
     "organization": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
@@ -182,7 +182,7 @@ const postsData = [
     "state": "Uttar Pradesh",
     "url": "posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
     "officialWebsite": "https://uppbpb.gov.in/",
-    "badge": "2,954 Posts â€¢ 11 Dec",
+    "badge": "2,954 Posts • 11 Dec",
     "priority": true,
     "keywords": [
       "UP Police Constable 2026",
@@ -195,7 +195,7 @@ const postsData = [
     "id": 231,
     "title": "BPSC Exploration & Excavation Officer / Assistant Director Recruitment 2026 (Advt. 27/2026)",
     "category": "Jobs,Latest Jobs,BPSC,State Exams",
-    "status": "Apply 23 Decâ€“22 Jan",
+    "status": "Apply 23 Dec–22 Jan",
     "date": "2026-12-10",
     "lastUpdated": "2026-12-10",
     "organization": "Bihar Public Service Commission (BPSC)",
@@ -203,7 +203,7 @@ const postsData = [
     "state": "Bihar",
     "url": "posts/jobs/bpsc-exploration-excavation-officer-recruitment-2026.html",
     "officialWebsite": "https://bpsc.bihar.gov.in/",
-    "badge": "Advt. 27/2026 â€¢ â‚¹100 Fee",
+    "badge": "Advt. 27/2026 • ₹100 Fee",
     "priority": true,
     "keywords": [
       "BPSC Advt 27 2026",
@@ -224,7 +224,7 @@ const postsData = [
     "state": "All India",
     "url": "posts/jobs/esic-imo-grade-2-recruitment-2026-871-posts.html",
     "officialWebsite": "https://www.esic.gov.in/",
-    "badge": "871 Posts â€¢ Pay L-10",
+    "badge": "871 Posts • Pay L-10",
     "priority": true,
     "keywords": [
       "ESIC IMO Grade 2 Recruitment 2026",
@@ -235,7 +235,7 @@ const postsData = [
   },
   {
     "id": 229,
-    "title": "UPSC IES / ISS Final Result 2026 Declared (48 Recommended: 15 IES + 33 ISS) â€” Download Merit PDF",
+    "title": "UPSC IES / ISS Final Result 2026 Declared (48 Recommended: 15 IES + 33 ISS) — Download Merit PDF",
     "category": "Result,UPSC,Central Exams",
     "status": "Final Result Out",
     "date": "2026-12-10",
@@ -245,7 +245,7 @@ const postsData = [
     "state": "All India",
     "url": "posts/results/upsc-ies-iss-final-result-2026.html",
     "officialWebsite": "https://www.upsc.gov.in/",
-    "badge": "48 Recommended â€¢ Final List",
+    "badge": "48 Recommended • Final List",
     "priority": false,
     "keywords": [
       "UPSC IES ISS Final Result 2026",
@@ -256,9 +256,9 @@ const postsData = [
   },
   {
     "id": 228,
-    "title": "BBOSE Class 10 December 2026 Exam Timetable (15â€“23 Dec), Shift Timings & Admit Card",
+    "title": "BBOSE Class 10 December 2026 Exam Timetable (15–23 Dec), Shift Timings & Admit Card",
     "category": "Bihar Board,BSEB,Admit Card,Bihar",
-    "status": "Exam 15â€“23 Dec",
+    "status": "Exam 15–23 Dec",
     "date": "2026-12-10",
     "lastUpdated": "2026-12-10",
     "organization": "Bihar Board of Open Schooling and Examination (BBOSE)",
@@ -266,7 +266,7 @@ const postsData = [
     "state": "Bihar",
     "url": "posts/admit-card/bbose-class-10-december-2026-exam-timetable.html",
     "officialWebsite": "https://bboseonline.com/",
-    "badge": "Exam 15â€“23 Dec â€¢ Shifts",
+    "badge": "Exam 15–23 Dec • Shifts",
     "priority": true,
     "keywords": [
       "BBOSE Class 10 Exam Date December 2026",
@@ -277,7 +277,7 @@ const postsData = [
   },
   {
     "id": 227,
-    "title": "UPSC EPFO APFC Exam Date 2026 (20 Dec) & Admit Card Download Schedule â€” Advt. 52/2026",
+    "title": "UPSC EPFO APFC Exam Date 2026 (20 Dec) & Admit Card Download Schedule — Advt. 52/2026",
     "category": "Admit Card,UPSC,Central Exams",
     "status": "Exam 20 Dec",
     "date": "2026-12-10",
@@ -287,7 +287,7 @@ const postsData = [
     "state": "All India",
     "url": "posts/admit-card/upsc-epfo-apfc-2026-exam-schedule-admit-card.html",
     "officialWebsite": "https://www.upsc.gov.in/",
-    "badge": "Exam 20 Dec â€¢ Advt 52/2026",
+    "badge": "Exam 20 Dec • Advt 52/2026",
     "priority": false,
     "keywords": [
       "UPSC EPFO APFC Exam Date 20 Dec 2026",
@@ -1231,7 +1231,7 @@ const postsData = [
   },
   {
     "id": 182,
-    "title": "CTET December 2026 Admit Card Out (9 Dec) â€” Exam 12â€“13 Dec Shift Timings & Pattern",
+    "title": "CTET December 2026 Admit Card Out (9 Dec) — Exam 12–13 Dec Shift Timings & Pattern",
     "category": "Admit Card,CBSE",
     "status": "Admit Card Out",
     "date": "2026-12-10",
@@ -1241,7 +1241,7 @@ const postsData = [
     "state": "All India",
     "url": "posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html",
     "officialWebsite": "https://ctet.nic.in/",
-    "badge": "Admit Card Live â€¢ 12â€“13 Dec",
+    "badge": "Admit Card Live • 12–13 Dec",
     "priority": true,
     "keywords": [
       "CTET December 2026 Admit Card",
@@ -1438,7 +1438,7 @@ const postsData = [
     "state": "Bihar",
     "url": "posts/admission/bihar-deled-joint-entrance-exam-2027-29-online-form.html",
     "officialWebsite": "https://deledregistration.cbrt.co.in/",
-    "badge": "âš ï¸ LAST DATE TODAY: 10 DEC",
+    "badge": "⚠️ LAST DATE TODAY: 10 DEC",
     "priority": true,
     "keywords": [
       "Bihar DELED 2027-29 Online Form",
@@ -2420,9 +2420,9 @@ const postsData = [
   },
   {
     "id": 126,
-    "title": "RRB NTPC Graduate Level (CEN 06/2026) Exam Date Out: 23, 24 & 28â€“31 Dec CBT-1",
+    "title": "RRB NTPC Graduate Level (CEN 06/2026) Exam Date Out: 23, 24 & 28–31 Dec CBT-1",
     "category": "Admit Card,RRB",
-    "status": "Exam 23â€“31 Dec",
+    "status": "Exam 23–31 Dec",
     "date": "2026-12-01",
     "lastUpdated": "2026-12-10",
     "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
@@ -2430,7 +2430,7 @@ const postsData = [
     "state": "All India",
     "url": "posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
     "officialWebsite": "https://rrb.indianrailways.gov.in/-/image/1796126438652Notice_regarding_Tentative_CBT-1_Exam_dates_under_CEN-06_2026_(NTPC_Graduate).pdf/examsDocuments",
-    "badge": "Exam 23â€“31 Dec â€¢ City Slip",
+    "badge": "Exam 23–31 Dec • City Slip",
     "priority": true,
     "keywords": [
       "RRB NTPC Graduate Level Exam Date 2026",
@@ -3381,7 +3381,7 @@ const postsData = [
   },
   {
     "id": 19,
-    "title": "Patliputra University (PPU) Admit Card, Exam Form & Result 2026â€“27 (@ ppuponline.in)",
+    "title": "Patliputra University (PPU) Admit Card, Exam Form & Result 2026–27 (@ ppuponline.in)",
     "category": "University,Admit Card,Result,Bihar",
     "status": "Portal Live",
     "date": "2026-05-17",
@@ -3730,7 +3730,7 @@ const postsData = [
   },
   {
     "id": 35,
-    "title": "LNMU Result, Admit Card & Exam Form Portal 2026â€“27 (UG Sem 1â€“6 / Sem 5 @ lnmu.ac.in)",
+    "title": "LNMU Result, Admit Card & Exam Form Portal 2026–27 (UG Sem 1–6 / Sem 5 @ lnmu.ac.in)",
     "category": "University,Result,Admit Card,Bihar",
     "status": "Portal Live",
     "date": "2026-05-03",
