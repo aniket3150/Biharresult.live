@@ -1,0 +1,116 @@
+{
+  "detectedAt": "2026-12-11T09:29:04.332Z",
+  "candidate": {
+    "sourceUrl": "https://csbc.bihar.gov.in/Advt/Notice-01-2026-PST%20&%20DV-29-08-2026.pdf",
+    "officialUrlHint": "https://csbc.bihar.gov.in/Advt/Notice-01-2026-PST%20&%20DV-29-08-2026.pdf",
+    "title": "Important Notice: Regarding Physical Standard Test (PST) and Document Verification (DV) for the Post of Constable (General Duty Close Cadre) in Special Branch of Bihar Police .",
+    "slug": "important-notice-regarding-physical-standard-test-pst-and-document-verification-",
+    "publishedDate": "2026-12-11",
+    "modifiedDate": "2026-12-11",
+    "excerpt": "Important Notice: Regarding Physical Standard Test (PST) and Document Verification (DV) for the Post of Constable (General Duty Close Cadre) in Special Branch of Bihar Police .",
+    "advtNo": null,
+    "extractedFacts": {
+      "officialLinks": {
+        "notificationPdfUrl": "https://csbc.bihar.gov.in/Advt/Notice-01-2026-PST%20&%20DV-29-08-2026.pdf",
+        "officialWebsiteUrl": "https://csbc.bihar.gov.in/",
+        "allCandidates": [
+          {
+            "label": "Important Notice: Regarding Physical Standard Test (PST) and Document Verification (DV) for the Post of Constable (General Duty Close Cadre) in Special Branch of Bihar Police .",
+            "url": "https://csbc.bihar.gov.in/Advt/Notice-01-2026-PST%20&%20DV-29-08-2026.pdf",
+            "isPdf": true
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "documentChange": {
+      "ok": true,
+      "changeType": "NEW_DOCUMENT",
+      "document": {
+        "docId": "doc_mxisay0g_88d5c785",
+        "url": "https://csbc.bihar.gov.in/Advt/Notice-01-2026-PST%20&%20DV-29-08-2026.pdf",
+        "normalizedUrl": "https://csbc.bihar.gov.in/advt/notice-01-2026-pst%20&%20dv-29-08-2026.pdf",
+        "examId": null,
+        "sourceId": "csbc-notices",
+        "title": "Important Notice: Regarding Physical Standard Test (PST) and Document Verification (DV) for the Post of Constable (General Duty Close Cadre) in Special Branch of Bihar Police .",
+        "contentType": "application/pdf",
+        "etag": "\"a9a0aff77437dd1:0\"",
+        "lastModified": "Sat, 29 Aug 2026 05:12:20 GMT",
+        "contentLength": 492920,
+        "sha256": "21efd5a7138973ee8906190545a8a4049bad22732752acc5197def55789eb774",
+        "firstSeenAt": "2026-12-11T09:29:18.256Z",
+        "lastCheckedAt": "2026-12-11T09:29:18.256Z",
+        "lastChangedAt": "2026-12-11T09:29:18.256Z",
+        "versionCount": 1,
+        "versions": [
+          {
+            "version": 1,
+            "seenAt": "2026-12-11T09:29:18.256Z",
+            "etag": "\"a9a0aff77437dd1:0\"",
+            "lastModified": "Sat, 29 Aug 2026 05:12:20 GMT",
+            "contentLength": 492920,
+            "sha256": "21efd5a7138973ee8906190545a8a4049bad22732752acc5197def55789eb774"
+          }
+        ]
+      }
+    },
+    "isReplacementPdf": false,
+    "sourceId": "csbc-notices",
+    "sourceName": "CSBC Bihar Constable Notices",
+    "reliability": "primary-official",
+    "sourcePriority": 1,
+    "authorityHint": "CSBC",
+    "detectedAt": "2026-12-11T09:29:04.332Z",
+    "examYear": null,
+    "lifecycleStage": "DOCUMENT_VERIFICATION",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs,Bihar,Document Verification",
+    "mergedSources": [
+      {
+        "sourceId": "csbc-notices",
+        "sourceName": "CSBC Bihar Constable Notices",
+        "sourceUrl": "https://csbc.bihar.gov.in/Advt/Notice-01-2026-PST%20&%20DV-29-08-2026.pdf",
+        "sourcePriority": 1
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 1,
+    "httpStatus": 404,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "CSBC",
+      "name": "Central Selection Board of Constable (CSBC)",
+      "state": "Bihar",
+      "url": "https://csbc.bihar.gov.in/",
+      "keywords": [
+        "csbc",
+        "bihar police constable",
+        "bihar prohibition constable",
+        "bihar fireman"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-11T09:30:29.979Z",
+    "reasons": [
+      "Official portal returned HTTP 404"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 404"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-11T09:30:44.217Z",
+  "items": {
+    "exam_mxiscpmm_8e3771fc": {
+      "authorityKey": "NTA",
+      "department": "National Testing Agency (NTA)",
+      "examName": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
+      "advtNo": null,
+      "year": "2026",
+      "category": "Latest Jobs,OFFICIAL",
+      "state": "All India",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Revised / Notification Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/public-notice-corrigendum-to-the-information-bulletin-of-ugc-net-december-2026-e.html",
+      "postId": 177,
+      "slug": "public-notice-corrigendum-to-the-information-bulletin-of-ugc-net-december-2026-e",
+      "officialUrls": [
+        "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+        "https://nta.ac.in/"
+      ],
+      "officialReleaseAt": "2026-12-04",
+      "lastSourceUrl": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+      "stageNote": "Official corrigendum / revised information verified (Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination). Earlier history preserved.",
+      "examId": "exam_mxiscpmm_8e3771fc",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Revised / Notification Released",
+          "timestamp": "2026-12-11T09:30:40.702Z",
+          "sourceUrl": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+          "note": "Official corrigendum / revised information verified (Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination). Earlier history preserved."
+        }
+      ],
+      "firstDetectedAt": "2026-12-11T09:30:40.702Z",
+      "lastCheckedAt": "2026-12-11T09:30:40.702Z",
+      "lastUpdatedAt": "2026-12-11T09:30:40.702Z"
+    },
+    "exam_mxiscra8_2c204495": {
+      "authorityKey": "BTSC",
+      "department": "Bihar Technical Service Commission (BTSC)",
+      "examName": "Admit Card/Call Letter",
+      "normalizedKey": "btsc::call::letter",
+      "year": null,
+      "advtNo": null,
+      "category": "Admit Card,BTSC,Bihar",
+      "state": "Bihar",
+      "lifecycleStage": "ADMIT_CARD_RELEASED",
+      "status": "Admit Card Released",
+      "isComingSoon": false,
+      "postUrl": "posts/admit-card/admit-card-call-letter.html",
+      "postId": 241,
+      "slug": "admit-card-call-letter",
+      "officialUrls": [
+        "https://btsc.bihar.gov.in/"
+      ],
+      "firstDetectedAt": "2026-12-11T09:28:07.107Z",
+      "officialReleaseAt": "2026-12-11",
+      "lastSourceUrl": "https://btsc.bihar.gov.in/index.php/admit-card",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxiscra8_2c204495",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "ADMIT_CARD_RELEASED",
+          "statusLabel": "Admit Card Released",
+          "timestamp": "2026-12-11T09:30:42.848Z",
+          "sourceUrl": "https://btsc.bihar.gov.in/index.php/admit-card",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-11T09:30:42.848Z",
+      "lastUpdatedAt": "2026-12-11T09:30:42.848Z"
+    },
+    "exam_mxiscsc9_d6690023": {
+      "authorityKey": "BTSC",
+      "department": "Bihar Technical Service Commission (BTSC)",
+      "examName": "Raise Objection for Advt No-20/2025 (Dentist) (Letter No. 3885, 3887)",
+      "normalizedKey": "btsc::3885::3887::dentist::letter::no::raise::advt-20-2025::2025",
+      "year": "2025",
+      "advtNo": "20/2025",
+      "category": "Latest Jobs,BTSC,Bihar",
+      "state": "Bihar",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Notification Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/raise-objection-for-advt-no-20-2025-dentist-letter-no-3885-3887.html",
+      "postId": 242,
+      "slug": "raise-objection-for-advt-no-20-2025-dentist-letter-no-3885-3887",
+      "officialUrls": [
+        "https://btsc.bihar.gov.in/"
+      ],
+      "firstDetectedAt": "2026-12-11T09:28:07.107Z",
+      "officialReleaseAt": "2026-12-11",
+      "lastSourceUrl": "https://btsc.bihar.gov.in/node/1246",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxiscsc9_d6690023",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Notification Released",
+          "timestamp": "2026-12-11T09:30:44.217Z",
+          "sourceUrl": "https://btsc.bihar.gov.in/node/1246",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-11T09:30:44.217Z",
+      "lastUpdatedAt": "2026-12-11T09:30:44.217Z"
+    }
+  }
+}

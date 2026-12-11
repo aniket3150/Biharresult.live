@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-11T09:30:44.256Z",
+  "items": [
+    {
+      "runId": "run_mxiscsdc_6016c641",
+      "loggedAt": "2026-12-11T09:30:44.256Z",
+      "startedAt": "2026-12-11T09:27:49.041Z",
+      "finishedAt": "2026-12-11T09:30:44.255Z",
+      "mode": "PRODUCTION",
+      "tier": "high",
+      "sourcesChecked": 25,
+      "sourcesWorking": 8,
+      "sourcesFailed": 4,
+      "discoveredCount": 37,
+      "newPosts": 2,
+      "comingSoonPosts": 0,
+      "updatedPosts": 1,
+      "duplicatesPrevented": 19,
+      "pendingReview": 5,
+      "failedJobs": 0,
+      "qaOk": true
+    }
+  ]
+}

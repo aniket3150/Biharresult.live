@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-11T09:30:44.219Z",
+  "items": [
+    {
+      "pubId": "pub_mxiscpmn_9621650e",
+      "timestamp": "2026-12-11T09:30:40.703Z",
+      "action": "CORRECTED",
+      "postUrl": "posts/jobs/public-notice-corrigendum-to-the-information-bulletin-of-ugc-net-december-2026-e.html",
+      "postId": 177,
+      "examId": "exam_mxiscpmm_8e3771fc",
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxiscraa_ebd579fb",
+      "timestamp": "2026-12-11T09:30:42.850Z",
+      "action": "CREATED",
+      "postUrl": "posts/admit-card/admit-card-call-letter.html",
+      "postId": 241,
+      "examId": "exam_mxiscra8_2c204495",
+      "previousStage": null,
+      "newStage": "ADMIT_CARD_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxiscscb_9f5f4805",
+      "timestamp": "2026-12-11T09:30:44.219Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/raise-objection-for-advt-no-20-2025-dentist-letter-no-3885-3887.html",
+      "postId": 242,
+      "examId": "exam_mxiscsc9_d6690023",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    }
+  ]
+}

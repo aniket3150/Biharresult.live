@@ -1,0 +1,241 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-11T09:30:39.466Z",
+  "items": [
+    {
+      "recordId": "dup_mxisccgz_ce1a2095",
+      "detectedAt": "2026-12-11T09:30:23.651Z",
+      "incomingTitle": "Important Notice-Ref.:Advt. No.-05/2025: Regarding Cancellation of Mains Written Examination",
+      "incomingSourceId": "bpssc-notices",
+      "incomingSourceUrl": "https://bpssc.bihar.gov.in/Notices/Exam%20Cancel%20Pdf.pdf",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "advt-no:05/2025",
+        "combined-title-similarity:0.69/1.00"
+      ],
+      "similarityScore": 0.95,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxiscch0_bf57faa8",
+      "detectedAt": "2026-12-11T09:30:23.652Z",
+      "incomingTitle": "Important Notice-Ref.:Advt. No.-05/2025: Regarding Postponement of PET",
+      "incomingSourceId": "bpssc-notices",
+      "incomingSourceUrl": "https://bpssc.bihar.gov.in/Notices/Advt%20no.-05-2025%20PET.pdf",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "advt-no:05/2025",
+        "core-exam-similarity:0.73"
+      ],
+      "similarityScore": 0.95,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxiscch0_aa1106e9",
+      "detectedAt": "2026-12-11T09:30:23.652Z",
+      "incomingTitle": "Important Notice-Ref.:Advt. No.-07/2026: Regarding Preliminary Written Examination and E-Admit Card for the Post of Assistant Sub-Inspector (Technical) in Bihar Police Radio (Wireless), Govt. of Bihar",
+      "incomingSourceId": "bpssc-notices",
+      "incomingSourceUrl": "https://bpssc.bihar.gov.in/Notices/Notice%20E-Admit%20Card%20on%20website%206.pdf",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "advt-no:07/2026"
+      ],
+      "similarityScore": 0.95,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxiscch1_88ee91d9",
+      "detectedAt": "2026-12-11T09:30:23.653Z",
+      "incomingTitle": "Important Notice-Ref.:Advt. No.-07/2026: List of Invalid Applications with Reason of Rejection related to the Post of Assistant Sub-Inspector (Technical) in Bihar Police Radio (Wireless), Govt. of Bihar",
+      "incomingSourceId": "bpssc-notices",
+      "incomingSourceUrl": "https://bpssc.bihar.gov.in/Notices/bpssc_07_2026_rejection_list.pdf",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "advt-no:07/2026"
+      ],
+      "similarityScore": 0.95,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxiscch2_e8a4ccb2",
+      "detectedAt": "2026-12-11T09:30:23.654Z",
+      "incomingTitle": "Important Notice: Regarding Submission of Original Documents for Document Verification and Physical Presence for Some Candidates.",
+      "incomingSourceId": "csbc-notices",
+      "incomingSourceUrl": "https://csbc.bihar.gov.in/Advt/Notice-02-2025-06-10-2026.pdf",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "exact-slug:important-notice-regarding-submission-of-original-documents-for-document-verific",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxiscch2_a799ec26",
+      "detectedAt": "2026-12-11T09:30:23.654Z",
+      "incomingTitle": "Important Notice: Regarding Submission of Original Documents for Document Verification and Physical Presence for Some Candidates.",
+      "incomingSourceId": "csbc-notices",
+      "incomingSourceUrl": "https://csbc.bihar.gov.in/Advt/Notice-01-2026-22-09-2026.pdf",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "exact-slug:important-notice-regarding-submission-of-original-documents-for-document-verific",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxiscch6_e15c9ae4",
+      "detectedAt": "2026-12-11T09:30:23.658Z",
+      "incomingTitle": "Important Notice (Updated) regarding Advt No-20/2025 (Dentist) (Letter No. 3885,3887)",
+      "incomingSourceId": "btsc-notices",
+      "incomingSourceUrl": "https://btsc.bihar.gov.in/node/1245",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "advt-no:20/2025",
+        "combined-title-similarity:0.68/0.67"
+      ],
+      "similarityScore": 0.95,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxiscch6_98c19943",
+      "detectedAt": "2026-12-11T09:30:23.658Z",
+      "incomingTitle": "Link-Ref.:Advt. No.-07/2026: Download E-Admit Card of Preliminary Written Examination for the Post of Assistant Sub-Inspector (Technical) in Bihar Police Radio (Wireless), Govt. of Bihar",
+      "incomingSourceId": "bpssc-notices",
+      "incomingSourceUrl": "https://apply-bpssc.com/bpssc_7_2026_weadmitcards_v3/applicationIndex",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "advt-no:07/2026"
+      ],
+      "similarityScore": 0.95,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxiscch7_9d257bda",
+      "detectedAt": "2026-12-11T09:30:23.660Z",
+      "incomingTitle": "online Counselling Portal of DCECE[PMM]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc4oAjPo6RjLXOzIXlOYKjmacB5MxI6Qc8v3OUE2cfIDZ",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxisccha_b792b796",
+      "detectedAt": "2026-12-11T09:30:23.662Z",
+      "incomingTitle": "online Counselling Portal of BCECE[PCM/PCB/PCMB]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc5wulgtLg9pWGm9omP884uPShiS0dtQRvyXb/8/Nx4DK",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxisccha_26cb603a",
+      "detectedAt": "2026-12-11T09:30:23.663Z",
+      "incomingTitle": "online Counselling Portal of BCECE[CBA/MBA/MCA/PCA]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdcxyUH/pwQgFfmwZZGPHvTo7ncObmEq4fTE92BPm3sEfF",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxiscchb_47e6eba9",
+      "detectedAt": "2026-12-11T09:30:23.663Z",
+      "incomingTitle": "online Counselling Portal of ITICAT-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/bihar/applicant/root/home.aspx?enc=89xw0ctRCXfaXHy3CACizBv3STpzp0gmriwwA/xEJOmSIpKXQbSm7LyRPbvqtm5DBPGZoDwrNAaetcdFgBivKg==",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxisccho_329caa2b",
+      "detectedAt": "2026-12-11T09:30:23.676Z",
+      "incomingTitle": "Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Conservation)/ Conservation Officer under Art & Culture Dept., Govt. of Bihar. (Advt. No. 27/2026)",
+      "incomingSourceId": "bpsc-notices",
+      "incomingSourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/jobs/bpsc-exploration-excavation-officer-recruitment-2026.html",
+      "matchSignals": [
+        "advt-no:27/2026"
+      ],
+      "similarityScore": 0.95,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxiscchr_1a414b7b",
+      "detectedAt": "2026-12-11T09:30:23.679Z",
+      "incomingTitle": "Final Results : District Statistical Officer/Assistant Director Competitive Examination. (Advt. No. 38/2025)",
+      "incomingSourceId": "bpsc-notices",
+      "incomingSourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Final-Results-382025-District-Statistical-Officer-Assistant-Director_BPSC-20261123-il0j5w.pdf",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/results/final-results-district-statistical-officer-assistant-director-competitive-examin.html",
+      "matchSignals": [
+        "exact-slug:final-results-district-statistical-officer-assistant-director-competitive-examin",
+        "official-url:https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/final-results-382025-district-statistical-officer-assistant-director_bpsc-20261123-il0j5w.pdf",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxiscchv_4e0116cf",
+      "detectedAt": "2026-12-11T09:30:23.683Z",
+      "incomingTitle": "Results : Prosecution Officer (Preliminary) Competitive Examination. (Advt. No. 13/2026)",
+      "incomingSourceId": "bpsc-notices",
+      "incomingSourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/results/results-prosecution-officer-preliminary-competitive-examination-advt-no-13-2026.html",
+      "matchSignals": [
+        "exact-slug:results-prosecution-officer-preliminary-competitive-examination-advt-no-13-2026",
+        "official-url:https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/results-132026-prosecution-officer-preliminary-examination_bpsc-20261119-d637of.pdf",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxiscooa_b7153ae0",
+      "detectedAt": "2026-12-11T09:30:39.466Z",
+      "incomingTitle": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
+      "incomingSourceId": "nta-official",
+      "incomingSourceUrl": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/jobs/public-notice-corrigendum-to-the-information-bulletin-of-ugc-net-december-2026-e.html",
+      "matchSignals": [
+        "exact-slug:public-notice-corrigendum-to-the-information-bulletin-of-ugc-net-december-2026-e",
+        "official-url:http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "MERGED_UPDATE"
+    }
+  ]
+}

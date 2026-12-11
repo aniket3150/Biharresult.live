@@ -1,0 +1,116 @@
+{
+  "detectedAt": "2026-12-11T09:29:04.332Z",
+  "candidate": {
+    "sourceUrl": "https://csbc.bihar.gov.in/Advt/Notice-02-2025-DET%20&%20DV-31-07-2026.pdf",
+    "officialUrlHint": "https://csbc.bihar.gov.in/Advt/Notice-02-2025-DET%20&%20DV-31-07-2026.pdf",
+    "title": "Important Notice: Regarding Driving Efficiency Test (DET) and Document Verification (DV) for the Post of Driver Constable in Bihar Police.",
+    "slug": "important-notice-regarding-driving-efficiency-test-det-and-document-verification",
+    "publishedDate": "2026-12-11",
+    "modifiedDate": "2026-12-11",
+    "excerpt": "Important Notice: Regarding Driving Efficiency Test (DET) and Document Verification (DV) for the Post of Driver Constable in Bihar Police.",
+    "advtNo": null,
+    "extractedFacts": {
+      "officialLinks": {
+        "notificationPdfUrl": "https://csbc.bihar.gov.in/Advt/Notice-02-2025-DET%20&%20DV-31-07-2026.pdf",
+        "officialWebsiteUrl": "https://csbc.bihar.gov.in/",
+        "allCandidates": [
+          {
+            "label": "Important Notice: Regarding Driving Efficiency Test (DET) and Document Verification (DV) for the Post of Driver Constable in Bihar Police.",
+            "url": "https://csbc.bihar.gov.in/Advt/Notice-02-2025-DET%20&%20DV-31-07-2026.pdf",
+            "isPdf": true
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "documentChange": {
+      "ok": true,
+      "changeType": "NEW_DOCUMENT",
+      "document": {
+        "docId": "doc_mxisb01d_9664f703",
+        "url": "https://csbc.bihar.gov.in/Advt/Notice-02-2025-DET%20&%20DV-31-07-2026.pdf",
+        "normalizedUrl": "https://csbc.bihar.gov.in/advt/notice-02-2025-det%20&%20dv-31-07-2026.pdf",
+        "examId": null,
+        "sourceId": "csbc-notices",
+        "title": "Important Notice: Regarding Driving Efficiency Test (DET) and Document Verification (DV) for the Post of Driver Constable in Bihar Police.",
+        "contentType": "application/pdf",
+        "etag": "\"9c86f62bbd20dd1:0\"",
+        "lastModified": "Fri, 31 Jul 2026 07:21:14 GMT",
+        "contentLength": 662686,
+        "sha256": "22409b22156225ba0fe987559ae8773e83d1a529ccb387a591b5c6746f025411",
+        "firstSeenAt": "2026-12-11T09:29:20.881Z",
+        "lastCheckedAt": "2026-12-11T09:29:20.881Z",
+        "lastChangedAt": "2026-12-11T09:29:20.881Z",
+        "versionCount": 1,
+        "versions": [
+          {
+            "version": 1,
+            "seenAt": "2026-12-11T09:29:20.881Z",
+            "etag": "\"9c86f62bbd20dd1:0\"",
+            "lastModified": "Fri, 31 Jul 2026 07:21:14 GMT",
+            "contentLength": 662686,
+            "sha256": "22409b22156225ba0fe987559ae8773e83d1a529ccb387a591b5c6746f025411"
+          }
+        ]
+      }
+    },
+    "isReplacementPdf": false,
+    "sourceId": "csbc-notices",
+    "sourceName": "CSBC Bihar Constable Notices",
+    "reliability": "primary-official",
+    "sourcePriority": 1,
+    "authorityHint": "CSBC",
+    "detectedAt": "2026-12-11T09:29:04.332Z",
+    "examYear": null,
+    "lifecycleStage": "DOCUMENT_VERIFICATION",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs,Bihar,Document Verification",
+    "mergedSources": [
+      {
+        "sourceId": "csbc-notices",
+        "sourceName": "CSBC Bihar Constable Notices",
+        "sourceUrl": "https://csbc.bihar.gov.in/Advt/Notice-02-2025-DET%20&%20DV-31-07-2026.pdf",
+        "sourcePriority": 1
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 1,
+    "httpStatus": 404,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "CSBC",
+      "name": "Central Selection Board of Constable (CSBC)",
+      "state": "Bihar",
+      "url": "https://csbc.bihar.gov.in/",
+      "keywords": [
+        "csbc",
+        "bihar police constable",
+        "bihar prohibition constable",
+        "bihar fireman"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-11T09:30:33.140Z",
+    "reasons": [
+      "Official portal returned HTTP 404"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 404"
+  ]
+}

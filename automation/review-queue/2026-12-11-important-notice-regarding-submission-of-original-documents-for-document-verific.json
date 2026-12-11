@@ -1,0 +1,132 @@
+{
+  "detectedAt": "2026-12-11T09:29:04.332Z",
+  "candidate": {
+    "sourceUrl": "https://csbc.bihar.gov.in/Advt/Notice-02-2025-17-10-2026.pdf",
+    "officialUrlHint": "https://csbc.bihar.gov.in/Advt/Notice-02-2025-17-10-2026.pdf",
+    "title": "Important Notice: Regarding Submission of Original Documents for Document Verification and Physical Presence for Some Candidates.",
+    "slug": "important-notice-regarding-submission-of-original-documents-for-document-verific",
+    "publishedDate": "2026-12-11",
+    "modifiedDate": "2026-12-11",
+    "excerpt": "Important Notice: Regarding Submission of Original Documents for Document Verification and Physical Presence for Some Candidates.",
+    "advtNo": null,
+    "extractedFacts": {
+      "officialLinks": {
+        "notificationPdfUrl": "https://csbc.bihar.gov.in/Advt/Notice-02-2025-17-10-2026.pdf",
+        "officialWebsiteUrl": "https://csbc.bihar.gov.in/",
+        "allCandidates": [
+          {
+            "label": "Important Notice: Regarding Submission of Original Documents for Document Verification and Physical Presence for Some Candidates.",
+            "url": "https://csbc.bihar.gov.in/Advt/Notice-02-2025-17-10-2026.pdf",
+            "isPdf": true
+          }
+        ],
+        "applyUrl": null,
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null
+      },
+      "advtNo": null
+    },
+    "documentChange": {
+      "ok": true,
+      "changeType": "NEW_DOCUMENT",
+      "document": {
+        "docId": "doc_mxisarxj_78b2cec2",
+        "url": "https://csbc.bihar.gov.in/Advt/Notice-02-2025-17-10-2026.pdf",
+        "normalizedUrl": "https://csbc.bihar.gov.in/advt/notice-02-2025-17-10-2026.pdf",
+        "examId": null,
+        "sourceId": "csbc-notices",
+        "title": "Important Notice: Regarding Submission of Original Documents for Document Verification and Physical Presence for Some Candidates.",
+        "contentType": "application/pdf",
+        "etag": "\"79b636b52d5edd1:0\"",
+        "lastModified": "Sat, 17 Oct 2026 11:50:29 GMT",
+        "contentLength": 818168,
+        "sha256": "164589022c5f1b0b8280673381a0afe506eed396e55a685c43c2511771912071",
+        "firstSeenAt": "2026-12-11T09:29:10.375Z",
+        "lastCheckedAt": "2026-12-11T09:29:10.375Z",
+        "lastChangedAt": "2026-12-11T09:29:10.375Z",
+        "versionCount": 1,
+        "versions": [
+          {
+            "version": 1,
+            "seenAt": "2026-12-11T09:29:10.375Z",
+            "etag": "\"79b636b52d5edd1:0\"",
+            "lastModified": "Sat, 17 Oct 2026 11:50:29 GMT",
+            "contentLength": 818168,
+            "sha256": "164589022c5f1b0b8280673381a0afe506eed396e55a685c43c2511771912071"
+          }
+        ]
+      }
+    },
+    "isReplacementPdf": false,
+    "sourceId": "csbc-notices",
+    "sourceName": "CSBC Bihar Constable Notices",
+    "reliability": "primary-official",
+    "sourcePriority": 1,
+    "authorityHint": "CSBC",
+    "detectedAt": "2026-12-11T09:29:04.332Z",
+    "examYear": null,
+    "lifecycleStage": "DOCUMENT_VERIFICATION",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs,Document Verification",
+    "mergedSources": [
+      {
+        "sourceId": "csbc-notices",
+        "sourceName": "CSBC Bihar Constable Notices",
+        "sourceUrl": "https://csbc.bihar.gov.in/Advt/Notice-02-2025-17-10-2026.pdf",
+        "sourcePriority": 1
+      },
+      {
+        "sourceId": "csbc-notices",
+        "sourceName": "CSBC Bihar Constable Notices",
+        "sourceUrl": "https://csbc.bihar.gov.in/Advt/Notice-02-2025-06-10-2026.pdf",
+        "sourcePriority": 1
+      },
+      {
+        "sourceId": "csbc-notices",
+        "sourceName": "CSBC Bihar Constable Notices",
+        "sourceUrl": "https://csbc.bihar.gov.in/Advt/Notice-01-2026-22-09-2026.pdf",
+        "sourcePriority": 1
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 1,
+    "httpStatus": 404,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "CSBC",
+      "name": "Central Selection Board of Constable (CSBC)",
+      "state": "Bihar",
+      "url": "https://csbc.bihar.gov.in/",
+      "keywords": [
+        "csbc",
+        "bihar police constable",
+        "bihar prohibition constable",
+        "bihar fireman"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-11T09:30:26.831Z",
+    "reasons": [
+      "Official portal returned HTTP 404"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 404"
+  ]
+}

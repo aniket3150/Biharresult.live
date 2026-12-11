@@ -1,0 +1,86 @@
+{
+  "detectedAt": "2026-12-11T09:29:04.332Z",
+  "candidate": {
+    "sourceUrl": "https://csbc.bihar.gov.in/Advt/Notice-01-2025-BM&WL-04-07-2026.pdf",
+    "officialUrlHint": "https://csbc.bihar.gov.in/Advt/Notice-01-2025-BM&WL-04-07-2026.pdf",
+    "title": "Important Notice: Regarding Applications Received from Candidates, Placed Below the Merit List, for the Preparation of a Waiting List or Reconsideration of Their Selection.",
+    "slug": "important-notice-regarding-applications-received-from-candidates-placed-below-th",
+    "publishedDate": "2026-12-11",
+    "modifiedDate": "2026-12-11",
+    "excerpt": "Important Notice: Regarding Applications Received from Candidates, Placed Below the Merit List, for the Preparation of a Waiting List or Reconsideration of Their Selection.",
+    "advtNo": null,
+    "extractedFacts": {
+      "officialLinks": {
+        "notificationPdfUrl": "https://csbc.bihar.gov.in/Advt/Notice-01-2025-BM&WL-04-07-2026.pdf",
+        "officialWebsiteUrl": "https://csbc.bihar.gov.in/",
+        "allCandidates": [
+          {
+            "label": "Important Notice: Regarding Applications Received from Candidates, Placed Below the Merit List, for the Preparation of a Waiting List or Reconsideration of Their Selection.",
+            "url": "https://csbc.bihar.gov.in/Advt/Notice-01-2025-BM&WL-04-07-2026.pdf",
+            "isPdf": true
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "documentChange": null,
+    "isReplacementPdf": false,
+    "sourceId": "csbc-notices",
+    "sourceName": "CSBC Bihar Constable Notices",
+    "reliability": "primary-official",
+    "sourcePriority": 1,
+    "authorityHint": "CSBC",
+    "detectedAt": "2026-12-11T09:29:04.332Z",
+    "examYear": null,
+    "lifecycleStage": "RESULT_DECLARED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "results",
+    "category": "Result",
+    "breadcrumbName": "Latest Result",
+    "breadcrumbUrl": "latest-result.html",
+    "categoryString": "Result",
+    "mergedSources": [
+      {
+        "sourceId": "csbc-notices",
+        "sourceName": "CSBC Bihar Constable Notices",
+        "sourceUrl": "https://csbc.bihar.gov.in/Advt/Notice-01-2025-BM&WL-04-07-2026.pdf",
+        "sourcePriority": 1
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 1,
+    "httpStatus": 404,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "CSBC",
+      "name": "Central Selection Board of Constable (CSBC)",
+      "state": "Bihar",
+      "url": "https://csbc.bihar.gov.in/",
+      "keywords": [
+        "csbc",
+        "bihar police constable",
+        "bihar prohibition constable",
+        "bihar fireman"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-11T09:30:36.315Z",
+    "reasons": [
+      "Official portal returned HTTP 404"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 404"
+  ]
+}

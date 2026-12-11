@@ -1,0 +1,128 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-11T09:30:44.216Z",
+  "items": [
+    {
+      "verificationId": "ver_mxiscexb_ff34eb08",
+      "verifiedAt": "2026-12-11T09:30:26.831Z",
+      "candidateTitle": "Important Notice: Regarding Submission of Original Documents for Document Verification and Physical Presence for Some Candidates.",
+      "sourceId": "csbc-notices",
+      "sourceUrl": "https://csbc.bihar.gov.in/Advt/Notice-02-2025-17-10-2026.pdf",
+      "officialUrl": null,
+      "authorityKey": "CSBC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 404,
+      "conflicts": [],
+      "reasons": [
+        "Official portal returned HTTP 404"
+      ]
+    },
+    {
+      "verificationId": "ver_mxischcr_c2b48ed4",
+      "verifiedAt": "2026-12-11T09:30:29.979Z",
+      "candidateTitle": "Important Notice: Regarding Physical Standard Test (PST) and Document Verification (DV) for the Post of Constable (General Duty Close Cadre) in Special Branch of Bihar Police .",
+      "sourceId": "csbc-notices",
+      "sourceUrl": "https://csbc.bihar.gov.in/Advt/Notice-01-2026-PST%20&%20DV-29-08-2026.pdf",
+      "officialUrl": null,
+      "authorityKey": "CSBC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 404,
+      "conflicts": [],
+      "reasons": [
+        "Official portal returned HTTP 404"
+      ]
+    },
+    {
+      "verificationId": "ver_mxiscjsk_f88fff2a",
+      "verifiedAt": "2026-12-11T09:30:33.140Z",
+      "candidateTitle": "Important Notice: Regarding Driving Efficiency Test (DET) and Document Verification (DV) for the Post of Driver Constable in Bihar Police.",
+      "sourceId": "csbc-notices",
+      "sourceUrl": "https://csbc.bihar.gov.in/Advt/Notice-02-2025-DET%20&%20DV-31-07-2026.pdf",
+      "officialUrl": null,
+      "authorityKey": "CSBC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 404,
+      "conflicts": [],
+      "reasons": [
+        "Official portal returned HTTP 404"
+      ]
+    },
+    {
+      "verificationId": "ver_mxiscm8r_b6f8f0d2",
+      "verifiedAt": "2026-12-11T09:30:36.315Z",
+      "candidateTitle": "Important Notice: Regarding Applications Received from Candidates, Placed Below the Merit List, for the Preparation of a Waiting List or Reconsideration of Their Selection.",
+      "sourceId": "csbc-notices",
+      "sourceUrl": "https://csbc.bihar.gov.in/Advt/Notice-01-2025-BM&WL-04-07-2026.pdf",
+      "officialUrl": null,
+      "authorityKey": "CSBC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 404,
+      "conflicts": [],
+      "reasons": [
+        "Official portal returned HTTP 404"
+      ]
+    },
+    {
+      "verificationId": "ver_mxiscoo6_ab1d218b",
+      "verifiedAt": "2026-12-11T09:30:39.462Z",
+      "candidateTitle": "Important Notice: Regarding Rebuttal of Fake News Related to Prohibition Constable, Jail Warder & Mobile Squad Constable Recruitment",
+      "sourceId": "csbc-notices",
+      "sourceUrl": "https://csbc.bihar.gov.in/Advt/Notice-03-2025-Rebuttal-FakeNews-16-06-2026.pdf",
+      "officialUrl": null,
+      "authorityKey": "CSBC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 404,
+      "conflicts": [],
+      "reasons": [
+        "Official portal returned HTTP 404"
+      ]
+    },
+    {
+      "verificationId": "ver_mxiscpmh_cfa48c02",
+      "verifiedAt": "2026-12-11T09:30:40.698Z",
+      "candidateTitle": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
+      "sourceId": "nta-official",
+      "sourceUrl": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+      "officialUrl": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+      "authorityKey": "NTA",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxiscra5_b0acaad0",
+      "verifiedAt": "2026-12-11T09:30:42.845Z",
+      "candidateTitle": "Admit Card/Call Letter",
+      "sourceId": "btsc-notices",
+      "sourceUrl": "https://btsc.bihar.gov.in/index.php/admit-card",
+      "officialUrl": "https://btsc.bihar.gov.in/",
+      "authorityKey": "BTSC",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxiscsc7_4d1669a8",
+      "verifiedAt": "2026-12-11T09:30:44.216Z",
+      "candidateTitle": "Raise Objection for Advt No-20/2025 (Dentist) (Letter No. 3885, 3887)",
+      "sourceId": "btsc-notices",
+      "sourceUrl": "https://btsc.bihar.gov.in/node/1246",
+      "officialUrl": "https://btsc.bihar.gov.in/",
+      "authorityKey": "BTSC",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    }
+  ]
+}
