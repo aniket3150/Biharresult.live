@@ -19,7 +19,8 @@ const postsData = [
       "result.brabu.ac.in",
       "umis.brabu.ac.in",
       "BRABU Admit Card 2026"
-    ]
+    ],
+    "description": "Check BRABU Muzaffarpur UG CBCS (BA, BSc, BCom) Semester results, PG results, and UMIS admit cards directly at result.brabu.ac.in, umis.brabu.ac.in."
   },
   {
     "id": 239,
@@ -40,7 +41,8 @@ const postsData = [
       "Magadh University Sem 3 Admit Card 2025-29",
       "magadhonline.in",
       "magadhuniversity.ac.in"
-    ]
+    ],
+    "description": "Download Magadh University Bodh Gaya UG Semester III (2025–29) Admit Card and check UG Semester II Result & BA/BSc/BCom marksheets at magadhonline.in and."
   },
   {
     "id": 238,
@@ -62,7 +64,8 @@ const postsData = [
       "VKSU Result 2026",
       "VKSU LLB Sem 2 Admit Card",
       "Veer Kunwar Singh University Ara"
-    ]
+    ],
+    "description": "Download VKSU Ara Admit Cards (including LL.B. Semester II 2025–28), check UG/PG CBCS examination forms and semester results directly at vksuexams.com and."
   },
   {
     "id": 237,
@@ -83,7 +86,8 @@ const postsData = [
       "Purnea University Sem 5 Exam",
       "Purnea Univ UG 7th Sem 2023-27",
       "purneau.ac.in"
-    ]
+    ],
+    "description": "Purnea University December 2026 updates: UG Semester 5 Admit Card via Samarth portal (purneau.ac.in) and UG 7th Semester (2023–27) registration/admission."
   },
   {
     "id": 236,
@@ -104,7 +108,8 @@ const postsData = [
       "Munger University Result",
       "MU Sem 3 2025-29",
       "mungeruniversity.ac.in"
-    ]
+    ],
+    "description": "Check Munger University UG Sem 3 (2025–29), UG Part 3 Backlog (2022–25) exam form notices, BCA/BBA/LLB professional results & MU ID login at."
   },
   {
     "id": 235,
@@ -126,7 +131,8 @@ const postsData = [
       "BNMU UG Sem 5 2024-28",
       "BNMU Sem 3 2025-29",
       "bnmu.ac.in"
-    ]
+    ],
+    "description": "BNMU Madhepura online exam forms for UG 5th Sem (2024–28), UG 3rd Sem (2025–29) & PG 3rd Sem (2025–27), plus CBCS UMIS admit cards at bnmuumis.in and."
   },
   {
     "id": 234,
@@ -147,7 +153,8 @@ const postsData = [
       "TMBU Bhagalpur Merit List",
       "TMBU BLIS MEd Merit List",
       "tmbuniv.ac.in"
-    ]
+    ],
+    "description": "Check TMBU Bhagalpur UG CBCS & traditional Part I/II/III semester results at tmbuniv.ac.in/page/51-result and BLIS / M.Ed revised merit lists on TMBU."
   },
   {
     "id": 233,
@@ -168,7 +175,8 @@ const postsData = [
       "BTSC Staff Nurse 23/2025",
       "BTSC Dresser 21/2025",
       "btsc.bihar.gov.in"
-    ]
+    ],
+    "description": "Check Bihar Technical Service Commission (BTSC) Staff Nurse (Advt. 23/2025), Dresser (Advt. 21/2025) hold/recommendation lists and latest recruitment."
   },
   {
     "id": 232,
@@ -189,7 +197,8 @@ const postsData = [
       "UPPRPB Constable 2954 Posts",
       "uppbpb.gov.in",
       "UP Police New Vacancy 2026"
-    ]
+    ],
+    "description": "UPPRPB released UP Police Constable 2026–27 Notification for 2,954 posts (2,060 Civil Police & 894 SSF). Apply online 11 Dec 2026 to 10 Jan 2027 at."
   },
   {
     "id": 231,
@@ -210,7 +219,8 @@ const postsData = [
       "BPSC Exploration Excavation Officer",
       "BPSC Assistant Director Conservation",
       "bpsc.bihar.gov.in"
-    ]
+    ],
+    "description": "BPSC Advt. No. 27/2026 Notification Out for Exploration & Excavation Officer / Assistant Director (Conservation) under Bihar Archaeological Service."
   },
   {
     "id": 230,
@@ -231,7 +241,8 @@ const postsData = [
       "ESIC 871 Posts Medical Officer",
       "UPSC CMSE 2025 Pratibha Setu",
       "esic.gov.in"
-    ]
+    ],
+    "description": "ESIC invites applications from UPSC CMSE-2025 (Pratibha Setu) MBBS candidates for 871 Insurance Medical Officer Grade-II posts (Level-10: ₹56,100–₹1,77,500."
   },
   {
     "id": 229,
@@ -252,7 +263,8 @@ const postsData = [
       "UPSC Indian Economic Service Final Result",
       "UPSC ISS Final Merit List",
       "upsc.gov.in"
-    ]
+    ],
+    "description": "UPSC declared the Indian Economic Service (IES) & Indian Statistical Service (ISS) Examination 2026 Final Result on 8 December 2026: 48 candidates."
   },
   {
     "id": 228,
@@ -273,7 +285,8 @@ const postsData = [
       "BBOSE Matric Time Table 15 to 23 Dec",
       "BBOSE Admit Card bboseonline.com",
       "Bihar Board Open Schooling"
-    ]
+    ],
+    "description": "Bihar Board of Open Schooling (BBOSE) Class 10 December 2026 theory exams run from 15 to 23 Dec 2026 in two shifts (09:30 AM & 02:00 PM)."
   },
   {
     "id": 227,
@@ -294,7 +307,8 @@ const postsData = [
       "UPSC APFC Admit Card 2026",
       "Advt 52 2026 UPSC APFC",
       "upsc.gov.in"
-    ]
+    ],
+    "description": "UPSC EPFO Assistant Provident Fund Commissioner (APFC) Advt. 52/2026 Recruitment Test runs on 20 December 2026 (11:30 AM–1:30 PM)."
   },
   {
     "id": 226,
@@ -315,7 +329,8 @@ const postsData = [
       "SSC CHSL Exam City Slip",
       "ssc.gov.in",
       "Admit Card"
-    ]
+    ],
+    "description": "Download SSC CHSL (10+2) Tier-1 Admit Card 2026 & Exam City Slip for 2,536 LDC, JSA & DEO vacancies at ssc.gov.in."
   },
   {
     "id": 225,
@@ -336,7 +351,8 @@ const postsData = [
       "IBPS Office Assistant Call Letter",
       "CRP RRBs XV",
       "ibps.in"
-    ]
+    ],
+    "description": "Download IBPS RRB Clerk (Office Assistant Multipurpose) Prelims Call Letter 2026 (CRP RRBs-XV) for exams on 12 & 13 December 2026 at ibps.in using."
   },
   {
     "id": 224,
@@ -356,7 +372,8 @@ const postsData = [
       "BSSC Sports Trainer Postponed 2026",
       "BSSC Advt 08/25 Notice",
       "bssc.bihar.gov.in"
-    ]
+    ],
+    "description": "Bihar Staff Selection Commission (BSSC) officially postponed the Sports Trainer (Advt. No. 08/25) CBT exam scheduled for 15 December 2026 in Patna."
   },
   {
     "id": 223,
@@ -377,7 +394,8 @@ const postsData = [
       "BPSC Advt 26/2026",
       "bpsc.bihar.gov.in",
       "Bihar Jobs"
-    ]
+    ],
+    "description": "BPSC District Arts and Culture Officer Recruitment 2026 (Advt. No. 26/2026) under Bihar Art, Culture & Youth Department."
   },
   {
     "id": 222,
@@ -398,7 +416,8 @@ const postsData = [
       "IBPS 2026",
       "Result",
       "All India Exams"
-    ]
+    ],
+    "description": "IBPS SO XVI Mains Result 2026 – Out — Verified IBPS (All India) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 221,
@@ -420,7 +439,8 @@ const postsData = [
       "BPSC TRE 4.0 Syllabus",
       "33320 Teacher Posts Bihar",
       "bpsc.bihar.gov.in"
-    ]
+    ],
+    "description": "BPSC TRE 4.0 Exam Date 2027 latest update (Advt. 15/2026 — 33,320 Teacher Posts): Expected exam window (Jan 2027+), 150-MCQ exam pattern (No Negative."
   },
   {
     "id": 220,
@@ -441,7 +461,8 @@ const postsData = [
       "ICG AC 170 Posts 2026",
       "joinindiancoastguard.cdac.in",
       "Latest Jobs"
-    ]
+    ],
+    "description": "Indian Coast Guard (ICG) Assistant Commandant 01/2028 Batch Online Form 2026 for 170 Posts (General Duty & Technical)."
   },
   {
     "id": 219,
@@ -462,7 +483,8 @@ const postsData = [
       "RRB CEN 05/2026 Response Sheet",
       "rrbcdg.gov.in",
       "Answer Key"
-    ]
+    ],
+    "description": "RRB Paramedical Categories (CEN 05/2026, 590 Posts) Provisional Answer Key, Question Paper & Response Sheet released on 8 December 2026."
   },
   {
     "id": 218,
@@ -483,7 +505,8 @@ const postsData = [
       "BEL PE Hall Ticket",
       "bel-india.in",
       "Admit Card"
-    ]
+    ],
+    "description": "Bharat Electronics Limited (BEL) Probationary Engineer Admit Card 2026 (Advt. 17556/HR/All-India/2026, 350 Posts) released on 8 December 2026 for CBT exam."
   },
   {
     "id": 217,
@@ -504,7 +527,8 @@ const postsData = [
       "BHEL Grade IV Hall Ticket",
       "careers.bhel.in",
       "Admit Card"
-    ]
+    ],
+    "description": "BHEL Artisan Grade-IV Admit Card 2026 (Advt. 01/2026, 660 Posts) released on 8 December 2026 for CBT exam on 11 December 2026."
   },
   {
     "id": 216,
@@ -525,7 +549,8 @@ const postsData = [
       "BSEB 2026",
       "Answer Key",
       "Bihar Exams"
-    ]
+    ],
+    "description": "Bihar STET Answer Key 2026 — Verified BSEB (Bihar) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 215,
@@ -546,7 +571,8 @@ const postsData = [
       "Cotton Corporation of India Scorecard",
       "cotcorp.org.in",
       "Result"
-    ]
+    ],
+    "description": "Cotton Corporation of India (CCI) Advt. No. DR/CCI/2026 individual CBT Scorecard & Marks PDF active at cotcorp.org.in until 31 December 2026 for Management."
   },
   {
     "id": 214,
@@ -568,7 +594,8 @@ const postsData = [
       "upessc.up.gov.in",
       "Answer Key"
     ],
-    "urgent": true
+    "urgent": true,
+    "description": "UPESSC UP Super TET 2026 (Assistant Teacher Primary, Advt. 05/2026) Provisional Answer Key out for the 3 Dec exam."
   },
   {
     "id": 213,
@@ -589,7 +616,8 @@ const postsData = [
       "UP PGT Exam City Slip",
       "upessc.up.gov.in",
       "Admit Card"
-    ]
+    ],
+    "description": "UPESSC UP PGT (Lecturer) 2026 (Advt. 06/2026) Exam City Intimation Slip out at upessc.up.gov.in; final Admit Cards release on 12 December 2026 for exams on."
   },
   {
     "id": 212,
@@ -610,7 +638,8 @@ const postsData = [
       "UKSSSC 1694 Posts",
       "sssc.uk.gov.in",
       "Latest Jobs"
-    ]
+    ],
+    "description": "UKSSSC Advt. No. 84/UKSSSC/2026 for 1,694 uniformed Group-C posts (Police Constable, Fireman, Forest Guard, Jail Warder)."
   },
   {
     "id": 211,
@@ -631,7 +660,8 @@ const postsData = [
       "NHPC GATE 2025 2026",
       "nhpcindia.com",
       "Latest Jobs"
-    ]
+    ],
+    "description": "NHPC Limited (Navratna PSU) Trainee Engineer & Trainee Officer Recruitment 2026 through GATE 2025/2026 (Civil, Electrical, Mechanical, E&C, IT)."
   },
   {
     "id": 210,
@@ -652,7 +682,8 @@ const postsData = [
       "IIITL 51 Posts Non-Teaching",
       "iiitl.ac.in",
       "Latest Jobs"
-    ]
+    ],
+    "description": "IIIT Lucknow Teaching (36 Faculty) & Non-Teaching (15 Posts: Junior Assistant, JE Civil/Electrical, Junior Technician, Registrar) Recruitment 2026."
   },
   {
     "id": 209,
@@ -673,7 +704,8 @@ const postsData = [
       "SBI 21 Posts Online Form",
       "sbi.bank.in",
       "Latest Jobs"
-    ]
+    ],
+    "description": "State Bank of India (SBI) SCO Rajbhasha Adhikari Recruitment 2026 (Advt. CRPD/SCO/2026-27/32) for 21 regular JMGS-I posts."
   },
   {
     "id": 208,
@@ -694,7 +726,8 @@ const postsData = [
       "CSIR NML 28 Posts Jamshedpur",
       "nml.res.in",
       "Latest Jobs"
-    ]
+    ],
+    "description": "CSIR-National Metallurgical Laboratory (NML) Jamshedpur Technician-1 (Group II) Recruitment 2026 (Advt. 01/2026) for 28 posts."
   },
   {
     "id": 207,
@@ -715,7 +748,8 @@ const postsData = [
       "IBPS CRP SPL XVI Scorecard",
       "ibps.in",
       "Result"
-    ]
+    ],
+    "description": "IBPS Specialist Officer (SO) Mains Result 2026 (CRP SPL-XVI) declared on 7 December 2026 for the 1 Nov Mains exam."
   },
   {
     "id": 206,
@@ -736,7 +770,8 @@ const postsData = [
       "NTA UGC NET Hall Ticket",
       "ugcnet.nta.nic.in",
       "Admit Card"
-    ]
+    ],
+    "description": "NTA UGC NET December 2026 Admit Card & Exam City Slip update (7 Dec 2026): CBT exams scheduled from 14–18 December and 21 December 2026."
   },
   {
     "id": 205,
@@ -757,7 +792,8 @@ const postsData = [
       "RPSC 2026",
       "Answer Key",
       "Rajasthan Exams"
-    ]
+    ],
+    "description": "RPSC RAS Pre Answer Key 2026 — Verified RPSC (Rajasthan) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 204,
@@ -778,7 +814,8 @@ const postsData = [
       "NLC Nurse Vacancy 56 Posts",
       "nlcindia.in Advt 09/2026",
       "Latest Jobs"
-    ]
+    ],
+    "description": "NLC India Limited (Advt. No. 09/2026) Nurse & Paramedical Staff Recruitment 2026 for 56 posts (Salary ₹25,000–₹36,000/month)."
   },
   {
     "id": 203,
@@ -799,7 +836,8 @@ const postsData = [
       "BSSC Advt 03/25 14 Dec CBT",
       "bssc.bihar.gov.in",
       "Admit Card"
-    ]
+    ],
+    "description": "Bihar Staff Selection Commission (BSSC) Field Assistant (Advt. No. 03/25) Mains CBT Exam is scheduled on 14 December 2026 in two shifts at Patna."
   },
   {
     "id": 202,
@@ -821,7 +859,8 @@ const postsData = [
       "stetqrs.cbrt.co.in",
       "Answer Key"
     ],
-    "urgent": true
+    "urgent": true,
+    "description": "BSEB Bihar STET 2026 Provisional Answer Key & Response Sheet OUT today (8 Dec 2026) for Paper 1 & Paper 2."
   },
   {
     "id": 201,
@@ -842,7 +881,8 @@ const postsData = [
       "BSF Tradesman Response Sheet",
       "rectt.bsf.gov.in",
       "Answer Key"
-    ]
+    ],
+    "description": "BSF Constable (Tradesman) Phase-2 CBT (2 December 2026) Provisional Answer Key & Response Sheet update on rectt.bsf.gov.in."
   },
   {
     "id": 200,
@@ -863,7 +903,8 @@ const postsData = [
       "IOCL 324 Posts Online Form",
       "nats.education.gov.in",
       "Latest Jobs"
-    ]
+    ],
+    "description": "Indian Oil Corporation (IOCL) Panipat Refinery Apprentice Recruitment 2026 (324 posts): Apply online 4 Dec – 20 Dec 2026 with ₹0 fee."
   },
   {
     "id": 199,
@@ -884,7 +925,8 @@ const postsData = [
       "Central Coalfields 1181 Posts",
       "apprenticeshipindia.gov.in",
       "Latest Jobs"
-    ]
+    ],
+    "description": "Central Coalfields Limited (CCL) Apprentice Recruitment 2026 (1,181 posts): Apply online 2 Dec – 22 Dec 2026 with ₹0 fee."
   },
   {
     "id": 198,
@@ -905,7 +947,8 @@ const postsData = [
       "BCECEB 2026",
       "Admission",
       "Bihar Exams"
-    ]
+    ],
+    "description": "online Counselling Portal of DCECE[PM]-2026 — Verified BCECEB (Bihar) update with official links, dates, eligibility, and notification details on BiharResult."
   },
   {
     "id": 197,
@@ -926,7 +969,8 @@ const postsData = [
       "CBSE 2026",
       "Result",
       "All India Exams"
-    ]
+    ],
+    "description": "KVS NVS Teaching & Non-Teaching Final Result 2026 – Out — Verified CBSE (All India) update with official links, dates, eligibility, and notification details o"
   },
   {
     "id": 196,
@@ -948,7 +992,8 @@ const postsData = [
       "rssb.rajasthan.gov.in",
       "Answer Key"
     ],
-    "urgent": true
+    "urgent": true,
+    "description": "Rajasthan RSSB CET 10+2 Senior Secondary Level 2026 (1–3 Dec exam): Master Question Papers uploaded on rssb.rajasthan.gov.in."
   },
   {
     "id": 195,
@@ -969,7 +1014,8 @@ const postsData = [
       "UBI Specialist Officer Shortlist PDF",
       "unionbankofindia.bank.in",
       "Result"
-    ]
+    ],
+    "description": "Union Bank of India (UBI) UBRP 2026–27 Specialist Officer (SO) Result & Interview Shortlist PDF released for 395 posts."
   },
   {
     "id": 194,
@@ -991,7 +1037,8 @@ const postsData = [
       "IBPS Clerk Mains Pattern",
       "ibps.in",
       "Admit Card"
-    ]
+    ],
+    "description": "IBPS Clerk Mains 2026 (CRP CSA-XVI) on 27 December 2026: Revised 160-question, 200-mark, 125-minute exam pattern, 0.25 negative marking & ibps.in call."
   },
   {
     "id": 193,
@@ -1012,7 +1059,8 @@ const postsData = [
       "Aabkari Sipahi PET 2026",
       "upsssc.gov.in",
       "Admit Card"
-    ]
+    ],
+    "description": "UPSSSC Excise Constable (Aabkari Sipahi) PET/PST Admit Card 2026 released on upsssc.gov.in. Physical test on 7 & 8 December 2026 in Lucknow (Shift 1: 7 AM."
   },
   {
     "id": 192,
@@ -1033,7 +1081,8 @@ const postsData = [
       "Railway Scouts Guides Quota",
       "rrcpryj.org",
       "Latest Jobs"
-    ]
+    ],
+    "description": "Railway RRC North Central Railway (NCR) Prayagraj Group C & D Scouts & Guides Quota Recruitment 2026 (Advt S&GQ/03/2026): Apply online at rrcpryj.org till."
   },
   {
     "id": 191,
@@ -1054,7 +1103,8 @@ const postsData = [
       "National Seeds Corporation 177 Posts",
       "indiaseeds.com",
       "Latest Jobs"
-    ]
+    ],
+    "description": "NSCL National Seeds Corporation Recruitment 2026 (177 posts, Advt RECTT/2/NSC/2026): Apply online 9 Dec 2026 – 8 Jan 2027 at indiaseeds.com."
   },
   {
     "id": 190,
@@ -1077,7 +1127,8 @@ const postsData = [
       "SSC MTS 2027",
       "SSC GD 2027",
       "ssc.gov.in"
-    ]
+    ],
+    "description": "SSC Exam Calendar 2027 complete guide in Hindi & English: SSC CGL, CHSL, MTS, GD Constable & CPO exam windows, 10th/12th/Graduate eligibility."
   },
   {
     "id": 189,
@@ -1099,7 +1150,8 @@ const postsData = [
       "NEET 2027 Exam Pattern",
       "neet.nta.nic.in",
       "Admission"
-    ]
+    ],
+    "description": "NTA NEET UG 2027 complete guide in Hindi & English: 180 MCQs, 720 marks (+4/-1 marking), 17-year minimum age (no upper limit)."
   },
   {
     "id": 188,
@@ -1121,7 +1173,8 @@ const postsData = [
       "Bihar Board",
       "Bihar Result",
       "Admit Card"
-    ]
+    ],
+    "description": "Bihar Board (BSEB) Class 10th Matric & 12th Inter 2027 Official Exam Schedule & Final Admit Card Dates: Inter Practical 11–21 Jan, Theory 1–12 Feb."
   },
   {
     "id": 187,
@@ -1143,7 +1196,8 @@ const postsData = [
       "rbi.org.in",
       "Banking Jobs",
       "Latest Jobs"
-    ]
+    ],
+    "description": "Reserve Bank of India (RBI) Officers Grade 'A' (General) Recruitment 2026 (40 posts): Apply online at rbi.org.in by 24 December 2026 (6 PM)."
   },
   {
     "id": 186,
@@ -1165,7 +1219,8 @@ const postsData = [
       "9195 Posts",
       "rect.crpf.gov.in",
       "Admit Card"
-    ]
+    ],
+    "description": "CRPF Constable Technical, Tradesmen & Pioneer PET/PST Admit Card 2026 released for 9,195 posts. Physical tests from 14 Dec 2026 to 13 Jan 2027."
   },
   {
     "id": 185,
@@ -1187,7 +1242,8 @@ const postsData = [
       "UPPRPB 1668 Posts",
       "uppbpb.gov.in",
       "Latest Jobs"
-    ]
+    ],
+    "description": "UPPRPB UP Police Sub Inspector (SI) & Platoon Commander Recruitment 2026 (1,668 posts): Online form starts 5 December 2026 till 4 January 2027."
   },
   {
     "id": 184,
@@ -1208,7 +1264,8 @@ const postsData = [
       "CISF 2026",
       "Admit Card",
       "All India Exams"
-    ]
+    ],
+    "description": "CISF ASI Paramedical Staff Exam Date 2026 — Verified ARMY (All India) update with official links, dates, eligibility, and notification details on BiharResult."
   },
   {
     "id": 183,
@@ -1230,7 +1287,8 @@ const postsData = [
       "NDA Negative Marking",
       "UPSC",
       "All India Exams"
-    ]
+    ],
+    "description": "Complete UPSC NDA & NA (I) 2027 syllabus, Mathematics (300) & GAT (600) exam pattern, 1/3 negative marking, 5-day SSB interview (900 marks)."
   },
   {
     "id": 182,
@@ -1252,7 +1310,8 @@ const postsData = [
       "CTET Qualifying Marks",
       "CBSE",
       "Admit Card"
-    ]
+    ],
+    "description": "CBSE CTET December 2026 exam on 12 & 13 December 2026: Paper 2 (9:30 AM) & Paper 1 (2:30 PM) shift timings, admit card download on ctet.nic.in."
   },
   {
     "id": 181,
@@ -1274,7 +1333,8 @@ const postsData = [
       "UPTET Passing Marks",
       "Uttar Pradesh",
       "Latest Jobs"
-    ]
+    ],
+    "description": "Complete UPTET 2026 syllabus and exam pattern for Paper 1 (Classes 1–5) & Paper 2 (Classes 6–8): 150 MCQs, 150 marks, zero negative marking."
   },
   {
     "id": 180,
@@ -1296,7 +1356,8 @@ const postsData = [
       "Bihar Board Dummy Admit Card Correction Kaise Kare",
       "Bihar Board",
       "Bihar Result"
-    ]
+    ],
+    "description": "Bihar Board (BSEB) Class 10th Matric & 12th Inter Exam 2027 guide: Official model paper download steps on biharboardonline.bihar.gov.in."
   },
   {
     "id": 179,
@@ -1318,7 +1379,8 @@ const postsData = [
       "BPSC AEDO 935 Posts",
       "BPSC",
       "Bihar Result"
-    ]
+    ],
+    "description": "BPSC AEDO Recruitment 2026 (935 Posts, Advt. No. 16/2026): Complete Prelims & Mains syllabus, 3-paper objective pattern, 1/3 negative marking."
   },
   {
     "id": 178,
@@ -1340,7 +1402,8 @@ const postsData = [
       "Bihar DElEd Form Kaise Bhare",
       "Bihar Board",
       "Admission"
-    ]
+    ],
+    "description": "Complete Bihar D.El.Ed. Joint Entrance Exam 2027 syllabus, 120-question CBT exam pattern, zero negative marking, 35%/30% qualifying marks."
   },
   {
     "id": 177,
@@ -1361,7 +1424,8 @@ const postsData = [
       "OFFICIAL 2026",
       "Latest Jobs",
       "All India Exams"
-    ]
+    ],
+    "description": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination — Verified OFFICIAL (All India) update with official links, dates,"
   },
   {
     "id": 176,
@@ -1383,7 +1447,8 @@ const postsData = [
       "7500 Posts",
       "esb.mp.gov.in",
       "Admit Card"
-    ]
+    ],
+    "description": "MPESB has released the MP Police Constable GD Admit Card 2026 for 7,500 posts. Exam starts 9 December 2026 onwards."
   },
   {
     "id": 175,
@@ -1405,7 +1470,8 @@ const postsData = [
       "sso.rajasthan.gov.in",
       "rpsc.rajasthan.gov.in",
       "Admit Card"
-    ]
+    ],
+    "description": "RPSC RAS Prelims Admit Card 2026 released on 3 December 2026. Exam on 6 December 2026 (12:00 PM – 3:00 PM, gate closes 11:00 AM)."
   },
   {
     "id": 174,
@@ -1427,7 +1493,8 @@ const postsData = [
       "uppsc.up.nic.in",
       "UPPSC Exam 6 December 2026",
       "Admit Card"
-    ]
+    ],
+    "description": "UPPSC PCS Prelims 2026 Admit Card is live on uppsc.up.nic.in. Exam on 6 December 2026 across all 75 UP districts in two shifts (9:30 AM & 2:30 PM)."
   },
   {
     "id": 173,
@@ -1450,7 +1517,8 @@ const postsData = [
       "Bihar Result",
       "Admission"
     ],
-    "urgent": false
+    "urgent": false,
+    "description": "BSEB Bihar D.El.Ed. Joint Entrance Exam 2027 (Session 2027–29) online form is open from 1 to 10 December 2026."
   },
   {
     "id": 172,
@@ -1474,7 +1542,8 @@ const postsData = [
       "Swami Vivekananda Yuva Sashaktikaran Yojana",
       "Sarkari Yojana",
       "Uttar Pradesh"
-    ]
+    ],
+    "description": "UP Free Tablet / Smartphone Yojana 2026 (Swami Vivekananda Yuva Sashaktikaran Yojana): Complete DigiShakti portal guide, eligibility, documents."
   },
   {
     "id": 171,
@@ -1495,7 +1564,8 @@ const postsData = [
       "JEECUP 2026",
       "Admission",
       "Uttar Pradesh Exams"
-    ]
+    ],
+    "description": "UP Polytechnic JEECUP 2027 Online Form — Verified JEECUP (Uttar Pradesh) update with official links, dates, eligibility, and notification details on BiharResu"
   },
   {
     "id": 170,
@@ -1516,7 +1586,8 @@ const postsData = [
       "UPSC 2026",
       "Latest Jobs",
       "All India Exams"
-    ]
+    ],
+    "description": "UPSC NDA / NA-I Online Form 2027 – Start — Verified UPSC (All India) update with official links, dates, eligibility, and notification details on BiharResult.L"
   },
   {
     "id": 169,
@@ -1537,7 +1608,8 @@ const postsData = [
       "UPSC 2026",
       "Latest Jobs",
       "All India Exams"
-    ]
+    ],
+    "description": "UPSC CDS-I Online Form 2027 – Start — Verified UPSC (All India) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 168,
@@ -1558,7 +1630,8 @@ const postsData = [
       "NTA 2026",
       "Admit Card",
       "All India Exams"
-    ]
+    ],
+    "description": "NTA SWAYAM Admit Card 2026 — Verified NTA (All India) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 167,
@@ -1579,7 +1652,8 @@ const postsData = [
       "HSSC 2026",
       "Admit Card",
       "Haryana Exams"
-    ]
+    ],
+    "description": "HSSC CET Group D Exam Date 2026 — Verified HSSC (Haryana) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 166,
@@ -1600,7 +1674,8 @@ const postsData = [
       "HSSC 2026",
       "Admit Card",
       "Haryana Exams"
-    ]
+    ],
+    "description": "HSSC Stenographer Skill Test Notice 2026 — Verified HSSC (Haryana) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 165,
@@ -1621,7 +1696,8 @@ const postsData = [
       "SCI 2026",
       "Admit Card",
       "All India Exams"
-    ]
+    ],
+    "description": "Supreme Court SCI Court Master Admit Card 2026 — Verified SCI (All India) update with official links, dates, eligibility, and notification details on BiharRes"
   },
   {
     "id": 164,
@@ -1642,7 +1718,8 @@ const postsData = [
       "SCI 2026",
       "Admit Card",
       "All India Exams"
-    ]
+    ],
+    "description": "Supreme Court SPA Admit Card 2026 — Verified SCI (All India) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 163,
@@ -1663,7 +1740,8 @@ const postsData = [
       "UKSSSC 2026",
       "Admit Card",
       "Uttarakhand Exams"
-    ]
+    ],
+    "description": "UKSSSC Group C Scaler Admit Card 2026 — Verified UKSSSC (Uttarakhand) update with official links, dates, eligibility, and notification details on BiharResult."
   },
   {
     "id": 162,
@@ -1684,7 +1762,8 @@ const postsData = [
       "SBI 2026",
       "Result",
       "All India Exams"
-    ]
+    ],
+    "description": "SBI Junior Associates Clerk Backlog Mains Result 2026 — Verified SBI (All India) update with official links, dates, eligibility, and notification details on B"
   },
   {
     "id": 161,
@@ -1705,7 +1784,8 @@ const postsData = [
       "SBI 2026",
       "Result",
       "All India Exams"
-    ]
+    ],
+    "description": "SBI Bank Clerk 2nd Waiting List Result 2026 — Verified SBI (All India) update with official links, dates, eligibility, and notification details on BiharResult"
   },
   {
     "id": 160,
@@ -1726,7 +1806,8 @@ const postsData = [
       "RPSC 2026",
       "Result",
       "Rajasthan Exams"
-    ]
+    ],
+    "description": "RPSC School Lecturer PGT (Math) Result 2026 – Updated — Verified RPSC (Rajasthan) update with official links, dates, eligibility, and notification details on"
   },
   {
     "id": 159,
@@ -1747,7 +1828,8 @@ const postsData = [
       "BSEB 2026",
       "Result",
       "Bihar Exams"
-    ]
+    ],
+    "description": "SAV Bihar Class 6 Pre Result 2027 — Verified BSEB (Bihar) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 158,
@@ -1768,7 +1850,8 @@ const postsData = [
       "CCI 2026",
       "Result",
       "All India Exams"
-    ]
+    ],
+    "description": "CCI Various Post Score Card 2026 — Verified CCI (All India) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 157,
@@ -1789,7 +1872,8 @@ const postsData = [
       "UPSC 2026",
       "Result",
       "All India Exams"
-    ]
+    ],
+    "description": "UPSC Engineering Services Reserve List 2026 — Verified UPSC (All India) update with official links, dates, eligibility, and notification details on BiharResul"
   },
   {
     "id": 156,
@@ -1810,7 +1894,8 @@ const postsData = [
       "IBPS 2026",
       "Result",
       "All India Exams"
-    ]
+    ],
+    "description": "IBPS Clerk (CSA) 16th Pre Result 2026 — Verified IBPS (All India) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": "154",
@@ -1831,7 +1916,8 @@ const postsData = [
       "OFFICIAL 2026",
       "Result",
       "All India Exams"
-    ]
+    ],
+    "description": "Results : Prosecution Officer (Preliminary) Competitive Examination. (Advt. No. 13/2026) — Verified OFFICIAL (All India) update with official portal link, key"
   },
   {
     "id": "155",
@@ -1852,7 +1938,8 @@ const postsData = [
       "OFFICIAL 2026",
       "Result",
       "All India Exams"
-    ]
+    ],
+    "description": "Final Results : District Statistical Officer/Assistant Director Competitive Examination. — Verified OFFICIAL (All India) update with official portal link, key"
   },
   {
     "id": 152,
@@ -1873,7 +1960,8 @@ const postsData = [
       "SSC 2026",
       "Latest Jobs",
       "All India Exams"
-    ]
+    ],
+    "description": "UKSSSC Draughtsman & Other Post Online Form 2026 — Verified UKSSSC (Uttarakhand) update with official links, dates, eligibility."
   },
   {
     "id": 151,
@@ -1894,7 +1982,8 @@ const postsData = [
       "RRB 2026",
       "Latest Jobs",
       "All India Exams"
-    ]
+    ],
+    "description": "Railway RRB Station Master Correction / Edit Form 2026 — Verified RRB (All India) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 150,
@@ -1915,7 +2004,8 @@ const postsData = [
       "BPSSC 2026",
       "Answer Key",
       "Bihar Exams"
-    ]
+    ],
+    "description": "MPESB Subedar Steno, ASI Answer Key 2026 — Verified BPSSC (Bihar) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 149,
@@ -1936,7 +2026,8 @@ const postsData = [
       "IBPS 2026",
       "Result",
       "All India Exams"
-    ]
+    ],
+    "description": "IBPS CRP PO MT XVI Mains Score Card 2026 – Out — Verified IBPS (All India) update with official links, dates, eligibility, and notification details on BiharRe"
   },
   {
     "id": 148,
@@ -1957,7 +2048,8 @@ const postsData = [
       "ARMY 2026",
       "Result",
       "All India Exams"
-    ]
+    ],
+    "description": "Indian Army Agniveer CEE Final Result 2026 – Out — Verified ARMY (All India) update with official links, dates, eligibility, and notification details on Bihar"
   },
   {
     "id": 147,
@@ -1978,7 +2070,8 @@ const postsData = [
       "SSC 2026",
       "Result",
       "All India Exams"
-    ]
+    ],
+    "description": "UP Special TET E-Certificate 2026 – Out — Verified UPESSC (Uttar Pradesh) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 146,
@@ -1999,7 +2092,8 @@ const postsData = [
       "IBPS 2026",
       "Result",
       "All India Exams"
-    ]
+    ],
+    "description": "UPCISB UP Cooperative Bank Various Post Mains Result 2026 — Verified IBPS (All India) update with official links, dates, eligibility."
   },
   {
     "id": 145,
@@ -2020,7 +2114,8 @@ const postsData = [
       "NTA 2026",
       "Admission",
       "All India Exams"
-    ]
+    ],
+    "description": "NTA AISSEE 2027 Online Form — Verified NTA (All India) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 144,
@@ -2041,7 +2136,8 @@ const postsData = [
       "NTA 2026",
       "Admission",
       "All India Exams"
-    ]
+    ],
+    "description": "NTA NIFTEE Online Form 2027 — Verified NTA (All India) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 143,
@@ -2062,7 +2158,8 @@ const postsData = [
       "NTA 2026",
       "Admission",
       "All India Exams"
-    ]
+    ],
+    "description": "NTA CMAT 2027 Online Form — Verified NTA (All India) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 142,
@@ -2083,7 +2180,8 @@ const postsData = [
       "NTA 2026",
       "Admission",
       "All India Exams"
-    ]
+    ],
+    "description": "NTA JEE Mains Session I Correction / Edit Form 2027 — Verified NTA (All India) update with official links, dates, eligibility, and notification details on Bih"
   },
   {
     "id": 141,
@@ -2104,7 +2202,8 @@ const postsData = [
       "e-Shram Card 2026",
       "pmaymis.gov.in",
       "eshram.gov.in"
-    ]
+    ],
+    "description": "Official guide to PM Awas Yojana Urban (pmaymis.gov.in) & e-Shram Unorganized Worker Card (eshram.gov.in): eligibility, documents."
   },
   {
     "id": 140,
@@ -2125,7 +2224,8 @@ const postsData = [
       "pmvishwakarma.gov.in",
       "PM Vishwakarma 18 Trades",
       "Toolkit Incentive 15000"
-    ]
+    ],
+    "description": "PM Vishwakarma Scheme official guide (pmvishwakarma.gov.in): 18 eligible trades, free skill training stipend, ₹15,000 e-voucher toolkit & collateral-free."
   },
   {
     "id": 139,
@@ -2146,7 +2246,8 @@ const postsData = [
       "PMJAY Beneficiary Portal",
       "beneficiary.nha.gov.in",
       "70 Plus Ayushman Card"
-    ]
+    ],
+    "description": "Check Ayushman Bharat PM-JAY eligibility, Vaya Vandana Senior Citizen (70+) card registration & Ayushman Card download on beneficiary.nha.gov.in."
   },
   {
     "id": 138,
@@ -2167,7 +2268,8 @@ const postsData = [
       "pmkisan.gov.in",
       "PM Kisan Beneficiary Status",
       "PM Kisan eKYC"
-    ]
+    ],
+    "description": "PM-KISAN official portal guide (pmkisan.gov.in): ₹6,000 yearly farmer income support, mandatory e-KYC, land seeding."
   },
   {
     "id": 137,
@@ -2188,7 +2290,8 @@ const postsData = [
       "udyami.bihar.gov.in",
       "Bihar 10 Lakh Business Loan",
       "MMUY Bihar"
-    ]
+    ],
+    "description": "Bihar Mukhyamantri Udyami Yojana (MMUY) 2026: eligibility for SC/ST, EBC, Women & Youth, ₹5 Lakh subsidy + ₹5 Lakh loan, documents & udyami.bihar.gov.in link."
   },
   {
     "id": 136,
@@ -2209,7 +2312,8 @@ const postsData = [
       "7nishchay-yuvaupmission.bihar.gov.in",
       "Bihar 4 Lakh Education Loan",
       "BSCC Apply Online"
-    ]
+    ],
+    "description": "Bihar Student Credit Card Yojana (7 Nishchay) official guide: education loan up to ₹4 Lakh for 12th pass students, age limit."
   },
   {
     "id": 135,
@@ -2230,7 +2334,8 @@ const postsData = [
       "scholarship.up.gov.in",
       "UP Pre Matric Post Matric Scholarship",
       "UP Scholarship Status"
-    ]
+    ],
+    "description": "Uttar Pradesh Scholarship 2026–27 official guide on scholarship.up.gov.in: Pre-Matric (Class 9–10), Post-Matric (11–12 & UG/PG), OTR."
   },
   {
     "id": 134,
@@ -2251,7 +2356,8 @@ const postsData = [
       "Mukhyamantri Kanya Utthan Yojana 2026",
       "Bihar Board 10th 12th Scholarship",
       "medhasoft.bihar.gov.in"
-    ]
+    ],
+    "description": "Complete guide to Bihar MedhaSoft Matric (₹10,000), Inter Kanya Utthan (₹25,000) & Graduation (₹50,000) incentives: eligibility."
   },
   {
     "id": 133,
@@ -2272,7 +2378,8 @@ const postsData = [
       "PMS Bihar Online Apply",
       "pmsonline.bihar.gov.in",
       "SC ST BC EBC Bihar Scholarship"
-    ]
+    ],
+    "description": "Bihar Post Matric Scholarship (PMS) 2026–27 guide for SC, ST, BC & EBC students: eligibility, required certificates."
   },
   {
     "id": 132,
@@ -2293,7 +2400,8 @@ const postsData = [
       "National Scholarship Portal OTR",
       "scholarships.gov.in",
       "Central Sector Scholarship"
-    ]
+    ],
+    "description": "Apply for Central Sector, Pre-Matric, Post-Matric, UGC & AICTE scholarships on scholarships.gov.in with One-Time Registration (OTR), eligibility & documents."
   },
   {
     "id": 131,
@@ -2314,7 +2422,8 @@ const postsData = [
       "SSC 2026",
       "Admit Card",
       "All India Exams"
-    ]
+    ],
+    "description": "UPSSSC Livestock Extension Officer Mains Exam Fee Payment 2026 — Verified UPSSSC (Uttar Pradesh) update with official links, dates, eligibility."
   },
   {
     "id": 130,
@@ -2335,7 +2444,8 @@ const postsData = [
       "SSC 2026",
       "Admit Card",
       "All India Exams"
-    ]
+    ],
+    "description": "UPSSSC Veterinary Pharmacist Mains Exam Fee Payment 2026 — Verified UPSSSC (Uttar Pradesh) update with official links, dates, eligibility."
   },
   {
     "id": 129,
@@ -2356,7 +2466,8 @@ const postsData = [
       "SSC 2026",
       "Admit Card",
       "All India Exams"
-    ]
+    ],
+    "description": "UPSSSC Vidhan Bhawan Guard / Fire Guard Mains Exam Fee Payment 2026 — Verified UPSSSC (Uttar Pradesh) update with official links, dates, eligibility."
   },
   {
     "id": 128,
@@ -2377,7 +2488,8 @@ const postsData = [
       "SSC 2026",
       "Admit Card",
       "All India Exams"
-    ]
+    ],
+    "description": "UPSSSC Auditor / Assistant Accountant Mains Exam Fee Payment 2026 — Verified UPSSSC (Uttar Pradesh) update with official links, dates, eligibility."
   },
   {
     "id": 127,
@@ -2398,7 +2510,8 @@ const postsData = [
       "RRB 2026",
       "Admit Card",
       "All India Exams"
-    ]
+    ],
+    "description": "RRB NTPC 10+2 UG Exam Date 2026 — Verified RRB (All India) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 126,
@@ -2419,7 +2532,8 @@ const postsData = [
       "RRB 2026",
       "Admit Card",
       "All India Exams"
-    ]
+    ],
+    "description": "RRB NTPC Graduate Level Exam Date 2026 — Verified RRB (All India) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 125,
@@ -2440,7 +2554,8 @@ const postsData = [
       "BPSC 2026",
       "Latest Jobs",
       "Bihar Exams"
-    ]
+    ],
+    "description": "BPSC AGEQD Online Form 2026 — Verified BPSC (Bihar) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 124,
@@ -2461,7 +2576,8 @@ const postsData = [
       "UPSC 2026",
       "Syllabus",
       "All India Exams"
-    ]
+    ],
+    "description": "Railway RRB Isolated Categories Online Form 2026 — Verified UPSC (All India) update with official links, dates, eligibility, and notification details on Bihar"
   },
   {
     "id": 123,
@@ -2482,7 +2598,8 @@ const postsData = [
       "SSC 2026",
       "Latest Jobs",
       "All India Exams"
-    ]
+    ],
+    "description": "UPTET Exam 2027 Online Form — Verified UPESSC (Uttar Pradesh) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 122,
@@ -2503,7 +2620,8 @@ const postsData = [
       "RBI 2026",
       "Latest Jobs",
       "All India Exams"
-    ]
+    ],
+    "description": "RBI Bank Officer Grade-A Online Form 2026 — Verified RBI (All India) update with official links, dates, eligibility, and notification details on BiharResult.L"
   },
   {
     "id": 121,
@@ -2524,7 +2642,8 @@ const postsData = [
       "RRB 2026",
       "Latest Jobs",
       "All India Exams"
-    ]
+    ],
+    "description": "Railway RRC CR Apprentice Online Form 2026 (2861 Posts) — Verified RRB (All India) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 120,
@@ -2545,7 +2664,8 @@ const postsData = [
       "SSC 2026",
       "Admit Card",
       "All India Exams"
-    ]
+    ],
+    "description": "UPESSC UP Primary Teacher Admit Card 2026 — Verified UPESSC (Uttar Pradesh) update with official links, dates, eligibility."
   },
   {
     "id": 119,
@@ -2566,7 +2686,8 @@ const postsData = [
       "SSC 2026",
       "Admit Card",
       "All India Exams"
-    ]
+    ],
+    "description": "SSC CHSL 10+2 Tier-I Admit Card 2026 — Verified SSC (All India) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 118,
@@ -2587,7 +2708,8 @@ const postsData = [
       "SSB 2026",
       "Admit Card",
       "All India Exams"
-    ]
+    ],
+    "description": "SSB HC (Ministerial) 2020 DV Admit Card — Verified SSB (All India) update with official links, dates, eligibility, and notification details."
   },
   {
     "id": 117,
@@ -2608,7 +2730,8 @@ const postsData = [
       "NTA 2026",
       "Admission",
       "All India Exams"
-    ]
+    ],
+    "description": "Common University Entrance Test-UG (CUET-UG) — Verified NTA (All India) update with official portal link, key highlights, dates checklist, and step-by-step in"
   },
   {
     "id": 116,
@@ -2629,7 +2752,8 @@ const postsData = [
       "BPSC 2026",
       "Latest Jobs",
       "Bihar Exams"
-    ]
+    ],
+    "description": "Important Notice: Regarding Introduction of 5th Answer Option ‘E’ in MCQ based examinations — Verified BPSC (Bihar) update with official portal link, key high"
   },
   {
     "id": 115,
@@ -2651,7 +2775,8 @@ const postsData = [
       "UPSC NDA 1 2027",
       "UPSC CDS 1 2027",
       "upsc.gov.in"
-    ]
+    ],
+    "description": "Official UPSC Annual Exam Calendar 2027 released at upsc.gov.in: NDA I notification 1 Dec 2026, CDS I 9 Dec 2026, Civil Services (CSE) Prelims 23 May 2027."
   },
   {
     "id": 114,
@@ -2672,7 +2797,8 @@ const postsData = [
       "CTET Exam City Slip 2026",
       "CTET Admit Card 2026",
       "ctet.nic.in"
-    ]
+    ],
+    "description": "CBSE has released the CTET December 2026 (22nd Edition) Advance Exam City Intimation Slip on 27 November 2026 at ctet.nic.in."
   },
   {
     "id": 113,
@@ -2694,7 +2820,8 @@ const postsData = [
       "IBPS Clerk Mains 2026",
       "IBPS PO 2026",
       "ibps.in"
-    ]
+    ],
+    "description": "Official IBPS Tentative Exam Calendar 2026–27 from ibps.in: RRB Office Assistant Prelims (6, 12, 13 Dec 2026), RRB Scale I Mains & Scale II/III (20 Dec)."
   },
   {
     "id": 112,
@@ -2715,7 +2842,8 @@ const postsData = [
       "NTA JEE Main 2027",
       "jeemain.nta.nic.in",
       "JEE Main Admit Card 2027"
-    ]
+    ],
+    "description": "NTA JEE Main 2027 Session 1 registration closed on 26 November 2026. Check CBT exam window (late January 2027), shift timings, city slip updates."
   },
   {
     "id": 111,
@@ -2736,7 +2864,8 @@ const postsData = [
       "CBSE Class 10 Exam Date 2027",
       "CBSE Class 12 Exam Date 2027",
       "cbse.gov.in"
-    ]
+    ],
+    "description": "CBSE released the official Class 10 and Class 12 Board Exam Date Sheet 2027 on 6 November 2026 at cbse.gov.in. Exams begin 16 February 2027 at 10:30 AM IST."
   },
   {
     "id": 110,
@@ -2757,7 +2886,8 @@ const postsData = [
       "RRB CEN 03/2026",
       "RRB Response Sheet 2026",
       "Railway Section Controller 119 posts"
-    ]
+    ],
+    "description": "RRB Section Controller CEN 03/2026 Answer Key and Response Sheet released for 119 Pay Level-6 posts. Check CBT exam dates (12–13 October 2026)."
   },
   {
     "id": 109,
@@ -2778,7 +2908,8 @@ const postsData = [
       "SSC CGL Tier 1 Exam Date 2026",
       "SSC CGL Exam City Slip",
       "ssc.gov.in admit card"
-    ]
+    ],
+    "description": "SSC CGL 2026 Tier-I Admit Card and Exam City Slip released at ssc.gov.in for 12,256 posts. Check Tier-I exam dates (30 September to 30 October 2026)."
   },
   {
     "id": 108,
@@ -2799,7 +2930,8 @@ const postsData = [
       "Bihar Teacher Recruitment 2026",
       "BPSC Advertisement 15/2026",
       "TRE 4.0 vacancy"
-    ]
+    ],
+    "description": "BPSC TRE 4.0 Recruitment 2026 (Advt. 15/2026): 33,320 teacher posts for Primary, Middle, Secondary and Higher Secondary levels."
   },
   {
     "id": 107,
@@ -2821,7 +2953,8 @@ const postsData = [
       "LDC Vacancy Bihar",
       "Panchayat Secretary Recruitment",
       "BSSC Advt 02/23A"
-    ]
+    ],
+    "description": "BSSC 2nd Inter Level Combined Competitive Exam 2026 (Advt. 02/23A): 24,492+ posts for LDC, Panchayat Secretary, Revenue Staff and Typist."
   },
   {
     "id": 106,
@@ -2842,7 +2975,8 @@ const postsData = [
       "BSEB DElEd 2026-28",
       "Bihar DElEd Online Form",
       "bsebdeled.com"
-    ]
+    ],
+    "description": "Bihar D.El.Ed Admission 2026-28 (BSEB): Check eligibility, minimum age (17 years), application fee (₹960 / ₹760), CBT entrance exam dates."
   },
   {
     "id": 105,
@@ -2864,7 +2998,8 @@ const postsData = [
       "2 Clerk vacancies",
       "Online deadline 20 December",
       "Hard copy deadline 15 December"
-    ]
+    ],
+    "description": "CURAJ added an ST LDC vacancy to Advertisement 7314. Check the 20 December online deadline, 15 December hard-copy deadline and official recruitment notices."
   },
   {
     "id": 104,
@@ -2885,7 +3020,8 @@ const postsData = [
       "935 AEDO posts",
       "BPSC Advt 16/2026",
       "Apply from 1 December 2026"
-    ]
+    ],
+    "description": "BPSC AEDO Recruitment 2026 (Advt. 16/2026) online form is OPEN from 1 December to 31 December 2026 for 935 Assistant Education Development Officer posts."
   },
   {
     "id": 103,
@@ -2907,7 +3043,8 @@ const postsData = [
       "Apply offline by 14 December 2026",
       "BPBCC contractual LDC",
       "INR 28,000 monthly remuneration"
-    ]
+    ],
+    "description": "BPBCC invites offline applications for 12 contractual LDC posts. Check the 14 December deadline, eligibility, experience requirement and official form."
   },
   {
     "id": 102,
@@ -2928,7 +3065,8 @@ const postsData = [
       "ECR PGT TGT Walk-in Interview",
       "DDU teacher vacancies",
       "November 2026 interview dates"
-    ]
+    ],
+    "description": "East Central Railway Inter College, DDU held PGT and TGT walk-in interviews on 26–28 November 2026. Check official railway notices for later vacancies."
   },
   {
     "id": 101,
@@ -2949,7 +3087,8 @@ const postsData = [
       "20 JSA Office Attendant Posts",
       "Bihar Secretariat Jobs",
       "JSA Vacancy 2026"
-    ]
+    ],
+    "description": "Bihar Vidhan Sabha has 15 JSA and 5 Office Attendant vacancies. Apply online by 6 December 2026; see pay, eligibility and official notices."
   },
   {
     "id": 100,
@@ -2971,7 +3110,8 @@ const postsData = [
       "Assistant Director Agriculture",
       "Assistant Controller Weights Measures",
       "BPSC jobs 2026"
-    ]
+    ],
+    "description": "BPSC has announced 147 Agriculture Department posts under Ads 17-21/2026. Check eligibility, the 15 December start, January deadlines and official notices."
   },
   {
     "id": 1,
@@ -2993,7 +3133,8 @@ const postsData = [
       "12th Result",
       "Inter Result",
       "Bihar Result"
-    ]
+    ],
+    "description": "BSEB declared the Intermediate Class 12 result on 23 March 2026. Check the official result portal with roll code and roll number."
   },
   {
     "id": 2,
@@ -3014,7 +3155,8 @@ const postsData = [
       "10th Result",
       "Matric Result",
       "BSEB"
-    ]
+    ],
+    "description": "BSEB declared the Matric Class 10 result on 29 March 2026. Use an official result portal and keep roll code and roll number ready."
   },
   {
     "id": 3,
@@ -3036,7 +3178,8 @@ const postsData = [
       "BPSC Advertisement 15/2026",
       "TRE 4.0 exam calendar",
       "BPSC exam calendar 2026"
-    ]
+    ],
+    "description": "The 20 November 2026 BPSC calendar lists 33,320 TRE 4.0 vacancies under Advertisement 15/2026, but gives no exam dates or application schedule."
   },
   {
     "id": 4,
@@ -3057,7 +3200,8 @@ const postsData = [
       "Constable",
       "Admit Card",
       "CSBC"
-    ]
+    ],
+    "description": "CSBC has multiple constable advertisements. Check the notice for your ad number; 2026 written results and selection updates are posted."
   },
   {
     "id": 5,
@@ -3078,7 +3222,8 @@ const postsData = [
       "Office Attendant",
       "Main Admit Card",
       "Bihar Admit Card"
-    ]
+    ],
+    "description": "The BSSC Office Attendant Advertisement 02/2022 admit-card link ended on 26 May 2026. Check the commission for any result or later notice."
   },
   {
     "id": 6,
@@ -3099,7 +3244,8 @@ const postsData = [
       "Admit Card",
       "BCECEB",
       "PM/PMM"
-    ]
+    ],
+    "description": "BCECEB published 2026 DCECE PE/PMM/PM admit-card and rank-card notices. Check the board for current counselling updates."
   },
   {
     "id": 7,
@@ -3120,7 +3266,8 @@ const postsData = [
       "SI Mains",
       "Admit Card",
       "Bihar Police"
-    ]
+    ],
+    "description": "BPSSC published the SI Mains result for Advertisement 05/2025 on 19 June 2026. Check the commission for PET and later-stage notices."
   },
   {
     "id": 8,
@@ -3141,7 +3288,8 @@ const postsData = [
       "Admission",
       "UG",
       "Online Form"
-    ]
+    ],
+    "description": "Bihar UG admission dates and merit lists are published by individual universities. Use the official university portal for your course and session."
   },
   {
     "id": 9,
@@ -3162,7 +3310,8 @@ const postsData = [
       "Result",
       "UG",
       "PG"
-    ]
+    ],
+    "description": "Check Patna University (PU) Result 2026–27 for UG CBCS (BA, BSc, BCom Sem 1–6), PG (MA, MSc, MCom), LLB, B.Ed, and Vocational exams online at pup.ac.in."
   },
   {
     "id": 10,
@@ -3184,7 +3333,8 @@ const postsData = [
       "STET Passing Marks Normalization",
       "BPSC TRE 4.0 STET Eligibility",
       "bsebstet.org"
-    ]
+    ],
+    "description": "Bihar STET 2026 Result Date & Scorecard latest update (8 Dec 2026): Provisional Answer Key out at bsebstet.org (objection till 12 Dec)."
   },
   {
     "id": 11,
@@ -3206,7 +3356,8 @@ const postsData = [
       "Bihar Government Jobs",
       "Apply Online Bihar Job",
       "Bihar Latest Jobs 2026"
-    ]
+    ],
+    "description": "BPSC lists 1,189 vacancies for the 72nd CCE and a tentative preliminary exam date of 17 January 2027. Applications are closed."
   },
   {
     "id": 12,
@@ -3228,7 +3379,8 @@ const postsData = [
       "Bihar Government Jobs",
       "Bihar Sarkari Naukri",
       "BPSC 72nd CCE 2026"
-    ]
+    ],
+    "description": "BPSC Advt. 12/2026 lists 173 Civil Judge posts. Applications have ended; the latest calendar gives no prelim date and says fresh direction is awaited."
   },
   {
     "id": 13,
@@ -3250,7 +3402,8 @@ const postsData = [
       "Professor Chemistry 11/2026",
       "13 Professor posts",
       "Applications closed 6 March 2026"
-    ]
+    ],
+    "description": "BPSC Ads 10/2026 and 11/2026 offered 13 professor posts in Physics and Chemistry. Applications closed on 6 March; check eligibility and official notices."
   },
   {
     "id": 14,
@@ -3272,7 +3425,8 @@ const postsData = [
       "BPSSC Advt 07/2026",
       "Bihar Police Radio Wireless Recruitment",
       "bpssc.bihar.gov.in"
-    ]
+    ],
+    "description": "BPSSC ASI Technical Advertisement 07/2026 offered 22 posts. Applications are closed; check the commission for the latest exam schedule."
   },
   {
     "id": 15,
@@ -3294,7 +3448,8 @@ const postsData = [
       "Bihar board compartmental download",
       "biharboardonline.com",
       "BSEB special examination 2026"
-    ]
+    ],
+    "description": "BSEB declared the 2026 Matric and Intermediate Special and Compartment results on 23 May. Use the official result portals to check marks."
   },
   {
     "id": 16,
@@ -3315,7 +3470,8 @@ const postsData = [
       "BCECEB DCECE PE PM PMM Admit Card",
       "DCECE 2026 exam status",
       "BCECEB counselling notices"
-    ]
+    ],
+    "description": "DCECE 2026 admit cards were available from 14 May; PE and PM/PMM exams ran on 23 and 24 May. Check BCECEB counselling notices for later updates."
   },
   {
     "id": 17,
@@ -3337,7 +3493,8 @@ const postsData = [
       "Written exam result",
       "PET postponed",
       "BPSSC Home Guard notices"
-    ]
+    ],
+    "description": "BPSSC Advt. 05/2026 has moved past applications. The written result appeared on 12 August and the PET was postponed on 7 September. Check official notices."
   },
   {
     "id": 18,
@@ -3359,7 +3516,8 @@ const postsData = [
       "BPSSC rejection list PDF",
       "Bihar Police Radio ASI Operation",
       "bpssc.bihar.gov.in"
-    ]
+    ],
+    "description": "BPSSC issued the ASI Operation invalid application list on 15 May and published the preliminary result for Advertisement 04/2026 on 12 August."
   },
   {
     "id": 19,
@@ -3381,7 +3539,8 @@ const postsData = [
       "PPU UG Sem 2 Admit Card",
       "PPU Admit Card 2026 Download",
       "PPU Semester 2 Exam Date 2026"
-    ]
+    ],
+    "description": "Download Patliputra University (PPU) UG/PG Semester 2, Semester 3 & Semester 5 Admit Cards, check exam forms and results directly at ppup.ac.in and."
   },
   {
     "id": 20,
@@ -3403,7 +3562,8 @@ const postsData = [
       "BPSSC SI Prohibition Vacancy 2026",
       "Bihar Police SI Prohibition Recruitment 2026",
       "BPSSC Prohibition SI Apply Online"
-    ]
+    ],
+    "description": "BPSSC listed invalid applications for SI Prohibition Advertisement 03/2026 on 15 May and published the prelims result on 12 August."
   },
   {
     "id": 21,
@@ -3425,7 +3585,8 @@ const postsData = [
       "NEET UG 2026 Exam Date",
       "NEET UG 2026 Apply Online",
       "NEET UG Admit Card 2026"
-    ]
+    ],
+    "description": "NTA scheduled the NEET UG 2026 re-examination for 21 June. The exam date has passed; check NTA for result and follow-up notices."
   },
   {
     "id": 22,
@@ -3447,7 +3608,8 @@ const postsData = [
       "BSSC BSO SSO Not Eligible Candidates List",
       "BSSC Statistical Officer Vacancy 2025",
       "BSSC Bihar Not Eligible List PDF"
-    ]
+    ],
+    "description": "BSSC published a not-eligible candidates list for Sub Statistical Officer / Block Statistical Officer Advertisement 01/25."
   },
   {
     "id": 23,
@@ -3469,7 +3631,8 @@ const postsData = [
       "OFSS Bihar Intimation Letter 2026",
       "OFSS Bihar 1st Cut Off 2026",
       "ofssbihar.net 11th Merit List"
-    ]
+    ],
+    "description": "OFSS issued multiple selection lists for Intermediate admission 2026–28. Check the official portal for spot-admission and vacant-seat notices."
   },
   {
     "id": 24,
@@ -3491,7 +3654,8 @@ const postsData = [
       "BCECE Senior Resident Tutor Vacancy 2026",
       "BCECEB Senior Resident Tutor Recruitment 2026",
       "Bihar Senior Resident Tutor Apply Online"
-    ]
+    ],
+    "description": "BCECEB posted the Dentistry provisional list after document verification under Advertisement 2026(II)/07 on 23 November."
   },
   {
     "id": 25,
@@ -3513,7 +3677,8 @@ const postsData = [
       "Assistant Loco Pilot Recruitment 2026",
       "RRB ALP Vacancy 11127",
       "RRB ALP Syllabus PDF 2026"
-    ]
+    ],
+    "description": "RRB CEN 01/2026 offered 11,127 Assistant Loco Pilot posts. Applications ran from 15 May to 14 June 2026 and are now closed."
   },
   {
     "id": 26,
@@ -3535,7 +3700,8 @@ const postsData = [
       "Agniveer CEE Admit Card 2026",
       "Join Indian Army Admit Card",
       "Agniveer Exam Date 2026"
-    ]
+    ],
+    "description": "The Agniveer CEE 2026 admit-card and exam window are past. Check the Indian Army recruitment portal for current rally and result notices."
   },
   {
     "id": 27,
@@ -3557,7 +3723,8 @@ const postsData = [
       "UPTET application deadline",
       "UP TET February 2027 exam",
       "UPESSC OTR"
-    ]
+    ],
+    "description": "UP TET 2026 Online Application Form (UPESSC Advt. 10/2026) is open now. Apply online by 23 December 2026 for Paper I & Paper II."
   },
   {
     "id": 28,
@@ -3579,7 +3746,8 @@ const postsData = [
       "DElEd Entrance Exam 2026",
       "Bihar DElEd Exam Date",
       "form.bsebdled.com login"
-    ]
+    ],
+    "description": "BSEB scheduled the DElEd 2026 entrance exam for 8–22 June. The exam cycle has passed; use the official portal for later notices."
   },
   {
     "id": 29,
@@ -3602,7 +3770,8 @@ const postsData = [
       "Bihar Board 12th Scrutiny Result 2026",
       "Matric Scrutiny Result 2026",
       "Intermediate Scrutiny Result 2026"
-    ]
+    ],
+    "description": "Bihar Board Scrutiny Result 2026 for Class 10th and 12th will be released soon. Download BSEB matric and intermediate scrutiny result, check result date."
   },
   {
     "id": 30,
@@ -3625,7 +3794,8 @@ const postsData = [
       "IGNOU Term End Exam Admit Card",
       "ignou.samarth.edu.in",
       "IGNOU Date Sheet June 2026"
-    ]
+    ],
+    "description": "IGNOU Hall Ticket June 2026 will be released soon for June 2026 Term End Examination. Download IGNOU TEE June admit card, check exam date."
   },
   {
     "id": 31,
@@ -3648,7 +3818,8 @@ const postsData = [
       "Bihar Board Class 10 Dummy Admit Card",
       "Bihar Board Class 12 Dummy Admit Card",
       "BSEB Dummy Registration Card 2027"
-    ]
+    ],
+    "description": "BSEB dummy admit cards are for checking candidate details before final issue. Verify access and correction dates on the official 2027 exam portal."
   },
   {
     "id": 32,
@@ -3668,7 +3839,8 @@ const postsData = [
       "Bihar Board Matric Admit Card 2026",
       "BSEB 10th Admit Card 2026",
       "Bihar Board Admit Card"
-    ]
+    ],
+    "description": "BSEB Matric admit cards for the 2026 exam were handled through schools. This is an archive; check the 2027 portal for the next session."
   },
   {
     "id": 33,
@@ -3688,7 +3860,8 @@ const postsData = [
       "Bihar DElEd Answer Key 2026",
       "BSEB DElEd Answer Key",
       "DElEd Objection Process"
-    ]
+    ],
+    "description": "The BSEB DElEd 2026 exam cycle has passed. Check the official candidate portal for answer-key, objection, and result notices."
   },
   {
     "id": 34,
@@ -3708,7 +3881,8 @@ const postsData = [
       "BPSC Combined Exam Syllabus 2026",
       "BPSC Pre Mains Syllabus",
       "BPSC Exam Pattern"
-    ]
+    ],
+    "description": "The 67th BPSC CCE is a past exam cycle. Use the official BPSC syllabus page for the current Combined Competitive Examination syllabus."
   },
   {
     "id": 35,
@@ -3728,7 +3902,8 @@ const postsData = [
       "LNMU University Notice 2026",
       "Lalit Narayan Mithila University",
       "LNMU Exam Form Result"
-    ]
+    ],
+    "description": "Check LNMU Darbhanga UG CBCS Semester results (BA/BSc/BCom Sem 5 Session 2024–28 & Sem 1–6), download admit cards and exam forms directly at lnmu.ac.in and."
   }
 ];
 

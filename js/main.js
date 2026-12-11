@@ -141,7 +141,7 @@ function isUrgentLastDate(post) {
   return /last\s*date|⚠️|अंतिम\s*तिथि/i.test(text);
 }
 
-function renderRichUpdateItem(post, showDetailLink = true) {
+function renderRichUpdateItem(post, showDetailLink = true, showDescription = false) {
   const href = escapeHtml(resolveSiteUrl(post.url));
   const title = escapeHtml(post.title);
   const badgeText = post.badge || post.status || "";
@@ -159,14 +159,18 @@ function renderRichUpdateItem(post, showDetailLink = true) {
   const org = post.shortName || post.organization ? `<span>${escapeHtml(post.shortName || post.organization)}</span>` : "";
   const updated = escapeHtml(formatUpdateValue(post.lastUpdated || post.updated || post.date));
   const detailLink = showDetailLink ? `<a class="update-detail-link" href="${href}">View Details &rarr;</a>` : "";
+  const descHtml = showDescription && post.description
+    ? `<p style="margin:0.24rem 0 0.28rem;font-size:0.84rem;line-height:1.48;color:#475569;">${escapeHtml(post.description)}</p>`
+    : "";
 
   return `
-    <li${liClass} data-status-group="${escapeHtml(statusGroup(post.status))}" data-search-text="${escapeHtml(`${post.title} ${post.organization || ""} ${post.shortName || ""} ${post.category || ""} ${post.status || ""}`.toLowerCase())}">
+    <li${liClass} data-status-group="${escapeHtml(statusGroup(post.status))}" data-search-text="${escapeHtml(`${post.title} ${post.organization || ""} ${post.shortName || ""} ${post.category || ""} ${post.status || ""} ${post.description || ""}`.toLowerCase())}">
       <div class="update-item">
         <div class="update-item-top">
           <a class="${titleClass}" href="${href}"${titleStyle}>${title}</a>
           ${status}
         </div>
+        ${descHtml}
         <div class="meta-row">
           ${org}
           <span>Updated: ${updated}</span>
@@ -395,7 +399,8 @@ function scorePostMatch(post, tokens, fullQuery) {
   const state = String(post.state || "bihar").toLowerCase();
   const status = String(post.status || "").toLowerCase();
   const keywords = Array.isArray(post.keywords) ? post.keywords.join(" ").toLowerCase() : "";
-  const haystack = `${title} ${org} ${shortName} ${category} ${state} ${status} ${keywords}`;
+  const desc = String(post.description || "").toLowerCase();
+  const haystack = `${title} ${org} ${shortName} ${category} ${state} ${status} ${keywords} ${desc}`;
 
   if (!tokens.every((t) => haystack.includes(t))) return 0;
 
@@ -407,6 +412,7 @@ function scorePostMatch(post, tokens, fullQuery) {
     if (shortName.includes(t) || org.includes(t)) score += 3;
     if (keywords.includes(t)) score += 2;
     if (category.includes(t) || state.includes(t)) score += 2;
+    if (desc.includes(t)) score += 1;
   });
   if (post.priority) score += 1;
   return score;
@@ -469,6 +475,7 @@ function setupSearch() {
           <li>
             <a href="${escapeHtml(resolveSiteUrl(post.url))}">
               <strong>${escapeHtml(post.title)}</strong>
+              ${post.description ? `<p style="margin:0.2rem 0 0.22rem;font-size:0.79rem;line-height:1.4;color:#475569;">${escapeHtml(post.description)}</p>` : ""}
               <div class="search-result-meta">
                 <span>${escapeHtml(post.state || "India")}</span>
                 <span>&bull;</span>
@@ -579,7 +586,7 @@ function setupFullSearchPage() {
       return;
     }
 
-    listNode.innerHTML = results.map((p) => renderRichUpdateItem(p, true)).join("");
+    listNode.innerHTML = results.map((p) => renderRichUpdateItem(p, true, true)).join("");
   };
 
   [input, catSelect, stateSelect, statusSelect, sortSelect].forEach((el) => {
