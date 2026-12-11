@@ -875,18 +875,36 @@ function setupFaqAccordion() {
   });
 }
 
+function setupSeamlessTicker() {
+  const ticker = document.querySelector(".ticker-content");
+  if (!ticker || ticker.dataset.seamless === "true") return;
+  const html = ticker.innerHTML.trim();
+  if (!html) return;
+  ticker.dataset.seamless = "true";
+  ticker.classList.add("is-seamless");
+  ticker.innerHTML = `<span class="ticker-track-seg">${html}</span><span class="ticker-track-seg" aria-hidden="true">${html}</span>`;
+}
+
 function setupBackToTop() {
   const btn = document.getElementById("back-to-top");
   if (!btn) return;
 
+  let ticking = false;
+  let shown = false;
+
   window.addEventListener(
     "scroll",
     () => {
-      if (window.scrollY > 350) {
-        btn.classList.add("show");
-      } else {
-        btn.classList.remove("show");
-      }
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(() => {
+        const shouldShow = window.scrollY > 350;
+        if (shouldShow !== shown) {
+          shown = shouldShow;
+          btn.classList.toggle("show", shouldShow);
+        }
+        ticking = false;
+      });
     },
     { passive: true }
   );
@@ -1122,6 +1140,7 @@ document.addEventListener("DOMContentLoaded", () => {
   setupArticleEnhancements();
   setupMenuToggle();
   setupBrandHomeNavigation();
+  setupSeamlessTicker();
   setupFaqAccordion();
   setupBackToTop();
   updateYear();

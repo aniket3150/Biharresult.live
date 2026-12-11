@@ -31,7 +31,7 @@
 }
 
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -44,6 +44,14 @@ body {
   background: var(--bg-page);
   line-height: 1.65;
   overflow-x: hidden;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeSpeed;
+}
+
+a,
+button {
+  touch-action: manipulation;
 }
 
 h1,
@@ -1869,9 +1877,10 @@ footer a:hover {
   position: sticky;
   top: 0;
   z-index: 95;
-  background: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(10px);
-  box-shadow: 0 2px 12px rgba(7, 29, 58, 0.08);
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(7, 29, 58, 0.08);
+  transform: translate3d(0, 0, 0);
+  contain: layout style;
 }
 
 @media (min-width: 900px) {
@@ -1910,11 +1919,17 @@ footer a:hover {
 .category-panel {
   border-radius: var(--radius-md);
   box-shadow: 0 2px 10px rgba(11, 42, 82, 0.05);
-  transition: box-shadow 0.18s ease, transform 0.18s ease;
+  contain: layout style;
 }
 
-.category-panel:hover {
-  box-shadow: 0 8px 22px rgba(11, 42, 82, 0.1);
+@media (hover: hover) and (pointer: fine) {
+  .category-panel {
+    transition: box-shadow 0.16s ease;
+  }
+
+  .category-panel:hover {
+    box-shadow: 0 8px 22px rgba(11, 42, 82, 0.1);
+  }
 }
 
 .notice-panel {
@@ -1955,20 +1970,22 @@ footer a:hover {
 }
 
 .updates-list li {
-  transition: background-color 0.14s ease, padding-left 0.14s ease;
+  transition: background-color 0.14s ease;
   border-radius: 6px;
 }
 
-.updates-list li:hover {
-  background: #f8fbff;
+@media (hover: hover) and (pointer: fine) {
+  .updates-list li:hover {
+    background: #f8fbff;
+  }
+
+  .category-panel-list li:hover {
+    background: #f8fafc;
+  }
 }
 
 .category-panel-list li {
   transition: background-color 0.14s ease;
-}
-
-.category-panel-list li:hover {
-  background: #f8fafc;
 }
 
 .post-header h2 {
@@ -2242,13 +2259,14 @@ body {
 .updates-list li {
   border-left: 3px solid transparent;
   padding-left: 0.35rem;
-  transition: background-color 0.14s ease, border-left-color 0.14s ease, padding-left 0.14s ease;
+  transition: background-color 0.14s ease, border-left-color 0.14s ease;
 }
 
-.updates-list li:hover {
-  border-left-color: var(--brand-blue);
-  padding-left: 0.6rem;
-  background: #f8fbff;
+@media (hover: hover) and (pointer: fine) {
+  .updates-list li:hover {
+    border-left-color: var(--brand-blue);
+    background: #f8fbff;
+  }
 }
 
 @media (max-width: 1024px) {
@@ -3019,21 +3037,16 @@ a.urgent-last-date-link:hover {
 }
 
 /* ==============================================================================
-   Eye-Catchy High-Authority Exam Portal Polish (Live Pulse, Ticker, Gradient Headers)
+   Eye-Catchy High-Authority Exam Portal Polish (GPU-Composited 60FPS Smooth)
    ============================================================================== */
 @keyframes brLivePulse {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.75); }
-  60% { box-shadow: 0 0 0 6px rgba(74, 222, 128, 0); }
-}
-
-@keyframes brUrgentGlow {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.45); }
-  55% { box-shadow: 0 0 0 4px rgba(220, 38, 38, 0); }
+  0%, 100% { opacity: 1; transform: scale3d(1, 1, 1); }
+  50% { opacity: 0.45; transform: scale3d(0.84, 0.84, 1); }
 }
 
 @keyframes brTickerScroll {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
 }
 
 /* Breaking-News Red-Navy Top Ticker */
@@ -3041,6 +3054,7 @@ a.urgent-last-date-link:hover {
   background: linear-gradient(90deg, #991b1b 0%, #b91c1c 38%, #0f294d 100%);
   color: #ffffff;
   border-bottom: 2px solid #facc15;
+  contain: layout style paint;
 }
 
 .top-bar strong {
@@ -3058,12 +3072,24 @@ a.urgent-last-date-link:hover {
   overflow: hidden;
   white-space: nowrap;
   position: relative;
+  contain: layout paint;
 }
 
 .ticker-content {
   display: inline-block;
-  padding-left: 8%;
-  animation: brTickerScroll 28s linear infinite;
+  padding-left: 4%;
+  will-change: transform;
+  backface-visibility: hidden;
+  animation: brTickerScroll 34s linear infinite;
+}
+
+.ticker-content.is-seamless {
+  padding-left: 0;
+}
+
+.ticker-track-seg {
+  display: inline-block;
+  padding-right: 3rem;
 }
 
 .announcement-ticker:hover .ticker-content,
@@ -3088,8 +3114,8 @@ a.urgent-last-date-link:hover {
 }
 
 .hot-tile.t-rose {
-  border-color: rgba(254, 240, 138, 0.65);
-  animation: brUrgentGlow 2.2s ease-in-out infinite;
+  border-color: rgba(254, 240, 138, 0.7);
+  box-shadow: 0 4px 14px rgba(220, 38, 38, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.28);
 }
 
 .hot-tile strong {
@@ -3101,19 +3127,26 @@ a.urgent-last-date-link:hover {
   color: #fef9c3;
 }
 
-/* Pulsing Live Dot & Urgent Red Badges */
+/* GPU-Only Pulsing Live Dot & Crisp Urgent Red Badges */
 .live-dot.green {
   background: #4ade80;
-  animation: brLivePulse 1.8s ease-out infinite;
+  will-change: transform, opacity;
+  animation: brLivePulse 1.8s ease-in-out infinite;
 }
 
 .status-badge.status-urgent-last-date {
   background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%) !important;
   color: #ffffff !important;
   border: 1px solid #991b1b !important;
-  box-shadow: 0 1px 5px rgba(220, 38, 38, 0.35);
-  animation: brUrgentGlow 2.4s ease-in-out infinite;
+  box-shadow: 0 2px 6px rgba(220, 38, 38, 0.28);
   letter-spacing: 0.015em;
+}
+
+/* Smooth Virtualized Rendering for Below-the-Fold Sections */
+.bihar-hub-section,
+.category-panel {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 340px;
 }
 
 .updates-list li.urgent-last-date,
