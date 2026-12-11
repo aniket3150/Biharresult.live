@@ -53,30 +53,51 @@ function unregisterServiceWorkers() {
   });
 }
 
+let __sortedPostsCache = null;
+let __sortedPostsSourceRef = null;
+const __formattedDateCache = new Map();
+const __dateFormatter =
+  typeof Intl !== "undefined" && typeof Intl.DateTimeFormat === "function"
+    ? new Intl.DateTimeFormat("en-IN", { day: "2-digit", month: "short", year: "numeric" })
+    : null;
+
 function getSortedPosts() {
   const data = Array.isArray(window.postsData)
     ? window.postsData
     : (typeof postsData !== "undefined" && Array.isArray(postsData) ? postsData : []);
-  return data.slice().sort((a, b) => {
-    const aUpdated = parseDate(a.lastUpdated || a.date);
-    const bUpdated = parseDate(b.lastUpdated || b.date);
-    if (bUpdated !== aUpdated) return bUpdated - aUpdated;
-    const aPublished = parseDate(a.date);
-    const bPublished = parseDate(b.date);
-    if (bPublished !== aPublished) return bPublished - aPublished;
-    return Number(b.id || 0) - Number(a.id || 0);
+  if (__sortedPostsCache && __sortedPostsSourceRef === data && __sortedPostsCache.length === data.length) {
+    return __sortedPostsCache;
+  }
+  const keyed = data.map((item) => ({
+    item,
+    updated: parseDate(item.lastUpdated || item.date),
+    published: parseDate(item.date),
+    id: Number(item.id || 0)
+  }));
+  keyed.sort((a, b) => {
+    if (b.updated !== a.updated) return b.updated - a.updated;
+    if (b.published !== a.published) return b.published - a.published;
+    return b.id - a.id;
   });
+  __sortedPostsSourceRef = data;
+  __sortedPostsCache = keyed.map((entry) => entry.item);
+  return __sortedPostsCache;
 }
 
 function formatDate(value) {
   if (!value) return "To Be Updated";
-  const date = new Date(`${value}T00:00:00`);
-  if (Number.isNaN(date.getTime())) return String(value);
-  return date.toLocaleDateString("en-IN", {
-    day: "2-digit",
-    month: "short",
-    year: "numeric"
-  });
+  const key = String(value);
+  if (__formattedDateCache.has(key)) return __formattedDateCache.get(key);
+  const date = new Date(`${key}T00:00:00`);
+  if (Number.isNaN(date.getTime())) {
+    __formattedDateCache.set(key, key);
+    return key;
+  }
+  const formatted = __dateFormatter
+    ? __dateFormatter.format(date)
+    : date.toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric" });
+  __formattedDateCache.set(key, formatted);
+  return formatted;
 }
 
 function formatUpdateValue(value) {
@@ -1133,22 +1154,90 @@ function updateYear() {
   });
 }
 
+function setupInstantLinkPrefetch() {
+  const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+  if (conn && (conn.saveData || /2g/.test(String(conn.effectiveType || "")))) return;
+
+  const prefetched = new Set();
+  const MAX_PREFETCH = 24;
+  let hoverTimer = null;
+
+  const prefetchHref = (anchor) => {
+    if (!anchor || prefetched.size >= MAX_PREFETCH) return;
+    const rawHref = anchor.getAttribute("href");
+    if (!rawHref || /^(?:#|mailto:|tel:|javascript:)/i.test(rawHref)) return;
+    let url;
+    try {
+      url = new URL(anchor.href, window.location.href);
+    } catch (_) {
+      return;
+    }
+    if (url.origin !== window.location.origin) return;
+    if (url.pathname === window.location.pathname && url.search === window.location.search) return;
+    if (!/\.html$|^\/$/.test(url.pathname)) return;
+    const key = `${url.pathname}${url.search}`;
+    if (prefetched.has(key)) return;
+    prefetched.add(key);
+
+    const link = document.createElement("link");
+    link.rel = "prefetch";
+    link.as = "document";
+    link.href = url.href;
+    document.head.appendChild(link);
+  };
+
+  document.addEventListener(
+    "pointerover",
+    (event) => {
+      if (event.pointerType === "touch") return;
+      const anchor = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+      if (!anchor) return;
+      window.clearTimeout(hoverTimer);
+      hoverTimer = window.setTimeout(() => prefetchHref(anchor), 65);
+    },
+    { passive: true }
+  );
+
+  document.addEventListener(
+    "touchstart",
+    (event) => {
+      const anchor = event.target && event.target.closest ? event.target.closest("a[href]") : null;
+      if (anchor) prefetchHref(anchor);
+    },
+    { passive: true }
+  );
+}
+
+function runWhenIdle(fn, timeout = 1200) {
+  if (typeof window.requestIdleCallback === "function") {
+    window.requestIdleCallback(fn, { timeout });
+  } else {
+    window.setTimeout(fn, 0);
+  }
+}
+
 document.addEventListener("DOMContentLoaded", () => {
-  unregisterServiceWorkers();
+  // Critical above-the-fold UI first
   setupActiveNavigation();
   renderLatestUpdates();
   renderPriorityUpdates();
   renderCategoryLists();
   renderDynamicImportantLinks();
-  highlightUrgentNoticeBoxes();
-  setupSearch();
-  setupFullSearchPage();
-  setupStandaloneAgeCalculator();
   setupArticleEnhancements();
   setupMenuToggle();
   setupBrandHomeNavigation();
-  setupSeamlessTicker();
-  setupFaqAccordion();
-  setupBackToTop();
-  updateYear();
+  setupSearch();
+  setupFullSearchPage();
+
+  // Defer non-critical enhancements to keep main thread responsive
+  runWhenIdle(() => {
+    highlightUrgentNoticeBoxes();
+    setupStandaloneAgeCalculator();
+    setupSeamlessTicker();
+    setupFaqAccordion();
+    setupBackToTop();
+    updateYear();
+    setupInstantLinkPrefetch();
+    unregisterServiceWorkers();
+  });
 });

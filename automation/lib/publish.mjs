@@ -4,7 +4,7 @@ import { getRepoRoot, escapeHtml, todayIso, nowIso } from "./utils.mjs";
 import { LIFECYCLE_STAGES, inferSectionAndCategories } from "./lifecycle.mjs";
 import { buildCanonicalExamKey } from "./dedupe.mjs";
 
-const VERSION = "20261211s";
+const VERSION = "20261211p";
 
 function renderTable(rows) {
   if (!Array.isArray(rows) || !rows.length) return "";

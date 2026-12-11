@@ -46,12 +46,12 @@ LimitRequestBody 1048576
   Header always unset X-Powered-By
   Header always unset Server
 
-  # Cache rules (fast bfcache + short edge TTL so fresh updates appear within 2 minutes)
+  # Cache rules (instant stale-while-revalidate + long cache on versioned assets)
   <FilesMatch "\.html$">
-    Header set Cache-Control "public, max-age=120, stale-while-revalidate=300"
+    Header set Cache-Control "public, max-age=120, s-maxage=300, stale-while-revalidate=600"
   </FilesMatch>
   <FilesMatch "\.xml$">
-    Header set Cache-Control "public, max-age=300, stale-while-revalidate=300"
+    Header set Cache-Control "public, max-age=300, stale-while-revalidate=600"
   </FilesMatch>
   <FilesMatch "^robots\.txt$">
     Header set Cache-Control "public, max-age=3600"
@@ -59,11 +59,14 @@ LimitRequestBody 1048576
   <FilesMatch "\.(css|js)$">
     Header set Cache-Control "public, max-age=2592000, immutable"
   </FilesMatch>
-  <FilesMatch "^(posts-data|latest-updates-manual|analytics|main)\.js$">
-    Header set Cache-Control "public, max-age=300, must-revalidate"
+  <FilesMatch "^(posts-data|latest-updates-manual)\.js$">
+    Header set Cache-Control "public, max-age=300, stale-while-revalidate=3600"
+  </FilesMatch>
+  <FilesMatch "^(main|analytics)\.js$">
+    Header set Cache-Control "public, max-age=604800, stale-while-revalidate=86400"
   </FilesMatch>
   <FilesMatch "^style\.css$">
-    Header set Cache-Control "public, max-age=300, must-revalidate"
+    Header set Cache-Control "public, max-age=604800, stale-while-revalidate=86400"
   </FilesMatch>
   <FilesMatch "\.(jpg|jpeg|png|gif|ico|webp|svg)$">
     Header set Cache-Control "public, max-age=2592000, immutable"
