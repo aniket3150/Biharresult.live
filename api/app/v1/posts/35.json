@@ -2,22 +2,27 @@
   "schemaVersion": 2,
   "id": "35",
   "slug": "lalit-narayan-mithila-university-notice-2026",
-  "title": "LNMU Notices and Results 2026: Official University Updates",
-  "articleTitle": "LNMU Notices and Results 2026: Official University Updates",
-  "summary": "Find LNMU examination, result, admission, and university notices through the official notice and examination portals.",
+  "title": "LNMU Result, Admit Card & Exam Form Portal 2026–27 (UG Sem 1–6 / Sem 5 @ lnmu.ac.in)",
+  "articleTitle": "LNMU Darbhanga Result, Admit Card & Exam Form Portal 2026–27 (@ lnmu.ac.in)",
+  "summary": "Check LNMU Darbhanga UG CBCS Semester results (BA/BSc/BCom Sem 5 Session 2024–28 & Sem 1–6), download admit cards and exam forms directly at lnmu.ac.in and lnmuniversity.com.",
   "primaryCategory": "university",
   "categories": [
-    "university"
+    "university",
+    "latest-results",
+    "admit-cards"
   ],
   "tags": [
-    "University"
+    "University",
+    "Result",
+    "Admit Card",
+    "Bihar"
   ],
-  "status": "University Notices",
+  "status": "Portal Live",
   "lifecycleStatus": "ACTIVE",
-  "badge": "Official notices and results",
+  "badge": "LNMU Result & Admit Card",
   "priority": false,
   "publishedDate": "2026-05-03",
-  "updatedDate": "2026-11-30",
+  "updatedDate": "2026-12-10",
   "organization": "Lalit Narayan Mithila University",
   "shortName": "LNMU",
   "state": "Bihar",
@@ -26,41 +31,92 @@
   "canonicalUrl": "https://biharresult.live/posts/university/lalit-narayan-mithila-university-notice-2026.html",
   "relativeUrl": "posts/university/lalit-narayan-mithila-university-notice-2026.html",
   "officialWebsite": "https://www.lnmu.ac.in/document-notice",
-  "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
+  "thumbnailUrl": "https://biharresult.live/assets/banners/discover-default-1200x675.png",
   "keywords": [
     "LNMU University Notice 2026",
     "Lalit Narayan Mithila University",
     "LNMU Exam Form Result"
   ],
   "sections": [
-    "Find the Notice You Need",
+    "Quick Highlights (मुख्य झलकियाँ)",
+    "LNMU Examination & Result Access Guide",
+    "How to Access LNMU Admit Card, Form & Result",
+    "All Bihar Universities Direct Links (बिहार के सभी विश्वविद्यालय पोर्टल)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Official Links"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
     "notificationUrl": "https://www.lnmu.ac.in/document-notice",
-    "notificationLabel": "LNMU Document Notice",
-    "officialUrl": "https://www.lnmu.ac.in/all-notices",
-    "officialLabel": "LNMU official notices"
+    "notificationLabel": "LNMU Document Notice Board",
+    "officialUrl": "https://lnmu.ac.in/",
+    "officialLabel": "LNMU Main Website & Online Portal (UG)"
   },
   "links": [
     {
-      "label": "LNMU Document Notice",
+      "label": "LNMU Main Website & Online Portal (UG)",
+      "action": "Click Here",
+      "url": "https://lnmu.ac.in/",
+      "type": "official",
+      "host": "lnmu.ac.in"
+    },
+    {
+      "label": "LNMU Direct Examination ERP Portal",
+      "action": "Click Here",
+      "url": "https://lnmuniversity.com/",
+      "type": "official",
+      "host": "lnmuniversity.com"
+    },
+    {
+      "label": "LNMU Document Notice Board",
+      "action": "Click Here",
       "url": "https://www.lnmu.ac.in/document-notice",
       "type": "notification",
       "host": "www.lnmu.ac.in"
     },
     {
-      "label": "LNMU official notices",
-      "url": "https://www.lnmu.ac.in/all-notices",
-      "type": "official",
-      "host": "www.lnmu.ac.in"
+      "label": "Patna Univ (PU) Result & Admit Card 2026",
+      "url": "https://biharresult.live/posts/university/patna-university-result-2026.html",
+      "type": "internal"
     },
     {
-      "label": "LNMU official website",
-      "url": "https://www.lnmu.ac.in/",
-      "type": "official",
-      "host": "www.lnmu.ac.in"
+      "label": "Patliputra (PPU) Result & Admit Card 2026",
+      "url": "https://biharresult.live/posts/university/ppu-semester-2-admit-card-2026-download-session-2025-29.html",
+      "type": "internal"
+    },
+    {
+      "label": "BRABU Muzaffarpur Result & Admit Card 2026",
+      "url": "https://biharresult.live/posts/university/brabu-result-admit-card-umis-portal-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "Magadh Univ Result & Admit Card 2026",
+      "url": "https://biharresult.live/posts/university/magadh-university-result-admit-card-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "VKSU Ara Result & Admit Card 2026",
+      "url": "https://biharresult.live/posts/university/vksu-ara-admit-card-exam-form-result-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "Purnea Univ Result & Admit Card 2026",
+      "url": "https://biharresult.live/posts/university/purnea-university-exam-admit-card-result-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "Munger Univ Result & Admit Card 2026",
+      "url": "https://biharresult.live/posts/university/munger-university-exam-form-result-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BNMU Madhepura Result & Admit Card 2026",
+      "url": "https://biharresult.live/posts/university/bnmu-madhepura-exam-form-admit-card-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "TMBU Bhagalpur Result & Admit Card 2026",
+      "url": "https://biharresult.live/posts/university/tmbu-bhagalpur-merit-list-result-2026.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -68,11 +124,18 @@
       "type": "paragraph",
       "runs": [
         {
+          "text": "Published:",
+          "bold": true
+        },
+        {
+          "text": " 2026-05-12 | "
+        },
+        {
           "text": "Updated:",
           "bold": true
         },
         {
-          "text": " 30 November 2026"
+          "text": " 2026-12-10"
         }
       ]
     },
@@ -80,7 +143,18 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Lalit Narayan Mithila University publishes separate notices for examinations, results, admissions, and other university matters. Students should match the course and session in the official notice before acting; dates from one programme do not apply to another."
+          "text": "ललित नारायण मिथिला विश्वविद्यालय (LNMU), दरभंगा",
+          "bold": true
+        },
+        {
+          "text": " के स्नातक "
+        },
+        {
+          "text": "UG CBCS (BA, BSc, BCom Semester 1–6 — Session 2023–27, 2024–28, 2025–29 सहित)",
+          "bold": true
+        },
+        {
+          "text": " और PG पाठ्यक्रमों के परीक्षा फॉर्म, एडमिट कार्ड तथा सेमेस्टर परिणाम आधिकारिक वेबसाइट lnmu.ac.in और छात्र ईआरपी पोर्टल lnmuniversity.com पर जारी किए जाते हैं।"
         }
       ]
     },
@@ -88,15 +162,193 @@
       "type": "notice",
       "runs": [
         {
-          "text": "This page is a university notice index. Verify each date, course, and session in the linked LNMU notice.",
+          "text": "LNMU पोर्टल निर्देश:",
           "bold": true
+        },
+        {
+          "text": " प्रत्येक पाठ्यक्रम (जैसे UG Semester 5, Semester 3 या PG) का लिंक lnmu.ac.in पर "
+        },
+        {
+          "text": "\"Online Portal (UG)\"",
+          "bold": true
+        },
+        {
+          "text": " के अंतर्गत अलग-अलग सक्रिय होता है। डाउनलोड के लिए University Roll Number एवं पंजीकृत Mobile Number साथ रखें।"
+        }
+      ]
+    },
+    {
+      "type": "badge",
+      "text": "🎓 LNMU Darbhanga • UG Sem 1–6 / Sem 5 Portal Live"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Quick Highlights (मुख्य झलकियाँ)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "University:",
+          "bold": true
+        },
+        {
+          "text": " LNMU, Darbhanga (Mithila)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "UG Portal:",
+          "bold": true
+        },
+        {
+          "text": " lnmu.ac.in (Online Portal UG)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "ERP / Exam Portal:",
+          "bold": true
+        },
+        {
+          "text": " lnmuniversity.com"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Credentials:",
+          "bold": true
+        },
+        {
+          "text": " University Roll No. & Mobile No."
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Find the Notice You Need"
+      "text": "LNMU Examination & Result Access Guide"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "University Name"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Lalit Narayan Mithila University (LNMU), Kameshwaranagar, Darbhanga"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Primary Websites"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "lnmu.ac.in (Document Notice & All Notices) | lnmuniversity.com (ERP Portal)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Covered Updates"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "UG CBCS Semester Exam Forms, Mid-Winter Sem 5 (2024–28) Admit Cards & Semester Marksheets"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Login Required"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "University Roll Number & Mobile Number"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How to Access LNMU Admit Card, Form & Result"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "lnmu.ac.in खोलें और मुख्य पेज पर "
+          },
+          {
+            "text": "\"Online Portal (UG)\"",
+            "bold": true
+          },
+          {
+            "text": " चुनें।"
+          }
+        ],
+        [
+          {
+            "text": "आवश्यकतानुसार Admit Card (e.g. UG Sem 5 2024–28), Exam Form या Result लिंक क्लिक करें।"
+          }
+        ],
+        [
+          {
+            "text": "Roll Number व Mobile Number दर्ज कर डॉक्यूमेंट डाउनलोड करें।"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "All Bihar Universities Direct Links (बिहार के सभी विश्वविद्यालय पोर्टल)"
     },
     {
       "type": "list",
@@ -104,27 +356,58 @@
       "items": [
         [
           {
-            "text": "Use the Document Notice page for university notifications and downloadable documents."
+            "text": "Patna Univ (PU) Result & Admit Card 2026",
+            "href": "https://biharresult.live/posts/university/patna-university-result-2026.html"
           }
         ],
         [
           {
-            "text": "Use the examination section for course-specific forms, schedules, and result links."
+            "text": "Patliputra (PPU) Result & Admit Card 2026",
+            "href": "https://biharresult.live/posts/university/ppu-semester-2-admit-card-2026-download-session-2025-29.html"
           }
         ],
         [
           {
-            "text": "Check the session and programme name in the notice before relying on a deadline."
+            "text": "BRABU Muzaffarpur Result & Admit Card 2026",
+            "href": "https://biharresult.live/posts/university/brabu-result-admit-card-umis-portal-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "Magadh Univ Result & Admit Card 2026",
+            "href": "https://biharresult.live/posts/university/magadh-university-result-admit-card-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "VKSU Ara Result & Admit Card 2026",
+            "href": "https://biharresult.live/posts/university/vksu-ara-admit-card-exam-form-result-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "Purnea Univ Result & Admit Card 2026",
+            "href": "https://biharresult.live/posts/university/purnea-university-exam-admit-card-result-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "Munger Univ Result & Admit Card 2026",
+            "href": "https://biharresult.live/posts/university/munger-university-exam-form-result-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BNMU Madhepura Result & Admit Card 2026",
+            "href": "https://biharresult.live/posts/university/bnmu-madhepura-exam-form-admit-card-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "TMBU Bhagalpur Result & Admit Card 2026",
+            "href": "https://biharresult.live/posts/university/tmbu-bhagalpur-merit-list-result-2026.html"
           }
         ]
-      ]
-    },
-    {
-      "type": "paragraph",
-      "runs": [
-        {
-          "text": "This page is an index and does not announce one common examination or admission date for all LNMU students."
-        }
       ]
     },
     {
@@ -135,79 +418,112 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Where does LNMU publish official notices?"
+      "text": "Where does LNMU publish UG Semester Admit Cards and Results?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "On its official Document Notice and university notice pages."
+          "text": "LNMU के सभी सेमेस्टर एडमिट कार्ड, परीक्षा फॉर्म और परिणाम lnmu.ac.in के Online Portal (UG) तथा lnmuniversity.com पर जारी होते हैं।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 3,
-      "text": "Are LNMU dates the same for every course?"
+      "text": "Are LNMU exam dates identical for every session?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "No. Examination and admission dates can differ by course, session, and notice."
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "How should I verify a result update?"
-    },
-    {
-      "type": "paragraph",
-      "runs": [
-        {
-          "text": "Open the official result or examination portal linked by LNMU and check the notice for your course."
+          "text": "नहीं। प्रत्येक कोर्स व सत्र (2023–27, 2024–28, 2025–29) की तिथि अलग आधिकारिक नोटिस से घोषित होती है।"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Official Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
-      "type": "list",
-      "ordered": false,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "LNMU Document Notice",
-            "href": "https://www.lnmu.ac.in/document-notice"
+            "runs": [
+              {
+                "text": "LNMU Main Website & Online Portal (UG)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://lnmu.ac.in/"
+              },
+              {
+                "text": " lnmu.ac.in"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "LNMU official notices",
-            "href": "https://www.lnmu.ac.in/all-notices"
+            "runs": [
+              {
+                "text": "LNMU Direct Examination ERP Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://lnmuniversity.com/"
+              },
+              {
+                "text": " lnmuniversity.com"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "LNMU official website",
-            "href": "https://www.lnmu.ac.in/"
+            "runs": [
+              {
+                "text": "LNMU Document Notice Board"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.lnmu.ac.in/document-notice"
+              }
+            ]
           }
         ]
-      ]
+      ],
+      "links": true
     },
     {
       "type": "disclaimer",
       "runs": [
         {
-          "text": "BiharResult.Live is an informational website. Confirm current details with the issuing authority."
+          "text": "अस्वीकरण (Disclaimer):",
+          "bold": true
+        },
+        {
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और LNMU Darbhanga से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक वेबसाइट से करें।"
         }
       ]
     }
   ],
-  "contentHash": "7ed24aefa9890fae"
+  "contentHash": "c132a4e8fac5328a"
 }

@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "126",
   "slug": "rrb-ntpc-graduate-level-06-2026",
-  "title": "RRB NTPC Graduate Level Exam Date 2026",
+  "title": "RRB NTPC Graduate Level (CEN 06/2026) Exam Date Out: 23, 24 & 28–31 Dec CBT-1",
   "articleTitle": "RRB NTPC Graduate Level Exam Date 2026",
-  "summary": "RRB NTPC Graduate Level Exam Date 2026 — Verified RRB (All India) update with official links, dates, eligibility, and notification details on BiharResult.Live",
+  "summary": "RRB NTPC Graduate Level Exam Date 2026 — Verified RRB (All India) update with official links, dates, eligibility, and notification details.",
   "primaryCategory": "admit-cards",
   "categories": [
     "admit-cards"
@@ -13,12 +13,12 @@
     "Admit Card",
     "RRB"
   ],
-  "status": "Admit Card Update",
+  "status": "Exam 23–31 Dec",
   "lifecycleStatus": "UPCOMING",
-  "badge": "RRB Official Update",
+  "badge": "Exam 23–31 Dec • City Slip",
   "priority": true,
   "publishedDate": "2026-12-01",
-  "updatedDate": "2026-12-02",
+  "updatedDate": "2026-12-10",
   "applicationDeadline": "2026-11-08",
   "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
   "shortName": "RRB",
@@ -36,6 +36,7 @@
     "All India Exams"
   ],
   "sections": [
+    "Quick Highlights (मुख्य झलकियाँ)",
     "Important Highlights (मुख्य जानकारी)",
     "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Application Fee (आवेदन शुल्क)",
@@ -93,7 +94,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-02"
+          "text": " 2026-12-10"
         }
       ]
     },
@@ -101,7 +102,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Railway Recruitment Boards / Cells (RRB / RRC) has notified hall ticket and examination details for RRB NTPC Graduate Level Exam Date 2026 (Ref: 06/2026). The scheduled examination window is 23, 24, 28, 29, 30 &amp; 31 December 2026. Registered candidates across India can verify key dates, reporting requirements, and direct official download links below."
+          "text": "Railway Recruitment Boards / Cells (RRB / RRC) has notified hall ticket and examination details for RRB NTPC Graduate Level Exam Date 2026 (Ref: 06/2026). The scheduled examination window is 23, 24, 28, 29, 30 & 31 December 2026. Registered candidates across India can verify key dates, reporting requirements, and direct official download links below."
         }
       ]
     },
@@ -121,6 +122,63 @@
         },
         {
           "text": " के आधिकारिक पोर्टल पर अवश्य करें।"
+        }
+      ]
+    },
+    {
+      "type": "badge",
+      "text": "🚆 CBT-1 Exam Dates Out: 23, 24 & 28–31 Dec 2026"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Quick Highlights (मुख्य झलकियाँ)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "CEN & Total Posts:",
+          "bold": true
+        },
+        {
+          "text": " CEN 06/2026 — 3,548 Posts"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "CBT-1 Exam Dates:",
+          "bold": true
+        },
+        {
+          "text": " 23, 24, 28, 29, 30 & 31 Dec 2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "City Slip & Admit Card:",
+          "bold": true
+        },
+        {
+          "text": " 10 Days & 4 Days Before Exam"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Pay / Fee Refund:",
+          "bold": true
+        },
+        {
+          "text": " ₹400 (Gen/OBC) / ₹250 after CBT-1"
         }
       ]
     },
@@ -903,5 +961,5 @@
       ]
     }
   ],
-  "contentHash": "fd5f89063c4cb5c0"
+  "contentHash": "c3cff0d2615af1fc"
 }

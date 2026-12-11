@@ -14,12 +14,12 @@
     "Admission",
     "Bihar Board"
   ],
-  "status": "Apply Online",
-  "lifecycleStatus": "CLOSING_SOON",
-  "badge": "Last Date: 10 Dec",
-  "priority": true,
+  "status": "Last Date Today",
+  "lifecycleStatus": "CLOSED",
+  "badge": "⚠️ LAST DATE TODAY: 10 DEC",
+  "priority": false,
   "publishedDate": "2026-12-03",
-  "updatedDate": "2026-12-03",
+  "updatedDate": "2026-12-10",
   "applicationDeadline": "2026-12-10",
   "organization": "Bihar School Examination Board (BSEB)",
   "shortName": "BSEB",
@@ -38,6 +38,7 @@
     "Admission"
   ],
   "sections": [
+    "Quick Highlights (मुख्य झलकियाँ)",
     "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Application Fee (आवेदन शुल्क)",
     "Eligibility Criteria & Age Limit (पात्रता मानदंड व आयु सीमा)",
@@ -48,7 +49,7 @@
   "quickActions": {
     "applyUrl": "https://deledregistration.cbrt.co.in/",
     "applyLabel": "Apply Online (BSEB D.El.Ed. 2027–29)",
-    "officialUrl": "https://secondary.biharboardonline.com/",
+    "officialUrl": "https://biharboardonline.com/",
     "officialLabel": "BSEB Official Website"
   },
   "links": [
@@ -62,9 +63,9 @@
     {
       "label": "BSEB Official Website",
       "action": "Click Here",
-      "url": "https://secondary.biharboardonline.com/",
+      "url": "https://biharboardonline.com/",
       "type": "official",
-      "host": "secondary.biharboardonline.com"
+      "host": "biharboardonline.com"
     },
     {
       "label": "Bihar Board Hub",
@@ -95,7 +96,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-05"
+          "text": " 2026-12-10"
         }
       ]
     },
@@ -129,7 +130,7 @@
       "type": "notice",
       "runs": [
         {
-          "text": "अंतिम तिथि अलर्ट (Deadline Alert):",
+          "text": "⚠️ अंतिम तिथि आज (10 दिसंबर 2026 — Last Date TODAY):",
           "bold": true
         },
         {
@@ -141,6 +142,63 @@
         },
         {
           "text": " है। फॉर्म अंतिम रूप से सबमिट करने से पहले अपने 10वीं और 12वीं के विवरण अवश्य जाँच लें।"
+        }
+      ]
+    },
+    {
+      "type": "badge",
+      "text": "⚠️ LAST DATE TODAY: 10 DEC 2026"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Quick Highlights (मुख्य झलकियाँ)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Registration Status:",
+          "bold": true
+        },
+        {
+          "text": " ⚠️ Closes Tonight (10 Dec 2026)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Session:",
+          "bold": true
+        },
+        {
+          "text": " 2-Year D.El.Ed. (2027–29)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Fee:",
+          "bold": true
+        },
+        {
+          "text": " ₹960 (Gen/EWS/BC/EBC) | ₹760 (SC/ST/PwD)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Apply Portal:",
+          "bold": true
+        },
+        {
+          "text": " deledregistration.cbrt.co.in"
         }
       ]
     },
@@ -560,7 +618,7 @@
             "runs": [
               {
                 "text": "Click Here",
-                "href": "https://secondary.biharboardonline.com/"
+                "href": "https://biharboardonline.com/"
               }
             ]
           }
@@ -617,5 +675,5 @@
       ]
     }
   ],
-  "contentHash": "0dd5eeb0c951519b"
+  "contentHash": "d95de04316dca8d8"
 }
