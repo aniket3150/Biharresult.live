@@ -141,6 +141,7 @@ LimitRequestBody 1048576
   RewriteRule ^bihar-stet-result-2026/?$ /posts/results/bihar-stet-result-2026.html [L,R=301]
   RewriteRule ^posts/results/cbse-class-10th-results-2026.*$ /posts/results/cbse-class-10-12-date-sheet-2027.html [L,R=301]
   RewriteRule ^posts/results/bihar-board-class-10th-topper-list-2026.*$ /posts/results/bihar-board-10th-result-2026.html [L,R=301]
+  RewriteRule ^posts/jobs/sbi-sco-rajbhasha-adhikari-2026\.html$ /posts/jobs/sbi-sco-rajbhasha-adhikari-recruitment-2026.html [L,R=301]
 
   # 8. Remove trailing slashes (except for directories)
   RewriteCond %{REQUEST_FILENAME} !-d

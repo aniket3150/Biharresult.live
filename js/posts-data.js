@@ -1855,27 +1855,6 @@ const postsData = [
     ]
   },
   {
-    "id": 153,
-    "title": "SBI SCO Rajbhasha Adhikari Online Form 2026",
-    "category": "Latest Jobs,SBI",
-    "status": "Active Update",
-    "date": "2026-12-01",
-    "lastUpdated": "2026-12-02",
-    "organization": "State Bank of India (SBI)",
-    "shortName": "SBI",
-    "state": "All India",
-    "url": "posts/jobs/sbi-sco-rajbhasha-adhikari-2026.html",
-    "officialWebsite": "https://ibpsreg.ibps.in/sbirajmoct26/",
-    "badge": "SBI Official Update",
-    "priority": true,
-    "keywords": [
-      "SBI SCO Rajbhasha Adhikari Online Form 2026",
-      "SBI 2026",
-      "Latest Jobs",
-      "All India Exams"
-    ]
-  },
-  {
     "id": 152,
     "title": "UKSSSC Draughtsman & Other Post Online Form 2026",
     "category": "Latest Jobs,SSC",
