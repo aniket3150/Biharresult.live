@@ -41,7 +41,11 @@ function unregisterServiceWorkers() {
     navigator.serviceWorker
       .getRegistrations()
       .then((registrations) => {
-        registrations.forEach((registration) => registration.unregister());
+        registrations.forEach((registration) => {
+          const url = String(registration?.active?.scriptURL || registration?.installing?.scriptURL || registration?.waiting?.scriptURL || "");
+          if (/onesignal/i.test(url)) return;
+          registration.unregister();
+        });
       })
       .catch(() => {
         // Ignore cleanup failures in unsupported/locked-down browsers.
@@ -50,7 +54,9 @@ function unregisterServiceWorkers() {
 }
 
 function getSortedPosts() {
-  const data = Array.isArray(window.postsData) ? window.postsData : [];
+  const data = Array.isArray(window.postsData)
+    ? window.postsData
+    : (typeof postsData !== "undefined" && Array.isArray(postsData) ? postsData : []);
   return data.slice().sort((a, b) => {
     const aUpdated = parseDate(a.lastUpdated || a.date);
     const bUpdated = parseDate(b.lastUpdated || b.date);

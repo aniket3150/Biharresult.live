@@ -3749,3 +3749,4 @@ const postsData = [
     ]
   }
 ];
+window.postsData = postsData;

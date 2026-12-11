@@ -135,11 +135,13 @@
     oneSignalScheduled = true;
 
     const runner = () => {
-      if (typeof window.requestIdleCallback === "function") {
-        window.requestIdleCallback(loadOneSignal, { timeout: 4000 });
-        return;
-      }
-      window.setTimeout(loadOneSignal, 1500);
+      window.setTimeout(() => {
+        if (typeof window.requestIdleCallback === "function") {
+          window.requestIdleCallback(loadOneSignal, { timeout: 3000 });
+          return;
+        }
+        loadOneSignal();
+      }, 3000);
     };
 
     if (document.readyState === "complete") {
