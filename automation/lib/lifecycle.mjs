@@ -195,10 +195,10 @@ export function inferLifecycleStage(candidate, facts = null) {
     return "COMING_SOON";
   }
 
-  if (/\bfinal\s+(?:merit\s+list|result|selection\s+list)\b/i.test(titleLower)) {
+  if (/\bfinal\s+(?:merit\s+list|results?|selection\s+list)\b/i.test(titleLower)) {
     return "FINAL_MERIT_LIST";
   }
-  if (/\b(?:interview\s+(?:schedule|call\s+letter|date|result|update)|viva\s+voce)\b/i.test(titleLower)) {
+  if (/\b(?:interview\s+(?:schedule|call\s+letter|date|results?|update)|viva\s+voce)\b/i.test(titleLower)) {
     return "INTERVIEW_UPDATE";
   }
   if (/\b(?:document\s+verification|dv\s+(?:schedule|admit\s+card|list|notice))\b/i.test(titleLower)) {
@@ -210,7 +210,7 @@ export function inferLifecycleStage(candidate, facts = null) {
   if (/\bcut[- ]?off(?:\s+marks)?\b/i.test(titleLower)) {
     return "CUTOFF_MARKS";
   }
-  if (/\b(?:result|merit\s+list|score\s*card|shortlist)\b/i.test(titleLower) && !/\bcoming\s+soon|expected\b/i.test(titleLower)) {
+  if (/\b(?:results?|merit\s+list|score\s*card|shortlist)\b/i.test(titleLower) && !/\bcoming\s+soon|expected\b/i.test(titleLower)) {
     return "RESULT_DECLARED";
   }
   if (/\b(?:answer\s+key|response\s+sheet|objection\s+window)\b/i.test(titleLower)) {

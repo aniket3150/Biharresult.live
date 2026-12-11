@@ -351,17 +351,25 @@ export function classifyCandidate(candidate, state, existingPosts, db = null) {
 
     const existingLastUpdated = String(existing.lastUpdated || existing.date || "").slice(0, 10);
     const hasNewerDate = Boolean(modDate && existingLastUpdated && modDate > existingLastUpdated);
+    const alreadySameOfficialUrl = matched.signals.some((s) => s.startsWith("official-url:"));
+    const alreadyProcessedUrl = (state.processedUrls || []).includes(normUrl);
     const hasRichFacts = Boolean(
       candidate.extractedFacts &&
         (candidate.extractedFacts.importantDates?.length ||
           candidate.extractedFacts.officialLinks?.applyUrl ||
-          candidate.extractedFacts.officialLinks?.notificationPdfUrl ||
           candidate.extractedFacts.officialLinks?.admitCardUrl ||
           candidate.extractedFacts.officialLinks?.resultUrl ||
           candidate.extractedFacts.officialLinks?.answerKeyUrl)
     );
+    const canRefreshSameStage =
+      transition.transitionType === "SAME_STAGE" &&
+      hasNewerDate &&
+      hasRichFacts &&
+      incomingStage !== "COMING_SOON" &&
+      !alreadySameOfficialUrl &&
+      !alreadyProcessedUrl;
 
-    if (transition.shouldUpdate || (hasNewerDate && hasRichFacts && incomingStage !== "COMING_SOON")) {
+    if (transition.shouldUpdate || canRefreshSameStage) {
       const transitionType = transition.shouldUpdate ? transition.transitionType : "DETAILS_REFRESHED";
       if (db) {
         db.recordDedupe({
