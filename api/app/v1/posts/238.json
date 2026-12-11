@@ -7,14 +7,10 @@
   "summary": "Download VKSU Ara Admit Cards (including LL.B. Semester II 2025–28), check UG/PG CBCS examination forms and semester results directly at vksuexams.com and vksu.ac.in.",
   "primaryCategory": "university",
   "categories": [
-    "university",
-    "admit-cards",
-    "latest-results"
+    "university"
   ],
   "tags": [
     "University",
-    "Admit Card",
-    "Result",
     "Bihar"
   ],
   "status": "Portal Live",
@@ -480,5 +476,5 @@
       ]
     }
   ],
-  "contentHash": "b5f312b045dd2651"
+  "contentHash": "dd869e63ef9c16cb"
 }

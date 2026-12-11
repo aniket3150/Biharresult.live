@@ -37,7 +37,8 @@
   "sections": [
     "Candidate Guidance",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Official Links"
+    "Official Links",
+    "Exam Day Instructions & Admit Card Checklist (परीक्षा केंद्र व एडमिट कार्ड चेकलिस्ट)"
   ],
   "quickActions": {
     "officialUrl": "https://joinindianarmy.nic.in/",
@@ -49,6 +50,41 @@
       "url": "https://joinindianarmy.nic.in/",
       "type": "official",
       "host": "joinindianarmy.nic.in"
+    },
+    {
+      "label": "Central Government Exams (SSC, UPSC, RRB, Banking)",
+      "url": "https://biharresult.live/central-jobs.html",
+      "type": "internal"
+    },
+    {
+      "label": "Latest Government Jobs",
+      "url": "https://biharresult.live/latest-jobs.html",
+      "type": "internal"
+    },
+    {
+      "label": "Latest Results",
+      "url": "https://biharresult.live/latest-result.html",
+      "type": "internal"
+    },
+    {
+      "label": "Admit Cards",
+      "url": "https://biharresult.live/admit-card.html",
+      "type": "internal"
+    },
+    {
+      "label": "Answer Keys",
+      "url": "https://biharresult.live/answer-key.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Special Hub",
+      "url": "https://biharresult.live/bihar-updates.html",
+      "type": "internal"
+    },
+    {
+      "label": "State-Wise Govt Exams",
+      "url": "https://biharresult.live/state-exams.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -177,6 +213,129 @@
       ]
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Exam Day Instructions & Admit Card Checklist (परीक्षा केंद्र व एडमिट कार्ड चेकलिस्ट)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Before appearing for the examination covered under "
+        },
+        {
+          "text": "Indian Army Agniveer CEE Admit Card 2026: Exam Archive",
+          "bold": true
+        },
+        {
+          "text": " conducted by Join Indian Army, candidates must verify every printed detail on the hall ticket and follow standard exam centre rules:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Verify Admit Card Entries Early:",
+            "bold": true
+          },
+          {
+            "text": " Check Candidate Name, Roll Number, Exam Date, Reporting Time, Gate Closing Time, and full Exam Centre Address at least 2–3 days before the exam."
+          }
+        ],
+        [
+          {
+            "text": "Mandatory Documents at Gate:",
+            "bold": true
+          },
+          {
+            "text": " Carry a clear printout of the official Admit Card along with one original valid government photo ID (Aadhaar Card, PAN Card, Passport, or Voter ID) and 2 recent passport-size photographs matching the application form."
+          }
+        ],
+        [
+          {
+            "text": "Reporting & Biometric Verification:",
+            "bold": true
+          },
+          {
+            "text": " Reach the exam venue well before the reporting time mentioned on the call letter to complete frisking, biometric attendance, and seat verification smoothly."
+          }
+        ],
+        [
+          {
+            "text": "Prohibited Items:",
+            "bold": true
+          },
+          {
+            "text": " Do not carry mobile phones, smartwatches, Bluetooth devices, calculators, or loose notes inside the examination hall unless explicitly permitted on the official admit card instructions."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Explore More Verified Exam Hubs on BiharResult.Live:",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Central Government Exams (SSC, UPSC, RRB, Banking)",
+            "href": "https://biharresult.live/central-jobs.html"
+          }
+        ],
+        [
+          {
+            "text": "Latest Government Jobs",
+            "href": "https://biharresult.live/latest-jobs.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Latest Results",
+            "href": "https://biharresult.live/latest-result.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Admit Cards",
+            "href": "https://biharresult.live/admit-card.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Answer Keys",
+            "href": "https://biharresult.live/answer-key.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Special Hub",
+            "href": "https://biharresult.live/bihar-updates.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "State-Wise Govt Exams",
+            "href": "https://biharresult.live/state-exams.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -185,5 +344,5 @@
       ]
     }
   ],
-  "contentHash": "7d435757afeba7a8"
+  "contentHash": "75687a636a9e251e"
 }

@@ -7,14 +7,10 @@
   "summary": "BNMU Madhepura online exam forms for UG 5th Sem (2024–28), UG 3rd Sem (2025–29) & PG 3rd Sem (2025–27), plus CBCS UMIS admit cards at bnmuumis.in and bnmu.ac.in.",
   "primaryCategory": "university",
   "categories": [
-    "university",
-    "admit-cards",
-    "latest-results"
+    "university"
   ],
   "tags": [
     "University",
-    "Admit Card",
-    "Result",
     "Bihar"
   ],
   "status": "Exam Form & Admit",
@@ -496,5 +492,5 @@
       ]
     }
   ],
-  "contentHash": "f8d5223b213557b4"
+  "contentHash": "a55874009daca8e3"
 }

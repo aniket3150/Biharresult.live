@@ -7,14 +7,10 @@
   "summary": "Download Patliputra University (PPU) UG/PG Semester 2, Semester 3 & Semester 5 Admit Cards, check exam forms and results directly at ppup.ac.in and ppuponline.in.",
   "primaryCategory": "university",
   "categories": [
-    "university",
-    "admit-cards",
-    "latest-results"
+    "university"
   ],
   "tags": [
     "University",
-    "Admit Card",
-    "Result",
     "Bihar"
   ],
   "status": "Portal Live",
@@ -497,5 +493,5 @@
       ]
     }
   ],
-  "contentHash": "bd743ce1a67f2850"
+  "contentHash": "0681a58f7fec6147"
 }

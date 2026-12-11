@@ -4,15 +4,44 @@
   "postCount": 176,
   "posts": [
     {
+      "id": "232",
+      "slug": "up-police-constable-recruitment-2026-2954-posts",
+      "title": "UP Police Constable Recruitment 2026–27 Notification Out (2,954 Posts) — Apply 11 Dec–10 Jan",
+      "summary": "UPPRPB released UP Police Constable 2026–27 Notification for 2,954 posts (2,060 Civil Police & 894 SSF). Apply online 11 Dec 2026 to 10 Jan 2027 at uppbpb.gov.in (12th pass).",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Apply Live (11 Dec)",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "2,954 Posts • Apply Live",
+      "priority": true,
+      "publishedDate": "2026-12-10",
+      "updatedDate": "2026-12-11",
+      "organization": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
+      "shortName": "UP Police",
+      "state": "Uttar Pradesh",
+      "sector": "Police",
+      "qualification": "12th Pass",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
+      "relativeUrl": "posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
+      "keywords": [
+        "UP Police Constable 2026",
+        "UPPRPB Constable 2954 Posts",
+        "uppbpb.gov.in",
+        "UP Police New Vacancy 2026"
+      ],
+      "contentHash": "fb007f724fa190f5"
+    },
+    {
       "id": "240",
       "slug": "brabu-result-admit-card-umis-portal-2026",
       "title": "BRABU Muzaffarpur Result, Admit Card & UMIS Portal 2026–27 (UG CBCS & PG @ result.brabu.ac.in)",
       "summary": "Check BRABU Muzaffarpur UG CBCS (BA, BSc, BCom) Semester results, PG results, and UMIS admit cards directly at result.brabu.ac.in, umis.brabu.ac.in, and brabu.ac.in.",
       "primaryCategory": "university",
       "categories": [
-        "university",
-        "latest-results",
-        "admit-cards"
+        "university"
       ],
       "status": "Portal Live",
       "lifecycleStatus": "ACTIVE",
@@ -35,7 +64,7 @@
         "umis.brabu.ac.in",
         "BRABU Admit Card 2026"
       ],
-      "contentHash": "3f548a79aaaba331"
+      "contentHash": "9f70fa3f279367b1"
     },
     {
       "id": "239",
@@ -44,9 +73,7 @@
       "summary": "Download Magadh University Bodh Gaya UG Semester III (2025–29) Admit Card and check UG Semester II Result & BA/BSc/BCom marksheets at magadhonline.in and magadhuniversity.ac.in.",
       "primaryCategory": "university",
       "categories": [
-        "university",
-        "admit-cards",
-        "latest-results"
+        "university"
       ],
       "status": "UG Sem 2–3 Live",
       "lifecycleStatus": "ACTIVE",
@@ -68,7 +95,7 @@
         "magadhonline.in",
         "magadhuniversity.ac.in"
       ],
-      "contentHash": "0ffa0993d4eb62bc"
+      "contentHash": "248b67710f11ca90"
     },
     {
       "id": "238",
@@ -77,9 +104,7 @@
       "summary": "Download VKSU Ara Admit Cards (including LL.B. Semester II 2025–28), check UG/PG CBCS examination forms and semester results directly at vksuexams.com and vksu.ac.in.",
       "primaryCategory": "university",
       "categories": [
-        "university",
-        "admit-cards",
-        "latest-results"
+        "university"
       ],
       "status": "Portal Live",
       "lifecycleStatus": "ACTIVE",
@@ -102,7 +127,7 @@
         "VKSU LLB Sem 2 Admit Card",
         "Veer Kunwar Singh University Ara"
       ],
-      "contentHash": "b5f312b045dd2651"
+      "contentHash": "dd869e63ef9c16cb"
     },
     {
       "id": "237",
@@ -111,9 +136,7 @@
       "summary": "Purnea University December 2026 updates: UG Semester 5 Admit Card via Samarth portal (purneau.ac.in) and UG 7th Semester (2023–27) registration/admission extension details.",
       "primaryCategory": "university",
       "categories": [
-        "university",
-        "admit-cards",
-        "latest-results"
+        "university"
       ],
       "status": "Sem 5 & 7 Active",
       "lifecycleStatus": "ACTIVE",
@@ -135,7 +158,7 @@
         "Purnea Univ UG 7th Sem 2023-27",
         "purneau.ac.in"
       ],
-      "contentHash": "302f9cacab9cee16"
+      "contentHash": "d94e4ca2193c24af"
     },
     {
       "id": "236",
@@ -144,9 +167,7 @@
       "summary": "Check Munger University UG Sem 3 (2025–29), UG Part 3 Backlog (2022–25) exam form notices, BCA/BBA/LLB professional results & MU ID login at mungeruniversity.ac.in.",
       "primaryCategory": "university",
       "categories": [
-        "university",
-        "latest-results",
-        "admit-cards"
+        "university"
       ],
       "status": "UMIS Portal Live",
       "lifecycleStatus": "ACTIVE",
@@ -168,7 +189,7 @@
         "MU Sem 3 2025-29",
         "mungeruniversity.ac.in"
       ],
-      "contentHash": "14b97617c933eee2"
+      "contentHash": "be2d87af5495075e"
     },
     {
       "id": "235",
@@ -177,9 +198,7 @@
       "summary": "BNMU Madhepura online exam forms for UG 5th Sem (2024–28), UG 3rd Sem (2025–29) & PG 3rd Sem (2025–27), plus CBCS UMIS admit cards at bnmuumis.in and bnmu.ac.in.",
       "primaryCategory": "university",
       "categories": [
-        "university",
-        "admit-cards",
-        "latest-results"
+        "university"
       ],
       "status": "Exam Form & Admit",
       "lifecycleStatus": "ACTIVE",
@@ -202,7 +221,7 @@
         "BNMU Sem 3 2025-29",
         "bnmu.ac.in"
       ],
-      "contentHash": "f8d5223b213557b4"
+      "contentHash": "a55874009daca8e3"
     },
     {
       "id": "234",
@@ -211,9 +230,7 @@
       "summary": "Check TMBU Bhagalpur UG CBCS & traditional Part I/II/III semester results at tmbuniv.ac.in/page/51-result and BLIS / M.Ed revised merit lists on TMBU Samarth portal.",
       "primaryCategory": "university",
       "categories": [
-        "university",
-        "latest-results",
-        "admissions"
+        "university"
       ],
       "status": "Merit List & Result",
       "lifecycleStatus": "ACTIVE",
@@ -235,7 +252,7 @@
         "TMBU BLIS MEd Merit List",
         "tmbuniv.ac.in"
       ],
-      "contentHash": "074e7e8d33d63ff0"
+      "contentHash": "0de907986e3387f3"
     },
     {
       "id": "233",
@@ -267,37 +284,6 @@
         "btsc.bihar.gov.in"
       ],
       "contentHash": "2e7dac0de7410590"
-    },
-    {
-      "id": "232",
-      "slug": "up-police-constable-recruitment-2026-2954-posts",
-      "title": "UP Police Constable Recruitment 2026–27 Notification Out (2,954 Posts) — Apply 11 Dec–10 Jan",
-      "summary": "UPPRPB released UP Police Constable 2026–27 Notification for 2,954 posts (2,060 Civil Police & 894 SSF). Apply online 11 Dec 2026 to 10 Jan 2027 at uppbpb.gov.in (12th pass).",
-      "primaryCategory": "latest-jobs",
-      "categories": [
-        "latest-jobs"
-      ],
-      "status": "Apply 11 Dec–10 Jan",
-      "lifecycleStatus": "ACTIVE",
-      "badge": "2,954 Posts • 11 Dec",
-      "priority": true,
-      "publishedDate": "2026-12-10",
-      "updatedDate": "2026-12-10",
-      "organization": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
-      "shortName": "UP Police",
-      "state": "Uttar Pradesh",
-      "sector": "Police",
-      "qualification": "12th Pass",
-      "canonicalUrl": "https://biharresult.live/posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
-      "relativeUrl": "posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
-      "keywords": [
-        "UP Police Constable 2026",
-        "UPPRPB Constable 2954 Posts",
-        "uppbpb.gov.in",
-        "UP Police New Vacancy 2026"
-      ],
-      "contentHash": "7a0ac73fbac142fd"
     },
     {
       "id": "231",
@@ -677,7 +663,7 @@
         "33320 Teacher Posts Bihar",
         "bpsc.bihar.gov.in"
       ],
-      "contentHash": "7a4b9e1abad09092"
+      "contentHash": "ee9c941c182b55c1"
     },
     {
       "id": "220",
@@ -857,7 +843,7 @@
       "shortName": "CCI",
       "state": "All India",
       "sector": "Central Govt",
-      "qualification": "Check Official Notice",
+      "qualification": "ITI / Diploma / Engg",
       "canonicalUrl": "https://biharresult.live/posts/results/cci-cotton-corporation-of-india-scorecard-result-2026.html",
       "relativeUrl": "posts/results/cci-cotton-corporation-of-india-scorecard-result-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/banners/cci-scorecard-result-2026-banner.png",
@@ -867,7 +853,7 @@
         "cotcorp.org.in",
         "Result"
       ],
-      "contentHash": "781922acff202bfb"
+      "contentHash": "9f62ba08dc76a1e9"
     },
     {
       "id": "214",
@@ -878,9 +864,9 @@
       "categories": [
         "answer-keys"
       ],
-      "status": "⚠️ Last Date 11 Dec",
+      "status": "⚠️ Last Date Today",
       "lifecycleStatus": "ANSWER_KEY_RELEASED",
-      "badge": "⚠️ Last Date 11 Dec",
+      "badge": "⚠️ LAST DATE TODAY: 11 DEC",
       "priority": true,
       "publishedDate": "2026-12-08",
       "updatedDate": "2026-12-08",
@@ -899,7 +885,7 @@
         "upessc.up.gov.in",
         "Answer Key"
       ],
-      "contentHash": "1cf2b8eba83ee42b"
+      "contentHash": "500a59780acd3c51"
     },
     {
       "id": "213",
@@ -1001,8 +987,7 @@
       "summary": "IIIT Lucknow Teaching (36 Faculty) & Non-Teaching (15 Posts: Junior Assistant, JE Civil/Electrical, Junior Technician, Registrar) Recruitment 2026. Apply online via Samarth portal till 31 January 2027 at iiitl.ac.in.",
       "primaryCategory": "latest-jobs",
       "categories": [
-        "latest-jobs",
-        "university"
+        "latest-jobs"
       ],
       "status": "Apply Till 31 Jan",
       "lifecycleStatus": "ACTIVE",
@@ -1024,7 +1009,7 @@
         "iiitl.ac.in",
         "Latest Jobs"
       ],
-      "contentHash": "f8db0447d5bf2bb5"
+      "contentHash": "61d9a15b22ac7531"
     },
     {
       "id": "209",
@@ -1067,9 +1052,9 @@
         "answer-keys",
         "bihar-board"
       ],
-      "status": "⚠️ Last Date 12 Dec",
+      "status": "⚠️ Last Date Tomorrow",
       "lifecycleStatus": "ANSWER_KEY_RELEASED",
-      "badge": "⚠️ Last Date 12 Dec",
+      "badge": "⚠️ TOMORROW: 12 DEC",
       "priority": true,
       "publishedDate": "2026-12-08",
       "updatedDate": "2026-12-08",
@@ -1088,7 +1073,7 @@
         "stetqrs.cbrt.co.in",
         "Answer Key"
       ],
-      "contentHash": "ec64f39368fe04f9"
+      "contentHash": "dab171e475ba20b7"
     },
     {
       "id": "188",
@@ -1542,9 +1527,9 @@
       "categories": [
         "answer-keys"
       ],
-      "status": "Question Paper Out",
+      "status": "⚠️ Last Date Today",
       "lifecycleStatus": "ANSWER_KEY_RELEASED",
-      "badge": "Correction 5–11 Dec",
+      "badge": "⚠️ LAST DATE TODAY: 11 DEC",
       "priority": true,
       "publishedDate": "2026-12-05",
       "updatedDate": "2026-12-05",
@@ -1562,7 +1547,7 @@
         "rssb.rajasthan.gov.in",
         "Answer Key"
       ],
-      "contentHash": "38753cd2c2489db1"
+      "contentHash": "36b24efbcf1a5a2b"
     },
     {
       "id": "195",
@@ -2084,9 +2069,9 @@
         "admissions",
         "bihar-board"
       ],
-      "status": "Last Date Today",
-      "lifecycleStatus": "CLOSED",
-      "badge": "⚠️ LAST DATE TODAY: 10 DEC",
+      "status": "Closed (10 Dec)",
+      "lifecycleStatus": "ARCHIVED",
+      "badge": "Closed • 10 Dec",
       "priority": false,
       "publishedDate": "2026-12-03",
       "updatedDate": "2026-12-10",
@@ -2106,7 +2091,7 @@
         "Bihar Result",
         "Admission"
       ],
-      "contentHash": "d95de04316dca8d8"
+      "contentHash": "c3151d92bc7d9350"
     },
     {
       "id": "176",
@@ -4079,7 +4064,7 @@
         "Bihar Board Class 12 Dummy Admit Card",
         "BSEB Dummy Registration Card 2027"
       ],
-      "contentHash": "77eaa67de8a52a1b"
+      "contentHash": "f93663e4ea312421"
     },
     {
       "id": "162",
@@ -4626,7 +4611,7 @@
         "Bihar DElEd Exam Date",
         "form.bsebdled.com login"
       ],
-      "contentHash": "3626f10d949de891"
+      "contentHash": "d7e0688bc592d658"
     },
     {
       "id": "26",
@@ -4658,7 +4643,7 @@
         "Join Indian Army Admit Card",
         "Agniveer Exam Date 2026"
       ],
-      "contentHash": "7d435757afeba7a8"
+      "contentHash": "75687a636a9e251e"
     },
     {
       "id": "25",
@@ -4679,7 +4664,7 @@
       "shortName": "RRB",
       "state": "All India",
       "sector": "Railway",
-      "qualification": "Check Official Notice",
+      "qualification": "10th Pass",
       "canonicalUrl": "https://biharresult.live/posts/jobs/rrb-alp-recruitment-2026-apply-online-syllabus-pdf.html",
       "relativeUrl": "posts/jobs/rrb-alp-recruitment-2026-apply-online-syllabus-pdf.html",
       "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
@@ -4690,7 +4675,7 @@
         "RRB ALP Vacancy 11127",
         "RRB ALP Syllabus PDF 2026"
       ],
-      "contentHash": "57ae2df22634ca45"
+      "contentHash": "549da621bd151bfa"
     },
     {
       "id": "19",
@@ -4699,9 +4684,7 @@
       "summary": "Download Patliputra University (PPU) UG/PG Semester 2, Semester 3 & Semester 5 Admit Cards, check exam forms and results directly at ppup.ac.in and ppuponline.in.",
       "primaryCategory": "university",
       "categories": [
-        "university",
-        "admit-cards",
-        "latest-results"
+        "university"
       ],
       "status": "Portal Live",
       "lifecycleStatus": "ACTIVE",
@@ -4724,7 +4707,7 @@
         "PPU Admit Card 2026 Download",
         "PPU Semester 2 Exam Date 2026"
       ],
-      "contentHash": "bd743ce1a67f2850"
+      "contentHash": "0681a58f7fec6147"
     },
     {
       "id": "24",
@@ -4745,7 +4728,7 @@
       "shortName": "BCECE",
       "state": "Bihar",
       "sector": "Medical & Nursing",
-      "qualification": "Check Official Notice",
+      "qualification": "ITI / Diploma / Engg",
       "canonicalUrl": "https://biharresult.live/posts/results/bcece-senior-resident-tutor-provisional-list-2026.html",
       "relativeUrl": "posts/results/bcece-senior-resident-tutor-provisional-list-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/banners/discover-results-1200x675.png",
@@ -4756,7 +4739,7 @@
         "BCECEB Senior Resident Tutor Recruitment 2026",
         "Bihar Senior Resident Tutor Apply Online"
       ],
-      "contentHash": "df2d9b6908244db2"
+      "contentHash": "0aee7bc21bb77849"
     },
     {
       "id": "23",
@@ -4778,7 +4761,7 @@
       "shortName": "OFSS Bihar",
       "state": "Bihar",
       "sector": "Board Exams",
-      "qualification": "12th Pass",
+      "qualification": "ITI / Diploma / Engg",
       "canonicalUrl": "https://biharresult.live/posts/results/ofss-bihar-11th-merit-list-2026-download.html",
       "relativeUrl": "posts/results/ofss-bihar-11th-merit-list-2026-download.html",
       "thumbnailUrl": "https://biharresult.live/assets/banners/discover-results-1200x675.png",
@@ -4789,7 +4772,7 @@
         "OFSS Bihar 1st Cut Off 2026",
         "ofssbihar.net 11th Merit List"
       ],
-      "contentHash": "b086a229c7e21da1"
+      "contentHash": "0db5e31f5fc99a05"
     },
     {
       "id": "17",
@@ -4852,7 +4835,7 @@
         "BSEB 10th Admit Card 2026",
         "Bihar Board Admit Card"
       ],
-      "contentHash": "ca26522fba807191"
+      "contentHash": "6875b102b0a758e8"
     },
     {
       "id": "16",
@@ -4893,6 +4876,7 @@
       "primaryCategory": "answer-keys",
       "categories": [
         "answer-keys",
+        "latest-results",
         "bihar-board"
       ],
       "status": "Results Declared",
@@ -4905,7 +4889,7 @@
       "shortName": "BSEB",
       "state": "Bihar",
       "sector": "Board Exams",
-      "qualification": "12th Pass",
+      "qualification": "ITI / Diploma / Engg",
       "canonicalUrl": "https://biharresult.live/posts/answer-key/bihar-board-class-10th-12th-compartmental-result-2026.html",
       "relativeUrl": "posts/answer-key/bihar-board-class-10th-12th-compartmental-result-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/banners/discover-answer-key-1200x675.png",
@@ -4916,7 +4900,7 @@
         "biharboardonline.com",
         "BSEB special examination 2026"
       ],
-      "contentHash": "d30fb08234f22a34"
+      "contentHash": "7eefee705dbf0986"
     },
     {
       "id": "14",
@@ -4937,7 +4921,7 @@
       "shortName": "BPSSC",
       "state": "Bihar",
       "sector": "Police",
-      "qualification": "Check Official Notice",
+      "qualification": "10th Pass",
       "canonicalUrl": "https://biharresult.live/posts/jobs/bpssc-bihar-asi-technical-vacancy-2026-online-form-22-posts.html",
       "relativeUrl": "posts/jobs/bpssc-bihar-asi-technical-vacancy-2026-online-form-22-posts.html",
       "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
@@ -4948,7 +4932,7 @@
         "Bihar Police Radio Wireless Recruitment",
         "bpssc.bihar.gov.in"
       ],
-      "contentHash": "1e62d06e8716a530"
+      "contentHash": "dac486700e2fd5c1"
     },
     {
       "id": "22",
@@ -4969,7 +4953,7 @@
       "shortName": "BSSC",
       "state": "Bihar",
       "sector": "SSC",
-      "qualification": "Check Official Notice",
+      "qualification": "ITI / Diploma / Engg",
       "canonicalUrl": "https://biharresult.live/posts/results/bssc-block-sub-statistical-officer-not-eligible-list-2026.html",
       "relativeUrl": "posts/results/bssc-block-sub-statistical-officer-not-eligible-list-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/banners/discover-results-1200x675.png",
@@ -4980,7 +4964,7 @@
         "BSSC Statistical Officer Vacancy 2025",
         "BSSC Bihar Not Eligible List PDF"
       ],
-      "contentHash": "d4b8bfb4fde3c82f"
+      "contentHash": "f6ea8e15d6b8dbd9"
     },
     {
       "id": "21",
@@ -5012,7 +4996,7 @@
         "NEET UG 2026 Apply Online",
         "NEET UG Admit Card 2026"
       ],
-      "contentHash": "293f496fecc16d67"
+      "contentHash": "27d07272c065327c"
     },
     {
       "id": "20",
@@ -5044,7 +5028,7 @@
         "Bihar Police SI Prohibition Recruitment 2026",
         "BPSSC Prohibition SI Apply Online"
       ],
-      "contentHash": "01bbdb0627c82a75"
+      "contentHash": "a0a53218fe2d1025"
     },
     {
       "id": "18",
@@ -5076,7 +5060,7 @@
         "Bihar Police Radio ASI Operation",
         "bpssc.bihar.gov.in"
       ],
-      "contentHash": "174b296df9189701"
+      "contentHash": "060aa0d558c589b2"
     },
     {
       "id": "4",
@@ -5107,7 +5091,7 @@
         "Admit Card",
         "CSBC"
       ],
-      "contentHash": "281a5563d0d039b5"
+      "contentHash": "6f4d2ea09e36244f"
     },
     {
       "id": "5",
@@ -5138,7 +5122,7 @@
         "Main Admit Card",
         "Bihar Admit Card"
       ],
-      "contentHash": "833dd5c5c1f1467b"
+      "contentHash": "e40ef0708747d712"
     },
     {
       "id": "6",
@@ -5169,7 +5153,7 @@
         "BCECEB",
         "PM/PMM"
       ],
-      "contentHash": "e244fb212319db4c"
+      "contentHash": "e88d4c682ddbb526"
     },
     {
       "id": "7",
@@ -5200,7 +5184,7 @@
         "Admit Card",
         "Bihar Police"
       ],
-      "contentHash": "eb09c2b28c13fb82"
+      "contentHash": "a6e408f742143614"
     },
     {
       "id": "8",
@@ -5231,7 +5215,7 @@
         "UG",
         "Online Form"
       ],
-      "contentHash": "016310013ca3dbbd"
+      "contentHash": "139ab13cffb90366"
     },
     {
       "id": "9",
@@ -5262,7 +5246,7 @@
         "UG",
         "PG"
       ],
-      "contentHash": "afbd935b23c1ae8d"
+      "contentHash": "3a5fc1eb3bbc0946"
     },
     {
       "id": "11",
@@ -5283,7 +5267,7 @@
       "shortName": "BPSC",
       "state": "Bihar",
       "sector": "State Govt",
-      "qualification": "Check Official Notice",
+      "qualification": "10th Pass",
       "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-72nd-pre-recruitment-2026.html",
       "relativeUrl": "posts/jobs/bpsc-72nd-pre-recruitment-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
@@ -5294,7 +5278,7 @@
         "Apply Online Bihar Job",
         "Bihar Latest Jobs 2026"
       ],
-      "contentHash": "ad954cc3778f6988"
+      "contentHash": "980840548afdc549"
     },
     {
       "id": "33",
@@ -5325,7 +5309,7 @@
         "BSEB DElEd Answer Key",
         "DElEd Objection Process"
       ],
-      "contentHash": "ba3a8341ba80ec6d"
+      "contentHash": "9035ffb9bce39909"
     },
     {
       "id": "34",
@@ -5346,7 +5330,7 @@
       "shortName": "BPSC",
       "state": "Bihar",
       "sector": "State Govt",
-      "qualification": "Check Official Notice",
+      "qualification": "10th Pass",
       "canonicalUrl": "https://biharresult.live/posts/syllabus/bpsc-67th-syllabus-2026.html",
       "relativeUrl": "posts/syllabus/bpsc-67th-syllabus-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/banners/discover-default-1200x675.png",
@@ -5355,7 +5339,7 @@
         "BPSC Pre Mains Syllabus",
         "BPSC Exam Pattern"
       ],
-      "contentHash": "30051966eaf38661"
+      "contentHash": "8a134c0267879a03"
     },
     {
       "id": "35",
@@ -5364,9 +5348,7 @@
       "summary": "Check LNMU Darbhanga UG CBCS Semester results (BA/BSc/BCom Sem 5 Session 2024–28 & Sem 1–6), download admit cards and exam forms directly at lnmu.ac.in and lnmuniversity.com.",
       "primaryCategory": "university",
       "categories": [
-        "university",
-        "latest-results",
-        "admit-cards"
+        "university"
       ],
       "status": "Portal Live",
       "lifecycleStatus": "ACTIVE",
@@ -5387,7 +5369,7 @@
         "Lalit Narayan Mithila University",
         "LNMU Exam Form Result"
       ],
-      "contentHash": "c132a4e8fac5328a"
+      "contentHash": "c37f5940c4294cd0"
     },
     {
       "id": "2",
@@ -5409,7 +5391,7 @@
       "shortName": "BSEB",
       "state": "Bihar",
       "sector": "Board Exams",
-      "qualification": "10th Pass",
+      "qualification": "ITI / Diploma / Engg",
       "canonicalUrl": "https://biharresult.live/posts/results/bihar-board-10th-result-2026.html",
       "relativeUrl": "posts/results/bihar-board-10th-result-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/banners/discover-results-1200x675.png",
@@ -5419,7 +5401,7 @@
         "Matric Result",
         "BSEB"
       ],
-      "contentHash": "5199ff79cab7be2d"
+      "contentHash": "cc5bda5511851bae"
     },
     {
       "id": "13",
@@ -5451,7 +5433,7 @@
         "13 Professor posts",
         "Applications closed 6 March 2026"
       ],
-      "contentHash": "f659020db6a9bfc1"
+      "contentHash": "f47f06392156dd74"
     },
     {
       "id": "1",
@@ -5473,7 +5455,7 @@
       "shortName": "BSEB",
       "state": "Bihar",
       "sector": "Board Exams",
-      "qualification": "12th Pass",
+      "qualification": "ITI / Diploma / Engg",
       "canonicalUrl": "https://biharresult.live/posts/results/bihar-board-12th-result-2026.html",
       "relativeUrl": "posts/results/bihar-board-12th-result-2026.html",
       "thumbnailUrl": "https://biharresult.live/assets/banners/discover-results-1200x675.png",
@@ -5484,7 +5466,7 @@
         "Inter Result",
         "Bihar Result"
       ],
-      "contentHash": "bc3cfa6086cf18eb"
+      "contentHash": "0a0ac893872e0336"
     },
     {
       "id": "12",
@@ -5516,7 +5498,7 @@
         "Bihar Sarkari Naukri",
         "BPSC 72nd CCE 2026"
       ],
-      "contentHash": "72a5eab4b5aebaf3"
+      "contentHash": "d7d1d3843278943a"
     },
     {
       "id": "3",
@@ -5548,7 +5530,7 @@
         "TRE 4.0 exam calendar",
         "BPSC exam calendar 2026"
       ],
-      "contentHash": "83705e3b0d5b740e"
+      "contentHash": "a1a65fc6ce2556c9"
     },
     {
       "id": "107",

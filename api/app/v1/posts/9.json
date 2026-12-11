@@ -10,7 +10,8 @@
     "university"
   ],
   "tags": [
-    "University"
+    "University",
+    "Bihar"
   ],
   "status": "University Results",
   "lifecycleStatus": "ACTIVE",
@@ -533,5 +534,5 @@
       ]
     }
   ],
-  "contentHash": "afbd935b23c1ae8d"
+  "contentHash": "3a5fc1eb3bbc0946"
 }

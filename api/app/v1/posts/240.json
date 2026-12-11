@@ -7,14 +7,10 @@
   "summary": "Check BRABU Muzaffarpur UG CBCS (BA, BSc, BCom) Semester results, PG results, and UMIS admit cards directly at result.brabu.ac.in, umis.brabu.ac.in, and brabu.ac.in.",
   "primaryCategory": "university",
   "categories": [
-    "university",
-    "latest-results",
-    "admit-cards"
+    "university"
   ],
   "tags": [
     "University",
-    "Result",
-    "Admit Card",
     "Bihar"
   ],
   "status": "Portal Live",
@@ -571,5 +567,5 @@
       ]
     }
   ],
-  "contentHash": "3f548a79aaaba331"
+  "contentHash": "9f70fa3f279367b1"
 }

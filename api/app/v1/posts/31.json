@@ -40,7 +40,8 @@
   "sections": [
     "What Students Should Do",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Official Links"
+    "Official Links",
+    "Exam Day Instructions & Admit Card Checklist (परीक्षा केंद्र व एडमिट कार्ड चेकलिस्ट)"
   ],
   "quickActions": {
     "officialUrl": "https://exam.biharboardonline.org/",
@@ -58,6 +59,36 @@
       "url": "https://biharboardonline.com/",
       "type": "official",
       "host": "biharboardonline.com"
+    },
+    {
+      "label": "Bihar Special Hub",
+      "url": "https://biharresult.live/bihar-updates.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Board (BSEB / BBOSE) Hub",
+      "url": "https://biharresult.live/bihar-board.html",
+      "type": "internal"
+    },
+    {
+      "label": "10 Bihar Universities Portal",
+      "url": "https://biharresult.live/university.html",
+      "type": "internal"
+    },
+    {
+      "label": "All-India Latest Govt Jobs",
+      "url": "https://biharresult.live/latest-jobs.html",
+      "type": "internal"
+    },
+    {
+      "label": "Latest Results",
+      "url": "https://biharresult.live/latest-result.html",
+      "type": "internal"
+    },
+    {
+      "label": "Admit Cards",
+      "url": "https://biharresult.live/admit-card.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -197,6 +228,126 @@
       ]
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Exam Day Instructions & Admit Card Checklist (परीक्षा केंद्र व एडमिट कार्ड चेकलिस्ट)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Before appearing for the examination covered under "
+        },
+        {
+          "text": "Bihar Board 2027 Second Dummy Admit Card: Official Check",
+          "bold": true
+        },
+        {
+          "text": " conducted by Bihar School Examination Board, candidates must verify every printed detail on the hall ticket and follow standard exam centre rules:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Verify Admit Card Entries Early:",
+            "bold": true
+          },
+          {
+            "text": " Check Candidate Name, Roll Number, Exam Date, Reporting Time, Gate Closing Time, and full Exam Centre Address at least 2–3 days before the exam."
+          }
+        ],
+        [
+          {
+            "text": "Mandatory Documents at Gate:",
+            "bold": true
+          },
+          {
+            "text": " Carry a clear printout of the official Admit Card along with one original valid government photo ID (Aadhaar Card, PAN Card, Passport, or Voter ID) and 2 recent passport-size photographs matching the application form."
+          }
+        ],
+        [
+          {
+            "text": "Reporting & Biometric Verification:",
+            "bold": true
+          },
+          {
+            "text": " Reach the exam venue well before the reporting time mentioned on the call letter to complete frisking, biometric attendance, and seat verification smoothly."
+          }
+        ],
+        [
+          {
+            "text": "Prohibited Items:",
+            "bold": true
+          },
+          {
+            "text": " Do not carry mobile phones, smartwatches, Bluetooth devices, calculators, or loose notes inside the examination hall unless explicitly permitted on the official admit card instructions."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Explore More Verified Bihar & Pan-India Hubs:",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Bihar Special Hub",
+            "bold": true,
+            "href": "https://biharresult.live/bihar-updates.html"
+          },
+          {
+            "text": " — All Bihar Jobs, Admit Cards, Results, BSEB & 10 Universities in one place"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Board (BSEB / BBOSE) Hub",
+            "href": "https://biharresult.live/bihar-board.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "10 Bihar Universities Portal",
+            "href": "https://biharresult.live/university.html"
+          }
+        ],
+        [
+          {
+            "text": "All-India Latest Govt Jobs",
+            "href": "https://biharresult.live/latest-jobs.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Latest Results",
+            "href": "https://biharresult.live/latest-result.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Admit Cards",
+            "href": "https://biharresult.live/admit-card.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -205,5 +356,5 @@
       ]
     }
   ],
-  "contentHash": "77eaa67de8a52a1b"
+  "contentHash": "f93663e4ea312421"
 }

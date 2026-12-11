@@ -24,7 +24,7 @@
   "shortName": "CCI",
   "state": "All India",
   "sector": "Central Govt",
-  "qualification": "Check Official Notice",
+  "qualification": "ITI / Diploma / Engg",
   "canonicalUrl": "https://biharresult.live/posts/results/cci-cotton-corporation-of-india-scorecard-result-2026.html",
   "relativeUrl": "posts/results/cci-cotton-corporation-of-india-scorecard-result-2026.html",
   "officialWebsite": "https://cotcorp.org.in/",
@@ -37,7 +37,8 @@
   ],
   "sections": [
     "Download Steps (स्कोरकार्ड कैसे डाउनलोड करें)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Step-by-Step Result & Document Verification Guide (परिणाम एवं डॉक्यूमेंट जाँच गाइड)"
   ],
   "quickActions": {
     "downloadUrl": "https://cotcorp.org.in/",
@@ -52,6 +53,41 @@
       "url": "https://cotcorp.org.in/",
       "type": "download",
       "host": "cotcorp.org.in"
+    },
+    {
+      "label": "Central Government Exams (SSC, UPSC, RRB, Banking)",
+      "url": "https://biharresult.live/central-jobs.html",
+      "type": "internal"
+    },
+    {
+      "label": "Latest Government Jobs",
+      "url": "https://biharresult.live/latest-jobs.html",
+      "type": "internal"
+    },
+    {
+      "label": "Latest Results",
+      "url": "https://biharresult.live/latest-result.html",
+      "type": "internal"
+    },
+    {
+      "label": "Admit Cards",
+      "url": "https://biharresult.live/admit-card.html",
+      "type": "internal"
+    },
+    {
+      "label": "Answer Keys",
+      "url": "https://biharresult.live/answer-key.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Special Hub",
+      "url": "https://biharresult.live/bihar-updates.html",
+      "type": "internal"
+    },
+    {
+      "label": "State-Wise Govt Exams",
+      "url": "https://biharresult.live/state-exams.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -204,6 +240,160 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Step-by-Step Result & Document Verification Guide (परिणाम एवं डॉक्यूमेंट जाँच गाइड)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Candidates checking "
+        },
+        {
+          "text": "Cotton Corporation of India (CCI) Result & Scorecard 2026 Out (Download Till 31 Dec)",
+          "bold": true
+        },
+        {
+          "text": " should always download the official PDF or scorecard directly from Cotton Corporation of India (CCI) and keep both a digital PDF backup and two printed copies for future stages (Document Verification, Counselling, or Joining)."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Verify Official Domain:",
+            "bold": true
+          },
+          {
+            "text": " Open the verified official portal link listed above and check the exact advertisement number or examination year before entering credentials."
+          }
+        ],
+        [
+          {
+            "text": "Keep Login Credentials Ready:",
+            "bold": true
+          },
+          {
+            "text": " Keep your Registration Number / Roll Number, Roll Code (for board exams), and Date of Birth exactly as printed on your admit card."
+          }
+        ],
+        [
+          {
+            "text": "Cross-Check Printed Details:",
+            "bold": true
+          },
+          {
+            "text": " Immediately verify your Name spelling, Father’s/Mother’s Name, Category, Marks/Qualifying Status, and Photograph on the downloaded scorecard or merit list."
+          }
+        ],
+        [
+          {
+            "text": "Save Backup & Track Next Stage:",
+            "bold": true
+          },
+          {
+            "text": " Download the PDF on mobile/desktop right away because official result links are frequently archived once the portal window closes."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Key Documents to Keep Ready After Result (आगे की प्रक्रिया के लिए ज़रूरी दस्तावेज़)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Original Admit Card & Printed Scorecard / Merit List PDF copy"
+          }
+        ],
+        [
+          {
+            "text": "Class 10th & 12th Marksheet, Passing Certificate & Graduation/Diploma Certificates (as applicable)"
+          }
+        ],
+        [
+          {
+            "text": "Valid Photo Identity Card (Aadhaar Card / Voter ID / PAN Card / Driving Licence)"
+          }
+        ],
+        [
+          {
+            "text": "Category, Domicile, EWS, or NCL Certificate issued by the competent authority (if claiming reservation)"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Explore More Verified Exam Hubs on BiharResult.Live:",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Central Government Exams (SSC, UPSC, RRB, Banking)",
+            "href": "https://biharresult.live/central-jobs.html"
+          }
+        ],
+        [
+          {
+            "text": "Latest Government Jobs",
+            "href": "https://biharresult.live/latest-jobs.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Latest Results",
+            "href": "https://biharresult.live/latest-result.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Admit Cards",
+            "href": "https://biharresult.live/admit-card.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Answer Keys",
+            "href": "https://biharresult.live/answer-key.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Special Hub",
+            "href": "https://biharresult.live/bihar-updates.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "State-Wise Govt Exams",
+            "href": "https://biharresult.live/state-exams.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -216,5 +406,5 @@
       ]
     }
   ],
-  "contentHash": "781922acff202bfb"
+  "contentHash": "9f62ba08dc76a1e9"
 }

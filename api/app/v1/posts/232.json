@@ -15,12 +15,12 @@
     "Police",
     "State Exams"
   ],
-  "status": "Apply 11 Dec–10 Jan",
+  "status": "Apply Live (11 Dec)",
   "lifecycleStatus": "ACTIVE",
-  "badge": "2,954 Posts • 11 Dec",
+  "badge": "2,954 Posts • Apply Live",
   "priority": true,
   "publishedDate": "2026-12-10",
-  "updatedDate": "2026-12-10",
+  "updatedDate": "2026-12-11",
   "organization": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
   "shortName": "UP Police",
   "state": "Uttar Pradesh",
@@ -620,5 +620,5 @@
       ]
     }
   ],
-  "contentHash": "7a0ac73fbac142fd"
+  "contentHash": "fb007f724fa190f5"
 }

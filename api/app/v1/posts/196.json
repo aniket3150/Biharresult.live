@@ -13,9 +13,9 @@
     "Answer Key",
     "RSSB"
   ],
-  "status": "Question Paper Out",
+  "status": "⚠️ Last Date Today",
   "lifecycleStatus": "ANSWER_KEY_RELEASED",
-  "badge": "Correction 5–11 Dec",
+  "badge": "⚠️ LAST DATE TODAY: 11 DEC",
   "priority": true,
   "publishedDate": "2026-12-05",
   "updatedDate": "2026-12-05",
@@ -452,5 +452,5 @@
       ]
     }
   ],
-  "contentHash": "38753cd2c2489db1"
+  "contentHash": "36b24efbcf1a5a2b"
 }
