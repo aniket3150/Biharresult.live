@@ -11,6 +11,7 @@ return @"
     <div class="container">
       <ul id="main-menu">
         <li><a href="${prefix}index.html">Home</a></li>
+        <li><a href="${prefix}bihar-updates.html">Bihar Special</a></li>
         <li><a href="${prefix}latest-jobs.html">Latest Jobs</a></li>
         <li><a href="${prefix}latest-result.html">Results</a></li>
         <li><a href="${prefix}admit-card.html">Admit Card</a></li>
@@ -44,6 +45,7 @@ return @"
       <div class="footer-links">
         <h3>Exam Hubs</h3>
         <ul>
+          <li><a href="${prefix}bihar-updates.html">Bihar Special Hub</a></li>
           <li><a href="${prefix}latest-jobs.html">Latest Govt Jobs</a></li>
           <li><a href="${prefix}latest-result.html">Latest Results</a></li>
           <li><a href="${prefix}admit-card.html">Admit Cards</a></li>
@@ -71,6 +73,7 @@ return @"
         <h3>Official Channels</h3>
         <p style="font-size: 0.85rem; margin-bottom: 0.75rem; opacity: 0.9;">Follow for daily verified exam and job alerts:</p>
         <div class="social-btns">
+          <a href="https://www.instagram.com/biharresult.live/" class="social-btn instagram" target="_blank" rel="noopener noreferrer">Instagram</a>
           <a href="https://t.me/biharresultlive" class="social-btn telegram" target="_blank" rel="noopener noreferrer">Telegram</a>
           <a href="https://whatsapp.com/channel/0029Vb9gUBXGE56kppWg8C40" class="social-btn whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
         </div>

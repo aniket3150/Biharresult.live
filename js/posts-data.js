@@ -2,7 +2,7 @@ const postsData = [
   {
     "id": 240,
     "title": "BRABU Muzaffarpur Result, Admit Card & UMIS Portal 2026–27 (UG CBCS & PG @ result.brabu.ac.in)",
-    "category": "University,Result,Admit Card,Bihar",
+    "category": "University,Bihar",
     "status": "Portal Live",
     "date": "2026-12-10",
     "lastUpdated": "2026-12-10",
@@ -24,7 +24,7 @@ const postsData = [
   {
     "id": 239,
     "title": "Magadh University Result & Admit Card 2026 (UG Sem 2 Result & Sem 3 Session 2025–29 @ magadhonline.in)",
-    "category": "University,Admit Card,Result,Bihar",
+    "category": "University,Bihar",
     "status": "UG Sem 2–3 Live",
     "date": "2026-12-10",
     "lastUpdated": "2026-12-10",
@@ -45,7 +45,7 @@ const postsData = [
   {
     "id": 238,
     "title": "VKSU Ara Admit Card, Exam Form & Result 2026 (LLB Sem 2, UG & PG CBCS @ vksuexams.com)",
-    "category": "University,Admit Card,Result,Bihar",
+    "category": "University,Bihar",
     "status": "Portal Live",
     "date": "2026-12-10",
     "lastUpdated": "2026-12-10",
@@ -67,7 +67,7 @@ const postsData = [
   {
     "id": 237,
     "title": "Purnea University Exam Form, Samarth Admit Card & Result 2026 (UG Sem 5 & 7th Sem 2023–27)",
-    "category": "University,Admit Card,Result,Bihar",
+    "category": "University,Bihar",
     "status": "Sem 5 & 7 Active",
     "date": "2026-12-10",
     "lastUpdated": "2026-12-10",
@@ -88,7 +88,7 @@ const postsData = [
   {
     "id": 236,
     "title": "Munger University Exam Form, UMIS Result & Vocational Updates 2026 (UG Sem 3 & Part 3 Backlog)",
-    "category": "University,Result,Admit Card,Bihar",
+    "category": "University,Bihar",
     "status": "UMIS Portal Live",
     "date": "2026-12-10",
     "lastUpdated": "2026-12-10",
@@ -109,7 +109,7 @@ const postsData = [
   {
     "id": 235,
     "title": "BNMU Madhepura Exam Form & UMIS Admit Card 2026 (UG Sem 3 & 5, PG Sem 3 @ bnmuumis.in)",
-    "category": "University,Admit Card,Result,Bihar",
+    "category": "University,Bihar",
     "status": "Exam Form & Admit",
     "date": "2026-12-10",
     "lastUpdated": "2026-12-10",
@@ -131,7 +131,7 @@ const postsData = [
   {
     "id": 234,
     "title": "TMBU Bhagalpur Result & Merit List 2026 (BLIS, M.Ed, UG CBCS & Part I/II/III @ tmbuniv.ac.in)",
-    "category": "University,Result,Admission,Bihar",
+    "category": "University,Bihar",
     "status": "Merit List & Result",
     "date": "2026-12-10",
     "lastUpdated": "2026-12-10",
@@ -174,15 +174,15 @@ const postsData = [
     "id": 232,
     "title": "UP Police Constable Recruitment 2026–27 Notification Out (2,954 Posts) — Apply 11 Dec–10 Jan",
     "category": "Jobs,Latest Jobs,Police,State Exams",
-    "status": "Apply 11 Dec–10 Jan",
+    "status": "Apply Live (11 Dec)",
     "date": "2026-12-10",
-    "lastUpdated": "2026-12-10",
+    "lastUpdated": "2026-12-11",
     "organization": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
     "shortName": "UP Police",
     "state": "Uttar Pradesh",
     "url": "posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
     "officialWebsite": "https://uppbpb.gov.in/",
-    "badge": "2,954 Posts • 11 Dec",
+    "badge": "2,954 Posts • Apply Live",
     "priority": true,
     "keywords": [
       "UP Police Constable 2026",
@@ -403,7 +403,7 @@ const postsData = [
   {
     "id": 221,
     "title": "BPSC TRE 4.0 Exam Date 2027, Admit Card & 150-MCQ Syllabus (33,320 Posts, Advt. 15/2026)",
-    "category": "Admit Card,BPSC,Latest Jobs,Bihar Board",
+    "category": "Admit Card,BPSC,Bihar Board",
     "status": "Exam Jan 2027+",
     "date": "2026-12-08",
     "lastUpdated": "2026-12-08",
@@ -552,7 +552,7 @@ const postsData = [
     "id": 214,
     "title": "UP Super TET 2026 Answer Key Out (Advt. 05/2026) — ⚠️ Last Date 11 Dec",
     "category": "Answer Key,UPESSC,Teaching",
-    "status": "⚠️ Last Date 11 Dec",
+    "status": "⚠️ Last Date Today",
     "date": "2026-12-08",
     "lastUpdated": "2026-12-08",
     "organization": "UP Education Service Selection Commission (UPESSC)",
@@ -560,14 +560,15 @@ const postsData = [
     "state": "Uttar Pradesh",
     "url": "posts/answer-key/up-super-tet-2026-answer-key-objection.html",
     "officialWebsite": "https://upessc.up.gov.in/",
-    "badge": "⚠️ Last Date 11 Dec",
+    "badge": "⚠️ LAST DATE TODAY: 11 DEC",
     "priority": true,
     "keywords": [
       "UP Super TET 2026 Answer Key",
       "UPESSC Advt 05/2026",
       "upessc.up.gov.in",
       "Answer Key"
-    ]
+    ],
+    "urgent": true
   },
   {
     "id": 213,
@@ -635,7 +636,7 @@ const postsData = [
   {
     "id": 210,
     "title": "IIIT Lucknow Teaching & Non-Teaching Recruitment 2026: 51 Posts Online Form (Last Date 31 Jan 2027)",
-    "category": "Latest Jobs,All India Jobs,University",
+    "category": "Latest Jobs,All India Jobs",
     "status": "Apply Till 31 Jan",
     "date": "2026-12-08",
     "lastUpdated": "2026-12-08",
@@ -804,7 +805,7 @@ const postsData = [
     "id": 202,
     "title": "Bihar STET 2026 Answer Key OUT (8 Dec): Objection Window 8–12 Dec, ₹50 Fee, Passing Marks & Normalization",
     "category": "Answer Key,Bihar Board,BSEB",
-    "status": "⚠️ Last Date 12 Dec",
+    "status": "⚠️ Last Date Tomorrow",
     "date": "2026-12-08",
     "lastUpdated": "2026-12-08",
     "organization": "Bihar School Examination Board (BSEB)",
@@ -812,14 +813,15 @@ const postsData = [
     "state": "Bihar",
     "url": "posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
     "officialWebsite": "https://stetqrs.cbrt.co.in/",
-    "badge": "⚠️ Last Date 12 Dec",
+    "badge": "⚠️ TOMORROW: 12 DEC",
     "priority": true,
     "keywords": [
       "Bihar STET 2026 Answer Key",
       "BSEB STET Passing Marks 2026",
       "stetqrs.cbrt.co.in",
       "Answer Key"
-    ]
+    ],
+    "urgent": true
   },
   {
     "id": 201,
@@ -930,7 +932,7 @@ const postsData = [
     "id": 196,
     "title": "Rajasthan RSSB CET 10+2 (Senior Secondary) 2026 Question Paper, Answer Key & Correction (5–11 Dec)",
     "category": "Answer Key,RSSB",
-    "status": "Question Paper Out",
+    "status": "⚠️ Last Date Today",
     "date": "2026-12-05",
     "lastUpdated": "2026-12-05",
     "organization": "Rajasthan Staff Selection Board (RSSB)",
@@ -938,14 +940,15 @@ const postsData = [
     "state": "Rajasthan",
     "url": "posts/answer-key/rssb-rajasthan-cet-10-2-question-paper-answer-key-2026.html",
     "officialWebsite": "https://rssb.rajasthan.gov.in/",
-    "badge": "Correction 5–11 Dec",
+    "badge": "⚠️ LAST DATE TODAY: 11 DEC",
     "priority": true,
     "keywords": [
       "RSSB CET 10+2 Answer Key 2026",
       "Rajasthan CET Question Paper",
       "rssb.rajasthan.gov.in",
       "Answer Key"
-    ]
+    ],
+    "urgent": true
   },
   {
     "id": 195,
@@ -1430,7 +1433,7 @@ const postsData = [
     "id": 173,
     "title": "BSEB Bihar D.El.Ed. Admission Online Form 2027–29: Apply by 10 December 2026",
     "category": "Admission,Bihar Board",
-    "status": "Last Date Today",
+    "status": "Closed (10 Dec)",
     "date": "2026-12-03",
     "lastUpdated": "2026-12-10",
     "organization": "Bihar School Examination Board (BSEB)",
@@ -1438,8 +1441,8 @@ const postsData = [
     "state": "Bihar",
     "url": "posts/admission/bihar-deled-joint-entrance-exam-2027-29-online-form.html",
     "officialWebsite": "https://deledregistration.cbrt.co.in/",
-    "badge": "⚠️ LAST DATE TODAY: 10 DEC",
-    "priority": true,
+    "badge": "Closed • 10 Dec",
+    "priority": false,
     "keywords": [
       "Bihar DELED 2027-29 Online Form",
       "BSEB Bihar DElEd Admission 2027",
@@ -1447,7 +1450,7 @@ const postsData = [
       "Bihar Result",
       "Admission"
     ],
-    "urgent": true
+    "urgent": false
   },
   {
     "id": 172,
@@ -1923,7 +1926,7 @@ const postsData = [
     "lastUpdated": "2026-12-02",
     "organization": "Bihar Police Subordinate Services Commission (BPSSC)",
     "shortName": "BPSSC",
-    "state": "Bihar",
+    "state": "Madhya Pradesh",
     "url": "posts/answer-key/mpesb-subedar-steno-asi-2026.html",
     "officialWebsite": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
     "badge": "BPSSC Official Update",
@@ -2007,7 +2010,7 @@ const postsData = [
     "lastUpdated": "2026-12-02",
     "organization": "Institute of Banking Personnel Selection (IBPS)",
     "shortName": "IBPS",
-    "state": "All India",
+    "state": "Uttar Pradesh",
     "url": "posts/results/upcisb-cooperative-bank-2026.html",
     "officialWebsite": "https://upcisb.upsdc.gov.in/",
     "badge": "IBPS Official Update",
@@ -2828,7 +2831,7 @@ const postsData = [
     "lastUpdated": "2026-11-30",
     "organization": "Bihar Staff Selection Commission",
     "shortName": "BSSC",
-    "state": "All India",
+    "state": "Bihar",
     "url": "posts/jobs/bssc-2nd-inter-level-combined-exam-2026.html",
     "officialWebsite": "https://bssc.bihar.gov.in/",
     "badge": "Advt. 02/23(A) — 24,492+ posts",
@@ -2936,7 +2939,7 @@ const postsData = [
     "lastUpdated": "2026-11-30",
     "organization": "East Central Railway, DDU Division",
     "shortName": "ECR",
-    "state": "All India",
+    "state": "Bihar",
     "url": "posts/jobs/bihar-ecr-teacher-recruitment-2026.html",
     "officialWebsite": "https://ecr.indianrailways.gov.in/",
     "badge": "Walk-in dates passed",
@@ -2994,7 +2997,7 @@ const postsData = [
   {
     "id": 1,
     "title": "Bihar Board 12th Result 2026: Intermediate Result Declared",
-    "category": "Bihar Board",
+    "category": "Result,Bihar Board",
     "status": "Released",
     "date": "2026-03-23",
     "lastUpdated": "2026-11-30",
@@ -3016,7 +3019,7 @@ const postsData = [
   {
     "id": 2,
     "title": "Bihar Board 10th Result 2026: Matric Result Declared",
-    "category": "Bihar Board",
+    "category": "Result,Bihar Board",
     "status": "Released",
     "date": "2026-03-29",
     "lastUpdated": "2026-11-30",
@@ -3037,7 +3040,7 @@ const postsData = [
   {
     "id": 3,
     "title": "BPSC TRE 4.0 Recruitment 2026: 33,320 Posts in Latest Calendar",
-    "category": "BPSC",
+    "category": "Latest Jobs,BPSC",
     "status": "Calendar Update",
     "date": "2026-02-18",
     "lastUpdated": "2026-11-30",
@@ -3059,7 +3062,7 @@ const postsData = [
   {
     "id": 4,
     "title": "Bihar Police Constable Admit Card 2026: CSBC Stage Updates",
-    "category": "Bihar Police",
+    "category": "Admit Card,Bihar Police",
     "status": "Stage Updates",
     "date": "2026-05-13",
     "lastUpdated": "2026-11-30",
@@ -3080,13 +3083,13 @@ const postsData = [
   {
     "id": 5,
     "title": "BSSC Office Attendant Main Admit Card 2026: Download Window Closed",
-    "category": "BSSC",
+    "category": "Admit Card,BSSC",
     "status": "Archive",
     "date": "2026-05-12",
     "lastUpdated": "2026-11-30",
     "organization": "Bihar Staff Selection Commission",
     "shortName": "BSSC",
-    "state": "All India",
+    "state": "Bihar",
     "url": "posts/admit-card/bssc-office-attendant-main-admit-card-2026.html",
     "officialWebsite": "https://bssc.bihar.gov.in/NoticeBoard.htm",
     "badge": "Download window closed",
@@ -3101,7 +3104,7 @@ const postsData = [
   {
     "id": 6,
     "title": "Bihar Paramedical Admit Card 2026: BCECEB Exam Archive",
-    "category": "BCECEB",
+    "category": "Admit Card,BCECEB",
     "status": "Exam Completed",
     "date": "2026-05-11",
     "lastUpdated": "2026-11-30",
@@ -3122,13 +3125,13 @@ const postsData = [
   {
     "id": 7,
     "title": "BPSSC Bihar Police SI Mains 2026: Result Published, PET Update",
-    "category": "Bihar Police",
+    "category": "Admit Card,Bihar Police",
     "status": "PET Update",
     "date": "2026-05-10",
     "lastUpdated": "2026-11-30",
     "organization": "Bihar Police Subordinate Services Commission",
     "shortName": "BPSSC",
-    "state": "All India",
+    "state": "Bihar",
     "url": "posts/admit-card/bpssc-si-mains-admit-card-2026.html",
     "officialWebsite": "https://bpssc.bihar.gov.in",
     "badge": "PET notice awaited",
@@ -3164,7 +3167,7 @@ const postsData = [
   {
     "id": 9,
     "title": "Patna University Result 2026: Official Results and Notices",
-    "category": "University",
+    "category": "University,Bihar",
     "status": "University Results",
     "date": "2026-05-08",
     "lastUpdated": "2026-11-30",
@@ -3207,7 +3210,7 @@ const postsData = [
   {
     "id": 11,
     "title": "BPSC 72nd CCE 2026: 1,189 Posts, Prelims in January 2027",
-    "category": "BPSC",
+    "category": "Latest Jobs,BPSC",
     "status": "Prelims Jan 2027",
     "date": "2026-05-07",
     "lastUpdated": "2026-11-30",
@@ -3229,7 +3232,7 @@ const postsData = [
   {
     "id": 12,
     "title": "BPSC 33rd Judicial Services 2026: 173 Posts and Exam Status",
-    "category": "BPSC",
+    "category": "Latest Jobs,BPSC",
     "status": "Schedule Awaited",
     "date": "2026-02-24",
     "lastUpdated": "2026-11-30",
@@ -3251,7 +3254,7 @@ const postsData = [
   {
     "id": 13,
     "title": "BPSC Professor Physics and Chemistry Recruitment 2026: 13 Posts",
-    "category": "BPSC",
+    "category": "Latest Jobs,BPSC",
     "status": "Applications Closed",
     "date": "2026-03-28",
     "lastUpdated": "2026-11-30",
@@ -3273,13 +3276,13 @@ const postsData = [
   {
     "id": 14,
     "title": "BPSSC ASI Technical Recruitment 2026: Application Closed, Exam Notice",
-    "category": "BPSC",
+    "category": "Latest Jobs,BPSC",
     "status": "Exam Postponed",
     "date": "2026-05-16",
     "lastUpdated": "2026-11-30",
     "organization": "Bihar Police Subordinate Services Commission",
     "shortName": "BPSSC",
-    "state": "All India",
+    "state": "Bihar",
     "url": "posts/jobs/bpssc-bihar-asi-technical-vacancy-2026-online-form-22-posts.html",
     "officialWebsite": "https://bpssc.bihar.gov.in",
     "badge": "Revised schedule awaited",
@@ -3295,7 +3298,7 @@ const postsData = [
   {
     "id": 15,
     "title": "Bihar Board Compartment Result 2026: Matric and Inter Results",
-    "category": "Answer Key,Bihar Board",
+    "category": "Result,Answer Key,Bihar Board",
     "status": "Results Declared",
     "date": "2026-05-16",
     "lastUpdated": "2026-11-30",
@@ -3344,7 +3347,7 @@ const postsData = [
     "lastUpdated": "2026-11-30",
     "organization": "Bihar Police Subordinate Services Commission",
     "shortName": "BPSSC",
-    "state": "All India",
+    "state": "Bihar",
     "url": "posts/jobs/bpssc-bihar-havildar-instructor-vacancy-2026-online-form.html",
     "officialWebsite": "https://bpssc.bihar.gov.in/A-HG.htm",
     "badge": "PET schedule awaited",
@@ -3366,7 +3369,7 @@ const postsData = [
     "lastUpdated": "2026-11-30",
     "organization": "Bihar Police Subordinate Services Commission",
     "shortName": "BPSSC",
-    "state": "All India",
+    "state": "Bihar",
     "url": "posts/admit-card/bpssc-asi-operation-rejection-list-2026-download-pdf.html",
     "officialWebsite": "https://bpssc.bihar.gov.in",
     "badge": "Result published",
@@ -3382,7 +3385,7 @@ const postsData = [
   {
     "id": 19,
     "title": "Patliputra University (PPU) Admit Card, Exam Form & Result 2026–27 (@ ppuponline.in)",
-    "category": "University,Admit Card,Result,Bihar",
+    "category": "University,Bihar",
     "status": "Portal Live",
     "date": "2026-05-17",
     "lastUpdated": "2026-12-10",
@@ -3410,7 +3413,7 @@ const postsData = [
     "lastUpdated": "2026-11-30",
     "organization": "Bihar Police Subordinate Services Commission",
     "shortName": "BPSSC",
-    "state": "All India",
+    "state": "Bihar",
     "url": "posts/admit-card/bpssc-si-prohibition-rejection-list-2026-download-pdf.html",
     "officialWebsite": "https://bpssc.bihar.gov.in/",
     "badge": "Result published",
@@ -3454,7 +3457,7 @@ const postsData = [
     "lastUpdated": "2026-11-30",
     "organization": "Bihar Staff Selection Commission",
     "shortName": "BSSC",
-    "state": "All India",
+    "state": "Bihar",
     "url": "posts/results/bssc-block-sub-statistical-officer-not-eligible-list-2026.html",
     "officialWebsite": "https://bssc.bihar.gov.in/",
     "badge": "Not eligible list published",
@@ -3731,7 +3734,7 @@ const postsData = [
   {
     "id": 35,
     "title": "LNMU Result, Admit Card & Exam Form Portal 2026–27 (UG Sem 1–6 / Sem 5 @ lnmu.ac.in)",
-    "category": "University,Result,Admit Card,Bihar",
+    "category": "University,Bihar",
     "status": "Portal Live",
     "date": "2026-05-03",
     "lastUpdated": "2026-12-10",
@@ -3749,4 +3752,5 @@ const postsData = [
     ]
   }
 ];
+
 window.postsData = postsData;
