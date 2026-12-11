@@ -4,7 +4,7 @@
   "slug": "up-special-tet-2026",
   "title": "UP Special TET E-Certificate 2026 – Out",
   "articleTitle": "UP Special TET E-Certificate 2026 – Out",
-  "summary": "UP Special TET E-Certificate 2026 – Out — Verified SSC (All India) update with official links, dates, eligibility, and notification details on BiharResult.Liv",
+  "summary": "UP Special TET E-Certificate 2026 – Out — Verified UPESSC (Uttar Pradesh) update with official links, dates, eligibility, and notification details.",
   "primaryCategory": "latest-results",
   "categories": [
     "latest-results"
@@ -20,10 +20,10 @@
   "publishedDate": "2026-11-28",
   "updatedDate": "2026-12-02",
   "applicationDeadline": "2026-10-04",
-  "organization": "Staff Selection Commission (SSC)",
-  "shortName": "SSC",
+  "organization": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
+  "shortName": "UPESSC",
   "state": "Uttar Pradesh",
-  "sector": "SSC",
+  "sector": "Teaching",
   "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/results/up-special-tet-2026.html",
   "relativeUrl": "posts/results/up-special-tet-2026.html",
@@ -52,7 +52,7 @@
     "downloadUrl": "https://apply.upessc.org/",
     "downloadLabel": "Check Result / Merit List",
     "officialUrl": "https://www.upessc.up.gov.in/",
-    "officialLabel": "SSC Official Website"
+    "officialLabel": "UPEUPESSC Official Website"
   },
   "links": [
     {
@@ -76,7 +76,7 @@
       "type": "internal"
     },
     {
-      "label": "SSC Official Website",
+      "label": "UPEUPESSC Official Website",
       "action": "Click Here",
       "url": "https://www.upessc.up.gov.in/",
       "type": "official",
@@ -107,7 +107,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Staff Selection Commission (SSC) has published the official result update for UP Special TET E-Certificate 2026 – Out. Result update date: 20 November 2026 Available Now. Candidates who appeared in this examination can review verified highlights and access the direct official result link below."
+          "text": "Uttar Pradesh Education Service Selection Commission (UPESSC) has published the official result update for UP Special TET E-Certificate 2026 – Out. Result update date: 20 November 2026 Available Now. Candidates who appeared in this examination can review verified highlights and access the direct official result link below."
         }
       ]
     },
@@ -122,7 +122,7 @@
           "text": " आधिकारिक स्रोत सत्यापित (https://apply.upessc.org/)। आवेदन या डाउनलोड करने से पहले अंतिम तिथि, शुल्क और पात्रता मानदंड की पुष्टि "
         },
         {
-          "text": "SSC",
+          "text": "UPESSC",
           "bold": true
         },
         {
@@ -150,7 +150,7 @@
           {
             "runs": [
               {
-                "text": "Staff Selection Commission (SSC)"
+                "text": "Uttar Pradesh Education Service Selection Commission (UPESSC)"
               }
             ]
           }
@@ -184,7 +184,7 @@
           {
             "runs": [
               {
-                "text": "All India"
+                "text": "Uttar Pradesh"
               }
             ]
           }
@@ -541,7 +541,7 @@
             "text": "पद के अनुसार शैक्षणिक योग्यता (Qualification), आयु सीमा (Age Limit) और आरक्षित वर्ग की छूट (पात्रता मानदंड) की पुष्टि "
           },
           {
-            "text": "SSC",
+            "text": "UPESSC",
             "bold": true
           },
           {
@@ -580,7 +580,7 @@
             "text": "सबसे पहले "
           },
           {
-            "text": "SSC",
+            "text": "UPESSC",
             "bold": true
           },
           {
@@ -635,7 +635,7 @@
           "text": "सभी आधिकारिक सूचनाएँ, तिथियाँ और सीधे लिंक "
         },
         {
-          "text": "Staff Selection Commission (SSC)",
+          "text": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
           "bold": true
         },
         {
@@ -662,11 +662,11 @@
           "text": "यह आधिकारिक अपडेट "
         },
         {
-          "text": "Staff Selection Commission (SSC)",
+          "text": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
           "bold": true
         },
         {
-          "text": " द्वारा योग्य अभ्यर्थियों (All India) के लिए जारी किया गया है।"
+          "text": " द्वारा योग्य अभ्यर्थियों (Uttar Pradesh) के लिए जारी किया गया है।"
         }
       ]
     },
@@ -714,7 +714,7 @@
                 "href": "https://apply.upessc.org/"
               },
               {
-                "text": " SSC Official Update"
+                "text": " UPEUPESSC Official Update"
               }
             ]
           }
@@ -762,7 +762,7 @@
           {
             "runs": [
               {
-                "text": "SSC Official Website"
+                "text": "UPEUPESSC Official Website"
               }
             ],
             "header": true
@@ -792,5 +792,5 @@
       ]
     }
   ],
-  "contentHash": "45c2958cc1282715"
+  "contentHash": "30d1511efa713efd"
 }

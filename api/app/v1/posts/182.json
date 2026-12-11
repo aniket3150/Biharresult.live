@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "182",
   "slug": "ctet-december-2026-admit-card-exam-pattern-qualifying-marks",
-  "title": "CTET December 2026 Admit Card, Shift Timings (12–13 Dec), Exam Pattern & Qualifying Marks",
+  "title": "CTET December 2026 Admit Card Out (9 Dec) — Exam 12–13 Dec Shift Timings & Pattern",
   "articleTitle": "CTET December 2026 Admit Card, Shift Timings (12–13 Dec), Exam Pattern & Qualifying Marks",
   "summary": "CBSE CTET December 2026 exam on 12 & 13 December 2026: Paper 2 (9:30 AM) & Paper 1 (2:30 PM) shift timings, admit card download on ctet.nic.in, 150-MCQ pattern & 90/82 passing marks.",
   "primaryCategory": "admit-cards",
@@ -13,12 +13,12 @@
     "Admit Card",
     "CBSE"
   ],
-  "status": "Exam Day Guide",
+  "status": "Admit Card Out",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Exam 12–13 Dec",
+  "badge": "Admit Card Live • 12–13 Dec",
   "priority": true,
-  "publishedDate": "2026-12-04",
-  "updatedDate": "2026-12-04",
+  "publishedDate": "2026-12-10",
+  "updatedDate": "2026-12-10",
   "organization": "Central Board of Secondary Education (CBSE)",
   "shortName": "CBSE CTET",
   "state": "All India",
@@ -36,6 +36,7 @@
     "Admit Card"
   ],
   "sections": [
+    "Quick Highlights (मुख्य झलकियाँ)",
     "CTET December 2026 Exam Schedule & Pattern",
     "Paper 1 & Paper 2 Subject Distribution",
     "How to Download CTET December 2026 Admit Card",
@@ -91,7 +92,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-05"
+          "text": " 2026-12-10"
         }
       ]
     },
@@ -131,14 +132,35 @@
           "href": "https://biharresult.live/posts/admit-card/ctet-december-2026-exam-city-admit-card.html"
         },
         {
-          "text": "), तथा अंतिम एडमिट कार्ड परीक्षा तिथि से लगभग "
+          "text": "), तथा सीबीएसई द्वारा "
         },
         {
-          "text": "2 दिन पहले",
+          "text": "9 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": " डाउनलोड के लिए उपलब्ध होगा।"
+          "text": " को "
+        },
+        {
+          "text": "CTET December 2026 Final Admit Card",
+          "bold": true
+        },
+        {
+          "text": " आधिकारिक वेबसाइट "
+        },
+        {
+          "text": "ctet.nic.in",
+          "bold": true
+        },
+        {
+          "text": " पर जारी कर दिया गया है — परीक्षा "
+        },
+        {
+          "text": "12 और 13 दिसंबर 2026",
+          "bold": true
+        },
+        {
+          "text": " को होगी।"
         }
       ]
     },
@@ -179,6 +201,63 @@
         },
         {
           "text": " में होगा। इसमें कोई नेगेटिव मार्किंग नहीं है!"
+        }
+      ]
+    },
+    {
+      "type": "badge",
+      "text": "✅ Final Admit Card OUT (9 Dec) • Exam 12 & 13 Dec"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Quick Highlights (मुख्य झलकियाँ)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Admit Card Status:",
+          "bold": true
+        },
+        {
+          "text": " Released 9 Dec 2026 @ ctet.nic.in"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Exam Dates:",
+          "bold": true
+        },
+        {
+          "text": " 12 & 13 December 2026 (OMR)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Shifts (Paper II / I):",
+          "bold": true
+        },
+        {
+          "text": " 9:30–12:00 & 2:30–5:00"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Qualifying & Negative:",
+          "bold": true
+        },
+        {
+          "text": " 90 (Gen) / 82 (Res) | Zero Negative"
         }
       ]
     },
@@ -426,27 +505,34 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "When will CBSE release the CTET December 2026 final Admit Card?"
+      "text": "Has CBSE released the CTET December 2026 final Admit Card?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "CBSE releases the final CTET admit card on "
+          "text": "Yes! CBSE officially released the "
+        },
+        {
+          "text": "CTET December 2026 Final Admit Card",
+          "bold": true
+        },
+        {
+          "text": " on "
+        },
+        {
+          "text": "9 December 2026",
+          "bold": true
+        },
+        {
+          "text": " at "
         },
         {
           "text": "ctet.nic.in",
           "bold": true
         },
         {
-          "text": " about "
-        },
-        {
-          "text": "2 days before the exam date",
-          "bold": true
-        },
-        {
-          "text": " (12–13 December 2026)."
+          "text": " for the 12–13 December OMR exam."
         }
       ]
     },
@@ -603,5 +689,5 @@
       ]
     }
   ],
-  "contentHash": "dd73086e49165497"
+  "contentHash": "0aebc85fec495e14"
 }

@@ -29,7 +29,7 @@
   "canonicalUrl": "https://biharresult.live/posts/admission/bihar-deled-admission-2026.html",
   "relativeUrl": "posts/admission/bihar-deled-admission-2026.html",
   "officialWebsite": "https://form.bsebdled.com/",
-  "thumbnailUrl": "https://biharresult.live/assets/logo/logo.svg",
+  "thumbnailUrl": "https://biharresult.live/assets/banners/discover-default-1200x675.png",
   "keywords": [
     "Bihar DElEd Admission 2026",
     "BSEB DElEd 2026-28",
@@ -47,7 +47,7 @@
     "Official Links"
   ],
   "quickActions": {
-    "officialUrl": "https://secondary.biharboardonline.com/",
+    "officialUrl": "https://biharboardonline.com/",
     "officialLabel": "BSEB Secondary Portal"
   },
   "links": [
@@ -68,9 +68,9 @@
     },
     {
       "label": "BSEB Secondary Portal",
-      "url": "https://secondary.biharboardonline.com/",
+      "url": "https://biharboardonline.com/",
       "type": "official",
-      "host": "secondary.biharboardonline.com"
+      "host": "biharboardonline.com"
     },
     {
       "label": "Bihar D.El.Ed Official Portal",
@@ -521,7 +521,7 @@
         [
           {
             "text": "BSEB Secondary Portal",
-            "href": "https://secondary.biharboardonline.com/"
+            "href": "https://biharboardonline.com/"
           }
         ],
         [
@@ -541,5 +541,5 @@
       ]
     }
   ],
-  "contentHash": "76f66b94fa2e8659"
+  "contentHash": "eb2d21d5fe39815c"
 }

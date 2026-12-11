@@ -4,7 +4,7 @@
   "slug": "uptet-2027-feb-exam",
   "title": "UPTET Exam 2027 Online Form",
   "articleTitle": "UPTET Exam 2027 Online Form",
-  "summary": "UPTET Exam 2027 Online Form — Verified SSC (All India) update with official links, dates, eligibility, and notification details on BiharResult.Live.",
+  "summary": "UPTET Exam 2027 Online Form — Verified UPESSC (Uttar Pradesh) update with official links, dates, eligibility, and notification details.",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -20,10 +20,10 @@
   "publishedDate": "2026-12-02",
   "updatedDate": "2026-12-03",
   "applicationDeadline": "2026-12-23",
-  "organization": "Staff Selection Commission (SSC)",
-  "shortName": "SSC",
+  "organization": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
+  "shortName": "UPESSC",
   "state": "Uttar Pradesh",
-  "sector": "SSC",
+  "sector": "Teaching",
   "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/jobs/uptet-2027-feb-exam.html",
   "relativeUrl": "posts/jobs/uptet-2027-feb-exam.html",
@@ -52,7 +52,7 @@
     "notificationUrl": "https://www.upessc.up.gov.in/Notice/58a4-ee39-4750-9f09-cc44.pdf",
     "notificationLabel": "Download Official Notification PDF",
     "officialUrl": "https://www.upessc.up.gov.in/",
-    "officialLabel": "SSC Official Website"
+    "officialLabel": "UPEUPESSC Official Website"
   },
   "links": [
     {
@@ -76,7 +76,7 @@
       "type": "internal"
     },
     {
-      "label": "SSC Official Website",
+      "label": "UPEUPESSC Official Website",
       "action": "Click Here",
       "url": "https://www.upessc.up.gov.in/",
       "type": "official",
@@ -119,7 +119,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Staff Selection Commission (SSC) has invited applications for UPTET Exam 2027 Online Form for candidates across India. Applications close on 23 December 2026. Check verified dates, category-wise fees, age criteria, and official notification links below before applying."
+          "text": "Uttar Pradesh Education Service Selection Commission (UPESSC) has invited applications for UPTET Exam 2027 Online Form for candidates in Uttar Pradesh. Applications close on 23 December 2026. Check verified dates, category-wise fees, age criteria, and official notification links below before applying."
         }
       ]
     },
@@ -134,7 +134,7 @@
           "text": " आधिकारिक स्रोत सत्यापित (https://apply.upessc.org/register)। आवेदन या डाउनलोड करने से पहले अंतिम तिथि, शुल्क और पात्रता मानदंड की पुष्टि "
         },
         {
-          "text": "SSC",
+          "text": "UPESSC",
           "bold": true
         },
         {
@@ -162,7 +162,7 @@
           {
             "runs": [
               {
-                "text": "Staff Selection Commission (SSC)"
+                "text": "Uttar Pradesh Education Service Selection Commission (UPESSC)"
               }
             ]
           }
@@ -196,7 +196,7 @@
           {
             "runs": [
               {
-                "text": "All India"
+                "text": "Uttar Pradesh"
               }
             ]
           }
@@ -519,7 +519,7 @@
             "text": "पद के अनुसार शैक्षणिक योग्यता (Qualification), आयु सीमा (Age Limit) और आरक्षित वर्ग की छूट (पात्रता मानदंड) की पुष्टि "
           },
           {
-            "text": "SSC",
+            "text": "UPESSC",
             "bold": true
           },
           {
@@ -558,7 +558,7 @@
             "text": "सबसे पहले "
           },
           {
-            "text": "SSC",
+            "text": "UPESSC",
             "bold": true
           },
           {
@@ -613,7 +613,7 @@
           "text": "सभी आधिकारिक सूचनाएँ, तिथियाँ और सीधे लिंक "
         },
         {
-          "text": "Staff Selection Commission (SSC)",
+          "text": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
           "bold": true
         },
         {
@@ -640,11 +640,11 @@
           "text": "यह आधिकारिक अपडेट "
         },
         {
-          "text": "Staff Selection Commission (SSC)",
+          "text": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
           "bold": true
         },
         {
-          "text": " द्वारा योग्य अभ्यर्थियों (All India) के लिए जारी किया गया है।"
+          "text": " द्वारा योग्य अभ्यर्थियों (Uttar Pradesh) के लिए जारी किया गया है।"
         }
       ]
     },
@@ -692,7 +692,7 @@
                 "href": "https://apply.upessc.org/register"
               },
               {
-                "text": " SSC Official Update"
+                "text": " UPEUPESSC Official Update"
               }
             ]
           }
@@ -740,7 +740,7 @@
           {
             "runs": [
               {
-                "text": "SSC Official Website"
+                "text": "UPEUPESSC Official Website"
               }
             ],
             "header": true
@@ -770,5 +770,5 @@
       ]
     }
   ],
-  "contentHash": "2811afbe85092f1e"
+  "contentHash": "4746bbe3e7f0dbe6"
 }

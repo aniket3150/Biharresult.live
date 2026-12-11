@@ -78,9 +78,9 @@
     {
       "label": "BSEB Secondary Official Website",
       "action": "Click Here",
-      "url": "https://secondary.biharboardonline.com/",
+      "url": "https://biharboardonline.com/",
       "type": "official",
-      "host": "secondary.biharboardonline.com"
+      "host": "biharboardonline.com"
     },
     {
       "label": "Bihar STET 2026 Result Date & Scorecard Guide",
@@ -939,7 +939,7 @@
             "runs": [
               {
                 "text": "Click Here",
-                "href": "https://secondary.biharboardonline.com/"
+                "href": "https://biharboardonline.com/"
               }
             ]
           }
@@ -1002,5 +1002,5 @@
       ]
     }
   ],
-  "contentHash": "ae1ac902dfd016f1"
+  "contentHash": "ec64f39368fe04f9"
 }
