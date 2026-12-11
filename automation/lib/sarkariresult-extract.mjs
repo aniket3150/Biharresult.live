@@ -88,7 +88,7 @@ export async function checkRobotsAllowed(targetUrl) {
 
 /** Detect anti-bot / CAPTCHA / rate-limit blocks so we stop politely without bypassing. */
 export function detectAccessRestriction(res, bodyText = "") {
-  if (res.status === 403 || res.status === 429 || res.status === 503) {
+  if (res.status === 403 || res.status === 429) {
     return `HTTP ${res.status} access restriction or rate limit`;
   }
   const sample = bodyText.slice(0, 4000);

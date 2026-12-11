@@ -1,10 +1,14 @@
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
-import { REPO_ROOT, safeFetch, normalizeUrl, isOfficialDomain, titleTokenSimilarity } from "./utils.mjs";
+import { getRepoRoot, safeFetch, isOfficialDomain } from "./utils.mjs";
+import { classifyCandidate, collapseMultiSourceCandidates, findBestExistingMatch } from "./dedupe.mjs";
+import { evaluateComingSoonCredibility, inferLifecycleStage } from "./lifecycle.mjs";
 
-export function loadExistingPostsData() {
-  const file = path.join(REPO_ROOT, "js", "posts-data.js");
+export { classifyCandidate, collapseMultiSourceCandidates, findBestExistingMatch };
+
+export function loadExistingPostsData(repoRootOverride) {
+  const file = path.join(getRepoRoot(repoRootOverride), "js", "posts-data.js");
   const code = fs.readFileSync(file, "utf8");
   const sandbox = { window: {} };
   vm.createContext(sandbox);
@@ -12,130 +16,20 @@ export function loadExistingPostsData() {
   return Array.isArray(sandbox.window.postsData) ? sandbox.window.postsData : [];
 }
 
-const DISTINCT_EXAM_CODES = [
-  "cgl", "chsl", "mts", "cpo", "je", "gd", "stenographer",
-  "nda", "cds", "cse", "capf", "ies", "cms",
-  "alp", "ntpc", "rpf", "group-d", "apprentice",
-  "neet", "jee", "cuet", "ctet", "stet", "uptet", "deled", "polytechnic", "paramedical",
-  "aedo", "tre", "havildar", "constable", "daroga", "asi", "ldc", "udc", "anm", "gnm", "ro", "aro", "pet", "lekhpal"
-];
-
-const GENERIC_TITLE_WORDS = new Set([
-  "admit", "card", "result", "results", "online", "form", "recruitment", "vacancy",
-  "vacancies", "download", "link", "guide", "exam", "examination", "date", "dates",
-  "tier", "city", "slip", "status", "official", "notice", "notification", "update",
-  "latest", "out", "check", "apply", "portal", "pdf", "list", "merit", "final",
-  "2024", "2025", "2026", "2027", "posts", "post", "india", "bihar"
-]);
-
-function extractExamCodes(text) {
-  const tokens = String(text || "").toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/);
-  return new Set(tokens.filter((t) => DISTINCT_EXAM_CODES.includes(t)));
-}
-
-function coreTitleSimilarity(a, b) {
-  const norm = (s) =>
-    new Set(
-      String(s || "")
-        .toLowerCase()
-        .replace(/[^a-z0-9\s]/g, " ")
-        .split(/\s+/)
-        .filter((w) => w.length > 1 && !GENERIC_TITLE_WORDS.has(w))
-    );
-  const setA = norm(a);
-  const setB = norm(b);
-  if (!setA.size || !setB.size) return 0;
-  let inter = 0;
-  for (const t of setA) if (setB.has(t)) inter++;
-  return inter / Math.max(setA.size, setB.size);
-}
-
-function findMatchingExistingPost(candidate, existingPosts) {
-  const candCodes = extractExamCodes(candidate.title);
-  const candTitleLower = String(candidate.title || "").toLowerCase();
-
-  for (const p of existingPosts) {
-    const existingSlug = path.basename(String(p.url || ""), ".html").toLowerCase();
-    if (existingSlug === candidate.slug) {
-      return { post: p, matchReason: `existing-post-slug:${existingSlug}` };
-    }
-
-    // Never merge two posts that carry different distinctive exam codes (e.g. SSC CHSL vs SSC CGL)
-    const postCodes = extractExamCodes(p.title);
-    if (candCodes.size > 0 && postCodes.size > 0) {
-      const hasSharedCode = [...candCodes].some((c) => postCodes.has(c));
-      if (!hasSharedCode) continue;
-    }
-
-    if (candidate.advtNo) {
-      const orgShort = String(p.shortName || "").toLowerCase();
-      const orgMatches = !orgShort || candTitleLower.includes(orgShort);
-      const hay = `${p.title || ""} ${(p.keywords || []).join(" ")}`.toUpperCase();
-      if (orgMatches && hay.includes(candidate.advtNo.toUpperCase())) {
-        return { post: p, matchReason: `existing-post-advt:${candidate.advtNo}` };
-      }
-    }
-
-    if (coreTitleSimilarity(candidate.title, p.title) >= 0.72 && titleTokenSimilarity(candidate.title, p.title) >= 0.65) {
-      return { post: p, matchReason: `similar-to-existing:${p.title}` };
-    }
-  }
-  return null;
-}
-
-/**
- * Duplicate prevention + Update-in-place classifier.
- * Returns:
- *   - { action: "NEW" }
- *   - { action: "UPDATE_EXISTING", existingPost, reason }
- *   - { action: "SKIP_DUPLICATE", reason }
- */
-export function classifyCandidate(candidate, state, existingPosts) {
-  const normUrl = normalizeUrl(candidate.sourceUrl);
-  const modDate = String(candidate.modifiedDate || candidate.publishedDate || "").slice(0, 10);
-
-  const matched = findMatchingExistingPost(candidate, existingPosts);
-  if (matched) {
-    const existing = matched.post;
-    const existingLastUpdated = String(existing.lastUpdated || existing.date || "").slice(0, 10);
-    const hasNewerDate = modDate && existingLastUpdated && modDate > existingLastUpdated;
-    const hasRichFacts = Boolean(
-      candidate.extractedFacts &&
-        (candidate.extractedFacts.importantDates?.length ||
-          candidate.extractedFacts.officialLinks?.applyUrl ||
-          candidate.extractedFacts.officialLinks?.notificationPdfUrl)
-    );
-
-    if (hasNewerDate && hasRichFacts) {
-      return {
-        action: "UPDATE_EXISTING",
-        existingPost: existing,
-        reason: `newer-verified-update(${modDate} > ${existingLastUpdated}) for ${matched.matchReason}`
-      };
-    }
-    return { action: "SKIP_DUPLICATE", reason: matched.matchReason };
-  }
-
-  if (state.processedUrls.includes(normUrl)) {
-    return { action: "SKIP_DUPLICATE", reason: "source-url-already-processed" };
-  }
-  if (state.processedSlugs.includes(candidate.slug)) {
-    return { action: "SKIP_DUPLICATE", reason: "slug-already-processed" };
-  }
-  if (candidate.advtNo && state.processedAdvtNos.includes(candidate.advtNo)) {
-    return { action: "SKIP_DUPLICATE", reason: `advt-no-${candidate.advtNo}-already-processed` };
-  }
-
-  return { action: "NEW" };
-}
-
 /** Backward-compatible wrapper. */
-export function isDuplicateCandidate(candidate, state, existingPosts) {
-  const res = classifyCandidate(candidate, state, existingPosts);
+export function isDuplicateCandidate(candidate, state, existingPosts, db = null) {
+  const res = classifyCandidate(candidate, state, existingPosts, db);
   return { duplicate: res.action === "SKIP_DUPLICATE", reason: res.reason || null, ...res };
 }
 
 export function matchAuthority(candidate, config) {
+  if (candidate.authorityHint) {
+    const direct = (config.authorityDirectory || []).find(
+      (a) => a.key.toLowerCase() === String(candidate.authorityHint).toLowerCase()
+    );
+    if (direct) return direct;
+  }
+
   const titleHay = String(candidate.title || "");
   const fullHay = `${titleHay} ${candidate.excerpt || ""} ${candidate.officialUrlHint || ""}`;
   const matchesKw = (text, kw) => {
@@ -143,14 +37,13 @@ export function matchAuthority(candidate, config) {
     if (!escaped) return false;
     return new RegExp(`\\b${escaped}\\b`, "i").test(text);
   };
-  // Pass 1: Match strictly against the post title first (most accurate)
-  for (const auth of config.authorityDirectory) {
+
+  for (const auth of config.authorityDirectory || []) {
     if (auth.keywords.some((kw) => matchesKw(titleHay, kw))) {
       return auth;
     }
   }
-  // Pass 2: Fallback to full text (excerpt + officialUrlHint)
-  for (const auth of config.authorityDirectory) {
+  for (const auth of config.authorityDirectory || []) {
     if (auth.keywords.some((kw) => matchesKw(fullHay, kw))) {
       return auth;
     }
@@ -163,7 +56,7 @@ async function checkUrlReachable(url) {
   try {
     const res = await safeFetch(url, { method: "HEAD" }, 1, 10000);
     httpStatus = res.status;
-    if (httpStatus === 405 || httpStatus === 403) {
+    if (httpStatus === 405 || httpStatus === 403 || httpStatus === 400) {
       const resGet = await safeFetch(url, { method: "GET" }, 1, 10000);
       httpStatus = resGet.status;
     }
@@ -177,7 +70,6 @@ function sanitizeOfficialUrl(raw) {
   if (!raw) return null;
   try {
     const u = new URL(raw);
-    // Strip ephemeral OIDC/SSO session tokens (e.g., upsconline.nic.in/candidate/realms/.../auth?state=...)
     if (/openid-connect\/auth|saml|oauth2\/authorize/i.test(u.pathname) || u.searchParams.has("state")) {
       return `${u.origin}/`;
     }
@@ -187,22 +79,33 @@ function sanitizeOfficialUrl(raw) {
   }
 }
 
-export async function verifyCandidate(candidate, config) {
+/**
+ * Official Source Verification Gate (Sections 3, 4, 15, 16):
+ * - Enforces source priority:
+ *     1: Official government website
+ *     2: Official notification/PDF
+ *     3: Official department announcement
+ *     4: Secondary discovery ONLY (never independently establishes an official result/vacancy claim)
+ * - Evaluates Coming Soon credibility separately with strict anti-rumour guards.
+ * - Flags multi-source conflicts while prioritizing verified official sources.
+ */
+export async function verifyCandidate(candidate, config, db = null) {
   const authority = matchAuthority(candidate, config);
   const extractedLinks = candidate.extractedFacts?.officialLinks || {};
   const reasons = [];
+  const conflicts = [...(candidate.sourceConflicts || [])];
+  const stage = candidate.lifecycleStage || inferLifecycleStage(candidate, candidate.extractedFacts);
+  const sourcePriority = Number(candidate.sourcePriority || (candidate.reliability === "primary-official" ? 1 : 4));
 
-  // Collect candidate official links in priority order (sanitizing ephemeral OIDC session URLs)
   const rawLinks = {
+    resultUrl: sanitizeOfficialUrl(extractedLinks.resultUrl),
+    admitCardUrl: sanitizeOfficialUrl(extractedLinks.admitCardUrl),
+    answerKeyUrl: sanitizeOfficialUrl(extractedLinks.answerKeyUrl),
     applyUrl: sanitizeOfficialUrl(extractedLinks.applyUrl),
     notificationPdfUrl: sanitizeOfficialUrl(extractedLinks.notificationPdfUrl),
-    admitCardUrl: sanitizeOfficialUrl(extractedLinks.admitCardUrl),
-    resultUrl: sanitizeOfficialUrl(extractedLinks.resultUrl),
-    answerKeyUrl: sanitizeOfficialUrl(extractedLinks.answerKeyUrl),
     officialWebsiteUrl: sanitizeOfficialUrl(extractedLinks.officialWebsiteUrl) || (authority ? authority.url : null)
   };
 
-  // Validate every extracted link against officialDomainAllowlist
   const verifiedLinks = {};
   let primaryOfficialUrl = null;
   let primaryHttpStatus = 0;
@@ -222,75 +125,189 @@ export async function verifyCandidate(candidate, config) {
     }
   }
 
-  // Fallback to candidate.officialUrlHint or matched authority URL
+  // Fallback to candidate.officialUrlHint or authority official portal
   if (!primaryOfficialUrl) {
     const fallbackUrl = sanitizeOfficialUrl(candidate.officialUrlHint) || (authority ? authority.url : null);
-    if (!authority && !fallbackUrl) {
+    if (fallbackUrl && isOfficialDomain(fallbackUrl, config.officialDomainAllowlist)) {
+      const check = await checkUrlReachable(fallbackUrl);
+      primaryHttpStatus = check.httpStatus;
+      if (check.reachable) {
+        primaryOfficialUrl = fallbackUrl;
+        verifiedLinks.officialWebsiteUrl = fallbackUrl;
+      } else {
+        reasons.push(check.error ? `Official portal unreachable (${check.error})` : `Official portal returned HTTP ${check.httpStatus}`);
+      }
+    } else if (!authority) {
       reasons.push("No official Indian examination authority matched");
-      return {
-        verified: false,
-        verificationStatus: "UNVERIFIED",
-        authority: null,
-        officialUrl: null,
-        verifiedLinks: {},
-        verifiedAt: new Date().toISOString(),
-        reasons
-      };
-    }
-    if (!fallbackUrl || !isOfficialDomain(fallbackUrl, config.officialDomainAllowlist)) {
+    } else {
       reasons.push(`Official URL domain not on allowlist: ${fallbackUrl || "none"}`);
-      return {
-        verified: false,
-        verificationStatus: "UNVERIFIED",
-        authority,
-        officialUrl: fallbackUrl,
-        verifiedLinks: {},
-        verifiedAt: new Date().toISOString(),
-        reasons
-      };
     }
-    const check = await checkUrlReachable(fallbackUrl);
-    primaryHttpStatus = check.httpStatus;
-    if (!check.reachable) {
-      reasons.push(check.error ? `Official portal unreachable (${check.error})` : `Official portal returned HTTP ${check.httpStatus}`);
-      return {
-        verified: false,
-        verificationStatus: "UNVERIFIED",
-        authority,
-        officialUrl: fallbackUrl,
-        verifiedLinks: {},
-        verifiedAt: new Date().toISOString(),
-        reasons
-      };
-    }
-    primaryOfficialUrl = fallbackUrl;
-    verifiedLinks.officialWebsiteUrl = fallbackUrl;
   }
 
-  if (!authority) {
-    // Allowlisted official domain was reachable, but require authority match for secondary discovery sources
-    if (candidate.sourceId === "sarkariresult-wp-api" || candidate.sourceId === "biharhelp-wp-api") {
-      reasons.push("Discovered via secondary source without recognized authority directory match (routed for human review)");
-      return {
-        verified: false,
-        verificationStatus: "UNVERIFIED",
-        authority: null,
+  const officialPortalReachable = Boolean(primaryOfficialUrl);
+  const hasSpecificOfficialProof = Boolean(
+    sourcePriority <= 3 ||
+      verifiedLinks.notificationPdfUrl ||
+      verifiedLinks.applyUrl ||
+      verifiedLinks.admitCardUrl ||
+      verifiedLinks.resultUrl ||
+      verifiedLinks.answerKeyUrl ||
+      (candidate.officialUrlHint && isOfficialDomain(candidate.officialUrlHint, config.officialDomainAllowlist))
+  );
+
+  // Strict Rule #11: Never mark an examination as having a result without official confirmation
+  if ((stage === "RESULT_DECLARED" || stage === "FINAL_MERIT_LIST") && sourcePriority === 4 && !verifiedLinks.resultUrl && !verifiedLinks.notificationPdfUrl) {
+    reasons.push("Result claim from secondary source lacks verified official result URL or official PDF");
+  }
+
+  // Handle Coming Soon candidates with dedicated credibility evaluation
+  if (stage === "COMING_SOON") {
+    const csEval = evaluateComingSoonCredibility(candidate, {
+      verified: officialPortalReachable && hasSpecificOfficialProof,
+      authority,
+      officialUrl: primaryOfficialUrl,
+      officialPortalReachable
+    });
+
+    const result = {
+      verified: csEval.eligible,
+      isComingSoon: true,
+      comingSoonStatusLabel: csEval.statusLabel,
+      comingSoonDetailedStatus: csEval.detailedStatus,
+      verificationStatus: csEval.eligible ? "COMING_SOON_VERIFIED" : "UNVERIFIED",
+      sourcePriority,
+      httpStatus: primaryHttpStatus,
+      officialPortalReachable,
+      authority: authority || (primaryOfficialUrl ? { key: "OFFICIAL", name: "Official Authority", state: "All India", url: primaryOfficialUrl } : null),
+      officialUrl: primaryOfficialUrl,
+      verifiedLinks,
+      conflicts,
+      verifiedAt: new Date().toISOString(),
+      reasons: csEval.eligible ? [] : [...reasons, csEval.reason]
+    };
+
+    if (db) {
+      db.recordVerification({
+        candidateTitle: candidate.title,
+        sourceId: candidate.sourceId,
+        sourceUrl: candidate.sourceUrl,
         officialUrl: primaryOfficialUrl,
-        verifiedLinks,
-        verifiedAt: new Date().toISOString(),
-        reasons
-      };
+        authorityKey: result.authority?.key || null,
+        verificationStatus: result.verificationStatus,
+        sourcePriority,
+        httpStatus: primaryHttpStatus,
+        conflicts,
+        reasons: result.reasons
+      });
     }
+    return result;
   }
 
-  return {
-    verified: true,
-    verificationStatus: "VERIFIED",
+  // Standard official update verification gate
+  if (!primaryOfficialUrl) {
+    const fail = {
+      verified: false,
+      isComingSoon: false,
+      verificationStatus: "UNVERIFIED",
+      sourcePriority,
+      httpStatus: primaryHttpStatus,
+      officialPortalReachable: false,
+      authority,
+      officialUrl: null,
+      verifiedLinks: {},
+      conflicts,
+      verifiedAt: new Date().toISOString(),
+      reasons: reasons.length ? reasons : ["Official source unreachable or not allowlisted"]
+    };
+    if (db) {
+      db.recordVerification({
+        candidateTitle: candidate.title,
+        sourceId: candidate.sourceId,
+        sourceUrl: candidate.sourceUrl,
+        officialUrl: null,
+        authorityKey: authority?.key || null,
+        verificationStatus: "UNVERIFIED",
+        sourcePriority,
+        httpStatus: primaryHttpStatus,
+        conflicts,
+        reasons: fail.reasons
+      });
+    }
+    return fail;
+  }
+
+  // Secondary discovery sources require BOTH recognized authority match AND official domain proof
+  if (sourcePriority === 4 && (!authority || !hasSpecificOfficialProof || reasons.length > 0)) {
+    if (!authority) {
+      reasons.push("Discovered via secondary source without recognized authority directory match (routed for human review)");
+    } else if (!hasSpecificOfficialProof) {
+      reasons.push("Secondary discovery item lacks verified official notification/portal deep link");
+    }
+    const fail = {
+      verified: false,
+      isComingSoon: false,
+      verificationStatus: conflicts.length ? "CONFLICT_REVIEW" : "UNVERIFIED",
+      sourcePriority,
+      httpStatus: primaryHttpStatus,
+      officialPortalReachable,
+      authority,
+      officialUrl: primaryOfficialUrl,
+      verifiedLinks,
+      conflicts,
+      verifiedAt: new Date().toISOString(),
+      reasons
+    };
+    if (db) {
+      db.recordVerification({
+        candidateTitle: candidate.title,
+        sourceId: candidate.sourceId,
+        sourceUrl: candidate.sourceUrl,
+        officialUrl: primaryOfficialUrl,
+        authorityKey: authority?.key || null,
+        verificationStatus: fail.verificationStatus,
+        sourcePriority,
+        httpStatus: primaryHttpStatus,
+        conflicts,
+        reasons
+      });
+    }
+    return fail;
+  }
+
+  // Flag multi-source conflict into review if official primary source did NOT confirm the disputed field
+  if (conflicts.length > 0 && sourcePriority === 4) {
+    reasons.push(`Conflicting data reported across sources: ${conflicts.map((c) => `${c.field}(${c.primaryValue} vs ${c.conflictingValue})`).join("; ")}`);
+  }
+
+  const verified = reasons.length === 0;
+  const result = {
+    verified,
+    isComingSoon: false,
+    verificationStatus: verified ? "VERIFIED" : conflicts.length ? "CONFLICT_REVIEW" : "UNVERIFIED",
+    sourcePriority,
     httpStatus: primaryHttpStatus,
+    officialPortalReachable,
     authority: authority || { key: "OFFICIAL", name: "Official Authority", state: "All India", url: primaryOfficialUrl },
     officialUrl: primaryOfficialUrl,
     verifiedLinks,
+    conflicts,
     verifiedAt: new Date().toISOString(),
     reasons
   };
+
+  if (db) {
+    db.recordVerification({
+      candidateTitle: candidate.title,
+      sourceId: candidate.sourceId,
+      sourceUrl: candidate.sourceUrl,
+      officialUrl: primaryOfficialUrl,
+      authorityKey: result.authority?.key || null,
+      verificationStatus: result.verificationStatus,
+      sourcePriority,
+      httpStatus: primaryHttpStatus,
+      conflicts,
+      reasons
+    });
+  }
+  return result;
 }

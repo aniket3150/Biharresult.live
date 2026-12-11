@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BiharResult.Live — Admin Monitoring &amp; Control Dashboard</title>
+  <meta name="robots" content="noindex,nofollow">
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --muted:#94a3b8; --text:#f8fafc; --border:#334155; --ok:#22c55e; --warn:#f59e0b; --err:#ef4444; --accent:#38bdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.45; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:1rem 1.5rem; border-bottom:1px solid var(--border); background:#020617; flex-wrap:wrap; gap:1rem; }
+    header h1 { margin:0; font-size:1.15rem; }
+    .container { max-width:1360px; margin:0 auto; padding:1.25rem; }
+    .kpi-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:0.85rem; margin-bottom:1.5rem; }
+    .kpi { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:0.9rem 1rem; }
+    .kpi .label { color:var(--muted); font-size:0.78rem; text-transform:uppercase; letter-spacing:0.04em; }
+    .kpi .val { font-size:1.65rem; font-weight:700; margin-top:0.25rem; }
+    .kpi.ok .val { color:var(--ok); }
+    .kpi.warn .val { color:var(--warn); }
+    .kpi.err .val { color:var(--err); }
+    .kpi.accent .val { color:var(--accent); }
+    .panel { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:1rem 1.2rem; margin-bottom:1.25rem; }
+    .panel h2 { margin:0 0 0.85rem; font-size:1rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; }
+    table { width:100%; border-collapse:collapse; font-size:0.85rem; }
+    th, td { text-align:left; padding:0.55rem 0.6rem; border-bottom:1px solid var(--border); vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+    .table-wrap { overflow-x:auto; }
+    .pill { display:inline-block; padding:0.15rem 0.5rem; border-radius:999px; font-size:0.74rem; font-weight:600; }
+    .pill.ok { background:rgba(34,197,94,0.18); color:#86efac; }
+    .pill.err { background:rgba(239,68,68,0.18); color:#fca5a5; }
+    .pill.warn { background:rgba(245,158,11,0.18); color:#fcd34d; }
+    .pill.muted { background:rgba(148,163,184,0.2); color:#cbd5e1; }
+    button { background:#0284c7; color:#fff; border:none; border-radius:6px; padding:0.42rem 0.8rem; cursor:pointer; font-size:0.82rem; font-weight:600; }
+    button:hover { background:#0369a1; }
+    button.secondary { background:#334155; }
+    button.danger { background:#dc2626; }
+    button.success { background:#16a34a; }
+    input, select { background:#0f172a; color:var(--text); border:1px solid var(--border); border-radius:6px; padding:0.42rem 0.6rem; font-size:0.84rem; }
+    .form-row { display:flex; flex-wrap:wrap; gap:0.6rem; align-items:center; margin-bottom:0.8rem; }
+    .login-box { max-width:440px; margin:6rem auto; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:1.6rem; }
+    .hidden { display:none !important; }
+    .mono { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:0.78rem; }
+    .toast { position:fixed; bottom:1rem; right:1rem; background:#0284c7; color:#fff; padding:0.75rem 1rem; border-radius:8px; box-shadow:0 10px 25px rgba(0,0,0,0.4); z-index:99; }
+  </style>
+</head>
+<body>
+  <div id="login-view" class="login-box">
+    <h1 style="margin-top:0;font-size:1.25rem;">BiharResult.Live Admin Control</h1>
+    <p style="color:var(--muted);font-size:0.88rem;">Private automation monitoring dashboard. Enter your <code>ADMIN_DASHBOARD_TOKEN</code> to continue.</p>
+    <div class="form-row">
+      <input id="token-input" type="password" placeholder="Admin token..." style="flex:1">
+      <button id="login-btn">Sign In</button>
+    </div>
+    <p id="login-error" style="color:var(--err);font-size:0.84rem;"></p>
+  </div>
+
+  <div id="app-view" class="hidden">
+    <header>
+      <div>
+        <h1>BiharResult.Live — Autonomous Exam Monitoring Control</h1>
+        <div style="color:var(--muted);font-size:0.8rem;">Last successful monitoring: <span id="last-success" class="mono">—</span></div>
+      </div>
+      <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+        <button id="btn-dry-run" class="secondary">Run Dry-Run Check</button>
+        <button id="btn-live-run" class="success">Run Live High-Priority Check</button>
+        <button id="btn-refresh" class="secondary">Refresh</button>
+        <button id="btn-logout" class="danger">Logout</button>
+      </div>
+    </header>
+
+    <div class="container">
+      <div class="kpi-grid" id="kpi-grid"></div>
+
+      <div class="panel">
+        <h2>
+          <span>Add New Official Source</span>
+          <span style="color:var(--muted);font-size:0.78rem;">Official .gov.in / .nic.in / .ac.in / allowlisted portals only</span>
+        </h2>
+        <div class="form-row">
+          <input id="new-src-name" placeholder="Source Name (e.g. JSSC Official)">
+          <input id="new-src-url" placeholder="https://jssc.nic.in/" style="min-width:260px;">
+          <input id="new-src-auth" placeholder="Authority Key (e.g. JPSC)" style="width:160px;">
+          <select id="new-src-type">
+            <option value="official-html">Official HTML</option>
+            <option value="official-rss">Official RSS/Atom</option>
+            <option value="official-sitemap">Official Sitemap</option>
+            <option value="official-api">Official JSON API</option>
+          </select>
+          <select id="new-src-tier">
+            <option value="high">High Priority</option>
+            <option value="medium" selected>Medium Priority</option>
+            <option value="low">Low Priority</option>
+          </select>
+          <input id="new-src-freq" type="number" min="15" max="1440" value="60" style="width:90px;" title="Poll interval minutes">
+          <button id="btn-add-source">Add Official Source</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2><span>Monitored Government &amp; Discovery Sources</span></h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Source</th><th>Priority / Type</th><th>Status</th><th>Interval (min)</th><th>Last Checked</th><th>Failures / Error</th><th>Actions</th></tr>
+            </thead>
+            <tbody id="sources-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2><span>Pending Verification / Review Queue</span></h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Candidate Title</th><th>Source &amp; Evidence</th><th>Reasons / Conflicts</th><th>Actions</th></tr>
+            </thead>
+            <tbody id="review-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2><span>Failed Jobs &amp; Retry Queue</span></h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Job</th><th>Type</th><th>Status</th><th>Attempts</th><th>Error</th><th>Next Retry</th><th>Action</th></tr>
+            </thead>
+            <tbody id="failed-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2><span>Recent Update &amp; Lifecycle Event History</span></h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Detected</th><th>Action</th><th>Title</th><th>Status / Stage Transition</th><th>Verification</th><th>Source</th></tr>
+            </thead>
+            <tbody id="events-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script>
+    const esc = (s) => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+    const toast = (msg) => {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      setTimeout(() => el.classList.add("hidden"), 3500);
+    };
+
+    async function api(path, opts = {}) {
+      const res = await fetch(path, {
+        ...opts,
+        headers: { "Content-Type": "application/json", ...(opts.headers || {}) }
+      });
+      const data = await res.json();
+      if (res.status === 401) {
+        document.getElementById("app-view").classList.add("hidden");
+        document.getElementById("login-view").classList.remove("hidden");
+        throw new Error(data.error || "Unauthorized");
+      }
+      if (!res.ok) throw new Error(data.error || "Request failed");
+      return data;
+    }
+
+    async function loadDashboard() {
+      const { summary, reviewQueue } = await api("/api/summary");
+      document.getElementById("login-view").classList.add("hidden");
+      document.getElementById("app-view").classList.remove("hidden");
+      const m = summary.metrics;
+      document.getElementById("last-success").textContent = m.lastSuccessfulMonitoringTime || "No production run yet";
+
+      const kpis = [
+        ["Sources Monitored", m.totalSourcesMonitored, "accent"],
+        ["Sources Working", m.sourcesWorking, "ok"],
+        ["Sources Failed", m.sourcesFailed, m.sourcesFailed ? "err" : "ok"],
+        ["New Updates Detected", m.newUpdatesDetected, "accent"],
+        ["Coming Soon Posts", m.comingSoonPosts, "warn"],
+        ["Official Released", m.officialNotificationsReleased, "ok"],
+        ["Existing Posts Updated", m.existingPostsAutomaticallyUpdated, "ok"],
+        ["Duplicates Prevented", m.duplicatePostsPrevented, "accent"],
+        ["Pending Verification", m.pendingVerification, m.pendingVerification ? "warn" : "ok"],
+        ["Failed Jobs", m.failedPublishingJobs, m.failedPublishingJobs ? "err" : "ok"],
+        ["Tracked PDFs", m.totalOfficialDocumentsTracked, "accent"],
+        ["Total Site Posts", m.totalPostsIndexed, "accent"]
+      ];
+      document.getElementById("kpi-grid").innerHTML = kpis
+        .map(([l, v, cls]) => `<div class="kpi ${cls}"><div class="label">${esc(l)}</div><div class="val">${esc(v)}</div></div>`)
+        .join("");
+
+      document.getElementById("sources-tbody").innerHTML = summary.sources.map((s) => {
+        const pill = s.status === "OK" || s.status === "UNCHANGED" ? "ok" : s.status === "FAILED" || s.status === "RESTRICTED" ? "err" : "muted";
+        return `<tr>
+          <td><strong>${esc(s.name)}</strong><div class="mono" style="color:var(--muted)">${esc(s.url)}</div></td>
+          <td>P${esc(s.sourcePriority)} · ${esc(s.priorityTier)}<div class="mono">${esc(s.type)}</div></td>
+          <td><span class="pill ${pill}">${esc(s.status)}</span> ${s.enabled ? "" : '<span class="pill warn">DISABLED</span>'}</td>
+          <td><input type="number" min="15" max="1440" value="${esc(s.pollIntervalOverride || s.pollIntervalMinutes)}" style="width:72px" id="freq-${esc(s.id)}"> <button class="secondary" onclick="updateFreq('${esc(s.id)}')">Save</button></td>
+          <td class="mono">${esc((s.lastCheckedAt || "—").slice(0,19))}</td>
+          <td style="max-width:220px;color:var(--muted)">${s.consecutiveFailures ? `Fail×${s.consecutiveFailures}: ${esc(s.lastError || "")}` : "—"}</td>
+          <td><button class="${s.enabled ? "danger" : "success"}" onclick="toggleSource('${esc(s.id)}', ${!s.enabled})">${s.enabled ? "Disable" : "Enable"}</button></td>
+        </tr>`;
+      }).join("");
+
+      document.getElementById("review-tbody").innerHTML = reviewQueue.length
+        ? reviewQueue.map((item) => `<tr>
+            <td><strong>${esc(item.candidate?.title || item.filename)}</strong><div class="mono" style="color:var(--muted)">${esc(item.classification || "NEW")}</div></td>
+            <td class="mono">${esc(item.candidate?.sourceName || "")}<br><a style="color:var(--accent)" href="${esc(item.verification?.officialUrl || item.candidate?.sourceUrl || "#")}" target="_blank" rel="noopener">Evidence Link</a></td>
+            <td style="color:#fcd34d">${esc((item.reasons || []).join("; "))}</td>
+            <td style="white-space:nowrap;">
+              <button class="success" onclick="approveReview('${esc(item.filename)}')">Approve</button>
+              <button class="danger" onclick="rejectReview('${esc(item.filename)}')">Reject</button>
+            </td>
+          </tr>`).join("")
+        : `<tr><td colspan="4" style="color:var(--muted)">No items pending verification.</td></tr>`;
+
+      document.getElementById("failed-tbody").innerHTML = summary.failedJobs.length
+        ? summary.failedJobs.map((j) => `<tr>
+            <td class="mono">${esc(j.key)}</td>
+            <td>${esc(j.type)}</td>
+            <td><span class="pill ${j.status === "RESOLVED" ? "ok" : "err"}">${esc(j.status)}</span></td>
+            <td>${esc(j.attempts)}/${esc(j.maxAttempts)}</td>
+            <td style="max-width:260px;color:var(--muted)">${esc(j.error)}</td>
+            <td class="mono">${esc((j.nextRetryAt || "—").slice(0,19))}</td>
+            <td>${j.status !== "RESOLVED" ? `<button onclick="retryJob('${esc(j.jobId)}')">Retry Now</button>` : "—"}</td>
+          </tr>`).join("")
+        : `<tr><td colspan="7" style="color:var(--muted)">No failed jobs recorded.</td></tr>`;
+
+      document.getElementById("events-tbody").innerHTML = summary.recentEvents.length
+        ? summary.recentEvents.map((e) => `<tr>
+            <td class="mono">${esc((e.firstDetectedAt || "").slice(0,19))}</td>
+            <td><span class="pill ${e.action.includes("CREATED") || e.action.includes("UPDATED") ? "ok" : "warn"}">${esc(e.action)}</span></td>
+            <td>${esc(e.title)}</td>
+            <td class="mono">${esc(e.previousStage || "NEW")} → ${esc(e.newStage || e.newStatus || "—")}</td>
+            <td>${esc(e.verificationStatus)}</td>
+            <td class="mono">${esc(e.sourceId || "—")}</td>
+          </tr>`).join("")
+        : `<tr><td colspan="6" style="color:var(--muted)">No update events yet.</td></tr>`;
+    }
+
+    window.toggleSource = async (sourceId, enabled) => {
+      await api("/api/sources/toggle", { method: "POST", body: JSON.stringify({ sourceId, enabled }) });
+      toast(`Source ${sourceId} ${enabled ? "enabled" : "disabled"}`);
+      loadDashboard();
+    };
+    window.updateFreq = async (sourceId) => {
+      const val = Number(document.getElementById("freq-" + sourceId).value);
+      await api("/api/sources/frequency", { method: "POST", body: JSON.stringify({ sourceId, pollIntervalMinutes: val }) });
+      toast(`Updated polling interval for ${sourceId} to ${val}m`);
+      loadDashboard();
+    };
+    window.approveReview = async (filename) => {
+      const url = prompt("Confirm or enter official URL (leave blank to use detected official URL):", "");
+      if (url === null) return;
+      await api("/api/review-queue/approve", { method: "POST", body: JSON.stringify({ filename, officialUrlOverride: url.trim() || undefined }) });
+      toast(`Approved and published ${filename}`);
+      loadDashboard();
+    };
+    window.rejectReview = async (filename) => {
+      const reason = prompt("Reason for rejecting this item:", "Unverified / Not official");
+      if (reason === null) return;
+      await api("/api/review-queue/reject", { method: "POST", body: JSON.stringify({ filename, reason }) });
+      toast(`Rejected ${filename}`);
+      loadDashboard();
+    };
+    window.retryJob = async (jobId) => {
+      await api("/api/failed-jobs/retry", { method: "POST", body: JSON.stringify({ jobId }) });
+      toast(`Scheduled immediate retry for job ${jobId}`);
+      loadDashboard();
+    };
+
+    document.getElementById("login-btn").onclick = async () => {
+      try {
+        document.getElementById("login-error").textContent = "";
+        await api("/api/auth/login", { method: "POST", body: JSON.stringify({ token: document.getElementById("token-input").value }) });
+        await loadDashboard();
+      } catch (e) {
+        document.getElementById("login-error").textContent = e.message;
+      }
+    };
+    document.getElementById("btn-logout").onclick = async () => {
+      await api("/api/auth/logout", { method: "POST" });
+      location.reload();
+    };
+    document.getElementById("btn-refresh").onclick = () => loadDashboard();
+    document.getElementById("btn-dry-run").onclick = async () => {
+      toast("Running dry-run monitoring check...");
+      const out = await api("/api/monitor/run", { method: "POST", body: JSON.stringify({ dryRun: true, tier: "high", maxPosts: 3 }) });
+      toast(`Dry-run complete: ${out.report.discoveredCount} candidates discovered`);
+      loadDashboard();
+    };
+    document.getElementById("btn-live-run").onclick = async () => {
+      if (!confirm("Run LIVE high-priority monitoring cycle now?")) return;
+      toast("Running live monitoring cycle...");
+      const out = await api("/api/monitor/run", { method: "POST", body: JSON.stringify({ dryRun: false, tier: "high", maxPosts: 3 }) });
+      toast(`Live run complete: ${out.report.published.length} new, ${out.report.updated.length} updated`);
+      loadDashboard();
+    };
+    document.getElementById("btn-add-source").onclick = async () => {
+      try {
+        await api("/api/sources/add", {
+          method: "POST",
+          body: JSON.stringify({
+            name: document.getElementById("new-src-name").value,
+            url: document.getElementById("new-src-url").value,
+            authority: document.getElementById("new-src-auth").value,
+            type: document.getElementById("new-src-type").value,
+            priorityTier: document.getElementById("new-src-tier").value,
+            pollIntervalMinutes: Number(document.getElementById("new-src-freq").value)
+          })
+        });
+        toast("Added official source");
+        loadDashboard();
+      } catch (e) {
+        toast("Error: " + e.message);
+      }
+    };
+
+    loadDashboard().catch(() => {});
+  </script>
+</body>
+</html>

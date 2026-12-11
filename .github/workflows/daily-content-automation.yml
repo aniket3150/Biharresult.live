@@ -2,30 +2,34 @@ name: Daily Content Automation & Hostinger Deploy
 
 on:
   schedule:
-    # 02:30 AM IST daily (UTC+05:30 -> 21:00 UTC)
-    - cron: "0 21 * * *"
+    # Full all-tier monitoring sweep every 4 hours (respecting per-source intervals & rate limits)
+    - cron: "15 */4 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
         description: "Run in dry-run mode (no files committed or pushed)"
         type: boolean
         default: true
+      force:
+        description: "Force check all enabled sources ignoring interval cache"
+        type: boolean
+        default: false
       max_posts:
-        description: "Maximum verified posts to auto-publish in this run"
+        description: "Maximum verified posts/updates to auto-publish in this run"
         type: string
-        default: "2"
+        default: "5"
 
 permissions:
   contents: write
 
 concurrency:
-  group: daily-content-automation
+  group: biharresult-content-automation
   cancel-in-progress: false
 
 jobs:
   daily-publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
 
     steps:
       - name: Checkout repository
@@ -33,18 +37,21 @@ jobs:
         with:
           fetch-depth: 1
 
-      - name: Setup Node.js 20
+      - name: Setup Node.js 22
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
 
-      - name: Run daily discovery, verification, generation & QA pipeline
+      - name: Run full-tier discovery, verification, generation & QA pipeline
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           AI_PROVIDER: ${{ vars.AI_PROVIDER || 'gemini' }}
+          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
-          MAX_POSTS: ${{ github.event_name == 'workflow_dispatch' && inputs.max_posts || '2' }}
+          FORCE_POLL: ${{ github.event_name == 'workflow_dispatch' && inputs.force || false }}
+          MONITOR_TIER: "all"
+          MAX_POSTS: ${{ github.event_name == 'workflow_dispatch' && inputs.max_posts || '5' }}
         run: node automation/run-daily.mjs
 
       - name: Run standalone sitewide QA validation
@@ -55,13 +62,14 @@ jobs:
         run: |
           git config user.name "biharresult-automation[bot]"
           git config user.email "support@biharresult.live"
-          git add posts/ js/posts-data.js sitemap.xml automation/state/ automation/reports/ automation/review-queue/
+          git add posts/ js/posts-data.js sitemap.xml automation/db/ automation/state/ automation/reports/ automation/review-queue/
           if git diff --cached --quiet; then
             echo "No new content changes to commit."
             echo "PUSHED=false" >> "$GITHUB_ENV"
           else
             DATE_STR=$(date -u +"%Y-%m-%d")
-            git commit -m "chore(daily-auto): publish verified updates & report (${DATE_STR})"
+            git commit -m "chore(daily-auto): publish verified updates, DB & report (${DATE_STR})"
+            git pull --rebase origin main
             git push origin main
             echo "PUSHED=true" >> "$GITHUB_ENV"
           fi
@@ -69,5 +77,5 @@ jobs:
       - name: Wait for Hostinger Git auto-deployment & verify live site
         if: ${{ env.PUSHED == 'true' }}
         run: |
-          URLS=$(node -e 'const d=require("./automation/state/last-published-urls.json"); console.log((d.urls||[]).join(" "));')
+          URLS=$(node -e 'const fs=require("fs"); if(fs.existsSync("./automation/state/last-published-urls.json")){const d=JSON.parse(fs.readFileSync("./automation/state/last-published-urls.json","utf8")); console.log((d.urls||[]).join(" "));}')
           node automation/lib/verify-live.mjs --wait=90 $URLS

@@ -1,8 +1,10 @@
 import fs from "node:fs";
 import path from "node:path";
-import { REPO_ROOT, escapeHtml, todayIso } from "./utils.mjs";
+import { getRepoRoot, escapeHtml, todayIso, nowIso } from "./utils.mjs";
+import { LIFECYCLE_STAGES, inferSectionAndCategories } from "./lifecycle.mjs";
+import { buildCanonicalExamKey } from "./dedupe.mjs";
 
-const VERSION = "20261208h";
+const VERSION = "20261211s";
 
 function renderTable(rows) {
   if (!Array.isArray(rows) || !rows.length) return "";
@@ -11,39 +13,71 @@ function renderTable(rows) {
     .join("")}</tbody></table></div>`;
 }
 
-function buildImportantLinksRows(article, candidate, verification) {
+function buildImportantLinksList(article, candidate, verification) {
   const vl = verification.verifiedLinks || {};
   const fallback = verification.officialUrl;
   const rows = [];
-
   const usedUrls = new Set();
+
   const pushRow = (label, href, note, internal = false) => {
     if (!href) return;
     const norm = href.trim().replace(/\/+$/, "");
     if (!internal && usedUrls.has(norm)) return;
     if (!internal) usedUrls.add(norm);
-    rows.push([label, href, note, internal]);
+    rows.push({ label, href, note, internal });
   };
 
-  if (candidate.folder === "admit-card" && (vl.admitCardUrl || fallback)) {
-    pushRow("Download Admit Card", vl.admitCardUrl || fallback, article.badge || article.status || "Official Link");
-  } else if (candidate.folder === "results" && (vl.resultUrl || fallback)) {
-    pushRow("Check Result / Merit List", vl.resultUrl || fallback, article.badge || article.status || "Official Link");
-  } else if (candidate.folder === "answer-key" && (vl.answerKeyUrl || fallback)) {
-    pushRow("Download Answer Key", vl.answerKeyUrl || fallback, article.badge || article.status || "Official Link");
-  } else if (vl.applyUrl || fallback) {
-    pushRow("Apply Online / Official Form", vl.applyUrl || fallback, article.badge || article.status || "Official Link");
-  }
+  const stage = article.lifecycleStage || candidate.lifecycleStage;
 
-  if (vl.notificationPdfUrl) {
-    pushRow("Download Official Notification PDF", vl.notificationPdfUrl, "Official PDF");
+  if (article.isComingSoon) {
+    pushRow(
+      "Official Notification & Apply Link",
+      vl.officialWebsiteUrl || fallback,
+      article.badge || "COMING SOON — Official Notification Awaited"
+    );
+  } else {
+    if (stage === "RESULT_DECLARED" || stage === "FINAL_MERIT_LIST" || candidate.folder === "results") {
+      if (vl.resultUrl || fallback) {
+        pushRow(
+          stage === "FINAL_MERIT_LIST" ? "Download Final Merit List" : "Check Official Result / Scorecard",
+          vl.resultUrl || fallback,
+          article.badge || article.status || "Official Link"
+        );
+      }
+    }
+    if (stage === "ANSWER_KEY_RELEASED" || candidate.folder === "answer-key") {
+      if (vl.answerKeyUrl || fallback) {
+        pushRow("Download Official Answer Key", vl.answerKeyUrl || fallback, article.badge || "Answer Key Out");
+      }
+    }
+    if (stage === "ADMIT_CARD_RELEASED" || stage === "EXAM_CITY_INTIMATION" || candidate.folder === "admit-card") {
+      if (vl.admitCardUrl || fallback) {
+        pushRow(
+          stage === "EXAM_CITY_INTIMATION" ? "Check Exam City / Application Status" : "Download Official Admit Card",
+          vl.admitCardUrl || fallback,
+          article.badge || "Admit Card Out"
+        );
+      }
+    }
+    if (vl.applyUrl) {
+      pushRow("Apply Online / Official Portal", vl.applyUrl, article.badge || "Apply Online");
+    } else if (!rows.length && fallback) {
+      pushRow("Official Update / Apply Online", fallback, article.badge || article.status || "Official Link");
+    }
+    if (vl.notificationPdfUrl) {
+      pushRow("Download Official Notification PDF", vl.notificationPdfUrl, "Official PDF");
+    }
   }
 
   pushRow(`${verification.authority.key} Official Website`, vl.officialWebsiteUrl || fallback, null);
   pushRow("Check Latest Sarkari Result", "../../latest-result.html", null, true);
 
+  return rows;
+}
+
+function renderImportantLinksRowsHtml(rows) {
   return rows
-    .map(([label, href, note, internal]) => {
+    .map(({ label, href, note, internal }) => {
       const targetAttr = internal ? "" : ` target="_blank" rel="nofollow noopener noreferrer"`;
       const noteHtml = note ? ` <span class="imp-link-note">${escapeHtml(note)}</span>` : "";
       return `            <tr>
@@ -52,6 +86,109 @@ function buildImportantLinksRows(article, candidate, verification) {
             </tr>`;
     })
     .join("\n");
+}
+
+function renderBodySections(article) {
+  const sections = [];
+
+  sections.push(`<!-- AUTO:HIGHLIGHTS:START -->
+    <h2>Important Highlights</h2>
+    ${renderTable(article.highlights)}
+    <!-- AUTO:HIGHLIGHTS:END -->`);
+
+  if (Array.isArray(article.importantDates) && article.importantDates.length) {
+    sections.push(`<!-- AUTO:DATES:START -->
+    <h2>Important Dates</h2>
+    ${renderTable(article.importantDates)}
+    <!-- AUTO:DATES:END -->`);
+  }
+
+  if (Array.isArray(article.applicationFee) && article.applicationFee.length) {
+    sections.push(`<!-- AUTO:FEE:START -->
+    <h2>Application Fee</h2>
+    ${renderTable(article.applicationFee)}
+    <!-- AUTO:FEE:END -->`);
+  }
+
+  if (Array.isArray(article.ageLimit) && article.ageLimit.length) {
+    const ageHeading = article.ageAsOn ? `Age Limit (As on ${escapeHtml(article.ageAsOn)})` : "Age Limit";
+    sections.push(`<!-- AUTO:AGE:START -->
+    <h2>${ageHeading}</h2>
+    ${renderTable(article.ageLimit)}
+    <!-- AUTO:AGE:END -->`);
+  }
+
+  if (Array.isArray(article.vacancyDetails) && article.vacancyDetails.length) {
+    sections.push(`<!-- AUTO:VACANCY:START -->
+    <h2>Vacancy Details</h2>
+    ${renderTable(article.vacancyDetails)}
+    <!-- AUTO:VACANCY:END -->`);
+  }
+
+  if (Array.isArray(article.categoryWiseVacancy) && article.categoryWiseVacancy.length) {
+    sections.push(`<!-- AUTO:CATVACANCY:START -->
+    <h2>Category-Wise Vacancy</h2>
+    ${renderTable(article.categoryWiseVacancy)}
+    <!-- AUTO:CATVACANCY:END -->`);
+  }
+
+  if (Array.isArray(article.eligibility) && article.eligibility.length) {
+    sections.push(`<!-- AUTO:ELIGIBILITY:START -->
+    <h2>Educational Qualification &amp; Eligibility</h2>
+    <ul>${article.eligibility.map((e) => `<li>${escapeHtml(e)}</li>`).join("")}</ul>
+    <!-- AUTO:ELIGIBILITY:END -->`);
+  }
+
+  if (Array.isArray(article.selectionProcess) && article.selectionProcess.length) {
+    sections.push(`<!-- AUTO:SELECTION:START -->
+    <h2>Selection Process</h2>
+    <ol>${article.selectionProcess.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ol>
+    <!-- AUTO:SELECTION:END -->`);
+  }
+
+  if (Array.isArray(article.examPattern) && article.examPattern.length) {
+    sections.push(`<!-- AUTO:PATTERN:START -->
+    <h2>Exam Pattern</h2>
+    ${renderTable(article.examPattern)}
+    <!-- AUTO:PATTERN:END -->`);
+  }
+
+  if (article.salary) {
+    sections.push(`<!-- AUTO:SALARY:START -->
+    <h2>Salary &amp; Pay Scale</h2>
+    <p>${escapeHtml(article.salary)}</p>
+    <!-- AUTO:SALARY:END -->`);
+  }
+
+  if (Array.isArray(article.requiredDocuments) && article.requiredDocuments.length) {
+    sections.push(`<!-- AUTO:DOCS:START -->
+    <h2>Required Documents</h2>
+    <ul>${article.requiredDocuments.map((d) => `<li>${escapeHtml(d)}</li>`).join("")}</ul>
+    <!-- AUTO:DOCS:END -->`);
+  }
+
+  if (Array.isArray(article.steps) && article.steps.length) {
+    sections.push(`<!-- AUTO:STEPS:START -->
+    <h2>How to Apply / Check Official Update</h2>
+    <ol>${article.steps.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ol>
+    <!-- AUTO:STEPS:END -->`);
+  }
+
+  if (Array.isArray(article.importantInstructions) && article.importantInstructions.length) {
+    sections.push(`<!-- AUTO:INSTRUCTIONS:START -->
+    <h2>Important Instructions</h2>
+    <ul>${article.importantInstructions.map((i) => `<li>${escapeHtml(i)}</li>`).join("")}</ul>
+    <!-- AUTO:INSTRUCTIONS:END -->`);
+  }
+
+  return sections.join("\n    ");
+}
+
+function renderUpdateHistoryItem(dateStr, stageLabel, summary, sourceUrl) {
+  const linkPart = sourceUrl
+    ? ` (<a href="${escapeHtml(sourceUrl)}" target="_blank" rel="nofollow noopener noreferrer">Official Source</a>)`
+    : "";
+  return `        <li><strong>${escapeHtml(dateStr)} — ${escapeHtml(stageLabel)}:</strong> ${escapeHtml(summary)}${linkPart}</li>`;
 }
 
 export function renderPostHtml(article, candidate, verification) {
@@ -66,14 +203,20 @@ export function renderPostHtml(article, candidate, verification) {
     "admit-card": { name: "Admit Card", url: "admit-card.html" },
     "answer-key": { name: "Answer Key", url: "answer-key.html" },
     admission: { name: "Admissions", url: "admission.html" },
+    syllabus: { name: "Syllabus", url: "syllabus.html" },
+    university: { name: "University", url: "university.html" },
+    scholarships: { name: "Scholarships", url: "scholarships.html" },
     "sarkari-yojana": { name: "Scholarships", url: "scholarships.html" }
   };
   const fb = folderBreadcrumbMap[candidate.folder] || { name: "Latest Updates", url: "index.html" };
   const breadcrumbName = candidate.breadcrumbName || fb.name;
   const breadcrumbUrl = candidate.breadcrumbUrl || fb.url;
 
-  const isJobPost = candidate.folder === "jobs" && !/calendar|syllabus|notice|corrigendum/i.test(article.title);
-  const jobPostingNode = isJobPost
+  const isConfirmedJobPost =
+    candidate.folder === "jobs" &&
+    !article.isComingSoon &&
+    !/calendar|syllabus|notice|corrigendum/i.test(article.title);
+  const jobPostingNode = isConfirmedJobPost
     ? [
         {
           "@type": "JobPosting",
@@ -82,6 +225,7 @@ export function renderPostHtml(article, candidate, verification) {
           datePosted: candidate.publishedDate,
           validThrough: new Date(Date.now() + 30 * 86400000).toISOString().slice(0, 10),
           employmentType: "FULL_TIME",
+          directApply: false,
           hiringOrganization: {
             "@type": "Organization",
             name: verification.authority.name,
@@ -91,6 +235,7 @@ export function renderPostHtml(article, candidate, verification) {
             "@type": "Place",
             address: {
               "@type": "PostalAddress",
+              addressLocality: verification.authority.state === "Bihar" ? "Patna" : "New Delhi",
               addressRegion: verification.authority.state || "India",
               addressCountry: "IN"
             }
@@ -105,6 +250,9 @@ export function renderPostHtml(article, candidate, verification) {
     "admit-card": "discover-admit-card-1200x675.png",
     "answer-key": "discover-answer-key-1200x675.png",
     admission: "discover-admission-1200x675.png",
+    syllabus: "discover-default-1200x675.png",
+    university: "discover-default-1200x675.png",
+    scholarships: "discover-admission-1200x675.png",
     "sarkari-yojana": "discover-admission-1200x675.png"
   };
   const bannerFile = candidate.bannerFile || folderBannerMap[candidate.folder] || "discover-default-1200x675.png";
@@ -156,40 +304,25 @@ export function renderPostHtml(article, candidate, verification) {
     ]
   };
 
-  const feeHtml =
-    Array.isArray(article.applicationFee) && article.applicationFee.length
-      ? `<h2>Application Fee (आवेदन शुल्क)</h2>${renderTable(article.applicationFee)}`
-      : "";
+  const stageMeta = LIFECYCLE_STAGES[article.lifecycleStage] || LIFECYCLE_STAGES.NOTIFICATION_RELEASED;
+  const initialHistoryItem = renderUpdateHistoryItem(
+    today,
+    article.isComingSoon ? article.badge || "COMING SOON" : stageMeta.label,
+    article.isComingSoon
+      ? "Initial Coming Soon tracker published based on verified authority announcement (official notification awaited)."
+      : `Initial verified update published (${article.status || stageMeta.defaultStatus}).`,
+    verification.officialUrl
+  );
 
-  const ageHeading = article.ageAsOn ? `Age Limit — आयु सीमा (As on ${escapeHtml(article.ageAsOn)})` : "Age Limit (आयु सीमा)";
-  const ageHtml =
-    Array.isArray(article.ageLimit) && article.ageLimit.length
-      ? `<h2>${ageHeading}</h2>${renderTable(article.ageLimit)}`
-      : "";
-
-  const vacancyHtml =
-    Array.isArray(article.vacancyDetails) && article.vacancyDetails.length
-      ? `<h2>Vacancy Details (रिक्तियों का विवरण)</h2>${renderTable(article.vacancyDetails)}`
-      : "";
-
-  const eligibilityHtml =
-    Array.isArray(article.eligibility) && article.eligibility.length
-      ? `<h2>Eligibility &amp; Key Requirements (पात्रता मानदंड)</h2><ul>${article.eligibility.map((e) => `<li>${escapeHtml(e)}</li>`).join("")}</ul>`
-      : "";
-
-  const selectionHtml =
-    Array.isArray(article.selectionProcess) && article.selectionProcess.length
-      ? `<h2>Selection Process (चयन प्रक्रिया)</h2><ul>${article.selectionProcess.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ul>`
-      : "";
-
-  const stepsHtml =
-    Array.isArray(article.steps) && article.steps.length
-      ? `<h2>How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)</h2><ol>${article.steps.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ol>`
-      : "";
+  const comingSoonBanner = article.isComingSoon
+    ? `<div class="notice-box" data-coming-soon-banner="true"><strong>${escapeHtml(article.badge || "COMING SOON")} — Expected Update Disclaimer:</strong> This page tracks an expected recruitment/examination update linked to ${escapeHtml(verification.authority.name)}. Official notification PDF, exact vacancies, and confirmed dates are awaited and will automatically replace this notice on the same URL once officially released.</div>`
+    : "";
 
   const faqsHtml = (article.faqs || [])
     .map((f) => `<h3>${escapeHtml(f.q)}</h3><p>${escapeHtml(f.a)}</p>`)
     .join("");
+
+  const importantLinksRows = buildImportantLinksList(article, candidate, verification);
 
   return `<!doctype html><html lang="en"><head>
   <meta charset="utf-8">
@@ -238,6 +371,7 @@ export function renderPostHtml(article, candidate, verification) {
   <div class="container">
     <ul id="main-menu">
       <li><a href="../../index.html">Home</a></li>
+      <li><a href="../../bihar-updates.html">Bihar Special</a></li>
       <li><a href="../../latest-jobs.html">Latest Jobs</a></li>
       <li><a href="../../latest-result.html">Results</a></li>
       <li><a href="../../admit-card.html">Admit Card</a></li>
@@ -262,21 +396,24 @@ export function renderPostHtml(article, candidate, verification) {
   </nav>
   <article class="section-card post-header">
     <h1>${escapeHtml(article.title)}</h1>
+    ${comingSoonBanner}
     <p><strong>Published:</strong> ${escapeHtml(candidate.publishedDate)} &nbsp;|&nbsp; <strong>Updated:</strong> ${escapeHtml(today)}</p>
     <figure class="discover-hero" style="margin: 0.75rem 0 1rem;">
       <img src="../../assets/banners/${escapeHtml(bannerFile)}" alt="${escapeHtml(article.title)}" width="1200" height="675" style="width:100%;height:auto;border-radius:10px;border:1px solid #e2e8f0;" loading="eager" fetchpriority="high">
     </figure>
+    <!-- AUTO:INTRO:START -->
     <p>${escapeHtml(article.intro)}</p>
-    <div class="notice-box"><strong>${escapeHtml(article.noticeBox || "Verify all final dates and official instructions directly on the issuing authority portal.")}</strong></div>
-    <h2>Important Highlights (मुख्य जानकारी)</h2>
-    ${renderTable(article.highlights)}
-    ${Array.isArray(article.importantDates) && article.importantDates.length ? `<h2>Important Dates (महत्वपूर्ण तिथियाँ)</h2>${renderTable(article.importantDates)}` : ""}
-    ${feeHtml}
-    ${ageHtml}
-    ${vacancyHtml}
-    ${eligibilityHtml}
-    ${selectionHtml}
-    ${stepsHtml}
+    <!-- AUTO:INTRO:END -->
+    <div class="notice-box" data-primary-notice="true"><strong>${escapeHtml(article.noticeBox || "Verify all final dates and official instructions directly on the issuing authority portal.")}</strong></div>
+    <!-- AUTO:SECTIONS:START -->
+    ${renderBodySections(article)}
+    <!-- AUTO:SECTIONS:END -->
+    <section class="update-history-section" data-update-history="true" aria-label="Update History">
+      <h2>Update History &amp; Lifecycle Timeline</h2>
+      <ul class="update-history-list">
+${initialHistoryItem}
+      </ul>
+    </section>
     <h2>Frequently Asked Questions</h2>
     ${faqsHtml}
     <section class="important-links-section" aria-label="Important Official Links">
@@ -284,7 +421,7 @@ export function renderPostHtml(article, candidate, verification) {
       <div class="table-wrap">
         <table class="important-links-table">
           <tbody>
-${buildImportantLinksRows(article, candidate, verification)}
+${renderImportantLinksRowsHtml(importantLinksRows)}
           </tbody>
         </table>
       </div>
@@ -304,6 +441,7 @@ ${buildImportantLinksRows(article, candidate, verification)}
     <div class="footer-links">
       <h3>Exam Hubs</h3>
       <ul>
+        <li><a href="../../bihar-updates.html">Bihar Special Hub</a></li>
         <li><a href="../../latest-jobs.html">Latest Govt Jobs</a></li>
         <li><a href="../../latest-result.html">Latest Results</a></li>
         <li><a href="../../admit-card.html">Admit Cards</a></li>
@@ -348,9 +486,11 @@ ${buildImportantLinksRows(article, candidate, verification)}
 `;
 }
 
-export function publishPost(article, candidate, verification, existingPosts) {
+export function publishPost(article, candidate, verification, existingPosts, options = {}) {
+  const repoRoot = getRepoRoot(options.repoRoot);
+  const db = options.db || null;
   const relUrl = `posts/${candidate.folder}/${candidate.slug}.html`;
-  const absPath = path.join(REPO_ROOT, relUrl);
+  const absPath = path.join(repoRoot, relUrl);
   if (fs.existsSync(absPath)) {
     throw new Error(`Refusing to overwrite existing post: ${relUrl}`);
   }
@@ -359,14 +499,22 @@ export function publishPost(article, candidate, verification, existingPosts) {
   fs.mkdirSync(path.dirname(absPath), { recursive: true });
   fs.writeFileSync(absPath, renderPostHtml(article, candidate, verification), "utf8");
 
-  // 2. Prepend to js/posts-data.js
+  // 2. Build category tags (supports Bihar + All-India Pan-India categories)
+  const secInfo = inferSectionAndCategories(
+    article.title,
+    candidate.wpCategories || [],
+    article.lifecycleStage,
+    verification.authority
+  );
+
+  // 3. Prepend to js/posts-data.js
   const nextId = existingPosts.reduce((max, p) => Math.max(max, Number(p.id) || 0), 100) + 1;
   const today = todayIso();
   const entry = {
     id: nextId,
     title: article.title,
-    category: `${candidate.category},${verification.authority.key}`,
-    status: article.status || "Active Update",
+    category: secInfo.categoryString || `${candidate.category},${verification.authority.key}`,
+    status: article.status || (article.isComingSoon ? "Coming Soon — Official Notification Awaited" : "Active Update"),
     date: candidate.publishedDate,
     lastUpdated: today,
     organization: verification.authority.name,
@@ -376,74 +524,309 @@ export function publishPost(article, candidate, verification, existingPosts) {
     officialWebsite: verification.verifiedLinks?.officialWebsiteUrl || verification.officialUrl,
     badge: article.badge || article.status || "Official Update",
     priority: true,
-    keywords: Array.isArray(article.keywords) ? article.keywords : [article.title]
+    keywords: Array.isArray(article.keywords) ? article.keywords : [article.title],
+    description: article.metaDescription
   };
 
-  const postsDataPath = path.join(REPO_ROOT, "js", "posts-data.js");
+  const postsDataPath = path.join(repoRoot, "js", "posts-data.js");
   const rawPostsData = fs.readFileSync(postsDataPath, "utf8");
   const entryStr = JSON.stringify(entry, null, 2).replace(/^/gm, "  ");
   const updatedPostsData = rawPostsData.replace("const postsData = [", `const postsData = [\n${entryStr},`);
   fs.writeFileSync(postsDataPath, updatedPostsData, "utf8");
 
-  // 3. Append to sitemap.xml
-  const sitemapPath = path.join(REPO_ROOT, "sitemap.xml");
+  // 4. Append to sitemap.xml (avoid duplicates)
+  const sitemapPath = path.join(repoRoot, "sitemap.xml");
   const rawSitemap = fs.readFileSync(sitemapPath, "utf8");
-  const newUrlTag = `  <url><loc>https://biharresult.live/${relUrl}</loc><lastmod>${today}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>\n</urlset>`;
-  fs.writeFileSync(sitemapPath, rawSitemap.replace("</urlset>", newUrlTag), "utf8");
+  const fullLoc = `https://biharresult.live/${relUrl}`;
+  if (!rawSitemap.includes(`<loc>${fullLoc}</loc>`)) {
+    const newUrlTag = `  <url><loc>${fullLoc}</loc><lastmod>${today}</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>\n</urlset>`;
+    fs.writeFileSync(sitemapPath, rawSitemap.replace("</urlset>", newUrlTag), "utf8");
+  }
 
   existingPosts.unshift(entry);
-  return { id: nextId, relUrl, liveUrl: `https://biharresult.live/${relUrl}` };
+
+  // 5. Persist into structured database
+  let examRecord = null;
+  if (db) {
+    const examKey = buildCanonicalExamKey(
+      article.title,
+      verification.authority.key,
+      candidate.advtNo,
+      candidate.examYear
+    );
+    examRecord = db.upsertExamination({
+      authorityKey: verification.authority.key,
+      department: verification.authority.name,
+      examName: article.title.replace(/\s*[—-]\s*Coming Soon$/i, ""),
+      normalizedKey: examKey,
+      year: candidate.examYear || null,
+      advtNo: candidate.advtNo || null,
+      category: entry.category,
+      state: entry.state,
+      lifecycleStage: article.lifecycleStage || (article.isComingSoon ? "COMING_SOON" : "NOTIFICATION_RELEASED"),
+      status: entry.status,
+      isComingSoon: Boolean(article.isComingSoon),
+      postUrl: relUrl,
+      postId: nextId,
+      slug: candidate.slug,
+      officialUrls: [verification.officialUrl, ...Object.values(verification.verifiedLinks || {})].filter(Boolean),
+      firstDetectedAt: candidate.detectedAt || nowIso(),
+      officialReleaseAt: article.isComingSoon ? null : candidate.publishedDate,
+      lastSourceUrl: candidate.sourceUrl,
+      stageNote: article.isComingSoon ? "Published Coming Soon tracker" : "Published verified official post"
+    });
+
+    const postsTbl = db.loadTable("posts");
+    postsTbl.items[relUrl] = {
+      ...entry,
+      slug: candidate.slug,
+      examId: examRecord.examId,
+      lifecycleStage: examRecord.lifecycleStage,
+      isComingSoon: Boolean(article.isComingSoon),
+      updateCount: 0,
+      createdByAutomation: true,
+      syncedAt: nowIso()
+    };
+    db.saveTable("posts");
+
+    db.recordUpdateEvent({
+      firstDetectedAt: candidate.detectedAt || nowIso(),
+      lastCheckedAt: nowIso(),
+      officialReleaseAt: article.isComingSoon ? null : candidate.publishedDate,
+      examId: examRecord.examId,
+      postUrl: relUrl,
+      title: article.title,
+      sourceId: candidate.sourceId,
+      sourceUrl: candidate.sourceUrl,
+      officialUrl: verification.officialUrl,
+      previousStatus: null,
+      newStatus: entry.status,
+      previousStage: null,
+      newStage: examRecord.lifecycleStage,
+      verificationStatus: verification.verificationStatus,
+      action: article.isComingSoon ? "COMING_SOON_CREATED" : "CREATED",
+      changes: ["Created new post"],
+      evidence: { verifiedLinks: verification.verifiedLinks, sourcePriority: verification.sourcePriority }
+    });
+
+    db.recordPublication({
+      action: article.isComingSoon ? "COMING_SOON_CREATED" : "CREATED",
+      postUrl: relUrl,
+      postId: nextId,
+      examId: examRecord.examId,
+      previousStage: null,
+      newStage: examRecord.lifecycleStage,
+      provider: options.provider || "deterministic-template"
+    });
+  }
+
+  return {
+    id: nextId,
+    examId: examRecord?.examId || null,
+    relUrl,
+    liveUrl: fullLoc,
+    isComingSoon: Boolean(article.isComingSoon),
+    lifecycleStage: article.lifecycleStage || "NOTIFICATION_RELEASED"
+  };
 }
 
 /**
- * Update an existing BiharResult.Live article in place without creating a duplicate
- * or changing its URL, canonical link, layout, CSS, or numeric ID.
+ * Safely update an existing BiharResult.Live article in place across its full
+ * examination lifecycle (COMING_SOON -> NOTIFICATION_RELEASED -> APPLICATION_STARTED
+ * -> ADMIT_CARD_RELEASED -> ANSWER_KEY_RELEASED -> RESULT_DECLARED -> FINAL_MERIT_LIST,
+ * plus official Corrigendum/Correction updates) WITHOUT duplicating the post or
+ * changing its URL, canonical link, slug, layout, CSS, or deleting historical data.
  */
-export function updateExistingPost(existingPost, article, candidate, verification) {
+export function updateExistingPost(existingPost, article, candidate, verification, options = {}) {
+  const repoRoot = getRepoRoot(options.repoRoot);
+  const db = options.db || null;
   const relUrl = String(existingPost.url || "").replace(/^\/+/, "");
-  const absPath = path.join(REPO_ROOT, relUrl);
+  const absPath = path.join(repoRoot, relUrl);
   if (!relUrl || !fs.existsSync(absPath)) {
     throw new Error(`Cannot update missing post file: ${relUrl}`);
   }
 
   const today = todayIso();
+  const modifiedIso = `${today}T09:00:00+05:30`;
+  const previousStage = options.currentStage || (String(existingPost.status || "").toLowerCase().includes("coming soon") ? "COMING_SOON" : "NOTIFICATION_RELEASED");
+  const newStage = article.lifecycleStage || candidate.lifecycleStage || "NOTIFICATION_RELEASED";
+  const stageMeta = LIFECYCLE_STAGES[newStage] || LIFECYCLE_STAGES.NOTIFICATION_RELEASED;
+  const isUpgradingFromComingSoon = previousStage === "COMING_SOON" && newStage !== "COMING_SOON";
+  const isCorrection = Boolean(candidate.isCorrection || candidate.isReplacementPdf || options.transitionType === "CORRECTED");
+
   let html = fs.readFileSync(absPath, "utf8");
+  const changes = [];
 
-  // 1. Update JSON-LD dateModified
-  html = html.replace(/"dateModified"\s*:\s*"[^"]+"/g, `"dateModified":"${today}"`);
+  // 1. Update JSON-LD dateModified cleanly (preserving canonical @id and datePublished!)
+  html = html.replace(/"dateModified"\s*:\s*"[^"]+"/g, `"dateModified":"${modifiedIso}"`);
 
-  // 2. Update visible "Updated:" line if present
-  html = html.replace(
-    /(<strong>Updated(?:\s+On)?:<\/strong>\s*)([^<]+)/i,
-    `$1${today}`
-  );
+  // 2. Update visible "Updated:" line
+  html = html.replace(/(<strong>Updated(?:\s+On)?:<\/strong>\s*)([^<]+)/i, `$1${today}`);
 
-  // 3. Insert or refresh a verified update callout right under <h1> without disturbing existing layout
-  const updateBanner = `<div class="notice-box" data-auto-update="${today}"><strong>Latest Verified Update (${escapeHtml(today)}):</strong> ${escapeHtml(article.noticeBox || `Verified fresh details on ${verification.officialUrl}.`)}</div>`;
+  // 3. If upgrading a COMING SOON post to Official Notification Released:
+  //    refresh title/H1/meta/intro/sections with full official details while keeping exact canonical URL!
+  let updatedTitle = existingPost.title;
+  if (isUpgradingFromComingSoon) {
+    updatedTitle = article.title.replace(/\s*[—-]\s*Coming Soon$/i, "").trim();
+    html = html.replace(/<div class="notice-box" data-coming-soon-banner="true">[\s\S]*?<\/div>\s*/i, "");
+    html = html.replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(updatedTitle)} | BiharResult.Live</title>`);
+    html = html.replace(/<h1>[\s\S]*?<\/h1>/i, `<h1>${escapeHtml(updatedTitle)}</h1>`);
+    html = html.replace(/<meta name="description" content="[^"]*">/i, `<meta name="description" content="${escapeHtml(article.metaDescription)}">`);
+    html = html.replace(/<meta property="og:title" content="[^"]*">/i, `<meta property="og:title" content="${escapeHtml(updatedTitle)}">`);
+    html = html.replace(/<meta property="og:description" content="[^"]*">/i, `<meta property="og:description" content="${escapeHtml(article.metaDescription)}">`);
+    html = html.replace(/<meta name="twitter:title" content="[^"]*">/i, `<meta name="twitter:title" content="${escapeHtml(updatedTitle)}">`);
+    html = html.replace(/<meta name="twitter:description" content="[^"]*">/i, `<meta name="twitter:description" content="${escapeHtml(article.metaDescription)}">`);
+    html = html.replace(/"headline"\s*:\s*"[^"]*"/g, `"headline":${JSON.stringify(updatedTitle)}`);
+
+    if (/<!-- AUTO:INTRO:START -->[\s\S]*?<!-- AUTO:INTRO:END -->/i.test(html)) {
+      html = html.replace(
+        /<!-- AUTO:INTRO:START -->[\s\S]*?<!-- AUTO:INTRO:END -->/i,
+        `<!-- AUTO:INTRO:START -->\n    <p>${escapeHtml(article.intro)}</p>\n    <!-- AUTO:INTRO:END -->`
+      );
+    }
+    if (/<!-- AUTO:SECTIONS:START -->[\s\S]*?<!-- AUTO:SECTIONS:END -->/i.test(html)) {
+      html = html.replace(
+        /<!-- AUTO:SECTIONS:START -->[\s\S]*?<!-- AUTO:SECTIONS:END -->/i,
+        `<!-- AUTO:SECTIONS:START -->\n    ${renderBodySections(article)}\n    <!-- AUTO:SECTIONS:END -->`
+      );
+    }
+    changes.push(`Upgraded from COMING_SOON to ${newStage}`);
+  } else if (isCorrection && /<!-- AUTO:SECTIONS:START -->[\s\S]*?<!-- AUTO:SECTIONS:END -->/i.test(html)) {
+    // Refresh structured sections on official corrigendum while preserving update history below!
+    html = html.replace(
+      /<!-- AUTO:SECTIONS:START -->[\s\S]*?<!-- AUTO:SECTIONS:END -->/i,
+      `<!-- AUTO:SECTIONS:START -->\n    ${renderBodySections(article)}\n    <!-- AUTO:SECTIONS:END -->`
+    );
+    changes.push("Applied official corrigendum/correction to structured details");
+  }
+
+  // 4. Insert or refresh top Latest Verified Update banner right under <h1>
+  const bannerPrefix = isUpgradingFromComingSoon
+    ? `Official Notification Released (${today})`
+    : isCorrection
+      ? `Official Corrigendum / Revised Update (${today})`
+      : `${stageMeta.label} (${today})`;
+  const updateBanner = `<div class="notice-box" data-auto-update="${today}" data-lifecycle-stage="${escapeHtml(newStage)}"><strong>${escapeHtml(bannerPrefix)}:</strong> ${escapeHtml(article.noticeBox || `Verified fresh update on ${verification.officialUrl}.`)}</div>`;
   if (/data-auto-update="[^"]*"/i.test(html)) {
-    html = html.replace(/<div class="notice-box" data-auto-update="[^"]*">[\s\S]*?<\/div>/i, updateBanner);
+    html = html.replace(/<div class="notice-box" data-auto-update="[^"]*"[^>]*>[\s\S]*?<\/div>/i, updateBanner);
   } else {
     html = html.replace(/(<\/h1>)/i, `$1\n    ${updateBanner}`);
   }
+  changes.push(`Updated status banner to ${bannerPrefix}`);
+
+  // 5. Append verified new links (Admit Card / Answer Key / Result / Official PDF / Apply Online)
+  //    to the EXISTING Important Links table WITHOUT deleting earlier links!
+  const newLinkCandidates = [];
+  const vl = verification.verifiedLinks || {};
+  if ((newStage === "RESULT_DECLARED" || newStage === "FINAL_MERIT_LIST") && (vl.resultUrl || verification.officialUrl)) {
+    newLinkCandidates.push({
+      label: newStage === "FINAL_MERIT_LIST" ? `Download Final Merit List (${today})` : `Check Official Result (${today})`,
+      href: vl.resultUrl || verification.officialUrl,
+      note: stageMeta.defaultBadge
+    });
+  }
+  if (newStage === "ANSWER_KEY_RELEASED" && (vl.answerKeyUrl || verification.officialUrl)) {
+    newLinkCandidates.push({
+      label: `Download Official Answer Key (${today})`,
+      href: vl.answerKeyUrl || verification.officialUrl,
+      note: "Answer Key Out"
+    });
+  }
+  if ((newStage === "ADMIT_CARD_RELEASED" || newStage === "EXAM_CITY_INTIMATION") && (vl.admitCardUrl || verification.officialUrl)) {
+    newLinkCandidates.push({
+      label: newStage === "EXAM_CITY_INTIMATION" ? `Check Exam City Slip (${today})` : `Download Admit Card (${today})`,
+      href: vl.admitCardUrl || verification.officialUrl,
+      note: stageMeta.defaultBadge
+    });
+  }
+  if (vl.applyUrl) {
+    newLinkCandidates.push({ label: "Apply Online / Official Form", href: vl.applyUrl, note: "Active Link" });
+  }
+  if (vl.notificationPdfUrl) {
+    newLinkCandidates.push({
+      label: isCorrection ? `Download Revised / Corrigendum PDF (${today})` : "Download Official Notification PDF",
+      href: vl.notificationPdfUrl,
+      note: isCorrection ? "Revised PDF" : "Official PDF"
+    });
+  }
+
+  const rowsToInject = newLinkCandidates.filter((item) => item.href && !html.includes(`href="${escapeHtml(item.href)}"`));
+  if (rowsToInject.length && /<table class="important-links-table">\s*<tbody>/i.test(html)) {
+    const injectedHtml = renderImportantLinksRowsHtml(rowsToInject);
+    html = html.replace(
+      /(<table class="important-links-table">\s*<tbody>)/i,
+      `$1\n${injectedHtml}`
+    );
+    changes.push(`Added ${rowsToInject.length} verified official link(s) to Important Links table`);
+  }
+
+  // 6. Append preserved chronological entry to Update History & Lifecycle Timeline (NEVER delete older stages!)
+  const historySummary = isUpgradingFromComingSoon
+    ? `Official notification released (${article.status || stageMeta.defaultStatus}). Official dates, eligibility, and verified links added.`
+    : isCorrection
+      ? `Official corrigendum / revised information verified (${candidate.title}). Earlier history preserved.`
+      : `${stageMeta.label} verified (${candidate.title}).`;
+  const historyLi = renderUpdateHistoryItem(today, stageMeta.label, historySummary, verification.officialUrl);
+
+  if (/<ul class="update-history-list">/i.test(html)) {
+    html = html.replace(/(<ul class="update-history-list">)/i, `$1\n${historyLi}`);
+  } else if (/<section class="important-links-section"/i.test(html)) {
+    const historyBlock = `<section class="update-history-section" data-update-history="true" aria-label="Update History">
+      <h2>Update History &amp; Lifecycle Timeline</h2>
+      <ul class="update-history-list">
+${historyLi}
+        <li><strong>${escapeHtml(existingPost.date || today)} — Initial Post:</strong> Original article published (${escapeHtml(existingPost.status || "Published")}).</li>
+      </ul>
+    </section>\n    `;
+    html = html.replace(/(<section class="important-links-section")/i, `${historyBlock}$1`);
+  }
+  changes.push(`Recorded lifecycle history event (${previousStage} -> ${newStage})`);
 
   fs.writeFileSync(absPath, html, "utf8");
 
-  // 4. Update lastUpdated in js/posts-data.js strictly for this post's entry block
-  const postsDataPath = path.join(REPO_ROOT, "js", "posts-data.js");
+  // 7. Update js/posts-data.js strictly for this post's entry block (preserving ID and URL!)
+  const postsDataPath = path.join(repoRoot, "js", "posts-data.js");
   let rawPostsData = fs.readFileSync(postsDataPath, "utf8");
   const escapedUrl = relUrl.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const entryRegex = new RegExp(`(\\{[^{}]*"?url"?\\s*:\\s*"${escapedUrl}"[^{}]*\\})`, "s");
+
+  const nextStatus = isCorrection
+    ? `Revised / ${stageMeta.defaultStatus}`
+    : article.status || stageMeta.defaultStatus;
+  const nextBadge = isCorrection ? "Revised Notice" : article.badge || stageMeta.defaultBadge;
+
+  // Add stage category tag so a Job post that now has Admit Card / Result also surfaces on those hubs!
+  const existingCats = String(existingPost.category || "")
+    .split(",")
+    .map((c) => c.trim())
+    .filter((c) => c && c.toLowerCase() !== "upcoming");
+  if (newStage === "ADMIT_CARD_RELEASED" || newStage === "EXAM_CITY_INTIMATION") {
+    if (!existingCats.includes("Admit Card")) existingCats.push("Admit Card");
+  } else if (newStage === "ANSWER_KEY_RELEASED") {
+    if (!existingCats.includes("Answer Key")) existingCats.push("Answer Key");
+  } else if (newStage === "RESULT_DECLARED" || newStage === "FINAL_MERIT_LIST") {
+    if (!existingCats.includes("Result")) existingCats.push("Result");
+  }
+  const mergedCategoryStr = [...new Set(existingCats)].join(",");
+
   rawPostsData = rawPostsData.replace(entryRegex, (block) => {
     let next = block.replace(/("?lastUpdated"?\s*:\s*)"[^"]*"/, `$1"${today}"`);
-    if (article.status) {
-      next = next.replace(/("?status"?\s*:\s*)"[^"]*"/, `$1${JSON.stringify(article.status)}`);
+    next = next.replace(/("?status"?\s*:\s*)"[^"]*"/, `$1${JSON.stringify(nextStatus)}`);
+    if (/("?badge"?\s*:\s*)"[^"]*"/.test(next)) {
+      next = next.replace(/("?badge"?\s*:\s*)"[^"]*"/, `$1${JSON.stringify(nextBadge)}`);
+    }
+    if (isUpgradingFromComingSoon && /("?title"?\s*:\s*)"[^"]*"/.test(next)) {
+      next = next.replace(/("?title"?\s*:\s*)"[^"]*"/, `$1${JSON.stringify(updatedTitle)}`);
+    }
+    if (mergedCategoryStr && /("?category"?\s*:\s*)"[^"]*"/.test(next)) {
+      next = next.replace(/("?category"?\s*:\s*)"[^"]*"/, `$1${JSON.stringify(mergedCategoryStr)}`);
     }
     return next;
   });
   fs.writeFileSync(postsDataPath, rawPostsData, "utf8");
 
-  // 5. Update <lastmod> in sitemap.xml for this exact existing URL
-  const sitemapPath = path.join(REPO_ROOT, "sitemap.xml");
+  // 8. Update <lastmod> in sitemap.xml for this exact existing URL
+  const sitemapPath = path.join(repoRoot, "sitemap.xml");
   let rawSitemap = fs.readFileSync(sitemapPath, "utf8");
   const smRegex = new RegExp(
     `(<url>\\s*<loc>https:\\/\\/biharresult\\.live\\/${escapedUrl}<\\/loc>\\s*<lastmod>)[^<]+(<\\/lastmod>)`,
@@ -454,6 +837,95 @@ export function updateExistingPost(existingPost, article, candidate, verificatio
     fs.writeFileSync(sitemapPath, rawSitemap, "utf8");
   }
 
+  const previousStatus = existingPost.status;
   existingPost.lastUpdated = today;
-  return { id: existingPost.id, relUrl, liveUrl: `https://biharresult.live/${relUrl}`, updatedExisting: true };
+  existingPost.status = nextStatus;
+  existingPost.badge = nextBadge;
+  existingPost.title = updatedTitle;
+  existingPost.category = mergedCategoryStr;
+
+  // 9. Update structured database
+  const actionType = isUpgradingFromComingSoon
+    ? "COMING_SOON_UPGRADED"
+    : isCorrection
+      ? "CORRECTED"
+      : "UPDATED";
+
+  if (db) {
+    const existingExam = options.existingExam || db.findExaminationByPostUrl(relUrl);
+    const examRecord = db.upsertExamination({
+      ...(existingExam || {}),
+      authorityKey: verification.authority.key,
+      department: verification.authority.name,
+      examName: updatedTitle,
+      advtNo: candidate.advtNo || existingExam?.advtNo || null,
+      year: candidate.examYear || existingExam?.year || null,
+      category: mergedCategoryStr,
+      state: existingPost.state || verification.authority.state || "All India",
+      lifecycleStage: newStage,
+      status: nextStatus,
+      isComingSoon: false,
+      postUrl: relUrl,
+      postId: existingPost.id,
+      slug: path.basename(relUrl, ".html"),
+      officialUrls: [verification.officialUrl, ...Object.values(verification.verifiedLinks || {})].filter(Boolean),
+      officialReleaseAt: isUpgradingFromComingSoon ? today : existingExam?.officialReleaseAt || existingPost.date,
+      lastSourceUrl: candidate.sourceUrl,
+      stageNote: historySummary
+    });
+
+    const postsTbl = db.loadTable("posts");
+    const prevPostRow = postsTbl.items[relUrl] || {};
+    postsTbl.items[relUrl] = {
+      ...prevPostRow,
+      ...existingPost,
+      examId: examRecord.examId,
+      lifecycleStage: newStage,
+      isComingSoon: false,
+      updateCount: (prevPostRow.updateCount || 0) + 1,
+      syncedAt: nowIso()
+    };
+    db.saveTable("posts");
+
+    db.recordUpdateEvent({
+      firstDetectedAt: candidate.detectedAt || nowIso(),
+      lastCheckedAt: nowIso(),
+      officialReleaseAt: candidate.publishedDate || today,
+      examId: examRecord.examId,
+      postUrl: relUrl,
+      title: updatedTitle,
+      sourceId: candidate.sourceId,
+      sourceUrl: candidate.sourceUrl,
+      officialUrl: verification.officialUrl,
+      previousStatus,
+      newStatus: nextStatus,
+      previousStage,
+      newStage,
+      verificationStatus: verification.verificationStatus,
+      action: actionType,
+      changes,
+      evidence: { verifiedLinks: verification.verifiedLinks, sourcePriority: verification.sourcePriority }
+    });
+
+    db.recordPublication({
+      action: actionType,
+      postUrl: relUrl,
+      postId: existingPost.id,
+      examId: examRecord.examId,
+      previousStage,
+      newStage,
+      provider: options.provider || "deterministic-template"
+    });
+  }
+
+  return {
+    id: existingPost.id,
+    relUrl,
+    liveUrl: `https://biharresult.live/${relUrl}`,
+    updatedExisting: true,
+    action: actionType,
+    previousStage,
+    newStage,
+    changes
+  };
 }

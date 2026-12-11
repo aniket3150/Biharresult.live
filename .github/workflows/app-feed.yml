@@ -11,7 +11,9 @@ on:
       - "automation/build-app-feed.mjs"
       - "automation/lib/app-feed-parse.mjs"
   workflow_run:
-    workflows: ["Daily Content Automation & Hostinger Deploy"]
+    workflows:
+      - "Daily Content Automation & Hostinger Deploy"
+      - "Real-Time Government Exam Monitor"
     types: [completed]
   workflow_dispatch:
     inputs:

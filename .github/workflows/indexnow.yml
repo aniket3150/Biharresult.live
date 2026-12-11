@@ -7,6 +7,11 @@ on:
       - 'sitemap.xml'
       - 'posts/**/*.html'
       - 'index.html'
+  workflow_run:
+    workflows:
+      - "Daily Content Automation & Hostinger Deploy"
+      - "Real-Time Government Exam Monitor"
+    types: [completed]
   workflow_dispatch:
 
 jobs:

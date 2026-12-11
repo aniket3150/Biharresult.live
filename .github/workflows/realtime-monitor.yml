@@ -1,0 +1,90 @@
+name: Real-Time Government Exam Monitor
+
+on:
+  schedule:
+    # Continuous high-priority monitoring every 30 minutes (24/7 independent cloud execution)
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      tier:
+        description: "Monitoring tier (high or all)"
+        type: choice
+        options: ["high", "all"]
+        default: "high"
+      dry_run:
+        description: "Run in dry-run mode (no files committed or pushed)"
+        type: boolean
+        default: true
+      force:
+        description: "Ignore per-source polling intervals"
+        type: boolean
+        default: false
+      max_posts:
+        description: "Maximum verified posts/updates per run"
+        type: string
+        default: "5"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: biharresult-content-automation
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run autonomous government exam monitoring cycle
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          AI_PROVIDER: ${{ vars.AI_PROVIDER || 'gemini' }}
+          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+          FORCE_POLL: ${{ github.event_name == 'workflow_dispatch' && inputs.force || false }}
+          MONITOR_TIER: ${{ github.event_name == 'workflow_dispatch' && inputs.tier || 'high' }}
+          MAX_POSTS: ${{ github.event_name == 'workflow_dispatch' && inputs.max_posts || '5' }}
+        run: node automation/run-daily.mjs
+
+      - name: Run standalone sitewide QA validation (abort & rollback if failed)
+        run: node automation/lib/qa.mjs
+
+      - name: Commit and push verified updates & database state
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        run: |
+          git config user.name "biharresult-automation[bot]"
+          git config user.email "support@biharresult.live"
+          git add posts/ js/posts-data.js sitemap.xml automation/db/ automation/state/ automation/reports/ automation/review-queue/
+          if git diff --cached --quiet; then
+            echo "No new verified updates or state changes to commit."
+            echo "PUSHED=false" >> "$GITHUB_ENV"
+          else
+            DATE_STR=$(date -u +"%Y-%m-%dT%H:%MZ")
+            git commit -m "chore(monitor): sync verified exam updates & DB (${DATE_STR})"
+            git pull --rebase origin main
+            git push origin main
+            echo "PUSHED=true" >> "$GITHUB_ENV"
+          fi
+
+      - name: Wait for Hostinger Git auto-deployment & verify live site
+        if: ${{ env.PUSHED == 'true' }}
+        run: |
+          URLS=$(node -e 'const fs=require("fs"); if(fs.existsSync("./automation/state/last-published-urls.json")){const d=JSON.parse(fs.readFileSync("./automation/state/last-published-urls.json","utf8")); console.log((d.urls||[]).join(" "));}')
+          if [ -n "$URLS" ]; then
+            node automation/lib/verify-live.mjs --wait=90 $URLS
+          else
+            node automation/lib/verify-live.mjs --wait=30
+          fi

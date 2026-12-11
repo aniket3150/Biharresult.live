@@ -5,6 +5,11 @@ on:
     branches: [ main ]
     paths:
       - 'js/posts-data.js'
+  workflow_run:
+    workflows:
+      - "Daily Content Automation & Hostinger Deploy"
+      - "Real-Time Government Exam Monitor"
+    types: [completed]
   workflow_dispatch:
 
 permissions:
