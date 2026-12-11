@@ -604,7 +604,8 @@ function setupActiveNavigation() {
   const path = window.location.pathname.toLowerCase();
   let targetSection = "index.html";
 
-  if (path.includes("latest-result") || path.includes("/posts/results/")) targetSection = "latest-result.html";
+  if (path.includes("bihar-updates")) targetSection = "bihar-updates.html";
+  else if (path.includes("latest-result") || path.includes("/posts/results/")) targetSection = "latest-result.html";
   else if (path.includes("admit-card") || path.includes("/posts/admit-card/") || path.includes("ignou-hall-ticket")) targetSection = "admit-card.html";
   else if (path.includes("latest-jobs") || path.includes("/posts/jobs/")) targetSection = "latest-jobs.html";
   else if (path.includes("answer-key") || path.includes("/posts/answer-key/")) targetSection = "answer-key.html";
