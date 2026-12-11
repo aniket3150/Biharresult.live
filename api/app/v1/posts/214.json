@@ -14,9 +14,9 @@
     "UPESSC",
     "Teaching"
   ],
-  "status": "⚠️ Last Date 11 Dec",
+  "status": "⚠️ Last Date Today",
   "lifecycleStatus": "ANSWER_KEY_RELEASED",
-  "badge": "⚠️ Last Date 11 Dec",
+  "badge": "⚠️ LAST DATE TODAY: 11 DEC",
   "priority": true,
   "publishedDate": "2026-12-08",
   "updatedDate": "2026-12-08",
@@ -38,7 +38,8 @@
   ],
   "sections": [
     "Key Details (मुख्य विवरण)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "How to Calculate Score & Raise Official Objections (स्कोर गणना और आपत्ति दर्ज करने की प्रक्रिया)"
   ],
   "quickActions": {
     "downloadUrl": "https://upessc.up.gov.in/",
@@ -53,6 +54,41 @@
       "url": "https://upessc.up.gov.in/",
       "type": "download",
       "host": "upessc.up.gov.in"
+    },
+    {
+      "label": "Central Government Exams (SSC, UPSC, RRB, Banking)",
+      "url": "https://biharresult.live/central-jobs.html",
+      "type": "internal"
+    },
+    {
+      "label": "Latest Government Jobs",
+      "url": "https://biharresult.live/latest-jobs.html",
+      "type": "internal"
+    },
+    {
+      "label": "Latest Results",
+      "url": "https://biharresult.live/latest-result.html",
+      "type": "internal"
+    },
+    {
+      "label": "Admit Cards",
+      "url": "https://biharresult.live/admit-card.html",
+      "type": "internal"
+    },
+    {
+      "label": "Answer Keys",
+      "url": "https://biharresult.live/answer-key.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Special Hub",
+      "url": "https://biharresult.live/bihar-updates.html",
+      "type": "internal"
+    },
+    {
+      "label": "State-Wise Govt Exams",
+      "url": "https://biharresult.live/state-exams.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -286,6 +322,129 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "How to Calculate Score & Raise Official Objections (स्कोर गणना और आपत्ति दर्ज करने की प्रक्रिया)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "While reviewing "
+        },
+        {
+          "text": "UP Super TET 2026 Answer Key Out (Advt. 05/2026) — ⚠️ Last Date 11 Dec",
+          "bold": true
+        },
+        {
+          "text": " on the UP Education Service Selection Commission (UPESSC) portal, follow a structured verification approach so your tentative score calculation and objection submission remain accurate:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Match Question ID & Response Sheet:",
+            "bold": true
+          },
+          {
+            "text": " Download both the provisional answer key and your recorded response sheet (or OMR carbon copy) for the exact exam date and shift."
+          }
+        ],
+        [
+          {
+            "text": "Check Marking Scheme:",
+            "bold": true
+          },
+          {
+            "text": " Apply the official positive marks for correct answers and verify whether negative marking applies to the paper before calculating your expected raw score."
+          }
+        ],
+        [
+          {
+            "text": "Prepare Standard Proof for Objections:",
+            "bold": true
+          },
+          {
+            "text": " Before paying any official objection fee, keep a clear PDF/JPG scan from NCERT or standard academic reference textbooks supporting your challenge."
+          }
+        ],
+        [
+          {
+            "text": "Download Confirmation Receipt:",
+            "bold": true
+          },
+          {
+            "text": " After submitting an objection within the official deadline, save the payment/submission acknowledgement for final answer key verification."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Explore More Verified Exam Hubs on BiharResult.Live:",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Central Government Exams (SSC, UPSC, RRB, Banking)",
+            "href": "https://biharresult.live/central-jobs.html"
+          }
+        ],
+        [
+          {
+            "text": "Latest Government Jobs",
+            "href": "https://biharresult.live/latest-jobs.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Latest Results",
+            "href": "https://biharresult.live/latest-result.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Admit Cards",
+            "href": "https://biharresult.live/admit-card.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Answer Keys",
+            "href": "https://biharresult.live/answer-key.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Special Hub",
+            "href": "https://biharresult.live/bihar-updates.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "State-Wise Govt Exams",
+            "href": "https://biharresult.live/state-exams.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -298,5 +457,5 @@
       ]
     }
   ],
-  "contentHash": "1cf2b8eba83ee42b"
+  "contentHash": "500a59780acd3c51"
 }

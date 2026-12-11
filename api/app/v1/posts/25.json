@@ -24,7 +24,7 @@
   "shortName": "RRB",
   "state": "All India",
   "sector": "Railway",
-  "qualification": "Check Official Notice",
+  "qualification": "10th Pass",
   "canonicalUrl": "https://biharresult.live/posts/jobs/rrb-alp-recruitment-2026-apply-online-syllabus-pdf.html",
   "relativeUrl": "posts/jobs/rrb-alp-recruitment-2026-apply-online-syllabus-pdf.html",
   "officialWebsite": "https://www.rrbcdg.gov.in/2026-01-alp.php",
@@ -39,7 +39,8 @@
   "sections": [
     "Recruitment Snapshot",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Official Links"
+    "Official Links",
+    "Online Application & Eligibility Verification Checklist (ऑनलाइन आवेदन व पात्रता जाँच गाइड)"
   ],
   "quickActions": {
     "applyUrl": "https://www.rrbapply.gov.in/",
@@ -67,6 +68,41 @@
       "url": "https://www.rrbapply.gov.in/",
       "type": "apply",
       "host": "www.rrbapply.gov.in"
+    },
+    {
+      "label": "Central Government Exams (SSC, UPSC, RRB, Banking)",
+      "url": "https://biharresult.live/central-jobs.html",
+      "type": "internal"
+    },
+    {
+      "label": "Latest Government Jobs",
+      "url": "https://biharresult.live/latest-jobs.html",
+      "type": "internal"
+    },
+    {
+      "label": "Latest Results",
+      "url": "https://biharresult.live/latest-result.html",
+      "type": "internal"
+    },
+    {
+      "label": "Admit Cards",
+      "url": "https://biharresult.live/admit-card.html",
+      "type": "internal"
+    },
+    {
+      "label": "Answer Keys",
+      "url": "https://biharresult.live/answer-key.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Special Hub",
+      "url": "https://biharresult.live/bihar-updates.html",
+      "type": "internal"
+    },
+    {
+      "label": "State-Wise Govt Exams",
+      "url": "https://biharresult.live/state-exams.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -293,6 +329,129 @@
       ]
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Online Application & Eligibility Verification Checklist (ऑनलाइन आवेदन व पात्रता जाँच गाइड)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Candidates applying or tracking updates for "
+        },
+        {
+          "text": "RRB ALP CEN 01/2026: 11,127 Posts, Applications Closed",
+          "bold": true
+        },
+        {
+          "text": " by Railway Recruitment Board should verify every official requirement directly in the published notification PDF before submitting or locking the online form:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Read Official Notification Carefully:",
+            "bold": true
+          },
+          {
+            "text": " Confirm educational qualification, subject combination, minimum/maximum age limit cut-off date, and category-wise vacancy distribution before registration."
+          }
+        ],
+        [
+          {
+            "text": "Prepare Scanned Documents in Advance:",
+            "bold": true
+          },
+          {
+            "text": " Keep a recent passport photograph, clear signature, Class 10th certificate (for Date of Birth proof), qualifying marksheets, and valid ID/category certificates scanned in the prescribed size and format."
+          }
+        ],
+        [
+          {
+            "text": "Preview Before Final Submission:",
+            "bold": true
+          },
+          {
+            "text": " Check spelling of Name, Father’s Name, DOB, Mobile Number, Email ID, and Category twice — most recruitment portals do not allow changes after final fee payment."
+          }
+        ],
+        [
+          {
+            "text": "Preserve Application Printout & Fee Receipt:",
+            "bold": true
+          },
+          {
+            "text": " Download and save the final submitted application PDF and transaction acknowledgement safely until the recruitment process concludes."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Explore More Verified Exam Hubs on BiharResult.Live:",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Central Government Exams (SSC, UPSC, RRB, Banking)",
+            "href": "https://biharresult.live/central-jobs.html"
+          }
+        ],
+        [
+          {
+            "text": "Latest Government Jobs",
+            "href": "https://biharresult.live/latest-jobs.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Latest Results",
+            "href": "https://biharresult.live/latest-result.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Admit Cards",
+            "href": "https://biharresult.live/admit-card.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Answer Keys",
+            "href": "https://biharresult.live/answer-key.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Special Hub",
+            "href": "https://biharresult.live/bihar-updates.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "State-Wise Govt Exams",
+            "href": "https://biharresult.live/state-exams.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -301,5 +460,5 @@
       ]
     }
   ],
-  "contentHash": "57ae2df22634ca45"
+  "contentHash": "549da621bd151bfa"
 }

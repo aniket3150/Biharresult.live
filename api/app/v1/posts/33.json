@@ -37,7 +37,8 @@
   "sections": [
     "What to Check",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Official Links"
+    "Official Links",
+    "How to Calculate Score & Raise Official Objections (स्कोर गणना और आपत्ति दर्ज करने की प्रक्रिया)"
   ],
   "quickActions": {
     "officialUrl": "https://form.bsebdled.com/login",
@@ -55,6 +56,36 @@
       "url": "https://biharboardonline.com/",
       "type": "official",
       "host": "biharboardonline.com"
+    },
+    {
+      "label": "Bihar Special Hub",
+      "url": "https://biharresult.live/bihar-updates.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Board (BSEB / BBOSE) Hub",
+      "url": "https://biharresult.live/bihar-board.html",
+      "type": "internal"
+    },
+    {
+      "label": "10 Bihar Universities Portal",
+      "url": "https://biharresult.live/university.html",
+      "type": "internal"
+    },
+    {
+      "label": "All-India Latest Govt Jobs",
+      "url": "https://biharresult.live/latest-jobs.html",
+      "type": "internal"
+    },
+    {
+      "label": "Latest Results",
+      "url": "https://biharresult.live/latest-result.html",
+      "type": "internal"
+    },
+    {
+      "label": "Admit Cards",
+      "url": "https://biharresult.live/admit-card.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -189,6 +220,126 @@
       ]
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "How to Calculate Score & Raise Official Objections (स्कोर गणना और आपत्ति दर्ज करने की प्रक्रिया)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "While reviewing "
+        },
+        {
+          "text": "Bihar DElEd Answer Key 2026: Official Portal and Status",
+          "bold": true
+        },
+        {
+          "text": " on the Bihar School Examination Board portal, follow a structured verification approach so your tentative score calculation and objection submission remain accurate:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Match Question ID & Response Sheet:",
+            "bold": true
+          },
+          {
+            "text": " Download both the provisional answer key and your recorded response sheet (or OMR carbon copy) for the exact exam date and shift."
+          }
+        ],
+        [
+          {
+            "text": "Check Marking Scheme:",
+            "bold": true
+          },
+          {
+            "text": " Apply the official positive marks for correct answers and verify whether negative marking applies to the paper before calculating your expected raw score."
+          }
+        ],
+        [
+          {
+            "text": "Prepare Standard Proof for Objections:",
+            "bold": true
+          },
+          {
+            "text": " Before paying any official objection fee, keep a clear PDF/JPG scan from NCERT or standard academic reference textbooks supporting your challenge."
+          }
+        ],
+        [
+          {
+            "text": "Download Confirmation Receipt:",
+            "bold": true
+          },
+          {
+            "text": " After submitting an objection within the official deadline, save the payment/submission acknowledgement for final answer key verification."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Explore More Verified Bihar & Pan-India Hubs:",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Bihar Special Hub",
+            "bold": true,
+            "href": "https://biharresult.live/bihar-updates.html"
+          },
+          {
+            "text": " — All Bihar Jobs, Admit Cards, Results, BSEB & 10 Universities in one place"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Board (BSEB / BBOSE) Hub",
+            "href": "https://biharresult.live/bihar-board.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "10 Bihar Universities Portal",
+            "href": "https://biharresult.live/university.html"
+          }
+        ],
+        [
+          {
+            "text": "All-India Latest Govt Jobs",
+            "href": "https://biharresult.live/latest-jobs.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Latest Results",
+            "href": "https://biharresult.live/latest-result.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Admit Cards",
+            "href": "https://biharresult.live/admit-card.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -197,5 +348,5 @@
       ]
     }
   ],
-  "contentHash": "ba3a8341ba80ec6d"
+  "contentHash": "9035ffb9bce39909"
 }

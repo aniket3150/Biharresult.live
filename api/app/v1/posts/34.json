@@ -23,7 +23,7 @@
   "shortName": "BPSC",
   "state": "Bihar",
   "sector": "State Govt",
-  "qualification": "Check Official Notice",
+  "qualification": "10th Pass",
   "canonicalUrl": "https://biharresult.live/posts/syllabus/bpsc-67th-syllabus-2026.html",
   "relativeUrl": "posts/syllabus/bpsc-67th-syllabus-2026.html",
   "officialWebsite": "https://bpsc.bihar.gov.in/",
@@ -36,7 +36,8 @@
   "sections": [
     "How to Use This Page",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Official Links"
+    "Official Links",
+    "Online Application & Eligibility Verification Checklist (ऑनलाइन आवेदन व पात्रता जाँच गाइड)"
   ],
   "quickActions": {
     "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Misc/Syllabus-CC-Exam-Updated.pdf",
@@ -62,6 +63,36 @@
       "url": "https://bpsc.bihar.gov.in/exam-calendar/",
       "type": "notification",
       "host": "bpsc.bihar.gov.in"
+    },
+    {
+      "label": "Bihar Special Hub",
+      "url": "https://biharresult.live/bihar-updates.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Board (BSEB / BBOSE) Hub",
+      "url": "https://biharresult.live/bihar-board.html",
+      "type": "internal"
+    },
+    {
+      "label": "10 Bihar Universities Portal",
+      "url": "https://biharresult.live/university.html",
+      "type": "internal"
+    },
+    {
+      "label": "All-India Latest Govt Jobs",
+      "url": "https://biharresult.live/latest-jobs.html",
+      "type": "internal"
+    },
+    {
+      "label": "Latest Results",
+      "url": "https://biharresult.live/latest-result.html",
+      "type": "internal"
+    },
+    {
+      "label": "Admit Cards",
+      "url": "https://biharresult.live/admit-card.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -189,6 +220,126 @@
       ]
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Online Application & Eligibility Verification Checklist (ऑनलाइन आवेदन व पात्रता जाँच गाइड)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Candidates applying or tracking updates for "
+        },
+        {
+          "text": "BPSC 67th CCE Syllabus: Historical Reference and Current Syllabus",
+          "bold": true
+        },
+        {
+          "text": " by Bihar Public Service Commission should verify every official requirement directly in the published notification PDF before submitting or locking the online form:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Read Official Notification Carefully:",
+            "bold": true
+          },
+          {
+            "text": " Confirm educational qualification, subject combination, minimum/maximum age limit cut-off date, and category-wise vacancy distribution before registration."
+          }
+        ],
+        [
+          {
+            "text": "Prepare Scanned Documents in Advance:",
+            "bold": true
+          },
+          {
+            "text": " Keep a recent passport photograph, clear signature, Class 10th certificate (for Date of Birth proof), qualifying marksheets, and valid ID/category certificates scanned in the prescribed size and format."
+          }
+        ],
+        [
+          {
+            "text": "Preview Before Final Submission:",
+            "bold": true
+          },
+          {
+            "text": " Check spelling of Name, Father’s Name, DOB, Mobile Number, Email ID, and Category twice — most recruitment portals do not allow changes after final fee payment."
+          }
+        ],
+        [
+          {
+            "text": "Preserve Application Printout & Fee Receipt:",
+            "bold": true
+          },
+          {
+            "text": " Download and save the final submitted application PDF and transaction acknowledgement safely until the recruitment process concludes."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Explore More Verified Bihar & Pan-India Hubs:",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Bihar Special Hub",
+            "bold": true,
+            "href": "https://biharresult.live/bihar-updates.html"
+          },
+          {
+            "text": " — All Bihar Jobs, Admit Cards, Results, BSEB & 10 Universities in one place"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Board (BSEB / BBOSE) Hub",
+            "href": "https://biharresult.live/bihar-board.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "10 Bihar Universities Portal",
+            "href": "https://biharresult.live/university.html"
+          }
+        ],
+        [
+          {
+            "text": "All-India Latest Govt Jobs",
+            "href": "https://biharresult.live/latest-jobs.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Latest Results",
+            "href": "https://biharresult.live/latest-result.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Admit Cards",
+            "href": "https://biharresult.live/admit-card.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -197,5 +348,5 @@
       ]
     }
   ],
-  "contentHash": "30051966eaf38661"
+  "contentHash": "8a134c0267879a03"
 }

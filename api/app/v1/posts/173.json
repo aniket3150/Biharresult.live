@@ -14,9 +14,9 @@
     "Admission",
     "Bihar Board"
   ],
-  "status": "Last Date Today",
-  "lifecycleStatus": "CLOSED",
-  "badge": "⚠️ LAST DATE TODAY: 10 DEC",
+  "status": "Closed (10 Dec)",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Closed • 10 Dec",
   "priority": false,
   "publishedDate": "2026-12-03",
   "updatedDate": "2026-12-10",
@@ -675,5 +675,5 @@
       ]
     }
   ],
-  "contentHash": "d95de04316dca8d8"
+  "contentHash": "c3151d92bc7d9350"
 }

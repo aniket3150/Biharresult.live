@@ -7,14 +7,10 @@
   "summary": "Check TMBU Bhagalpur UG CBCS & traditional Part I/II/III semester results at tmbuniv.ac.in/page/51-result and BLIS / M.Ed revised merit lists on TMBU Samarth portal.",
   "primaryCategory": "university",
   "categories": [
-    "university",
-    "latest-results",
-    "admissions"
+    "university"
   ],
   "tags": [
     "University",
-    "Result",
-    "Admission",
     "Bihar"
   ],
   "status": "Merit List & Result",
@@ -455,5 +451,5 @@
       ]
     }
   ],
-  "contentHash": "074e7e8d33d63ff0"
+  "contentHash": "0de907986e3387f3"
 }

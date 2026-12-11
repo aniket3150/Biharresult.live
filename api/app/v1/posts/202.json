@@ -15,9 +15,9 @@
     "Bihar Board",
     "BSEB"
   ],
-  "status": "⚠️ Last Date 12 Dec",
+  "status": "⚠️ Last Date Tomorrow",
   "lifecycleStatus": "ANSWER_KEY_RELEASED",
-  "badge": "⚠️ Last Date 12 Dec",
+  "badge": "⚠️ TOMORROW: 12 DEC",
   "priority": true,
   "publishedDate": "2026-12-08",
   "updatedDate": "2026-12-08",
@@ -1002,5 +1002,5 @@
       ]
     }
   ],
-  "contentHash": "ec64f39368fe04f9"
+  "contentHash": "dab171e475ba20b7"
 }

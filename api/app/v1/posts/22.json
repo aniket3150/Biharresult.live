@@ -23,7 +23,7 @@
   "shortName": "BSSC",
   "state": "Bihar",
   "sector": "SSC",
-  "qualification": "Check Official Notice",
+  "qualification": "ITI / Diploma / Engg",
   "canonicalUrl": "https://biharresult.live/posts/results/bssc-block-sub-statistical-officer-not-eligible-list-2026.html",
   "relativeUrl": "posts/results/bssc-block-sub-statistical-officer-not-eligible-list-2026.html",
   "officialWebsite": "https://bssc.bihar.gov.in/",
@@ -38,7 +38,8 @@
   "sections": [
     "Notice Details",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Official Links"
+    "Official Links",
+    "Step-by-Step Result & Document Verification Guide (परिणाम एवं डॉक्यूमेंट जाँच गाइड)"
   ],
   "quickActions": {
     "notificationUrl": "https://bssc.bihar.gov.in/Advertisement/not_eligible_list.pdf",
@@ -58,6 +59,36 @@
       "url": "https://bssc.bihar.gov.in/Advertisement/not_eligible_list.pdf",
       "type": "notification",
       "host": "bssc.bihar.gov.in"
+    },
+    {
+      "label": "Bihar Special Hub",
+      "url": "https://biharresult.live/bihar-updates.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Board (BSEB / BBOSE) Hub",
+      "url": "https://biharresult.live/bihar-board.html",
+      "type": "internal"
+    },
+    {
+      "label": "10 Bihar Universities Portal",
+      "url": "https://biharresult.live/university.html",
+      "type": "internal"
+    },
+    {
+      "label": "All-India Latest Govt Jobs",
+      "url": "https://biharresult.live/latest-jobs.html",
+      "type": "internal"
+    },
+    {
+      "label": "Latest Results",
+      "url": "https://biharresult.live/latest-result.html",
+      "type": "internal"
+    },
+    {
+      "label": "Admit Cards",
+      "url": "https://biharresult.live/admit-card.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -261,6 +292,157 @@
       ]
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Step-by-Step Result & Document Verification Guide (परिणाम एवं डॉक्यूमेंट जाँच गाइड)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Candidates checking "
+        },
+        {
+          "text": "BSSC SSO / BSO Not Eligible List: Advertisement 01/25",
+          "bold": true
+        },
+        {
+          "text": " should always download the official PDF or scorecard directly from Bihar Staff Selection Commission and keep both a digital PDF backup and two printed copies for future stages (Document Verification, Counselling, or Joining)."
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Verify Official Domain:",
+            "bold": true
+          },
+          {
+            "text": " Open the verified official portal link listed above and check the exact advertisement number or examination year before entering credentials."
+          }
+        ],
+        [
+          {
+            "text": "Keep Login Credentials Ready:",
+            "bold": true
+          },
+          {
+            "text": " Keep your Registration Number / Roll Number, Roll Code (for board exams), and Date of Birth exactly as printed on your admit card."
+          }
+        ],
+        [
+          {
+            "text": "Cross-Check Printed Details:",
+            "bold": true
+          },
+          {
+            "text": " Immediately verify your Name spelling, Father’s/Mother’s Name, Category, Marks/Qualifying Status, and Photograph on the downloaded scorecard or merit list."
+          }
+        ],
+        [
+          {
+            "text": "Save Backup & Track Next Stage:",
+            "bold": true
+          },
+          {
+            "text": " Download the PDF on mobile/desktop right away because official result links are frequently archived once the portal window closes."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Key Documents to Keep Ready After Result (आगे की प्रक्रिया के लिए ज़रूरी दस्तावेज़)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Original Admit Card & Printed Scorecard / Merit List PDF copy"
+          }
+        ],
+        [
+          {
+            "text": "Class 10th & 12th Marksheet, Passing Certificate & Graduation/Diploma Certificates (as applicable)"
+          }
+        ],
+        [
+          {
+            "text": "Valid Photo Identity Card (Aadhaar Card / Voter ID / PAN Card / Driving Licence)"
+          }
+        ],
+        [
+          {
+            "text": "Category, Domicile, EWS, or NCL Certificate issued by the competent authority (if claiming reservation)"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Explore More Verified Bihar & Pan-India Hubs:",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Bihar Special Hub",
+            "bold": true,
+            "href": "https://biharresult.live/bihar-updates.html"
+          },
+          {
+            "text": " — All Bihar Jobs, Admit Cards, Results, BSEB & 10 Universities in one place"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Board (BSEB / BBOSE) Hub",
+            "href": "https://biharresult.live/bihar-board.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "10 Bihar Universities Portal",
+            "href": "https://biharresult.live/university.html"
+          }
+        ],
+        [
+          {
+            "text": "All-India Latest Govt Jobs",
+            "href": "https://biharresult.live/latest-jobs.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Latest Results",
+            "href": "https://biharresult.live/latest-result.html"
+          },
+          {
+            "text": " • "
+          },
+          {
+            "text": "Admit Cards",
+            "href": "https://biharresult.live/admit-card.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -269,5 +451,5 @@
       ]
     }
   ],
-  "contentHash": "d4b8bfb4fde3c82f"
+  "contentHash": "f6ea8e15d6b8dbd9"
 }

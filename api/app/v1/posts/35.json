@@ -7,14 +7,10 @@
   "summary": "Check LNMU Darbhanga UG CBCS Semester results (BA/BSc/BCom Sem 5 Session 2024–28 & Sem 1–6), download admit cards and exam forms directly at lnmu.ac.in and lnmuniversity.com.",
   "primaryCategory": "university",
   "categories": [
-    "university",
-    "latest-results",
-    "admit-cards"
+    "university"
   ],
   "tags": [
     "University",
-    "Result",
-    "Admit Card",
     "Bihar"
   ],
   "status": "Portal Live",
@@ -525,5 +521,5 @@
       ]
     }
   ],
-  "contentHash": "c132a4e8fac5328a"
+  "contentHash": "c37f5940c4294cd0"
 }
