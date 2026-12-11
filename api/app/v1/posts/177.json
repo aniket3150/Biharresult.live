@@ -13,12 +13,12 @@
     "Latest Jobs",
     "OFFICIAL"
   ],
-  "status": "Active Update",
+  "status": "Revised / Notification Released",
   "lifecycleStatus": "ACTIVE",
-  "badge": "OFFICIAL Official Update",
+  "badge": "Revised Notice",
   "priority": true,
   "publishedDate": "2026-12-04",
-  "updatedDate": "2026-12-04",
+  "updatedDate": "2026-12-11",
   "organization": "Official Authority",
   "shortName": "OFFICIAL",
   "state": "All India",
@@ -40,6 +40,7 @@
     "Eligibility & Key Requirements (पात्रता मानदंड)",
     "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Update History & Lifecycle Timeline",
     "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
@@ -65,6 +66,18 @@
   ],
   "blocks": [
     {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "Official Corrigendum / Revised Update (2026-12-11):",
+          "bold": true
+        },
+        {
+          "text": " Official Corrigendum / Revised Update: Verified updated official notice at http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf. Previous historical timeline is preserved below for reference."
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "runs": [
         {
@@ -79,7 +92,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-04"
+          "text": " 2026-12-11"
         }
       ]
     },
@@ -410,6 +423,42 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Update History & Lifecycle Timeline"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "2026-12-11 — Notification Released:",
+            "bold": true
+          },
+          {
+            "text": " Official corrigendum / revised information verified (Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination). Earlier history preserved. ("
+          },
+          {
+            "text": "Official Source",
+            "href": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf"
+          },
+          {
+            "text": ")"
+          }
+        ],
+        [
+          {
+            "text": "2026-12-04 — Initial Post:",
+            "bold": true
+          },
+          {
+            "text": " Original article published (Active Update)."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
@@ -470,5 +519,5 @@
       ]
     }
   ],
-  "contentHash": "95d2419c3f36dc88"
+  "contentHash": "bc7927e0ca039379"
 }
