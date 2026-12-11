@@ -151,15 +151,39 @@
     window.addEventListener("load", runner, { once: true, passive: true });
   }
 
-  // Load GA4 early (captures fast mobile visits accurately) & defer OneSignal after load
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", () => {
+  // Bind lightweight click/search listeners immediately; defer 182KB gtag.js until after load/idle or first user interaction (0ms LCP/TBT impact)
+  function scheduleAnalytics() {
+    const trigger = () => {
       loadAnalytics();
-      setupConversionTracking();
-    }, { once: true });
+      window.removeEventListener("pointerdown", trigger);
+      window.removeEventListener("keydown", trigger);
+      window.removeEventListener("scroll", trigger);
+    };
+
+    window.addEventListener("pointerdown", trigger, { once: true, passive: true });
+    window.addEventListener("keydown", trigger, { once: true, passive: true });
+    window.addEventListener("scroll", trigger, { once: true, passive: true });
+
+    const afterLoad = () => {
+      if (typeof window.requestIdleCallback === "function") {
+        window.requestIdleCallback(trigger, { timeout: 2200 });
+      } else {
+        window.setTimeout(trigger, 1200);
+      }
+    };
+
+    if (document.readyState === "complete") {
+      afterLoad();
+    } else {
+      window.addEventListener("load", afterLoad, { once: true, passive: true });
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", setupConversionTracking, { once: true });
   } else {
-    loadAnalytics();
     setupConversionTracking();
   }
+  scheduleAnalytics();
   scheduleOneSignal();
 })();

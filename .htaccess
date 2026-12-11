@@ -60,13 +60,13 @@ LimitRequestBody 1048576
     Header set Cache-Control "public, max-age=2592000, immutable"
   </FilesMatch>
   <FilesMatch "^(posts-data|latest-updates-manual)\.js$">
-    Header set Cache-Control "public, max-age=300, stale-while-revalidate=3600"
+    Header set Cache-Control "public, max-age=86400, stale-while-revalidate=604800"
   </FilesMatch>
   <FilesMatch "^(main|analytics)\.js$">
-    Header set Cache-Control "public, max-age=604800, stale-while-revalidate=86400"
+    Header set Cache-Control "public, max-age=2592000, immutable"
   </FilesMatch>
   <FilesMatch "^style\.css$">
-    Header set Cache-Control "public, max-age=604800, stale-while-revalidate=86400"
+    Header set Cache-Control "public, max-age=2592000, immutable"
   </FilesMatch>
   <FilesMatch "\.(jpg|jpeg|png|gif|ico|webp|svg)$">
     Header set Cache-Control "public, max-age=2592000, immutable"
