@@ -38,42 +38,6 @@
       "lastCheckedAt": "2026-12-11T09:30:40.702Z",
       "lastUpdatedAt": "2026-12-11T09:30:40.702Z"
     },
-    "exam_mxiscra8_2c204495": {
-      "authorityKey": "BTSC",
-      "department": "Bihar Technical Service Commission (BTSC)",
-      "examName": "Admit Card/Call Letter",
-      "normalizedKey": "btsc::call::letter",
-      "year": null,
-      "advtNo": null,
-      "category": "Admit Card,BTSC,Bihar",
-      "state": "Bihar",
-      "lifecycleStage": "ADMIT_CARD_RELEASED",
-      "status": "Admit Card Released",
-      "isComingSoon": false,
-      "postUrl": "posts/admit-card/admit-card-call-letter.html",
-      "postId": 241,
-      "slug": "admit-card-call-letter",
-      "officialUrls": [
-        "https://btsc.bihar.gov.in/"
-      ],
-      "firstDetectedAt": "2026-12-11T09:28:07.107Z",
-      "officialReleaseAt": "2026-12-11",
-      "lastSourceUrl": "https://btsc.bihar.gov.in/index.php/admit-card",
-      "stageNote": "Published verified official post",
-      "examId": "exam_mxiscra8_2c204495",
-      "stageHistory": [
-        {
-          "fromStage": null,
-          "toStage": "ADMIT_CARD_RELEASED",
-          "statusLabel": "Admit Card Released",
-          "timestamp": "2026-12-11T09:30:42.848Z",
-          "sourceUrl": "https://btsc.bihar.gov.in/index.php/admit-card",
-          "note": "Published verified official post"
-        }
-      ],
-      "lastCheckedAt": "2026-12-11T09:30:42.848Z",
-      "lastUpdatedAt": "2026-12-11T09:30:42.848Z"
-    },
     "exam_mxiscsc9_d6690023": {
       "authorityKey": "BTSC",
       "department": "Bihar Technical Service Commission (BTSC)",

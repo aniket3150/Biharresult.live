@@ -4955,36 +4955,6 @@
       "createdByAutomation": false,
       "syncedAt": "2026-12-11T09:27:49.048Z"
     },
-    "posts/admit-card/admit-card-call-letter.html": {
-      "id": 241,
-      "title": "Admit Card/Call Letter",
-      "category": "Admit Card,BTSC,Bihar",
-      "status": "Admit Card Released",
-      "date": "2026-12-11",
-      "lastUpdated": "2026-12-11",
-      "organization": "Bihar Technical Service Commission (BTSC)",
-      "shortName": "BTSC",
-      "state": "Bihar",
-      "url": "posts/admit-card/admit-card-call-letter.html",
-      "officialWebsite": "https://btsc.bihar.gov.in/",
-      "badge": "Admit Card Out",
-      "priority": true,
-      "keywords": [
-        "Admit Card/Call Letter",
-        "BTSC 2026",
-        "Admit Card",
-        "Bihar Govt Exams",
-        "Admit Card Released"
-      ],
-      "description": "Admit Card/Call Letter — Verified BTSC (Bihar) Admit Card Released update with important dates, eligibility, selection process, and official links on BiharRes",
-      "slug": "admit-card-call-letter",
-      "examId": "exam_mxiscra8_2c204495",
-      "lifecycleStage": "ADMIT_CARD_RELEASED",
-      "isComingSoon": false,
-      "updateCount": 0,
-      "createdByAutomation": true,
-      "syncedAt": "2026-12-11T09:30:42.848Z"
-    },
     "posts/jobs/raise-objection-for-advt-no-20-2025-dentist-letter-no-3885-3887.html": {
       "id": 242,
       "title": "Raise Objection for Advt No-20/2025 (Dentist) (Letter No. 3885, 3887)",

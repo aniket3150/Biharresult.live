@@ -438,9 +438,11 @@ export async function discoverUpdates(config, state, options = {}) {
         let kept = 0;
         let pdfChecks = 0;
 
+        const GENERIC_MENU_LINK = /^(?:admit\s*card|call\s*letter|hall\s*ticket|results?|latest\s*results?|answer\s*keys?|syllabus|latest\s*jobs?|notifications?|recruitments?|online\s*form|apply\s*online|important\s*notices?|exam\s*dates?|exam\s*schedule|merit\s*list|cut[- ]?off|admissions?|counselling|scholarships?|objections?)(?:\s*[\/&|,-]\s*(?:admit\s*card|call\s*letter|hall\s*ticket|results?|answer\s*keys?|syllabus|notifications?|recruitments?|online\s*form|download|links?|status|notices?))*$/i;
         for (const m of links) {
           const text = decodeHtml(m[2]);
-          if (text.length < 18 || text.length > 220) continue;
+          if (text.length < 28 || text.length > 220) continue;
+          if (GENERIC_MENU_LINK.test(text.trim())) continue;
           if (!EXAM_RELEVANT_PATTERN.test(text) || !YEAR_OR_ACTION_PATTERN.test(text) || EXCLUDE_PATTERN.test(text)) continue;
           let href = m[1].trim();
           if (href.startsWith("javascript:") || href.startsWith("#") || href.startsWith("mailto:")) continue;

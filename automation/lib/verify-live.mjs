@@ -1,6 +1,27 @@
 import { safeFetch, sleep } from "./utils.mjs";
 
-export async function verifyLiveDeployment(publishedUrls = [], waitSeconds = 0) {
+const CHECK_HEADERS = {
+  "User-Agent": "BiharResultLive-HealthCheck/1.0 (+https://biharresult.live/)",
+  Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+};
+
+async function probeUrl(url) {
+  try {
+    const bust = `${url}${url.includes("?") ? "&" : "?"}_verify=${Date.now()}`;
+    const res = await safeFetch(bust, { method: "GET", headers: CHECK_HEADERS }, 2, 15000);
+    const text = await res.text();
+    return {
+      url,
+      status: res.status,
+      ok: res.status === 200 && text.length > 200,
+      bytes: text.length
+    };
+  } catch (err) {
+    return { url, status: 0, ok: false, error: String(err.message || err) };
+  }
+}
+
+export async function verifyLiveDeployment(publishedUrls = [], waitSeconds = 0, maxAttempts = 4) {
   if (waitSeconds > 0) await sleep(waitSeconds * 1000);
 
   const checks = [
@@ -9,20 +30,14 @@ export async function verifyLiveDeployment(publishedUrls = [], waitSeconds = 0) 
     ...publishedUrls
   ];
 
-  const results = [];
-  for (const url of checks) {
-    try {
-      const res = await safeFetch(url, { method: "GET" }, 2, 15000);
-      const text = await res.text();
-      results.push({
-        url,
-        status: res.status,
-        ok: res.status === 200 && text.length > 200,
-        bytes: text.length
-      });
-    } catch (err) {
-      results.push({ url, status: 0, ok: false, error: String(err.message || err) });
+  let results = [];
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    results = [];
+    for (const url of checks) {
+      results.push(await probeUrl(url));
     }
+    if (results.every((r) => r.ok)) break;
+    if (attempt < maxAttempts) await sleep(20_000);
   }
 
   return {

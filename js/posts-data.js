@@ -24,29 +24,6 @@ const postsData = [
     "description": "Raise Objection for Advt No-20/2025 (Dentist) (Letter No. 3885, 3887) — Verified BTSC (Bihar) Notification Released update with important dates, eligibility, "
   },
   {
-    "id": 241,
-    "title": "Admit Card/Call Letter",
-    "category": "Admit Card,BTSC,Bihar",
-    "status": "Admit Card Released",
-    "date": "2026-12-11",
-    "lastUpdated": "2026-12-11",
-    "organization": "Bihar Technical Service Commission (BTSC)",
-    "shortName": "BTSC",
-    "state": "Bihar",
-    "url": "posts/admit-card/admit-card-call-letter.html",
-    "officialWebsite": "https://btsc.bihar.gov.in/",
-    "badge": "Admit Card Out",
-    "priority": true,
-    "keywords": [
-      "Admit Card/Call Letter",
-      "BTSC 2026",
-      "Admit Card",
-      "Bihar Govt Exams",
-      "Admit Card Released"
-    ],
-    "description": "Admit Card/Call Letter — Verified BTSC (Bihar) Admit Card Released update with important dates, eligibility, selection process, and official links on BiharRes"
-  },
-  {
     "id": 240,
     "title": "BRABU Muzaffarpur Result, Admit Card & UMIS Portal 2026–27 (UG CBCS & PG @ result.brabu.ac.in)",
     "category": "University,Bihar",
