@@ -47,6 +47,11 @@
   },
   "links": [
     {
+      "label": "CTET Admit Card 2026 Direct Link & Exam-Day Guide",
+      "url": "https://biharresult.live/posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html",
+      "type": "internal"
+    },
+    {
       "label": "CBSE CTET Official Portal (ctet.nic.in)",
       "url": "https://ctet.nic.in/",
       "type": "official",
@@ -69,7 +74,7 @@
           "bold": true
         },
         {
-          "text": " 30 November 2026"
+          "text": " 12 December 2026, 11:10 AM IST"
         }
       ]
     },
@@ -84,7 +89,7 @@
           "bold": true
         },
         {
-          "text": ". The examination will be conducted in offline OMR (pen-and-paper) mode across India on 12 and 13 December 2026."
+          "text": ". The examination is being conducted in offline OMR (pen-and-paper) mode across India on 12 and 13 December 2026."
         }
       ]
     },
@@ -92,11 +97,19 @@
       "type": "notice",
       "runs": [
         {
-          "text": "City Slip Live Now (Released 27 November 2026).",
+          "text": "🔴 Final Admit Card OUT & Exam LIVE (12–13 Dec 2026):",
           "bold": true
         },
         {
-          "text": " Final admit cards with centre addresses will release two days before your exam date (around 10–11 December 2026)."
+          "text": " Exam City Slip alone is not valid for centre entry. Download your Final Hall Ticket via Link 1 & Link 2 and check exact gate closing timings on our "
+        },
+        {
+          "text": "CTET Admit Card 2026 Direct Link & Exam-Day Guide",
+          "bold": true,
+          "href": "https://biharresult.live/posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html"
+        },
+        {
+          "text": "."
         }
       ]
     },
@@ -351,5 +364,5 @@
       ]
     }
   ],
-  "contentHash": "69dc7111fe6a3f0c"
+  "contentHash": "5eae8a8c68f79090"
 }

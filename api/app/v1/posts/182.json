@@ -2,23 +2,25 @@
   "schemaVersion": 2,
   "id": "182",
   "slug": "ctet-december-2026-admit-card-exam-pattern-qualifying-marks",
-  "title": "CTET December 2026 Admit Card Out (9 Dec) — Exam 12–13 Dec Shift Timings & Pattern",
-  "articleTitle": "CTET December 2026 Admit Card, Shift Timings (12–13 Dec), Exam Pattern & Qualifying Marks",
-  "summary": "CBSE CTET December 2026 exam on 12 & 13 December 2026: Paper 2 (9:30 AM) & Paper 1 (2:30 PM) shift timings, admit card download on ctet.nic.in.",
+  "title": "CTET Admit Card 2026 OUT (12–13 Dec Exam) — Direct Link 1 & 2 @ ctet.nic.in, Shift Timings & Rules",
+  "articleTitle": "CTET Admit Card 2026 OUT (12–13 Dec Exam) — Direct Link 1 & 2 @ ctet.nic.in, Shift Timings, Exam-Day Rules & Qualifying Marks",
+  "summary": "CTET December 2026 Admit Card OUT at ctet.nic.in (Link 1 & 2). Exam LIVE 12–13 Dec: check shift timings, gate closing, documents, pattern & 90/82 passing marks.",
   "primaryCategory": "admit-cards",
   "categories": [
     "admit-cards"
   ],
   "tags": [
     "Admit Card",
-    "CBSE"
+    "CBSE",
+    "Teaching",
+    "Central Jobs"
   ],
-  "status": "Admit Card Out",
+  "status": "Admit Card Out • Exam LIVE (12–13 Dec)",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Admit Card Live • 12–13 Dec",
+  "badge": "Exam LIVE • Link 1 & 2",
   "priority": true,
   "publishedDate": "2026-12-10",
-  "updatedDate": "2026-12-10",
+  "updatedDate": "2026-12-12",
   "organization": "Central Board of Secondary Education (CBSE)",
   "shortName": "CBSE CTET",
   "state": "All India",
@@ -26,35 +28,73 @@
   "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html",
   "relativeUrl": "posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html",
-  "officialWebsite": "https://ctet.nic.in/",
+  "officialWebsite": "https://ctet.nic.in/admit-card-ctet-dec-2026-link1/",
   "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
   "keywords": [
-    "CTET December 2026 Admit Card",
+    "CTET Admit Card 2026",
+    "CTET December 2026 Admit Card Download",
+    "ctet.nic.in Link 1 Link 2",
+    "CTET 12 13 December Shift Timings",
+    "CTET Reporting Time Gate Closing",
     "CTET Exam Pattern 2026",
-    "CTET Qualifying Marks",
-    "CBSE",
-    "Admit Card"
+    "CTET Qualifying Marks 90 82",
+    "CBSE CTET 22nd Edition"
   ],
   "sections": [
     "Quick Highlights (मुख्य झलकियाँ)",
-    "CTET December 2026 Exam Schedule & Pattern",
-    "Paper 1 & Paper 2 Subject Distribution",
-    "How to Download CTET December 2026 Admit Card",
+    "CTET December 2026 Important Dates & Complete Timeline",
+    "CTET December 2026 Exact Shift Timings, Reporting & Gate Closing Schedule",
+    "How to Download CTET December 2026 Admit Card (Step-by-Step)",
+    "Details to Check Immediately on Your CTET Hall Ticket",
+    "Exam-Day Checklist: Mandatory Documents vs. Barred Items (CBSE Do's & Don'ts)",
+    "OMR Sheet Instructions — Avoid These Common Mistakes",
+    "Complete CTET 2026 Exam Pattern — Paper I & Paper II",
+    "CTET 2026 Category-Wise Qualifying Marks & Certificate Validity",
+    "Troubleshooting: Admit Card Not Downloading or Mistake on Hall Ticket?",
+    "Update History & Lifecycle Timeline",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
-    "downloadUrl": "https://ctet.nic.in/",
-    "downloadLabel": "Download CTET Admit Card / City Slip",
-    "officialUrl": "https://ctet.nic.in/",
-    "officialLabel": "Download CTET Admit Card / City Slip"
+    "downloadUrl": "https://ctet.nic.in/admit-card-ctet-dec-2026-link1/",
+    "downloadLabel": "Download CTET Dec 2026 Admit Card (Server Link 1)",
+    "officialUrl": "https://ctet.nic.in/documents/",
+    "officialLabel": "CBSE Official Do's & Don'ts / Public Notices"
   },
   "links": [
     {
-      "label": "Download CTET Admit Card / City Slip",
+      "label": "Download CTET Dec 2026 Admit Card (Server Link 1)",
+      "action": "Click Here",
+      "url": "https://ctet.nic.in/admit-card-ctet-dec-2026-link1/",
+      "type": "download",
+      "host": "ctet.nic.in"
+    },
+    {
+      "label": "Download CTET Dec 2026 Admit Card (Server Link 2)",
+      "action": "Click Here",
+      "url": "https://ctet.nic.in/admit-card-ctet-dec-2026-link2/",
+      "type": "download",
+      "host": "ctet.nic.in"
+    },
+    {
+      "label": "CBSE Official Do's & Don'ts / Public Notices",
+      "action": "Click Here",
+      "url": "https://ctet.nic.in/documents/",
+      "type": "official",
+      "host": "ctet.nic.in"
+    },
+    {
+      "label": "CBSE CTET Official Website",
       "action": "Click Here",
       "url": "https://ctet.nic.in/",
-      "type": "download",
+      "type": "official",
+      "host": "ctet.nic.in"
+    },
+    {
+      "label": "CBSE CTET Official Helpline & Contact",
+      "action": "Click Here",
+      "url": "https://ctet.nic.in/contact-us/",
+      "type": "official",
       "host": "ctet.nic.in"
     },
     {
@@ -64,7 +104,7 @@
       "type": "internal"
     },
     {
-      "label": "All Admit Cards",
+      "label": "All Latest Admit Cards 2026",
       "action": "Click Here",
       "url": "https://biharresult.live/admit-card.html",
       "type": "internal"
@@ -74,9 +114,78 @@
       "action": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
+    },
+    {
+      "label": "Bihar BPSC TRE Teacher Recruitment",
+      "url": "https://biharresult.live/posts/jobs/bpsc-tre-4-recruitment-2026-notification.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar STET 2026 Answer Key",
+      "url": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
+      "type": "internal"
+    },
+    {
+      "label": "UP TET 2026 Online Form",
+      "url": "https://biharresult.live/posts/jobs/up-tet-2026-online-application-form.html",
+      "type": "internal"
     }
   ],
   "blocks": [
+    {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "🔴 LIVE EXAM UPDATE (12 December 2026, 11:10 AM IST):",
+          "bold": true
+        },
+        {
+          "text": " CBSE "
+        },
+        {
+          "text": "CTET December 2026 (22nd Edition)",
+          "bold": true
+        },
+        {
+          "text": " परीक्षा आज "
+        },
+        {
+          "text": "12 दिसंबर (शनिवार)",
+          "bold": true
+        },
+        {
+          "text": " और कल "
+        },
+        {
+          "text": "13 दिसंबर 2026 (रविवार)",
+          "bold": true
+        },
+        {
+          "text": " को देशभर के परीक्षा केंद्रों पर ऑफलाइन OMR मोड में आयोजित हो रही है। जिन अभ्यर्थियों की परीक्षा आज दोपहर (Paper I — 2:30 PM) या कल "
+        },
+        {
+          "text": "13 दिसंबर",
+          "bold": true
+        },
+        {
+          "text": " को है, वे नीचे दिए गए आधिकारिक "
+        },
+        {
+          "text": "Link 1 व Link 2",
+          "bold": true
+        },
+        {
+          "text": " से तुरंत अपना "
+        },
+        {
+          "text": "Final Admit Card PDF",
+          "bold": true
+        },
+        {
+          "text": " डाउनलोड कर लें।"
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "runs": [
@@ -85,14 +194,14 @@
           "bold": true
         },
         {
-          "text": " 2026-12-04 | "
+          "text": " 04 December 2026 | "
         },
         {
           "text": "Updated:",
           "bold": true
         },
         {
-          "text": " 2026-12-10"
+          "text": " 12 December 2026, 11:10 AM IST"
         }
       ]
     },
@@ -100,113 +209,131 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "केंद्रीय माध्यमिक शिक्षा बोर्ड (CBSE)",
+          "text": "The "
+        },
+        {
+          "text": "Central Board of Secondary Education (CBSE)",
           "bold": true
         },
         {
-          "text": " द्वारा "
+          "text": " has activated two official download servers ("
         },
         {
-          "text": "CTET December 2026",
+          "text": "Link 1",
           "bold": true
         },
         {
-          "text": " की ऑफलाइन (OMR-आधारित) परीक्षा "
+          "text": " and "
         },
         {
-          "text": "12 और 13 दिसंबर 2026",
+          "text": "Link 2",
           "bold": true
         },
         {
-          "text": " को आयोजित की जाएगी। परीक्षा शहर की जानकारी (Exam City Slip) "
+          "text": ") for the "
+        },
+        {
+          "text": "CTET December 2026 Final Admit Card (22nd Edition)",
+          "bold": true
+        },
+        {
+          "text": " on "
         },
         {
           "text": "ctet.nic.in",
+          "bold": true,
+          "href": "https://ctet.nic.in/"
+        },
+        {
+          "text": ". The national-level offline (OMR pen-and-paper) examination is being conducted across India on "
+        },
+        {
+          "text": "12 December 2026 (Saturday)",
           "bold": true
         },
         {
-          "text": " पर जारी हो चुकी है (देखें: "
+          "text": " and "
         },
         {
-          "text": "CTET City Slip Guide",
-          "href": "https://biharresult.live/posts/admit-card/ctet-december-2026-exam-city-admit-card.html"
+          "text": "13 December 2026 (Sunday)",
+          "bold": true
         },
         {
-          "text": "), तथा सीबीएसई द्वारा "
+          "text": " in two shifts each day."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "हिंदी सारांश (CTET Admit Card 2026):",
+          "bold": true
+        },
+        {
+          "text": " सीबीएसई द्वारा "
         },
         {
           "text": "9 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": " को "
+          "text": " को जारी किया गया "
         },
         {
-          "text": "CTET December 2026 Final Admit Card",
+          "text": "CTET दिसंबर 2026 फाइनल एडमिट कार्ड",
           "bold": true
         },
         {
-          "text": " आधिकारिक वेबसाइट "
+          "text": " अब आधिकारिक वेबसाइट ctet.nic.in पर "
         },
         {
-          "text": "ctet.nic.in",
+          "text": "Link 1 और Link 2",
           "bold": true
         },
         {
-          "text": " पर जारी कर दिया गया है — परीक्षा "
-        },
-        {
-          "text": "12 और 13 दिसंबर 2026",
-          "bold": true
-        },
-        {
-          "text": " को होगी।"
-        }
-      ]
-    },
-    {
-      "type": "notice",
-      "runs": [
-        {
-          "text": "शिफ्ट का समय याद रखें:",
-          "bold": true
-        },
-        {
-          "text": " "
+          "text": " दोनों के माध्यम से डाउनलोड के लिए उपलब्ध है। याद रखें कि "
         },
         {
           "text": "Paper II (कक्षा 6–8)",
           "bold": true
         },
         {
-          "text": " पहले "
+          "text": " सुबह की शिफ्ट ("
         },
         {
-          "text": "सुबह की पाली (9:30 AM – 12:00 PM)",
+          "text": "9:30 AM – 12:00 PM",
           "bold": true
         },
         {
-          "text": " में होगा, और "
+          "text": ") में और "
         },
         {
           "text": "Paper I (कक्षा 1–5)",
           "bold": true
         },
         {
-          "text": " "
+          "text": " दोपहर की शिफ्ट ("
         },
         {
-          "text": "दोपहर की पाली (2:30 PM – 5:00 PM)",
+          "text": "2:30 PM – 5:00 PM",
           "bold": true
         },
         {
-          "text": " में होगा। इसमें कोई नेगेटिव मार्किंग नहीं है!"
+          "text": ") में होता है। परीक्षा केंद्र पर गेट बंद होने के बाद किसी भी स्थिति में प्रवेश नहीं दिया जाएगा। (सिटी स्लिप की जानकारी के लिए "
+        },
+        {
+          "text": "CTET City Slip Guide",
+          "href": "https://biharresult.live/posts/admit-card/ctet-december-2026-exam-city-admit-card.html"
+        },
+        {
+          "text": " देखें।)"
         }
       ]
     },
     {
       "type": "badge",
-      "text": "✅ Final Admit Card OUT (9 Dec) • Exam 12 & 13 Dec"
+      "text": "✅ Final Admit Card LIVE (Link 1 & 2) • Exam 12 & 13 Dec 2026"
     },
     {
       "type": "heading",
@@ -217,11 +344,23 @@
       "type": "paragraph",
       "runs": [
         {
+          "text": "Conducting Authority:",
+          "bold": true
+        },
+        {
+          "text": " CBSE (22nd Edition CTET)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
           "text": "Admit Card Status:",
           "bold": true
         },
         {
-          "text": " Released 9 Dec 2026 @ ctet.nic.in"
+          "text": " Released 9 Dec 2026 (Link 1 & 2 Live)"
         }
       ]
     },
@@ -233,7 +372,7 @@
           "bold": true
         },
         {
-          "text": " 12 & 13 December 2026 (OMR)"
+          "text": " 12 & 13 December 2026 (Offline OMR)"
         }
       ]
     },
@@ -241,11 +380,11 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Shifts (Paper II / I):",
+          "text": "Shift Timings:",
           "bold": true
         },
         {
-          "text": " 9:30–12:00 & 2:30–5:00"
+          "text": " Paper II: 9:30–12:00 | Paper I: 2:30–5:00"
         }
       ]
     },
@@ -253,18 +392,30 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Qualifying & Negative:",
+          "text": "Reporting Time:",
           "bold": true
         },
         {
-          "text": " 90 (Gen) / 82 (Res) | Zero Negative"
+          "text": " 7:30 AM (Paper II) | 12:30 PM (Paper I)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Qualifying Marks:",
+          "bold": true
+        },
+        {
+          "text": " 90/150 (Gen) | 82/150 (OBC/SC/ST/PwD)"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "CTET December 2026 Exam Schedule & Pattern"
+      "text": "CTET December 2026 Important Dates & Complete Timeline"
     },
     {
       "type": "table",
@@ -273,7 +424,7 @@
           {
             "runs": [
               {
-                "text": "Exam Dates"
+                "text": "Examination Name"
               }
             ],
             "header": true
@@ -281,7 +432,41 @@
           {
             "runs": [
               {
-                "text": "12 & 13 December 2026",
+                "text": "Central Teacher Eligibility Test (CTET) — 22nd Edition (Dec 2026)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Advance Exam City Intimation Slip"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "27 November 2026 (Released)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Final Admit Card Release Date"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "09 December 2026 (Active — Link 1 & Link 2)",
                 "bold": true
               }
             ]
@@ -291,7 +476,7 @@
           {
             "runs": [
               {
-                "text": "Paper II Timing (Classes VI–VIII)"
+                "text": "CBSE Do's & Don'ts Press Release"
               }
             ],
             "header": true
@@ -299,7 +484,7 @@
           {
             "runs": [
               {
-                "text": "9:30 AM – 12:00 PM (Morning Shift)"
+                "text": "Published at ctet.nic.in"
               }
             ]
           }
@@ -308,7 +493,7 @@
           {
             "runs": [
               {
-                "text": "Paper I Timing (Classes I–V)"
+                "text": "CTET Exam Date — Day 1"
               }
             ],
             "header": true
@@ -316,41 +501,7 @@
           {
             "runs": [
               {
-                "text": "2:30 PM – 5:00 PM (Afternoon Shift)"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Questions & Marks"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "150 MCQs / 150 Marks per paper (2 hours 30 minutes)"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Negative Marking"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "None (Zero Negative Marking)",
+                "text": "12 December 2026 (Saturday — Today)",
                 "bold": true
               }
             ]
@@ -360,7 +511,7 @@
           {
             "runs": [
               {
-                "text": "Qualifying Marks"
+                "text": "CTET Exam Date — Day 2"
               }
             ],
             "header": true
@@ -368,18 +519,59 @@
           {
             "runs": [
               {
-                "text": "General: "
-              },
-              {
-                "text": "60% (90/150)",
+                "text": "13 December 2026 (Sunday — Tomorrow)",
                 "bold": true
-              },
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
               {
-                "text": " | OBC/SC/ST/PwD: "
-              },
+                "text": "Exam Mode & Medium"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
               {
-                "text": "55% (82/150)",
-                "bold": true
+                "text": "Offline (OMR Pen-and-Paper) • Bilingual (English & Hindi + 20 Languages)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Provisional Answer Key & OMR Sheet"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "To Be Announced on ctet.nic.in after exams"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CTET December 2026 Result Date"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "To Be Announced on ctet.nic.in"
               }
             ]
           }
@@ -389,51 +581,292 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Paper 1 & Paper 2 Subject Distribution"
+      "text": "CTET December 2026 Exact Shift Timings, Reporting & Gate Closing Schedule"
     },
     {
-      "type": "list",
-      "ordered": false,
-      "items": [
+      "type": "notice",
+      "runs": [
+        {
+          "text": "⚠️ Strict Gate Closing Alert:",
+          "bold": true
+        },
+        {
+          "text": " CBSE follows zero-tolerance entry timing. Candidates must reach the examination centre "
+        },
+        {
+          "text": "2 hours before the exam",
+          "bold": true
+        },
+        {
+          "text": " (7:30 AM for Paper II and 12:30 PM for Paper I). No entry is allowed after "
+        },
+        {
+          "text": "9:30 AM (Morning Shift)",
+          "bold": true
+        },
+        {
+          "text": " and "
+        },
+        {
+          "text": "2:30 PM (Afternoon Shift)",
+          "bold": true
+        },
+        {
+          "text": " under any circumstances."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Paper 1 (Classes 1–5):",
-            "bold": true
+            "runs": [
+              {
+                "text": "Exam-Day Activity"
+              }
+            ],
+            "header": true
           },
           {
-            "text": " Child Development & Pedagogy (30), Language I (30), Language II (30), Mathematics (30), Environmental Studies (30) = "
+            "runs": [
+              {
+                "text": "Paper II (Classes VI–VIII) — Morning Shift"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "150 Marks",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Paper I (Classes I–V) — Afternoon Shift"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Paper 2 (Classes 6–8):",
-            "bold": true
+            "runs": [
+              {
+                "text": "Exam Dates (As Allotted on Admit Card)"
+              }
+            ],
+            "header": true
           },
           {
-            "text": " Child Development & Pedagogy (30), Language I (30), Language II (30), and Mathematics & Science OR Social Studies (60) = "
+            "runs": [
+              {
+                "text": "12 & 13 December 2026"
+              }
+            ]
           },
           {
-            "text": "150 Marks",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "12 & 13 December 2026"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Certificate Validity:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Entry in Examination Centre (Reporting Time)"
+              }
+            ],
+            "header": true
           },
           {
-            "text": " Lifetime validity for KVS, NVS, central schools, and participating state/private schools."
+            "runs": [
+              {
+                "text": "7:30 AM",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "12:30 PM",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Checking of Admit Card & Photo ID"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "9:00 AM to 9:15 AM"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "2:00 PM to 2:15 PM"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Distribution of Sealed Test Booklet"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "9:15 AM"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "2:15 PM"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Seal of Test Booklet Broken / Opened"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "9:25 AM"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "2:25 PM"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Last Entry / Gate Closing Time"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "9:30 AM Sharp",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "2:30 PM Sharp",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Test Commences (Exam Starts)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "9:30 AM",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "2:30 PM",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Test Concludes (Exam Ends)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "12:00 Noon",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "5:00 PM",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Total Duration"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "2 Hours 30 Minutes (150 Minutes)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "2 Hours 30 Minutes (150 Minutes)"
+              }
+            ]
           }
         ]
       ]
@@ -441,7 +874,22 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Download CTET December 2026 Admit Card"
+      "text": "How to Download CTET December 2026 Admit Card (Step-by-Step)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Follow these verified steps to download your "
+        },
+        {
+          "text": "CBSE CTET December 2026 Hall Ticket PDF",
+          "bold": true
+        },
+        {
+          "text": " without login errors:"
+        }
+      ]
     },
     {
       "type": "list",
@@ -449,31 +897,53 @@
       "items": [
         [
           {
-            "text": "Visit the official CBSE CTET portal at "
+            "text": "Open the official CBSE CTET portal at "
           },
           {
-            "text": "https://ctet.nic.in/",
+            "text": "ctet.nic.in",
+            "bold": true,
+            "href": "https://ctet.nic.in/"
+          },
+          {
+            "text": " or click "
+          },
+          {
+            "text": "Direct Admit Card Link 1 / Link 2",
             "bold": true
           },
           {
-            "text": "."
+            "text": " in the Important Links table below."
           }
         ],
         [
           {
-            "text": "Click on "
+            "text": "Under the "
           },
           {
-            "text": "\"Download Admit Card: CTET December 2026\"",
+            "text": "\"Candidate Activity\"",
             "bold": true
           },
           {
-            "text": "."
+            "text": " section on the homepage, select "
+          },
+          {
+            "text": "\"Admit Card: CTET Dec-2026 (link1)\"",
+            "bold": true
+          },
+          {
+            "text": " (use "
+          },
+          {
+            "text": "link2",
+            "bold": true
+          },
+          {
+            "text": " if Link 1 is slow due to heavy traffic)."
           }
         ],
         [
           {
-            "text": "Log in using your "
+            "text": "Enter your "
           },
           {
             "text": "Application Number",
@@ -483,16 +953,926 @@
             "text": ", "
           },
           {
-            "text": "Date of Birth",
+            "text": "Date of Birth (DD-MM-YYYY)",
             "bold": true
           },
           {
-            "text": ", and Security Pin."
+            "text": ", and the exact case-sensitive "
+          },
+          {
+            "text": "Security Pin",
+            "bold": true
+          },
+          {
+            "text": " shown on screen."
           }
         ],
         [
           {
-            "text": "Download and print your admit card, and carry it with a valid original government photo ID and blue/black ballpoint pen on exam day."
+            "text": "Click "
+          },
+          {
+            "text": "Submit",
+            "bold": true
+          },
+          {
+            "text": " to view your CTET December 2026 Final Admit Card on screen."
+          }
+        ],
+        [
+          {
+            "text": "Verify every printed detail carefully, download the PDF, and take "
+          },
+          {
+            "text": "2 clear printouts",
+            "bold": true
+          },
+          {
+            "text": " (colour or clean black-and-white) for exam day."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Details to Check Immediately on Your CTET Hall Ticket"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Before leaving for your examination centre, cross-check all of these details on your downloaded admit card:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Candidate Name, Father's / Mother's Name & Date of Birth",
+            "bold": true
+          },
+          {
+            "text": " — must match your original government photo ID."
+          }
+        ],
+        [
+          {
+            "text": "Roll Number & Application Number",
+            "bold": true
+          },
+          {
+            "text": " — needed for OMR sheet bubbling and future result/DigiLocker download."
+          }
+        ],
+        [
+          {
+            "text": "Exact Exam Date (12 Dec or 13 Dec 2026) & Paper Applied (Paper I, Paper II, or Both)",
+            "bold": true
+          },
+          {
+            "text": "."
+          }
+        ],
+        [
+          {
+            "text": "Language I and Language II Codes",
+            "bold": true
+          },
+          {
+            "text": " — crucial so you attempt the exact language sections you registered for on the OMR sheet."
+          }
+        ],
+        [
+          {
+            "text": "Examination Centre Name, Complete Address & Centre Code",
+            "bold": true
+          },
+          {
+            "text": " — check travel distance in advance."
+          }
+        ],
+        [
+          {
+            "text": "Clear Photograph & Signature",
+            "bold": true
+          },
+          {
+            "text": " printed on the admit card."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Exam-Day Checklist: Mandatory Documents vs. Barred Items (CBSE Do's & Don'ts)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "✅ Allowed / Mandatory to Carry"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "❌ Strictly Prohibited (Barred Items)"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Printed CTET December 2026 Final Admit Card",
+                "bold": true
+              },
+              {
+                "text": " (Exam City Slip is NOT valid for entry)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Mobile phones, Bluetooth devices, earphones, microphones, pagers, or health bands"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "One Original Valid Government Photo ID:",
+                "bold": true
+              },
+              {
+                "text": " Aadhaar Card, PAN Card, Passport, Voter ID, or Driving Licence"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Smartwatches, digital or metallic watches, calculators, log tables, or electronic pens"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Good-Quality Blue / Black Ballpoint Pen",
+                "bold": true
+              },
+              {
+                "text": " (for OMR bubbling)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Printed or handwritten notes, geometry/pencil boxes, plastic pouches, scale, or whitener/eraser"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "1–2 Recent Passport-Size Photographs",
+                "bold": true
+              },
+              {
+                "text": " (recommended as backup matching application form)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Wallets, handbags, goggles, caps, metallic ornaments, or loose eatables inside the exam room"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Transparent Water Bottle",
+                "bold": true
+              },
+              {
+                "text": " (up to 500 ml, no labels) & PwD / Scribe certificate (if applicable)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Leaving the exam hall before 12:00 PM / 5:00 PM or signing the attendance sheet twice"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "OMR Sheet Instructions — Avoid These Common Mistakes"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Use only a "
+          },
+          {
+            "text": "Blue or Black Ballpoint Pen",
+            "bold": true
+          },
+          {
+            "text": "; gel pens or pencils can smudge or fail OMR scanning."
+          }
+        ],
+        [
+          {
+            "text": "Darken only "
+          },
+          {
+            "text": "one circle completely",
+            "bold": true
+          },
+          {
+            "text": " per question. Do not use whitener, blade, or eraser on the OMR sheet."
+          }
+        ],
+        [
+          {
+            "text": "Language I & Language II Care:",
+            "bold": true
+          },
+          {
+            "text": " Attempt Questions "
+          },
+          {
+            "text": "91–120",
+            "bold": true
+          },
+          {
+            "text": " for your chosen "
+          },
+          {
+            "text": "Language I",
+            "bold": true
+          },
+          {
+            "text": " and Questions "
+          },
+          {
+            "text": "121–150",
+            "bold": true
+          },
+          {
+            "text": " for your chosen "
+          },
+          {
+            "text": "Language II",
+            "bold": true
+          },
+          {
+            "text": " strictly matching the codes printed on your CTET Admit Card."
+          }
+        ],
+        [
+          {
+            "text": "Verify that your "
+          },
+          {
+            "text": "Test Booklet Code",
+            "bold": true
+          },
+          {
+            "text": " matches the code printed on your OMR Answer Sheet before starting."
+          }
+        ],
+        [
+          {
+            "text": "Since there is "
+          },
+          {
+            "text": "zero negative marking",
+            "bold": true
+          },
+          {
+            "text": ", attempt all "
+          },
+          {
+            "text": "150 questions",
+            "bold": true
+          },
+          {
+            "text": " within the 150-minute window."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Complete CTET 2026 Exam Pattern — Paper I & Paper II"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Paper I Exam Pattern (For Classes I to V — Primary Stage)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Subject / Section"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Questions (MCQs)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Total Marks"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Child Development & Pedagogy (Compulsory)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "30"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "30"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Language I (Compulsory)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "30"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "30"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Language II (Compulsory)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "30"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "30"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Mathematics"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "30"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "30"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Environmental Studies (EVS)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "30"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "30"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Total (Duration: 2 Hours 30 Minutes | No Negative Marking)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "150 MCQs"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "150 Marks"
+              }
+            ],
+            "header": true
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Paper II Exam Pattern (For Classes VI to VIII — Elementary Stage)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Subject / Section"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Questions (MCQs)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Total Marks"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Child Development & Pedagogy (Compulsory)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "30"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "30"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Language I (Compulsory)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "30"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "30"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Language II (Compulsory)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "30"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "30"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Mathematics & Science (for Maths/Science teachers) "
+              },
+              {
+                "text": "OR",
+                "bold": true
+              },
+              {
+                "text": " Social Studies / Social Science (for SST teachers)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "60"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "60"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Total (Duration: 2 Hours 30 Minutes | No Negative Marking)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "150 MCQs"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "150 Marks"
+              }
+            ],
+            "header": true
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "CTET 2026 Category-Wise Qualifying Marks & Certificate Validity"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Category"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Minimum Passing Percentage"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Qualifying Score (Out of 150)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Certificate Validity"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "General (Unreserved)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "60%"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "90 Marks",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Lifetime Validity"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "OBC (NCL) / SC / ST / PwD",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "55%"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "82 Marks",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Lifetime Validity"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Qualifying CTET makes candidates eligible to apply for teaching recruitments in "
+        },
+        {
+          "text": "KVS, NVS, Central Tibetan Schools, UT schools",
+          "bold": true
+        },
+        {
+          "text": ", and participating state recruitment drives such as "
+        },
+        {
+          "text": "Bihar BPSC TRE Teacher Recruitment",
+          "bold": true,
+          "href": "https://biharresult.live/posts/jobs/bpsc-tre-4-recruitment-2026-notification.html"
+        },
+        {
+          "text": " (Paper I for Primary Class 1–5 and Paper II for Middle Class 6–8). Candidates preparing for state-level teaching exams can also check the "
+        },
+        {
+          "text": "Bihar STET 2026 Answer Key",
+          "bold": true,
+          "href": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html"
+        },
+        {
+          "text": " and "
+        },
+        {
+          "text": "UP TET 2026 Online Form",
+          "bold": true,
+          "href": "https://biharresult.live/posts/jobs/up-tet-2026-online-application-form.html"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Troubleshooting: Admit Card Not Downloading or Mistake on Hall Ticket?"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Portal Slow / Heavy Traffic:",
+            "bold": true
+          },
+          {
+            "text": " Try "
+          },
+          {
+            "text": "Admit Card Link 2",
+            "bold": true
+          },
+          {
+            "text": " on ctet.nic.in, open in Chrome Incognito mode, or retry after 2–3 minutes."
+          }
+        ],
+        [
+          {
+            "text": "Forgot Application Number:",
+            "bold": true
+          },
+          {
+            "text": " Check the confirmation SMS/email sent by CBSE during CTET registration, or retrieve it from your printed Confirmation Page."
+          }
+        ],
+        [
+          {
+            "text": "Wrong Name, Photo, or Language Code on Admit Card:",
+            "bold": true
+          },
+          {
+            "text": " Immediately contact the official CBSE CTET Unit at ctet.cbse@nic.in or directorctet@cbseshiksha.in (verified on "
+          },
+          {
+            "text": "ctet.nic.in/contact-us",
+            "href": "https://ctet.nic.in/contact-us/"
+          },
+          {
+            "text": ") with your Application Number and ID proof."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Update History & Lifecycle Timeline"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "12 December 2026, 11:10 AM IST — Exam Day 1 Live & Guide Updated:",
+            "bold": true
+          },
+          {
+            "text": " Added verified direct Link 1 & Link 2 download URLs, minute-by-minute gate closing timetable, CBSE Do's & Don'ts checklist, OMR rules, and troubleshooting helpline for 12 & 13 Dec candidates."
+          }
+        ],
+        [
+          {
+            "text": "09 December 2026 — Final Admit Card Released:",
+            "bold": true
+          },
+          {
+            "text": " CBSE published CTET December 2026 Final Admit Card on ctet.nic.in with exact exam centre addresses."
+          }
+        ],
+        [
+          {
+            "text": "27 November 2026 — Exam City Slip Released:",
+            "bold": true
+          },
+          {
+            "text": " CBSE issued Advance Exam City Intimation Slip showing allotted city and exam date."
           }
         ]
       ]
@@ -505,13 +1885,13 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Has CBSE released the CTET December 2026 final Admit Card?"
+      "text": "Has CBSE released the CTET December 2026 Final Admit Card?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "Yes! CBSE officially released the "
+          "text": "Yes. CBSE officially released the "
         },
         {
           "text": "CTET December 2026 Final Admit Card",
@@ -525,41 +1905,119 @@
           "bold": true
         },
         {
-          "text": " at "
-        },
-        {
-          "text": "ctet.nic.in",
-          "bold": true
-        },
-        {
-          "text": " for the 12–13 December OMR exam."
+          "text": " on ctet.nic.in via two active servers (Link 1 and Link 2) for the 12 and 13 December 2026 OMR exams."
         }
       ]
     },
     {
       "type": "heading",
       "level": 3,
-      "text": "What are the shift timings for CTET Paper 1 and Paper 2?"
+      "text": "What are the exact shift timings and gate closing time for CTET Paper I and Paper II?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "Paper II runs from "
-        },
-        {
-          "text": "9:30 AM to 12:00 PM",
+          "text": "Paper II (Classes VI–VIII)",
           "bold": true
         },
         {
-          "text": ", and Paper I runs from "
+          "text": " runs in the Morning Shift from "
+        },
+        {
+          "text": "9:30 AM to 12:00 Noon",
+          "bold": true
+        },
+        {
+          "text": " (reporting 7:30 AM, gate closes "
+        },
+        {
+          "text": "9:30 AM sharp",
+          "bold": true
+        },
+        {
+          "text": "). "
+        },
+        {
+          "text": "Paper I (Classes I–V)",
+          "bold": true
+        },
+        {
+          "text": " runs in the Afternoon Shift from "
         },
         {
           "text": "2:30 PM to 5:00 PM",
           "bold": true
         },
         {
-          "text": "."
+          "text": " (reporting 12:30 PM, gate closes "
+        },
+        {
+          "text": "2:30 PM sharp",
+          "bold": true
+        },
+        {
+          "text": ")."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Which documents must I carry to the CTET 2026 exam centre?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Carry your printed "
+        },
+        {
+          "text": "CTET Final Admit Card",
+          "bold": true
+        },
+        {
+          "text": ", one original valid government photo ID (Aadhaar, PAN, Voter ID, Passport, or Driving Licence), a blue/black ballpoint pen, and a recent passport-size photograph."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Can I enter the exam hall using the Exam City Intimation Slip?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "No. The Exam City Slip only indicates your allotted city and date. You must bring the printed "
+        },
+        {
+          "text": "Final Admit Card",
+          "bold": true
+        },
+        {
+          "text": " containing your exact centre address and roll number."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Is there any negative marking in CTET December 2026?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "No. There is "
+        },
+        {
+          "text": "zero negative marking",
+          "bold": true
+        },
+        {
+          "text": " in both Paper I and Paper II. Every correct answer awards 1 mark."
         }
       ]
     },
@@ -572,21 +2030,87 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "General category requires "
+          "text": "General category candidates need "
         },
         {
-          "text": "90/150 (60%)",
+          "text": "60% (90/150)",
           "bold": true
         },
         {
-          "text": " and OBC/SC/ST/PwD requires "
+          "text": ", while OBC, SC, ST, and PwD candidates require "
         },
         {
-          "text": "82/150 (55%)",
+          "text": "55% (82/150)",
           "bold": true
         },
         {
-          "text": ", with no negative marking."
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What if ctet.nic.in Link 1 is not opening?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Use the official "
+        },
+        {
+          "text": "Admit Card Link 2",
+          "bold": true
+        },
+        {
+          "text": " listed in the Important Links table below, clear browser cache or open in incognito mode, and double-check your Application Number and Date of Birth."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "How can I report an error on my CTET Admit Card?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Email the CBSE CTET Unit directly at ctet.cbse@nic.in or directorctet@cbseshiksha.in with your Application Number, Registration Confirmation Page, and valid ID proof."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "How long is the CTET certificate valid?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "The CTET qualifying certificate is valid for a "
+        },
+        {
+          "text": "lifetime",
+          "bold": true
+        },
+        {
+          "text": " across all categories."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "When will CTET December 2026 Provisional Answer Key and Result be released?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "CBSE has not officially announced the answer key or result dates yet. Official updates will be published at ctet.nic.in and updated automatically on BiharResult.Live once released."
         }
       ]
     },
@@ -602,7 +2126,70 @@
           {
             "runs": [
               {
-                "text": "Download CTET Admit Card / City Slip"
+                "text": "Download CTET Dec 2026 Admit Card (Server Link 1)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ctet.nic.in/admit-card-ctet-dec-2026-link1/"
+              },
+              {
+                "text": " Official Link 1 — Active"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Download CTET Dec 2026 Admit Card (Server Link 2)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ctet.nic.in/admit-card-ctet-dec-2026-link2/"
+              },
+              {
+                "text": " Official Link 2 — Alternate Server"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CBSE Official Do's & Don'ts / Public Notices"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ctet.nic.in/documents/"
+              },
+              {
+                "text": " Official CBSE Documents"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CBSE CTET Official Website"
               }
             ],
             "header": true
@@ -614,7 +2201,25 @@
                 "href": "https://ctet.nic.in/"
               },
               {
-                "text": " Official CBSE Portal"
+                "text": " ctet.nic.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CBSE CTET Official Helpline & Contact"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ctet.nic.in/contact-us/"
               }
             ]
           }
@@ -641,7 +2246,7 @@
           {
             "runs": [
               {
-                "text": "All Admit Cards"
+                "text": "All Latest Admit Cards 2026"
               }
             ],
             "header": true
@@ -684,10 +2289,10 @@
           "bold": true
         },
         {
-          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव संबंधित आधिकारिक सरकारी वेबसाइट से करें।"
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और CBSE या किसी भी सरकारी संस्था से संबद्ध नहीं है। अंतिम परीक्षा निर्देशों और आधिकारिक सूचनाओं की पुष्टि सदैव ctet.nic.in पर करें।"
         }
       ]
     }
   ],
-  "contentHash": "da2687aae0029daa"
+  "contentHash": "609c05e8827a1be0"
 }
