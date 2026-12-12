@@ -1,0 +1,77 @@
+{
+  "detectedAt": "2026-12-12T02:43:06.534Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/rpsc-assistant-agriculture-engineer-2025/",
+    "officialUrlHint": null,
+    "title": "RPSC AAE Merit List with Marks 2026",
+    "slug": "rpsc-assistant-agriculture-engineer-2025",
+    "publishedDate": "2026-12-11",
+    "modifiedDate": "2026-12-11",
+    "excerpt": "RPSC AAE Merit List with Marks 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      6
+    ],
+    "extractedFacts": null,
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-12T02:43:06.534Z",
+    "examYear": "2026",
+    "lifecycleStage": "RESULT_DECLARED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "results",
+    "category": "Result",
+    "breadcrumbName": "Latest Result",
+    "breadcrumbUrl": "latest-result.html",
+    "categoryString": "Result",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/rpsc-assistant-agriculture-engineer-2025/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "RPSC",
+      "name": "Rajasthan Public Service Commission (RPSC)",
+      "state": "Rajasthan",
+      "url": "https://rpsc.rajasthan.gov.in/",
+      "keywords": [
+        "rpsc",
+        "ras",
+        "rajasthan",
+        "rssb",
+        "rsmssb"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-12T02:44:54.827Z",
+    "reasons": [
+      "Official portal unreachable (fetch failed)",
+      "Result claim from secondary source lacks verified official result URL or official PDF"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (fetch failed)",
+    "Result claim from secondary source lacks verified official result URL or official PDF"
+  ]
+}

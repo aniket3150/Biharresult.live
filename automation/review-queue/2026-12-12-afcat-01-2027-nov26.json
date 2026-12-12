@@ -1,0 +1,75 @@
+{
+  "detectedAt": "2026-12-12T02:43:06.534Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/afcat-01-2027-nov26/",
+    "officialUrlHint": null,
+    "title": "AFCAT 01/2027 Batch Online Form – Date Extend",
+    "slug": "afcat-01-2027-nov26",
+    "publishedDate": "2026-12-10",
+    "modifiedDate": "2026-12-11",
+    "excerpt": "AFCAT 01/2027 Batch Online Form – Date Extend — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      5,
+      7
+    ],
+    "extractedFacts": null,
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-12T02:43:06.534Z",
+    "examYear": "2027",
+    "lifecycleStage": "APPLICATION_STARTED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/afcat-01-2027-nov26/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "IAF",
+      "name": "Indian Air Force (IAF)",
+      "state": "All India",
+      "url": "https://agnipathvayu.cdac.in/",
+      "keywords": [
+        "indian air force",
+        "air force agniveer",
+        "afcat",
+        "agniveervayu"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-12T02:44:59.957Z",
+    "reasons": [
+      "Official URL domain not on allowlist: https://agnipathvayu.cdac.in/"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official URL domain not on allowlist: https://agnipathvayu.cdac.in/"
+  ]
+}

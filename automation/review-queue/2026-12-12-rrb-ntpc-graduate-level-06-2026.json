@@ -1,0 +1,82 @@
+{
+  "detectedAt": "2026-12-12T02:43:06.534Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/",
+    "officialUrlHint": null,
+    "title": "RRB NTPC Graduate Level Exam City Notice 2026",
+    "slug": "rrb-ntpc-graduate-level-06-2026",
+    "publishedDate": "2026-12-11",
+    "modifiedDate": "2026-12-11",
+    "excerpt": "RRB NTPC Graduate Level Exam City Notice 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      3
+    ],
+    "extractedFacts": null,
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-12T02:43:06.534Z",
+    "examYear": "2026",
+    "lifecycleStage": "EXAM_CITY_INTIMATION",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "admit-card",
+    "category": "Admit Card",
+    "breadcrumbName": "Admit Card",
+    "breadcrumbUrl": "admit-card.html",
+    "categoryString": "Admit Card,Central Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "RRB",
+      "name": "Railway Recruitment Boards / Cells (RRB / RRC)",
+      "state": "All India",
+      "url": "https://www.rrbcdg.gov.in/",
+      "keywords": [
+        "rrb",
+        "rrc",
+        "railway",
+        "ntpc",
+        "alp",
+        "rpf",
+        "group d",
+        "paramedical",
+        "station master",
+        "railway apprentice",
+        "technician",
+        "cen"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-12T02:44:49.898Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)"
+    ]
+  },
+  "classification": "UPDATE_EXISTING",
+  "existingPostUrl": "posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)"
+  ]
+}

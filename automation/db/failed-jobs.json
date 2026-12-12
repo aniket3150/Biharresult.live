@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T09:30:05.844Z",
+  "updatedAt": "2026-12-12T02:43:01.217Z",
   "items": [
     {
       "jobId": "job_mxis9dyd_47e055e5",
@@ -12,12 +12,12 @@
         "url": "https://bssc.bihar.gov.in/NoticeBoard.htm"
       },
       "error": "fetch failed",
-      "attempts": 1,
+      "attempts": 2,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-11T09:28:05.605Z",
-      "lastAttemptAt": "2026-12-11T09:28:05.605Z",
-      "nextRetryAt": "2026-12-11T09:33:05.605Z"
+      "lastAttemptAt": "2026-12-12T02:41:31.211Z",
+      "nextRetryAt": "2026-12-12T02:51:31.211Z"
     },
     {
       "jobId": "job_mxisa8lz_2907b32a",
@@ -29,12 +29,12 @@
         "url": "https://biharboardonline.bihar.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 1,
+      "attempts": 2,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-11T09:28:45.335Z",
-      "lastAttemptAt": "2026-12-11T09:28:45.335Z",
-      "nextRetryAt": "2026-12-11T09:33:45.335Z"
+      "lastAttemptAt": "2026-12-12T02:42:10.821Z",
+      "nextRetryAt": "2026-12-12T02:52:10.821Z"
     },
     {
       "jobId": "job_mxisbyqc_028aaf58",
@@ -46,12 +46,12 @@
         "url": "https://www.rrbcdg.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 1,
+      "attempts": 2,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-11T09:30:05.844Z",
-      "lastAttemptAt": "2026-12-11T09:30:05.844Z",
-      "nextRetryAt": "2026-12-11T09:35:05.844Z"
+      "lastAttemptAt": "2026-12-12T02:43:01.216Z",
+      "nextRetryAt": "2026-12-12T02:53:01.217Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T09:30:44.217Z",
+  "updatedAt": "2026-12-12T02:43:25.083Z",
   "items": {
     "exam_mxiscpmm_8e3771fc": {
       "authorityKey": "NTA",
@@ -35,8 +35,8 @@
         }
       ],
       "firstDetectedAt": "2026-12-11T09:30:40.702Z",
-      "lastCheckedAt": "2026-12-11T09:30:40.702Z",
-      "lastUpdatedAt": "2026-12-11T09:30:40.702Z"
+      "lastCheckedAt": "2026-12-12T02:43:18.744Z",
+      "lastUpdatedAt": "2026-12-12T02:43:18.744Z"
     },
     "exam_mxiscsc9_d6690023": {
       "authorityKey": "BTSC",
@@ -73,6 +73,116 @@
       ],
       "lastCheckedAt": "2026-12-11T09:30:44.217Z",
       "lastUpdatedAt": "2026-12-11T09:30:44.217Z"
+    },
+    "exam_mxjt8px8_4caecbdd": {
+      "authorityKey": "BCECEB",
+      "department": "Bihar Combined Entrance Competitive Examination Board (BCECEB)",
+      "examName": "Willingness for ITICAT-2026 Mop-up Round Offline Counselling",
+      "normalizedKey": "bceceb::iticat::mop::offline::round::up::willingness::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Admission,BCECEB,Bihar",
+      "state": "Bihar",
+      "lifecycleStage": "COUNSELLING",
+      "status": "Counselling Active",
+      "isComingSoon": false,
+      "postUrl": "posts/admission/willingness-for-iticat-2026-mop-up-round-offline-counselling.html",
+      "postId": 243,
+      "slug": "willingness-for-iticat-2026-mop-up-round-offline-counselling",
+      "officialUrls": [
+        "https://bceceboard.bihar.gov.in/"
+      ],
+      "firstDetectedAt": "2026-12-12T02:42:19.090Z",
+      "officialReleaseAt": "2026-12-12",
+      "lastSourceUrl": "https://bceceboard.bihar.gov.in/Willingness/ITICAT_OPTION/ITICAT_option",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxjt8px8_4caecbdd",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "COUNSELLING",
+          "statusLabel": "Counselling Active",
+          "timestamp": "2026-12-12T02:43:20.252Z",
+          "sourceUrl": "https://bceceboard.bihar.gov.in/Willingness/ITICAT_OPTION/ITICAT_option",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-12T02:43:20.252Z",
+      "lastUpdatedAt": "2026-12-12T02:43:20.252Z"
+    },
+    "exam_mxjt8r31_2b9b7bc3": {
+      "authorityKey": "BCECEB",
+      "department": "Bihar Combined Entrance Competitive Examination Board (BCECEB)",
+      "examName": "Rank Card of UGMAC[AYUSH]-2026 Stray Vacancy Round-II",
+      "normalizedKey": "bceceb::ayush::ii::of::rank::round::stray::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Latest Jobs,BCECEB,Bihar",
+      "state": "Bihar",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Notification Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/rank-card-of-ugmac-ayush-2026-stray-vacancy-round-ii.html",
+      "postId": 244,
+      "slug": "rank-card-of-ugmac-ayush-2026-stray-vacancy-round-ii",
+      "officialUrls": [
+        "https://bceceboard.bihar.gov.in/"
+      ],
+      "firstDetectedAt": "2026-12-12T02:42:19.090Z",
+      "officialReleaseAt": "2026-12-12",
+      "lastSourceUrl": "https://bceceboard.bihar.gov.in/web_RankCard/UGAAC2026_MERIT_R5/UGAAC_Rank.php",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxjt8r31_2b9b7bc3",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Notification Released",
+          "timestamp": "2026-12-12T02:43:21.757Z",
+          "sourceUrl": "https://bceceboard.bihar.gov.in/web_RankCard/UGAAC2026_MERIT_R5/UGAAC_Rank.php",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-12T02:43:21.757Z",
+      "lastUpdatedAt": "2026-12-12T02:43:21.757Z"
+    },
+    "exam_mxjt8tnf_a9c1c3df": {
+      "authorityKey": "NTA",
+      "department": "National Testing Agency (NTA)",
+      "examName": "NTA CSIR UGC NET December Admit Card 2026 – Out",
+      "normalizedKey": "nta::csir::december::net::nta::ugc::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Admit Card,NTA,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "ADMIT_CARD_RELEASED",
+      "status": "Admit Card Released",
+      "isComingSoon": false,
+      "postUrl": "posts/admit-card/nta-csir-ugc-net-december-2026.html",
+      "postId": 245,
+      "slug": "nta-csir-ugc-net-december-2026",
+      "officialUrls": [
+        "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01",
+        "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFTqGsyg38PlGNCGSuvSzsiU0N2QIZeKq/cbFBgqeJZQh",
+        "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/12/20261211530609952.pdf"
+      ],
+      "firstDetectedAt": "2026-12-12T02:43:06.534Z",
+      "officialReleaseAt": "2026-12-11",
+      "lastSourceUrl": "https://sarkariresult.com.cm/nta-csir-ugc-net-december-2026/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxjt8tnf_a9c1c3df",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "ADMIT_CARD_RELEASED",
+          "statusLabel": "Admit Card Released",
+          "timestamp": "2026-12-12T02:43:25.083Z",
+          "sourceUrl": "https://sarkariresult.com.cm/nta-csir-ugc-net-december-2026/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-12T02:43:25.083Z",
+      "lastUpdatedAt": "2026-12-12T02:43:25.083Z"
     }
   }
 }

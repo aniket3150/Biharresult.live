@@ -1,0 +1,78 @@
+{
+  "detectedAt": "2026-12-12T02:43:06.534Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+    "officialUrlHint": null,
+    "title": "UP Police Constable Online Form 2026 (2954 Posts) – Start",
+    "slug": "up-police-constable-2027",
+    "publishedDate": "2026-12-11",
+    "modifiedDate": "2026-12-11",
+    "excerpt": "UP Police Constable Online Form 2026 (2954 Posts) – Start — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      5,
+      7
+    ],
+    "extractedFacts": null,
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-12T02:43:06.534Z",
+    "examYear": "2026",
+    "lifecycleStage": "APPLICATION_STARTED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 200,
+    "officialPortalReachable": true,
+    "authority": {
+      "key": "UPPBPB",
+      "name": "Uttar Pradesh Police Recruitment & Promotion Board (UPPBPB)",
+      "state": "Uttar Pradesh",
+      "url": "https://uppbpb.gov.in/",
+      "keywords": [
+        "up police",
+        "uppbpb",
+        "up police si",
+        "up police constable",
+        "up home guard"
+      ]
+    },
+    "officialUrl": "https://uppbpb.gov.in/",
+    "verifiedLinks": {
+      "officialWebsiteUrl": "https://uppbpb.gov.in/"
+    },
+    "conflicts": [],
+    "verifiedAt": "2026-12-12T02:44:56.538Z",
+    "reasons": [
+      "Secondary discovery item lacks verified official notification/portal deep link"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Secondary discovery item lacks verified official notification/portal deep link"
+  ]
+}

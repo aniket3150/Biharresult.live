@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T09:30:44.219Z",
+  "updatedAt": "2026-12-12T02:43:25.085Z",
   "items": [
     {
       "pubId": "pub_mxiscpmn_9621650e",
@@ -33,6 +33,50 @@
       "examId": "exam_mxiscsc9_d6690023",
       "previousStage": null,
       "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxjt8ore_16006145",
+      "timestamp": "2026-12-12T02:43:18.746Z",
+      "action": "CORRECTED",
+      "postUrl": "posts/jobs/public-notice-corrigendum-to-the-information-bulletin-of-ugc-net-december-2026-e.html",
+      "postId": 177,
+      "examId": "exam_mxiscpmm_8e3771fc",
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxjt8pxa_5149bc51",
+      "timestamp": "2026-12-12T02:43:20.254Z",
+      "action": "CREATED",
+      "postUrl": "posts/admission/willingness-for-iticat-2026-mop-up-round-offline-counselling.html",
+      "postId": 243,
+      "examId": "exam_mxjt8px8_4caecbdd",
+      "previousStage": null,
+      "newStage": "COUNSELLING",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxjt8r33_23227f5c",
+      "timestamp": "2026-12-12T02:43:21.759Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/rank-card-of-ugmac-ayush-2026-stray-vacancy-round-ii.html",
+      "postId": 244,
+      "examId": "exam_mxjt8r31_2b9b7bc3",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxjt8tnh_6b007b45",
+      "timestamp": "2026-12-12T02:43:25.085Z",
+      "action": "CREATED",
+      "postUrl": "posts/admit-card/nta-csir-ugc-net-december-2026.html",
+      "postId": 245,
+      "examId": "exam_mxjt8tnf_a9c1c3df",
+      "previousStage": null,
+      "newStage": "ADMIT_CARD_RELEASED",
       "provider": "deterministic-template"
     }
   ]

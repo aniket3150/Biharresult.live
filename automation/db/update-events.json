@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T09:30:44.219Z",
+  "updatedAt": "2026-12-12T02:44:59.958Z",
   "items": [
     {
       "eventId": "evt_mxiscexb_26d390af",
@@ -255,6 +255,344 @@
           "officialWebsiteUrl": "https://btsc.bihar.gov.in/"
         },
         "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxjt8ore_c8b861c7",
+      "firstDetectedAt": "2026-12-12T02:43:02.718Z",
+      "lastCheckedAt": "2026-12-12T02:43:18.746Z",
+      "officialReleaseAt": "2026-12-12",
+      "examId": "exam_mxiscpmm_8e3771fc",
+      "postUrl": "posts/jobs/public-notice-corrigendum-to-the-information-bulletin-of-ugc-net-december-2026-e.html",
+      "title": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
+      "sourceId": "nta-official",
+      "sourceUrl": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+      "officialUrl": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+      "previousStatus": "Revised / Notification Released",
+      "newStatus": "Revised / Notification Released",
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CORRECTED",
+      "changes": [
+        "Updated status banner to Official Corrigendum / Revised Update (2026-12-12)",
+        "Recorded lifecycle history event (NOTIFICATION_RELEASED -> NOTIFICATION_RELEASED)"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "notificationPdfUrl": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+          "officialWebsiteUrl": "https://nta.ac.in/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxjt8px9_8e02d4d7",
+      "firstDetectedAt": "2026-12-12T02:42:19.090Z",
+      "lastCheckedAt": "2026-12-12T02:43:20.253Z",
+      "officialReleaseAt": "2026-12-12",
+      "examId": "exam_mxjt8px8_4caecbdd",
+      "postUrl": "posts/admission/willingness-for-iticat-2026-mop-up-round-offline-counselling.html",
+      "title": "Willingness for ITICAT-2026 Mop-up Round Offline Counselling",
+      "sourceId": "bceceb-notices",
+      "sourceUrl": "https://bceceboard.bihar.gov.in/Willingness/ITICAT_OPTION/ITICAT_option",
+      "officialUrl": "https://bceceboard.bihar.gov.in/",
+      "previousStatus": null,
+      "newStatus": "Counselling Active",
+      "previousStage": null,
+      "newStage": "COUNSELLING",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "officialWebsiteUrl": "https://bceceboard.bihar.gov.in/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxjt8r33_2e1260bd",
+      "firstDetectedAt": "2026-12-12T02:42:19.090Z",
+      "lastCheckedAt": "2026-12-12T02:43:21.759Z",
+      "officialReleaseAt": "2026-12-12",
+      "examId": "exam_mxjt8r31_2b9b7bc3",
+      "postUrl": "posts/jobs/rank-card-of-ugmac-ayush-2026-stray-vacancy-round-ii.html",
+      "title": "Rank Card of UGMAC[AYUSH]-2026 Stray Vacancy Round-II",
+      "sourceId": "bceceb-notices",
+      "sourceUrl": "https://bceceboard.bihar.gov.in/web_RankCard/UGAAC2026_MERIT_R5/UGAAC_Rank.php",
+      "officialUrl": "https://bceceboard.bihar.gov.in/",
+      "previousStatus": null,
+      "newStatus": "Notification Released",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "officialWebsiteUrl": "https://bceceboard.bihar.gov.in/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxjt8tng_7292f197",
+      "firstDetectedAt": "2026-12-12T02:43:06.534Z",
+      "lastCheckedAt": "2026-12-12T02:43:25.084Z",
+      "officialReleaseAt": "2026-12-11",
+      "examId": "exam_mxjt8tnf_a9c1c3df",
+      "postUrl": "posts/admit-card/nta-csir-ugc-net-december-2026.html",
+      "title": "NTA CSIR UGC NET December Admit Card 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/nta-csir-ugc-net-december-2026/",
+      "officialUrl": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01",
+      "previousStatus": null,
+      "newStatus": "Admit Card Released",
+      "previousStage": null,
+      "newStage": "ADMIT_CARD_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "admitCardUrl": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01",
+          "applyUrl": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFTqGsyg38PlGNCGSuvSzsiU0N2QIZeKq/cbFBgqeJZQh",
+          "notificationPdfUrl": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/12/20261211530609952.pdf"
+        },
+        "sourcePriority": 4
+      }
+    },
+    {
+      "eventId": "evt_mxjt9qdh_9c3da569",
+      "firstDetectedAt": "2026-12-12T02:43:06.534Z",
+      "lastCheckedAt": "2026-12-12T02:44:07.493Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "IBPS RRB 15th Officer Scale-I Pre Result 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/ibps-rrb-15th-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/ibps-rrb-15th-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxjtan3f_a89d4d93",
+      "firstDetectedAt": "2026-12-12T02:43:06.534Z",
+      "lastCheckedAt": "2026-12-12T02:44:49.899Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "RRB NTPC Graduate Level Exam City Notice 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/",
+      "officialUrl": null,
+      "previousStatus": "Exam 23–31 Dec",
+      "newStatus": null,
+      "previousStage": "EXAM_DATE_ANNOUNCED",
+      "newStage": "EXAM_CITY_INTIMATION",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxjtao1z_47f91199",
+      "firstDetectedAt": "2026-12-12T02:43:06.534Z",
+      "lastCheckedAt": "2026-12-12T02:44:51.143Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "BPSC Exploration & Excavation Officer/Assistant Director Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/bpsc-exploration-excavation-officer-assistant-director-2026/",
+      "officialUrl": "https://bpsc.bihar.gov.in/",
+      "previousStatus": "Apply 23 Dec–22 Jan",
+      "newStatus": null,
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/bpsc-exploration-excavation-officer-assistant-director-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxjtaqwb_c3ae7374",
+      "firstDetectedAt": "2026-12-12T02:43:06.534Z",
+      "lastCheckedAt": "2026-12-12T02:44:54.827Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "RPSC AAE Merit List with Marks 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rpsc-assistant-agriculture-engineer-2025/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/rpsc-assistant-agriculture-engineer-2025/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxjtas7v_e0f0f29b",
+      "firstDetectedAt": "2026-12-12T02:43:06.534Z",
+      "lastCheckedAt": "2026-12-12T02:44:56.539Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UP Police Constable Online Form 2026 (2954 Posts) – Start",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "officialUrl": "https://uppbpb.gov.in/",
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxjtauur_b7fddd37",
+      "firstDetectedAt": "2026-12-12T02:43:06.534Z",
+      "lastCheckedAt": "2026-12-12T02:44:59.955Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "RSSB Clerk Jr-II / Junior Assistant Typing Test Admit Card 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rssb-clerk-jr-ii-junior-assistant-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "ADMIT_CARD_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/rssb-clerk-jr-ii-junior-assistant-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxjtauuu_e99fa038",
+      "firstDetectedAt": "2026-12-12T02:43:06.534Z",
+      "lastCheckedAt": "2026-12-12T02:44:59.958Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "AFCAT 01/2027 Batch Online Form – Date Extend",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/afcat-01-2027-nov26/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official URL domain not on allowlist: https://agnipathvayu.cdac.in/"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/afcat-01-2027-nov26/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
       }
     }
   ]
