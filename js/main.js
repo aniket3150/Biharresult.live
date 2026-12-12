@@ -70,11 +70,13 @@ function getSortedPosts() {
   }
   const keyed = data.map((item) => ({
     item,
+    pinned: item.pinned ? 1 : 0,
     updated: parseDate(item.lastUpdated || item.date),
     published: parseDate(item.date),
     id: Number(item.id || 0)
   }));
   keyed.sort((a, b) => {
+    if (b.pinned !== a.pinned) return b.pinned - a.pinned;
     if (b.updated !== a.updated) return b.updated - a.updated;
     if (b.published !== a.published) return b.published - a.published;
     return b.id - a.id;

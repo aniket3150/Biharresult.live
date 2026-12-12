@@ -13,6 +13,7 @@ const postsData = [
     "officialWebsite": "https://ctet.nic.in/admit-card-ctet-dec-2026-link1/",
     "badge": "Exam LIVE • Link 1 & 2",
     "priority": true,
+    "pinned": true,
     "keywords": [
       "CTET Admit Card 2026",
       "CTET December 2026 Admit Card Download",
