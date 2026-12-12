@@ -1,0 +1,92 @@
+{
+  "detectedAt": "2026-12-12T05:53:06.861Z",
+  "candidate": {
+    "sourceUrl": "https://sbi.co.in/webfiles/uploads/files_2627/10/SCO_02_AM_RESULT_10_FORMAT.pdf",
+    "officialUrlHint": "https://sbi.co.in/webfiles/uploads/files_2627/10/SCO_02_AM_RESULT_10_FORMAT.pdf",
+    "title": "ASSISTANT MANAGER (LAW)-JMGS-I : LIST OF CANDIDATES PROVISIONALLY SELECTED FOR INTERVIEW",
+    "slug": "assistant-manager-law-jmgs-i-list-of-candidates-provisionally-selected-for-inter",
+    "publishedDate": "2026-12-12",
+    "modifiedDate": "2026-12-12",
+    "excerpt": "ASSISTANT MANAGER (LAW)-JMGS-I : LIST OF CANDIDATES PROVISIONALLY SELECTED FOR INTERVIEW",
+    "advtNo": null,
+    "extractedFacts": {
+      "officialLinks": {
+        "notificationPdfUrl": "https://sbi.co.in/webfiles/uploads/files_2627/10/SCO_02_AM_RESULT_10_FORMAT.pdf",
+        "officialWebsiteUrl": "https://sbi.co.in/web/careers/current-openings",
+        "allCandidates": [
+          {
+            "label": "ASSISTANT MANAGER (LAW)-JMGS-I : LIST OF CANDIDATES PROVISIONALLY SELECTED FOR INTERVIEW",
+            "url": "https://sbi.co.in/webfiles/uploads/files_2627/10/SCO_02_AM_RESULT_10_FORMAT.pdf",
+            "isPdf": true
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "documentChange": {
+      "ok": false,
+      "error": "fetch failed"
+    },
+    "isReplacementPdf": false,
+    "sourceId": "sbi-careers",
+    "sourceName": "SBI Careers Official Portal",
+    "reliability": "primary-official",
+    "sourcePriority": 1,
+    "authorityHint": "SBI",
+    "detectedAt": "2026-12-12T05:53:06.861Z",
+    "examYear": null,
+    "lifecycleStage": "NOTIFICATION_RELEASED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "sbi-careers",
+        "sourceName": "SBI Careers Official Portal",
+        "sourceUrl": "https://sbi.co.in/webfiles/uploads/files_2627/10/SCO_02_AM_RESULT_10_FORMAT.pdf",
+        "sourcePriority": 1
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 1,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "SBI",
+      "name": "State Bank of India (SBI)",
+      "state": "All India",
+      "url": "https://sbi.co.in/web/careers",
+      "keywords": [
+        "sbi",
+        "sbi po",
+        "sbi clerk",
+        "sbi sco",
+        "sbi junior associates",
+        "sbi bank clerk",
+        "state bank of india"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-12T05:55:24.563Z",
+    "reasons": [
+      "Official portal unreachable (fetch failed)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (fetch failed)"
+  ]
+}

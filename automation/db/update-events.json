@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T02:44:59.958Z",
+  "updatedAt": "2026-12-12T05:55:30.532Z",
   "items": [
     {
       "eventId": "evt_mxiscexb_26d390af",
@@ -593,6 +593,173 @@
           }
         ],
         "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxk03q50_467efd1b",
+      "firstDetectedAt": "2026-12-12T05:53:06.861Z",
+      "lastCheckedAt": "2026-12-12T05:55:24.564Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "ASSISTANT MANAGER (LAW)-JMGS-I : LIST OF CANDIDATES PROVISIONALLY SELECTED FOR INTERVIEW",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/webfiles/uploads/files_2627/10/SCO_02_AM_RESULT_10_FORMAT.pdf",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sbi-careers",
+            "sourceName": "SBI Careers Official Portal",
+            "sourceUrl": "https://sbi.co.in/webfiles/uploads/files_2627/10/SCO_02_AM_RESULT_10_FORMAT.pdf",
+            "sourcePriority": 1
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxk03r2g_d04293e7",
+      "firstDetectedAt": "2026-12-12T05:53:03.244Z",
+      "lastCheckedAt": "2026-12-12T05:55:25.768Z",
+      "officialReleaseAt": "2026-12-12",
+      "examId": "exam_mxk03r2e_53aa4767",
+      "postUrl": "posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html",
+      "title": "Result Status of Online Preliminary Examination for CRP-RRBs-XV-Officer Scale-I",
+      "sourceId": "ibps-official",
+      "sourceUrl": "http://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
+      "officialUrl": "https://www.ibps.in/",
+      "previousStatus": null,
+      "newStatus": "Result Declared",
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "officialWebsiteUrl": "https://www.ibps.in/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxk03rza_ac417493",
+      "firstDetectedAt": "2026-12-12T05:53:03.244Z",
+      "lastCheckedAt": "2026-12-12T05:55:26.950Z",
+      "officialReleaseAt": "2026-12-12",
+      "examId": "exam_mxk03rz8_c3ef7342",
+      "postUrl": "posts/results/result-status-of-online-main-examination-for-crp-spl-xvi.html",
+      "title": "Result Status of Online Main Examination for CRP-SPL-XVI",
+      "sourceId": "ibps-official",
+      "sourceUrl": "http://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
+      "officialUrl": "https://www.ibps.in/",
+      "previousStatus": null,
+      "newStatus": "Result Declared",
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "officialWebsiteUrl": "https://www.ibps.in/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxk03sw9_d3280b58",
+      "firstDetectedAt": "2026-12-12T05:53:03.244Z",
+      "lastCheckedAt": "2026-12-12T05:55:28.137Z",
+      "officialReleaseAt": "2026-12-12",
+      "examId": "exam_mxk03sw7_fb09303b",
+      "postUrl": "posts/jobs/link-for-uploading-documents-by-the-provisionally-shortlisted-candidates-for-int.html",
+      "title": "Link for uploading Documents by the Provisionally Shortlisted Candidates for Interview",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/crppoxvijun26/docupload26",
+      "officialUrl": "https://www.ibps.in/",
+      "previousStatus": null,
+      "newStatus": "Notification Released",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "officialWebsiteUrl": "https://www.ibps.in/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxk03tsy_2ad76105",
+      "firstDetectedAt": "2026-12-12T05:53:03.244Z",
+      "lastCheckedAt": "2026-12-12T05:55:29.314Z",
+      "officialReleaseAt": "2026-12-12",
+      "examId": "exam_mxk03tsw_efaf011a",
+      "postUrl": "posts/jobs/interview-call-letter-for-crp-po-mts-xvi.html",
+      "title": "Interview Call Letter for CRP-PO/MTs-XVI",
+      "sourceId": "ibps-official",
+      "sourceUrl": "http://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
+      "officialUrl": "https://www.ibps.in/",
+      "previousStatus": null,
+      "newStatus": "Interview Schedule Released",
+      "previousStage": null,
+      "newStage": "INTERVIEW_UPDATE",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "officialWebsiteUrl": "https://www.ibps.in/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxk03uqs_ecf97cba",
+      "firstDetectedAt": "2026-12-12T05:53:03.244Z",
+      "lastCheckedAt": "2026-12-12T05:55:30.532Z",
+      "officialReleaseAt": "2026-12-12",
+      "examId": "exam_mxk03uqq_28019714",
+      "postUrl": "posts/jobs/rcf-recruitment-of-various-posts-registration-from-05-dec-2026.html",
+      "title": "RCF Recruitment of Various Posts Registration From 05-Dec-2026",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/rcfvpjul26/",
+      "officialUrl": "https://www.ibps.in/",
+      "previousStatus": null,
+      "newStatus": "Notification Released",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "officialWebsiteUrl": "https://www.ibps.in/"
+        },
+        "sourcePriority": 1
       }
     }
   ]

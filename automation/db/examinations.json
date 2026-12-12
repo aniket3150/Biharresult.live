@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T02:43:25.083Z",
+  "updatedAt": "2026-12-12T05:55:30.530Z",
   "items": {
     "exam_mxiscpmm_8e3771fc": {
       "authorityKey": "NTA",
@@ -183,6 +183,186 @@
       ],
       "lastCheckedAt": "2026-12-12T02:43:25.083Z",
       "lastUpdatedAt": "2026-12-12T02:43:25.083Z"
+    },
+    "exam_mxk03r2e_53aa4767": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "Result Status of Online Preliminary Examination for CRP-RRBs-XV-Officer Scale-I",
+      "normalizedKey": "ibps::crp::of::officer::preliminary::rrbs::scale",
+      "year": null,
+      "advtNo": null,
+      "category": "Result,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "RESULT_DECLARED",
+      "status": "Result Declared",
+      "isComingSoon": false,
+      "postUrl": "posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html",
+      "postId": 243,
+      "slug": "result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i",
+      "officialUrls": [
+        "https://www.ibps.in/"
+      ],
+      "firstDetectedAt": "2026-12-12T05:53:03.244Z",
+      "officialReleaseAt": "2026-12-12",
+      "lastSourceUrl": "http://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxk03r2e_53aa4767",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "RESULT_DECLARED",
+          "statusLabel": "Result Declared",
+          "timestamp": "2026-12-12T05:55:25.766Z",
+          "sourceUrl": "http://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-12T05:55:25.766Z",
+      "lastUpdatedAt": "2026-12-12T05:55:25.766Z"
+    },
+    "exam_mxk03rz8_c3ef7342": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "Result Status of Online Main Examination for CRP-SPL-XVI",
+      "normalizedKey": "ibps::crp::main::of::spl::xvi",
+      "year": null,
+      "advtNo": null,
+      "category": "Result,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "RESULT_DECLARED",
+      "status": "Result Declared",
+      "isComingSoon": false,
+      "postUrl": "posts/results/result-status-of-online-main-examination-for-crp-spl-xvi.html",
+      "postId": 244,
+      "slug": "result-status-of-online-main-examination-for-crp-spl-xvi",
+      "officialUrls": [
+        "https://www.ibps.in/"
+      ],
+      "firstDetectedAt": "2026-12-12T05:53:03.244Z",
+      "officialReleaseAt": "2026-12-12",
+      "lastSourceUrl": "http://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxk03rz8_c3ef7342",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "RESULT_DECLARED",
+          "statusLabel": "Result Declared",
+          "timestamp": "2026-12-12T05:55:26.948Z",
+          "sourceUrl": "http://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-12T05:55:26.948Z",
+      "lastUpdatedAt": "2026-12-12T05:55:26.948Z"
+    },
+    "exam_mxk03sw7_fb09303b": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "Link for uploading Documents by the Provisionally Shortlisted Candidates for Interview",
+      "normalizedKey": "ibps::by::candidates::documents::provisionally::shortlisted::uploading",
+      "year": null,
+      "advtNo": null,
+      "category": "Latest Jobs,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Notification Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/link-for-uploading-documents-by-the-provisionally-shortlisted-candidates-for-int.html",
+      "postId": 245,
+      "slug": "link-for-uploading-documents-by-the-provisionally-shortlisted-candidates-for-int",
+      "officialUrls": [
+        "https://www.ibps.in/"
+      ],
+      "firstDetectedAt": "2026-12-12T05:53:03.244Z",
+      "officialReleaseAt": "2026-12-12",
+      "lastSourceUrl": "https://ibpsreg.ibps.in/crppoxvijun26/docupload26",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxk03sw7_fb09303b",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Notification Released",
+          "timestamp": "2026-12-12T05:55:28.135Z",
+          "sourceUrl": "https://ibpsreg.ibps.in/crppoxvijun26/docupload26",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-12T05:55:28.135Z",
+      "lastUpdatedAt": "2026-12-12T05:55:28.135Z"
+    },
+    "exam_mxk03tsw_efaf011a": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "Interview Call Letter for CRP-PO/MTs-XVI",
+      "normalizedKey": "ibps::call::crp::letter::mts::po::xvi",
+      "year": null,
+      "advtNo": null,
+      "category": "Latest Jobs,IBPS,Central Jobs,Interview",
+      "state": "All India",
+      "lifecycleStage": "INTERVIEW_UPDATE",
+      "status": "Interview Schedule Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/interview-call-letter-for-crp-po-mts-xvi.html",
+      "postId": 246,
+      "slug": "interview-call-letter-for-crp-po-mts-xvi",
+      "officialUrls": [
+        "https://www.ibps.in/"
+      ],
+      "firstDetectedAt": "2026-12-12T05:53:03.244Z",
+      "officialReleaseAt": "2026-12-12",
+      "lastSourceUrl": "http://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxk03tsw_efaf011a",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "INTERVIEW_UPDATE",
+          "statusLabel": "Interview Schedule Released",
+          "timestamp": "2026-12-12T05:55:29.312Z",
+          "sourceUrl": "http://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-12T05:55:29.312Z",
+      "lastUpdatedAt": "2026-12-12T05:55:29.312Z"
+    },
+    "exam_mxk03uqq_28019714": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "RCF Recruitment of Various Posts Registration From 05-Dec-2026",
+      "normalizedKey": "ibps::05::dec::of::rcf::registration::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Latest Jobs,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Notification Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/rcf-recruitment-of-various-posts-registration-from-05-dec-2026.html",
+      "postId": 247,
+      "slug": "rcf-recruitment-of-various-posts-registration-from-05-dec-2026",
+      "officialUrls": [
+        "https://www.ibps.in/"
+      ],
+      "firstDetectedAt": "2026-12-12T05:53:03.244Z",
+      "officialReleaseAt": "2026-12-12",
+      "lastSourceUrl": "https://ibpsreg.ibps.in/rcfvpjul26/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxk03uqq_28019714",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Notification Released",
+          "timestamp": "2026-12-12T05:55:30.530Z",
+          "sourceUrl": "https://ibpsreg.ibps.in/rcfvpjul26/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-12T05:55:30.530Z",
+      "lastUpdatedAt": "2026-12-12T05:55:30.530Z"
     }
   }
 }

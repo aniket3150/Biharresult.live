@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T02:44:59.957Z",
+  "updatedAt": "2026-12-12T05:55:30.528Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -293,6 +293,92 @@
       "reasons": [
         "Official URL domain not on allowlist: https://agnipathvayu.cdac.in/"
       ]
+    },
+    {
+      "verificationId": "ver_mxk03q4z_85f5a806",
+      "verifiedAt": "2026-12-12T05:55:24.563Z",
+      "candidateTitle": "ASSISTANT MANAGER (LAW)-JMGS-I : LIST OF CANDIDATES PROVISIONALLY SELECTED FOR INTERVIEW",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/webfiles/uploads/files_2627/10/SCO_02_AM_RESULT_10_FORMAT.pdf",
+      "officialUrl": null,
+      "authorityKey": "SBI",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (fetch failed)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxk03r29_d1660938",
+      "verifiedAt": "2026-12-12T05:55:25.761Z",
+      "candidateTitle": "Result Status of Online Preliminary Examination for CRP-RRBs-XV-Officer Scale-I",
+      "sourceId": "ibps-official",
+      "sourceUrl": "http://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
+      "officialUrl": "https://www.ibps.in/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxk03rz5_2925ef2d",
+      "verifiedAt": "2026-12-12T05:55:26.945Z",
+      "candidateTitle": "Result Status of Online Main Examination for CRP-SPL-XVI",
+      "sourceId": "ibps-official",
+      "sourceUrl": "http://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
+      "officialUrl": "https://www.ibps.in/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxk03sw4_db637001",
+      "verifiedAt": "2026-12-12T05:55:28.132Z",
+      "candidateTitle": "Link for uploading Documents by the Provisionally Shortlisted Candidates for Interview of CRP-PO/MTs-XVI",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/crppoxvijun26/docupload26",
+      "officialUrl": "https://www.ibps.in/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxk03tsu_1071e180",
+      "verifiedAt": "2026-12-12T05:55:29.310Z",
+      "candidateTitle": "Interview Call Letter for CRP-PO/MTs-XVI",
+      "sourceId": "ibps-official",
+      "sourceUrl": "http://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
+      "officialUrl": "https://www.ibps.in/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxk03uqo_a772d718",
+      "verifiedAt": "2026-12-12T05:55:30.528Z",
+      "candidateTitle": "RCF Recruitment of Various Posts Registration From 05-Dec-2026",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/rcfvpjul26/",
+      "officialUrl": "https://www.ibps.in/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
     }
   ]
 }

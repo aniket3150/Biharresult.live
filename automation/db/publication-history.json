@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T02:43:25.085Z",
+  "updatedAt": "2026-12-12T05:55:30.532Z",
   "items": [
     {
       "pubId": "pub_mxiscpmn_9621650e",
@@ -77,6 +77,61 @@
       "examId": "exam_mxjt8tnf_a9c1c3df",
       "previousStage": null,
       "newStage": "ADMIT_CARD_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxk03r2g_e78cd173",
+      "timestamp": "2026-12-12T05:55:25.768Z",
+      "action": "CREATED",
+      "postUrl": "posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html",
+      "postId": 243,
+      "examId": "exam_mxk03r2e_53aa4767",
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxk03rzb_9e0a6e32",
+      "timestamp": "2026-12-12T05:55:26.951Z",
+      "action": "CREATED",
+      "postUrl": "posts/results/result-status-of-online-main-examination-for-crp-spl-xvi.html",
+      "postId": 244,
+      "examId": "exam_mxk03rz8_c3ef7342",
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxk03sw9_46d274ed",
+      "timestamp": "2026-12-12T05:55:28.137Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/link-for-uploading-documents-by-the-provisionally-shortlisted-candidates-for-int.html",
+      "postId": 245,
+      "examId": "exam_mxk03sw7_fb09303b",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxk03tsy_e31587ad",
+      "timestamp": "2026-12-12T05:55:29.314Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/interview-call-letter-for-crp-po-mts-xvi.html",
+      "postId": 246,
+      "examId": "exam_mxk03tsw_efaf011a",
+      "previousStage": null,
+      "newStage": "INTERVIEW_UPDATE",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxk03uqs_93386dfe",
+      "timestamp": "2026-12-12T05:55:30.532Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/rcf-recruitment-of-various-posts-registration-from-05-dec-2026.html",
+      "postId": 247,
+      "examId": "exam_mxk03uqq_28019714",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
       "provider": "deterministic-template"
     }
   ]
