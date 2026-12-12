@@ -1,0 +1,75 @@
+{
+  "detectedAt": "2026-12-12T17:35:41.398Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/mpesb-primary-and-secondary-teachers-mspstet-2026/",
+    "officialUrlHint": null,
+    "title": "MPESB Primary and Secondary Teachers MSPSTET Admit Card 2026",
+    "slug": "mpesb-primary-and-secondary-teachers-mspstet-2026",
+    "publishedDate": "2026-12-12",
+    "modifiedDate": "2026-12-12",
+    "excerpt": "MPESB Primary and Secondary Teachers MSPSTET Admit Card 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      3
+    ],
+    "extractedFacts": null,
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-12T17:35:41.398Z",
+    "examYear": "2026",
+    "lifecycleStage": "ADMIT_CARD_RELEASED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "admit-card",
+    "category": "Admit Card",
+    "breadcrumbName": "Admit Card",
+    "breadcrumbUrl": "admit-card.html",
+    "categoryString": "Admit Card",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/mpesb-primary-and-secondary-teachers-mspstet-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "MPESB",
+      "name": "Madhya Pradesh Employees Selection Board / MPPSC",
+      "state": "Madhya Pradesh",
+      "url": "https://esb.mp.gov.in/",
+      "keywords": [
+        "mpesb",
+        "mppsc",
+        "madhya pradesh",
+        "mp police",
+        "mp tet"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-12T17:38:11.493Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)"
+  ]
+}

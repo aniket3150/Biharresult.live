@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T05:55:30.532Z",
+  "updatedAt": "2026-12-12T17:38:14.037Z",
   "items": [
     {
       "eventId": "evt_mxiscexb_26d390af",
@@ -760,6 +760,315 @@
           "officialWebsiteUrl": "https://www.ibps.in/"
         },
         "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxkp5h26_f008bacf",
+      "firstDetectedAt": "2026-12-12T17:35:41.398Z",
+      "lastCheckedAt": "2026-12-12T17:36:36.510Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UPESSC UP TGT Exam City Details 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+      "officialUrl": "https://apply.upessc.org/login",
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "EXAM_CITY_INTIMATION",
+      "verificationStatus": "CONFLICT_REVIEW",
+      "action": "CONFLICT_FLAGGED",
+      "changes": [
+        "Conflicting data reported across sources: totalVacancies(17,735 Posts vs 1688 Posts)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+            "sourcePriority": 4
+          },
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": [
+          {
+            "field": "totalVacancies",
+            "primarySource": "sarkariresult-wp-api",
+            "primaryValue": "17,735 Posts",
+            "conflictingSource": "sarkariresult-wp-api",
+            "conflictingValue": "1688 Posts",
+            "resolution": "Prioritized higher-priority/official source"
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "evt_mxkp6eph_29cb8c4d",
+      "firstDetectedAt": "2026-12-12T17:35:41.398Z",
+      "lastCheckedAt": "2026-12-12T17:37:20.117Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "RRB NTPC Graduate Level Exam City Details 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/",
+      "officialUrl": null,
+      "previousStatus": "Exam 23–31 Dec",
+      "newStatus": null,
+      "previousStage": "EXAM_DATE_ANNOUNCED",
+      "newStage": "EXAM_CITY_INTIMATION",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxkp6jzn_c568d911",
+      "firstDetectedAt": "2026-12-12T17:35:41.398Z",
+      "lastCheckedAt": "2026-12-12T17:37:26.963Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UPPSC Pre Answer Key 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/uppsc-pre-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "ANSWER_KEY_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal returned HTTP 404"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/uppsc-pre-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxkp6kxm_0ffdb422",
+      "firstDetectedAt": "2026-12-12T17:35:41.398Z",
+      "lastCheckedAt": "2026-12-12T17:37:28.186Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Exim Bank Management Trainee, Manager Online Form 2026 – Date Extend",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/exim-bank-mt-manager-2026/",
+      "officialUrl": "https://ibpsreg.ibps.in/iebmtmnov26/",
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/exim-bank-mt-manager-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxkp6kxu_a319f5f1",
+      "firstDetectedAt": "2026-12-12T17:35:41.398Z",
+      "lastCheckedAt": "2026-12-12T17:37:28.194Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UP Mahoba ECCE Educator Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-mahoba-ecce-educator-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/up-mahoba-ecce-educator-2026/",
+            "sourcePriority": 4
+          },
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/up-varanasi-ecce-educator-form-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxkp6lmm_2fd0a7a3",
+      "firstDetectedAt": "2026-12-12T17:35:41.398Z",
+      "lastCheckedAt": "2026-12-12T17:37:29.086Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UP PGT Teacher Admit Card 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-pgt-teacher-2026/",
+      "officialUrl": "https://apply.upessc.org/",
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "ADMIT_CARD_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/up-pgt-teacher-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxkp7icm_54ec8b9b",
+      "firstDetectedAt": "2026-12-12T17:35:41.398Z",
+      "lastCheckedAt": "2026-12-12T17:38:11.494Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "MPESB Primary and Secondary Teachers MSPSTET Admit Card 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/mpesb-primary-and-secondary-teachers-mspstet-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "ADMIT_CARD_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/mpesb-primary-and-secondary-teachers-mspstet-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxkp7j28_fa7cdb11",
+      "firstDetectedAt": "2026-12-12T17:35:41.398Z",
+      "lastCheckedAt": "2026-12-12T17:38:12.416Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "CTET Exam Admit Card 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/ctet-september-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "ADMIT_CARD_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal returned HTTP 403"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/ctet-september-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxkp7kb9_6e3a6131",
+      "firstDetectedAt": "2026-12-12T17:35:41.398Z",
+      "lastCheckedAt": "2026-12-12T17:38:14.037Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UP Police Constable Online Form 2026 (2954 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "officialUrl": "https://uppbpb.gov.in/",
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
       }
     }
   ]

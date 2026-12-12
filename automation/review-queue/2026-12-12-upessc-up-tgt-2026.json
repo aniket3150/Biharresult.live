@@ -1,0 +1,221 @@
+{
+  "detectedAt": "2026-12-12T17:35:41.398Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+    "officialUrlHint": "https://upessc.up.gov.in/Notice/47ad-baf9-4893-45ef-1f16.pdf",
+    "title": "UPESSC UP TGT Exam City Details 2026 – Out",
+    "slug": "upessc-up-tgt-2026",
+    "publishedDate": "2026-12-12",
+    "modifiedDate": "2026-12-12",
+    "excerpt": "UPESSC UP TGT Exam City Details 2026 – Out — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": "07/2026",
+    "wpCategories": [
+      3
+    ],
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "24 October 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "28 November 2026 (Extended)"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "28 November 2026"
+        ],
+        [
+          "Correction Last Date",
+          "30 November 2026"
+        ],
+        [
+          "Exam Date",
+          "23 – 24 December 2026"
+        ],
+        [
+          "Exam City Details",
+          "12 December 2026 Available Now"
+        ],
+        [
+          "Admit Card",
+          "Before Exam"
+        ],
+        [
+          "Result Date",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General, EWS, OBC",
+          "₹ 1000/-"
+        ],
+        [
+          "For SC, ST",
+          "₹ 500/-"
+        ],
+        [
+          "For PH",
+          "₹ 300/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "21 Years"
+        ],
+        [
+          "Maximum Age",
+          "62 Years For Assistant Teacher (Attached Primary)"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "01 July 2026",
+      "totalVacancies": "17,735 Posts",
+      "vacancyDetails": [
+        [
+          "Assistant Teacher (UP TGT)",
+          "Candidates must have a bachelor’s degree with at least 50% marks, or a qualifying postgraduate degree under the stated conditions, along with a B.Ed. degree from an NCTE-recognized programme. Candidates must also have passed the Teacher Eligibility Test (TET) upper-primary level (Classes 6–8) conducted by the State Government or Government of India."
+        ]
+      ],
+      "eligibility": [
+        "Commercial Cum Ticket Clerk: 10+2 Intermediate Exam From Any Recognized Board in India. General / OBC / EWS : 50% Marks. SC / ST / PH : Pass Only",
+        "Accounts Clerk Cum Typist: 10+2 Intermediate Exam From Any Recognized Board in India. General / OBC / EWS : 50% Marks. SC / ST / PH : Pass Only. Computer Typing English 30 WPM OR Hindi 25 WPM"
+      ],
+      "selectionProcess": [
+        "Written Exam Interview (Viva-Voce) Document Verification"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://apply.upessc.org/",
+        "notificationPdfUrl": "https://upessc.up.gov.in/Notice/47ad-baf9-4893-45ef-1f16.pdf",
+        "admitCardUrl": "https://apply.upessc.org/login",
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://upessc.up.gov.in/",
+        "allCandidates": [
+          {
+            "label": "Download Exam City Details",
+            "url": "https://apply.upessc.org/login",
+            "isPdf": false
+          },
+          {
+            "label": "Apply Online Link",
+            "url": "https://apply.upessc.org/",
+            "isPdf": false
+          },
+          {
+            "label": "Check Date Extend Notice",
+            "url": "https://upessc.up.gov.in/Notice/47ad-baf9-4893-45ef-1f16.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "Check Official Notification",
+            "url": "https://www.upessc.up.gov.in/Notice/5520-7034-4820-d1bb-554c.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "UPESSC Official Website",
+            "url": "https://upessc.up.gov.in/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": "07/2026"
+    },
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-12T17:35:41.398Z",
+    "examYear": "2026",
+    "lifecycleStage": "EXAM_CITY_INTIMATION",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "admit-card",
+    "category": "Admit Card",
+    "breadcrumbName": "Admit Card",
+    "breadcrumbUrl": "admit-card.html",
+    "categoryString": "Admit Card",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+        "sourcePriority": 4
+      },
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": [
+      {
+        "field": "totalVacancies",
+        "primarySource": "sarkariresult-wp-api",
+        "primaryValue": "17,735 Posts",
+        "conflictingSource": "sarkariresult-wp-api",
+        "conflictingValue": "1688 Posts",
+        "resolution": "Prioritized higher-priority/official source"
+      }
+    ]
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "CONFLICT_REVIEW",
+    "sourcePriority": 4,
+    "httpStatus": 200,
+    "officialPortalReachable": true,
+    "authority": {
+      "key": "UPESSC",
+      "name": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
+      "state": "Uttar Pradesh",
+      "url": "https://apply.upessc.org/",
+      "keywords": [
+        "uptet",
+        "up tet",
+        "upessc",
+        "up tgt",
+        "up pgt",
+        "up super tet"
+      ]
+    },
+    "officialUrl": "https://apply.upessc.org/login",
+    "verifiedLinks": {
+      "admitCardUrl": "https://apply.upessc.org/login",
+      "applyUrl": "https://apply.upessc.org/"
+    },
+    "conflicts": [
+      {
+        "field": "totalVacancies",
+        "primarySource": "sarkariresult-wp-api",
+        "primaryValue": "17,735 Posts",
+        "conflictingSource": "sarkariresult-wp-api",
+        "conflictingValue": "1688 Posts",
+        "resolution": "Prioritized higher-priority/official source"
+      }
+    ],
+    "verifiedAt": "2026-12-12T17:36:36.509Z",
+    "reasons": [
+      "Conflicting data reported across sources: totalVacancies(17,735 Posts vs 1688 Posts)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Conflicting data reported across sources: totalVacancies(17,735 Posts vs 1688 Posts)"
+  ]
+}

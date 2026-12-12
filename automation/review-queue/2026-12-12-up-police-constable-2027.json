@@ -1,13 +1,13 @@
 {
-  "detectedAt": "2026-12-12T02:43:06.534Z",
+  "detectedAt": "2026-12-12T17:35:41.398Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
     "officialUrlHint": null,
-    "title": "UP Police Constable Online Form 2026 (2954 Posts) – Start",
+    "title": "UP Police Constable Online Form 2026 (2954 Posts)",
     "slug": "up-police-constable-2027",
-    "publishedDate": "2026-12-11",
-    "modifiedDate": "2026-12-11",
-    "excerpt": "UP Police Constable Online Form 2026 (2954 Posts) – Start — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "publishedDate": "2026-12-12",
+    "modifiedDate": "2026-12-12",
+    "excerpt": "UP Police Constable Online Form 2026 (2954 Posts) — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
     "advtNo": null,
     "wpCategories": [
       5,
@@ -19,7 +19,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-12T02:43:06.534Z",
+    "detectedAt": "2026-12-12T17:35:41.398Z",
     "examYear": "2026",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -64,7 +64,7 @@
       "officialWebsiteUrl": "https://uppbpb.gov.in/"
     },
     "conflicts": [],
-    "verifiedAt": "2026-12-12T02:44:56.538Z",
+    "verifiedAt": "2026-12-12T17:38:14.036Z",
     "reasons": [
       "Secondary discovery item lacks verified official notification/portal deep link"
     ]
