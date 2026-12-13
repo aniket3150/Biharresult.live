@@ -14,7 +14,7 @@
     "All India Jobs"
   ],
   "status": "Applications Open",
-  "lifecycleStatus": "ACTIVE",
+  "lifecycleStatus": "CLOSING_SOON",
   "badge": "Online deadline 20 December",
   "priority": true,
   "publishedDate": "2026-10-22",
@@ -534,5 +534,5 @@
       ]
     }
   ],
-  "contentHash": "4c3e3d7e0aa9903a"
+  "contentHash": "2a76a8eaa7e6cce3"
 }

@@ -18,7 +18,7 @@
   "badge": "Revised Notice",
   "priority": true,
   "publishedDate": "2026-12-04",
-  "updatedDate": "2026-12-12",
+  "updatedDate": "2026-12-13",
   "organization": "Official Authority",
   "shortName": "OFFICIAL",
   "state": "All India",
@@ -69,7 +69,7 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Official Corrigendum / Revised Update (2026-12-12):",
+          "text": "Official Corrigendum / Revised Update (2026-12-13):",
           "bold": true
         },
         {
@@ -92,7 +92,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-12"
+          "text": " 2026-12-13"
         }
       ]
     },
@@ -431,6 +431,22 @@
       "items": [
         [
           {
+            "text": "2026-12-13 — Notification Released:",
+            "bold": true
+          },
+          {
+            "text": " Official corrigendum / revised information verified (Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination). Earlier history preserved. ("
+          },
+          {
+            "text": "Official Source",
+            "href": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf"
+          },
+          {
+            "text": ")"
+          }
+        ],
+        [
+          {
             "text": "2026-12-12 — Notification Released:",
             "bold": true
           },
@@ -535,5 +551,5 @@
       ]
     }
   ],
-  "contentHash": "1cada7bf3502a10e"
+  "contentHash": "f6ea75a35098fa93"
 }

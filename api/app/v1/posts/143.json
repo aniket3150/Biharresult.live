@@ -14,7 +14,7 @@
     "NTA"
   ],
   "status": "Admission Update",
-  "lifecycleStatus": "ACTIVE",
+  "lifecycleStatus": "CLOSING_SOON",
   "badge": "NTA Official Update",
   "priority": true,
   "publishedDate": "2026-11-24",
@@ -713,5 +713,5 @@
       ]
     }
   ],
-  "contentHash": "cb328e430c60801a"
+  "contentHash": "067e2927e1fb1ddf"
 }

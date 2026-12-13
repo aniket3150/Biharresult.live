@@ -5,13 +5,13 @@
       "id": "latest-jobs",
       "name": "Latest Jobs",
       "topic": "latest_jobs",
-      "postCount": 50
+      "postCount": 53
     },
     {
       "id": "latest-results",
       "name": "Latest Results",
       "topic": "latest_results",
-      "postCount": 30
+      "postCount": 32
     },
     {
       "id": "admit-cards",
