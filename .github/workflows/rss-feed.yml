@@ -95,6 +95,12 @@ jobs:
               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
           ]
 
+          now_ist = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5, minutes=30)))
+          cutoff_date = (now_ist - datetime.timedelta(days=2)).strftime("%Y-%m-%d")
+
+          news_count = 0
+          news_fallback = []
+
           for p in posts:
               title = esc(p.get("title", ""))
               rel_url = str(p.get("url", "")).lstrip("/")
@@ -104,8 +110,9 @@ jobs:
               status = p.get("status") or "Latest Update"
               state = p.get("state") or "All India"
               desc = esc(f"{p.get('title', '')} — {status} ({org}, {state}). Check official dates, eligibility, selection process, and direct official links on BiharResult.Live.")
-              pub_date = rfc2822(p.get("lastUpdated") or p.get("date"))
-              iso_date = iso_ist(p.get("lastUpdated") or p.get("date"))
+              date_raw = str(p.get("lastUpdated") or p.get("date") or "")[:10]
+              pub_date = rfc2822(date_raw)
+              iso_date = iso_ist(date_raw)
               img_url = find_banner(rel_url)
               img_len = img_byte_len(img_url)
               rss_lines.extend([
@@ -120,7 +127,7 @@ jobs:
                   f'      <media:content url="{esc(img_url)}" medium="image" type="image/png" width="1200" height="675" />',
                   '    </item>',
               ])
-              news_lines.extend([
+              news_entry = [
                   '  <url>',
                   f'    <loc>{link}</loc>',
                   f'    <lastmod>{iso_date}</lastmod>',
@@ -137,7 +144,17 @@ jobs:
                   f'      <image:title>{title}</image:title>',
                   '    </image:image>',
                   '  </url>',
-              ])
+              ]
+              if len(news_fallback) < 3:
+                  news_fallback.append(news_entry)
+              if re.match(r"^\d{4}-\d{2}-\d{2}$", date_raw) and date_raw >= cutoff_date:
+                  news_lines.extend(news_entry)
+                  news_count += 1
+
+          if news_count == 0:
+              for entry in news_fallback:
+                  news_lines.extend(entry)
+                  news_count += 1
 
           rss_lines.extend(['  </channel>', '</rss>', ''])
           news_lines.extend(['</urlset>', ''])
@@ -145,7 +162,7 @@ jobs:
               f.write("\n".join(rss_lines))
           with open("news-sitemap.xml", "w", encoding="utf-8") as f:
               f.write("\n".join(news_lines))
-          print(f"Generated rss.xml and news-sitemap.xml with {len(posts)} items.")
+          print(f"Generated rss.xml ({len(posts)} items) and news-sitemap.xml ({news_count} fresh 48h items).")
           EOF
 
       - name: Commit rss.xml and news-sitemap.xml if changed

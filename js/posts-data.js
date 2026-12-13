@@ -213,29 +213,6 @@ const postsData = [
     "description": "Link for uploading Documents by the Provisionally Shortlisted Candidates for Interview — Verified IBPS (All India) Notification Released update with important"
   },
   {
-    "id": 244,
-    "title": "Result Status of Online Main Examination for CRP-SPL-XVI",
-    "category": "Result,IBPS,Central Jobs",
-    "status": "Result Declared",
-    "date": "2026-12-12",
-    "lastUpdated": "2026-12-12",
-    "organization": "Institute of Banking Personnel Selection (IBPS)",
-    "shortName": "IBPS",
-    "state": "All India",
-    "url": "posts/results/result-status-of-online-main-examination-for-crp-spl-xvi.html",
-    "officialWebsite": "https://www.ibps.in/",
-    "badge": "Result Out",
-    "priority": true,
-    "keywords": [
-      "Result Status of Online Main Examination for CRP-SPL-XVI",
-      "IBPS 2026",
-      "Result",
-      "All India Govt Exams",
-      "Result Declared"
-    ],
-    "description": "Result Status of Online Main Examination for CRP-SPL-XVI — Verified IBPS (All India) Result Declared update with important dates, eligibility, selection proce"
-  },
-  {
     "id": 242,
     "title": "Raise Objection for Advt No-20/2025 (Dentist) (Letter No. 3885, 3887)",
     "category": "Latest Jobs,BTSC,Bihar",

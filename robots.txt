@@ -4,12 +4,14 @@ Allow: /css/
 Allow: /js/
 Allow: /assets/
 Allow: /posts/
+Allow: /manifest.json
 Allow: /latest-result.html
 Allow: /latest-jobs.html
 Allow: /admit-card.html
 Disallow: /admin/
 Disallow: /private/
-Disallow: /*.json$
+Disallow: /automation/
+Disallow: /scripts/
 Disallow: /search
 Disallow: /*?*utm_
 Disallow: /*?*fbclid=
@@ -17,6 +19,12 @@ Disallow: /*?*gclid=
 Disallow: /temp/
 
 User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-News
+Allow: /
+
+User-agent: Googlebot-Image
 Allow: /
 
 User-agent: Bingbot

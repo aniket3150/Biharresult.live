@@ -48,13 +48,13 @@ LimitRequestBody 1048576
 
   # Cache rules (instant stale-while-revalidate + long cache on versioned assets)
   <FilesMatch "\.html$">
-    Header set Cache-Control "public, max-age=120, s-maxage=300, stale-while-revalidate=600"
+    Header always set Cache-Control "public, max-age=120, s-maxage=300, stale-while-revalidate=600"
   </FilesMatch>
   <FilesMatch "\.xml$">
-    Header set Cache-Control "public, max-age=300, stale-while-revalidate=600"
+    Header always set Cache-Control "public, max-age=300, stale-while-revalidate=600"
   </FilesMatch>
   <FilesMatch "^robots\.txt$">
-    Header set Cache-Control "public, max-age=3600"
+    Header always set Cache-Control "public, max-age=3600"
   </FilesMatch>
   <FilesMatch "\.(css|js)$">
     Header set Cache-Control "public, max-age=2592000, immutable"
@@ -145,6 +145,7 @@ LimitRequestBody 1048576
   RewriteRule ^posts/results/cbse-class-10th-results-2026.*$ /posts/results/cbse-class-10-12-date-sheet-2027.html [L,R=301]
   RewriteRule ^posts/results/bihar-board-class-10th-topper-list-2026.*$ /posts/results/bihar-board-10th-result-2026.html [L,R=301]
   RewriteRule ^posts/jobs/sbi-sco-rajbhasha-adhikari-2026\.html$ /posts/jobs/sbi-sco-rajbhasha-adhikari-recruitment-2026.html [L,R=301]
+  RewriteRule ^posts/results/result-status-of-online-main-examination-for-crp-spl-xvi\.html$ /posts/results/ibps-so-mains-result-2026-scorecard.html [L,R=301]
 
   # 8. Remove trailing slashes (except for directories)
   RewriteCond %{REQUEST_FILENAME} !-d
@@ -181,11 +182,15 @@ LimitRequestBody 1048576
 # Custom Error Pages
 ErrorDocument 404 /404.html
 
-# Set character encoding & MIME types
+# Set character encoding & MIME types (XML sitemaps MUST be application/xml, rss.xml application/rss+xml)
 AddDefaultCharset UTF-8
 AddCharset UTF-8 .html .xml .js .css .json
 AddType application/json .json
-AddType application/rss+xml .xml .rss
+AddType application/xml .xml
+AddType application/rss+xml .rss
+<Files "rss.xml">
+  ForceType application/rss+xml
+</Files>
 AddType text/plain .txt
 AddType application/vnd.android.package-archive .apk
 AddEncoding gzip .gz

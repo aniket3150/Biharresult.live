@@ -370,7 +370,7 @@ export function renderPostHtml(article, candidate, verification) {
 <nav class="main-nav" aria-label="Main navigation">
   <div class="container">
     <ul id="main-menu">
-      <li><a href="../../index.html">Home</a></li>
+      <li><a href="/">Home</a></li>
       <li><a href="../../bihar-updates.html">Bihar Special</a></li>
       <li><a href="../../latest-jobs.html">Latest Jobs</a></li>
       <li><a href="../../latest-result.html">Results</a></li>
@@ -389,7 +389,7 @@ export function renderPostHtml(article, candidate, verification) {
 <main id="main-content" class="container">
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <ol>
-      <li><a href="../../index.html">Home</a></li>
+      <li><a href="/">Home</a></li>
       <li><a href="../../${escapeHtml(breadcrumbUrl)}">${escapeHtml(breadcrumbName)}</a></li>
       <li>${escapeHtml(article.title)}</li>
     </ol>
