@@ -1554,7 +1554,7 @@ const postsData = [
     "category": "Latest Jobs,OFFICIAL",
     "status": "Revised / Notification Released",
     "date": "2026-12-04",
-    "lastUpdated": "2026-12-12",
+    "lastUpdated": "2026-12-13",
     "organization": "Official Authority",
     "shortName": "OFFICIAL",
     "state": "All India",

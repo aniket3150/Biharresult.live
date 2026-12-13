@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T05:55:30.532Z",
+  "updatedAt": "2026-12-13T00:06:19.697Z",
   "items": [
     {
       "pubId": "pub_mxiscpmn_9621650e",
@@ -131,6 +131,17 @@
       "postId": 247,
       "examId": "exam_mxk03uqq_28019714",
       "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxl32nn5_89b4cfd8",
+      "timestamp": "2026-12-13T00:06:19.697Z",
+      "action": "CORRECTED",
+      "postUrl": "posts/jobs/public-notice-corrigendum-to-the-information-bulletin-of-ugc-net-december-2026-e.html",
+      "postId": 177,
+      "examId": "exam_mxiscpmm_8e3771fc",
+      "previousStage": "NOTIFICATION_RELEASED",
       "newStage": "NOTIFICATION_RELEASED",
       "provider": "deterministic-template"
     }

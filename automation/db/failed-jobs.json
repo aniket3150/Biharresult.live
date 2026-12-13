@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T17:35:35.718Z",
+  "updatedAt": "2026-12-13T00:06:00.099Z",
   "items": [
     {
       "jobId": "job_mxis9dyd_47e055e5",
@@ -12,12 +12,12 @@
         "url": "https://bssc.bihar.gov.in/NoticeBoard.htm"
       },
       "error": "fetch failed",
-      "attempts": 4,
+      "attempts": 5,
       "maxAttempts": 5,
-      "status": "PENDING",
+      "status": "EXHAUSTED",
       "createdAt": "2026-12-11T09:28:05.605Z",
-      "lastAttemptAt": "2026-12-12T17:34:06.858Z",
-      "nextRetryAt": "2026-12-12T18:14:06.858Z"
+      "lastAttemptAt": "2026-12-13T00:02:31.906Z",
+      "nextRetryAt": null
     },
     {
       "jobId": "job_mxisa8lz_2907b32a",
@@ -29,12 +29,12 @@
         "url": "https://biharboardonline.bihar.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 4,
+      "attempts": 5,
       "maxAttempts": 5,
-      "status": "PENDING",
+      "status": "EXHAUSTED",
       "createdAt": "2026-12-11T09:28:45.335Z",
-      "lastAttemptAt": "2026-12-12T17:34:45.043Z",
-      "nextRetryAt": "2026-12-12T18:14:45.043Z"
+      "lastAttemptAt": "2026-12-13T00:03:10.013Z",
+      "nextRetryAt": null
     },
     {
       "jobId": "job_mxisbyqc_028aaf58",
@@ -46,12 +46,12 @@
         "url": "https://www.rrbcdg.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 4,
+      "attempts": 5,
       "maxAttempts": 5,
-      "status": "PENDING",
+      "status": "EXHAUSTED",
       "createdAt": "2026-12-11T09:30:05.844Z",
-      "lastAttemptAt": "2026-12-12T17:35:35.718Z",
-      "nextRetryAt": "2026-12-12T18:15:35.718Z"
+      "lastAttemptAt": "2026-12-13T00:03:58.740Z",
+      "nextRetryAt": null
     },
     {
       "jobId": "job_mxk01ao0_d07878f7",
@@ -63,12 +63,12 @@
         "url": "https://joinindianarmy.nic.in/"
       },
       "error": "fetch failed",
-      "attempts": 1,
+      "attempts": 2,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-12T05:53:31.200Z",
-      "lastAttemptAt": "2026-12-12T05:53:31.200Z",
-      "nextRetryAt": "2026-12-12T05:58:31.200Z"
+      "lastAttemptAt": "2026-12-13T00:04:35.083Z",
+      "nextRetryAt": "2026-12-13T00:14:35.083Z"
     },
     {
       "jobId": "job_mxk022wb_f7edc802",
@@ -80,12 +80,12 @@
         "url": "https://www.joinindiannavy.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 1,
+      "attempts": 2,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-12T05:54:07.787Z",
-      "lastAttemptAt": "2026-12-12T05:54:07.787Z",
-      "nextRetryAt": "2026-12-12T05:59:07.787Z"
+      "lastAttemptAt": "2026-12-13T00:05:11.671Z",
+      "nextRetryAt": "2026-12-13T00:15:11.671Z"
     },
     {
       "jobId": "job_mxk02v4h_100ea8e0",
@@ -97,12 +97,12 @@
         "url": "https://upsssc.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 1,
+      "attempts": 2,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-12T05:54:44.369Z",
-      "lastAttemptAt": "2026-12-12T05:54:44.369Z",
-      "nextRetryAt": "2026-12-12T05:59:44.369Z"
+      "lastAttemptAt": "2026-12-13T00:05:48.257Z",
+      "nextRetryAt": "2026-12-13T00:15:48.257Z"
     },
     {
       "jobId": "job_mxk035hq_8e6cca84",
@@ -114,12 +114,29 @@
         "url": "https://rpsc.rajasthan.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 1,
+      "attempts": 2,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-12T05:54:57.806Z",
-      "lastAttemptAt": "2026-12-12T05:54:57.806Z",
-      "nextRetryAt": "2026-12-12T05:59:57.806Z"
+      "lastAttemptAt": "2026-12-13T00:06:00.099Z",
+      "nextRetryAt": "2026-12-13T00:16:00.099Z"
+    },
+    {
+      "jobId": "job_mxl2zvex_e74226a3",
+      "key": "source:ibps-official",
+      "type": "SOURCE_FETCH",
+      "payload": {
+        "key": "source:ibps-official",
+        "sourceId": "ibps-official",
+        "url": "https://www.ibps.in/"
+      },
+      "error": "fetch failed",
+      "attempts": 1,
+      "maxAttempts": 5,
+      "status": "PENDING",
+      "createdAt": "2026-12-13T00:04:09.801Z",
+      "lastAttemptAt": "2026-12-13T00:04:09.801Z",
+      "nextRetryAt": "2026-12-13T00:09:09.801Z"
     }
   ]
 }

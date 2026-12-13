@@ -1,0 +1,76 @@
+{
+  "detectedAt": "2026-12-13T00:04:11.304Z",
+  "candidate": {
+    "sourceUrl": "https://sbi.co.in/documents/77530/57941334/18112026_SCO_11_INT_SCH.pdf/855e83b5-7c8a-3253-7996-57d3085d26e5?t=1795003900788",
+    "officialUrlHint": "https://sbi.co.in/documents/77530/57941334/18112026_SCO_11_INT_SCH.pdf/855e83b5-7c8a-3253-7996-57d3085d26e5?t=1795003900788",
+    "title": "DEPUTY MANAGER (AI SPECIALISTS) - INTERVIEW SCHEDULE",
+    "slug": "deputy-manager-ai-specialists-interview-schedule",
+    "publishedDate": "2026-12-13",
+    "modifiedDate": "2026-12-13",
+    "excerpt": "DEPUTY MANAGER (AI SPECIALISTS) - INTERVIEW SCHEDULE",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "isReplacementPdf": false,
+    "sourceId": "sbi-careers",
+    "sourceName": "SBI Careers Official Portal",
+    "reliability": "primary-official",
+    "sourcePriority": 1,
+    "authorityHint": "SBI",
+    "detectedAt": "2026-12-13T00:04:11.304Z",
+    "examYear": null,
+    "lifecycleStage": "INTERVIEW_UPDATE",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs,Interview",
+    "mergedSources": [
+      {
+        "sourceId": "sbi-careers",
+        "sourceName": "SBI Careers Official Portal",
+        "sourceUrl": "https://sbi.co.in/documents/77530/57941334/18112026_SCO_11_INT_SCH.pdf/855e83b5-7c8a-3253-7996-57d3085d26e5?t=1795003900788",
+        "sourcePriority": 1
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 1,
+    "httpStatus": 404,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "SBI",
+      "name": "State Bank of India (SBI)",
+      "state": "All India",
+      "url": "https://sbi.co.in/web/careers",
+      "keywords": [
+        "sbi",
+        "sbi po",
+        "sbi clerk",
+        "sbi sco",
+        "sbi junior associates",
+        "sbi bank clerk",
+        "state bank of india"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-13T00:06:53.639Z",
+    "reasons": [
+      "Official portal returned HTTP 404"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 404"
+  ]
+}

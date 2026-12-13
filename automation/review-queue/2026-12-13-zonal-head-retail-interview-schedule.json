@@ -1,0 +1,76 @@
+{
+  "detectedAt": "2026-12-13T00:04:11.304Z",
+  "candidate": {
+    "sourceUrl": "https://sbi.co.in/documents/77530/57941334/06112026_SCO_23_INT_SCH_ZH.pdf/8f9a4e60-78d3-597f-7c20-6c2b09db2142?t=1793962103821",
+    "officialUrlHint": "https://sbi.co.in/documents/77530/57941334/06112026_SCO_23_INT_SCH_ZH.pdf/8f9a4e60-78d3-597f-7c20-6c2b09db2142?t=1793962103821",
+    "title": "ZONAL HEAD (RETAIL) – INTERVIEW SCHEDULE",
+    "slug": "zonal-head-retail-interview-schedule",
+    "publishedDate": "2026-12-13",
+    "modifiedDate": "2026-12-13",
+    "excerpt": "ZONAL HEAD (RETAIL) – INTERVIEW SCHEDULE",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "isReplacementPdf": false,
+    "sourceId": "sbi-careers",
+    "sourceName": "SBI Careers Official Portal",
+    "reliability": "primary-official",
+    "sourcePriority": 1,
+    "authorityHint": "SBI",
+    "detectedAt": "2026-12-13T00:04:11.304Z",
+    "examYear": null,
+    "lifecycleStage": "INTERVIEW_UPDATE",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs,Interview",
+    "mergedSources": [
+      {
+        "sourceId": "sbi-careers",
+        "sourceName": "SBI Careers Official Portal",
+        "sourceUrl": "https://sbi.co.in/documents/77530/57941334/06112026_SCO_23_INT_SCH_ZH.pdf/8f9a4e60-78d3-597f-7c20-6c2b09db2142?t=1793962103821",
+        "sourcePriority": 1
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 1,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "SBI",
+      "name": "State Bank of India (SBI)",
+      "state": "All India",
+      "url": "https://sbi.co.in/web/careers",
+      "keywords": [
+        "sbi",
+        "sbi po",
+        "sbi clerk",
+        "sbi sco",
+        "sbi junior associates",
+        "sbi bank clerk",
+        "state bank of india"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-13T00:06:35.548Z",
+    "reasons": [
+      "Official portal unreachable (fetch failed)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (fetch failed)"
+  ]
+}
