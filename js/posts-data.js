@@ -1,5 +1,149 @@
 const postsData = [
   {
+    "id": 182,
+    "title": "CTET Admit Card 2026 OUT (12–13 Dec Exam) — Direct Link 1 & 2 @ ctet.nic.in, Shift Timings & Rules",
+    "category": "Admit Card,CBSE,Teaching,Central Jobs",
+    "status": "Exam Day 2 LIVE • 13 Dec",
+    "date": "2026-12-10",
+    "lastUpdated": "2026-12-13",
+    "organization": "Central Board of Secondary Education (CBSE)",
+    "shortName": "CBSE CTET",
+    "state": "All India",
+    "url": "posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html",
+    "officialWebsite": "https://ctet.nic.in/admit-card-ctet-dec-2026-link1/",
+    "badge": "Exam Day 2 • Link 1 & 2",
+    "priority": true,
+    "pinned": true,
+    "keywords": [
+      "CTET Admit Card 2026",
+      "CTET December 2026 Admit Card Download",
+      "ctet.nic.in Link 1 Link 2",
+      "CTET 12 13 December Shift Timings",
+      "CTET Reporting Time Gate Closing",
+      "CTET Exam Pattern 2026",
+      "CTET Qualifying Marks 90 82",
+      "CBSE CTET 22nd Edition"
+    ],
+    "description": "CTET December 2026 Admit Card OUT at ctet.nic.in (Link 1 & 2). Exam LIVE 12–13 Dec: check shift timings, gate closing, documents, pattern & 90/82 passing marks."
+  },
+  {
+    "id": 206,
+    "title": "NTA UGC NET December 2026 Admit Card OUT — Direct Hall Ticket Link (Exam Starts Tomorrow 14 Dec)",
+    "category": "Admit Card,NTA,UGC NET,Central Jobs",
+    "status": "Admit Card Out • Exam Tomorrow",
+    "date": "2026-12-13",
+    "lastUpdated": "2026-12-13",
+    "organization": "National Testing Agency (NTA)",
+    "shortName": "NTA",
+    "state": "All India",
+    "url": "posts/admit-card/nta-ugc-net-december-2026-admit-card.html",
+    "officialWebsite": "https://ugcnet.nta.nic.in/ugc-net-december-2026-admit-card-released/",
+    "badge": "Exam Starts 14 Dec",
+    "priority": true,
+    "keywords": [
+      "NTA UGC NET December 2026 Admit Card",
+      "UGC NET Hall Ticket Download",
+      "ugcnet.nta.nic.in",
+      "UGC NET 14 Dec Exam Shift Timing",
+      "UGC NET 300 Marks Pattern",
+      "Admit Card"
+    ],
+    "description": "NTA UGC NET December 2026 Final Admit Card OUT at ugcnet.nta.nic.in. CBT starts tomorrow (14–18 & 21 Dec): download hall ticket, check shifts & 300-mark pattern."
+  },
+  {
+    "id": 213,
+    "title": "UPESSC UP PGT Admit Card 2026 OUT (2,607 Posts) — Direct Download @ apply.upessc.org, Exam 15–16 Dec",
+    "category": "Admit Card,UPESSC,Teaching,State Exams",
+    "status": "Final Admit Card Out",
+    "date": "2026-12-13",
+    "lastUpdated": "2026-12-13",
+    "organization": "UP Education Service Selection Commission (UPESSC)",
+    "shortName": "UPESSC",
+    "state": "Uttar Pradesh",
+    "url": "posts/admit-card/upessc-up-pgt-2026-exam-city-admit-card.html",
+    "officialWebsite": "https://apply.upessc.org/",
+    "badge": "Admit Card Out • 15–16 Dec",
+    "priority": true,
+    "keywords": [
+      "UPESSC UP PGT Admit Card 2026",
+      "UP PGT Final Hall Ticket 2026",
+      "apply.upessc.org",
+      "upessc.up.gov.in",
+      "UP PGT 2607 Posts Exam 15 16 Dec",
+      "Admit Card"
+    ],
+    "description": "UPESSC UP PGT (Lecturer) 2026 Final Admit Card OUT on 12 Dec at apply.upessc.org for 2,607 posts (Advt. 06/2026). Check 15–16 Dec shift timings & rules."
+  },
+  {
+    "id": 243,
+    "title": "IBPS RRB PO Prelims Result 2026 OUT (CRP-RRBs-XV Officer Scale-I) — Check Result Status Till 18 Dec @ ibps.in",
+    "category": "Result,IBPS,Banking,Central Jobs",
+    "status": "Result Out • Link Till 18 Dec",
+    "date": "2026-12-13",
+    "lastUpdated": "2026-12-13",
+    "organization": "Institute of Banking Personnel Selection (IBPS)",
+    "shortName": "IBPS",
+    "state": "All India",
+    "url": "posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html",
+    "officialWebsite": "https://www.ibps.in/",
+    "badge": "Result Out • Till 18 Dec",
+    "priority": true,
+    "keywords": [
+      "IBPS RRB PO Prelims Result 2026",
+      "CRP-RRBs-XV Officer Scale-I Result",
+      "ibps.in result status",
+      "IBPS RRB PO Mains 2026",
+      "Result"
+    ],
+    "description": "IBPS RRB PO Prelims Result 2026 (CRP-RRBs-XV Officer Scale-I) declared at ibps.in. Check qualifying status online till 18 December 2026 & Mains roadmap."
+  },
+  {
+    "id": 248,
+    "title": "IBPS SO XVI Interview Call Letter 2026 OUT (CRP-SPL-XVI) — Download Admit Card & Document Checklist @ ibps.in",
+    "category": "Admit Card,IBPS,Banking,Central Jobs",
+    "status": "Interview Call Letter Out",
+    "date": "2026-12-13",
+    "lastUpdated": "2026-12-13",
+    "organization": "Institute of Banking Personnel Selection (IBPS)",
+    "shortName": "IBPS",
+    "state": "All India",
+    "url": "posts/admit-card/ibps-so-xvi-interview-call-letter-2026.html",
+    "officialWebsite": "https://www.ibps.in/",
+    "badge": "Interview Call Letter Out",
+    "priority": true,
+    "keywords": [
+      "IBPS SO XVI Interview Call Letter 2026",
+      "CRP-SPL-XVI Interview Admit Card",
+      "ibps.in SO Interview",
+      "IBPS Specialist Officer Documents",
+      "Admit Card"
+    ],
+    "description": "IBPS SO XVI (CRP-SPL-XVI) Interview Call Letter 2026 released at ibps.in for Mains-qualified Specialist Officer candidates. Download admit card & document checklist."
+  },
+  {
+    "id": 249,
+    "title": "NLC India Executive Recruitment 2026 (Advt. 11/2026) — 145 Posts (E-1 to E-7), Apply Before 19 Dec @ nlcindia.in",
+    "category": "Latest Jobs,Central Jobs,PSU,NLC",
+    "status": "Applications Open • Last Date 19 Dec",
+    "date": "2026-12-13",
+    "lastUpdated": "2026-12-13",
+    "organization": "NLC India Limited (Navratna PSU)",
+    "shortName": "NLC India",
+    "state": "All India",
+    "url": "posts/jobs/nlc-india-executive-recruitment-2026-145-posts.html",
+    "officialWebsite": "https://www.nlcindia.in/",
+    "badge": "145 Posts • Last Date 19 Dec",
+    "priority": true,
+    "keywords": [
+      "NLC India Executive Recruitment 2026",
+      "NLC Advt 11/2026 145 Posts",
+      "nlcindia.in career",
+      "PSU Jobs December 2026",
+      "Latest Jobs"
+    ],
+    "description": "NLC India Limited Executive Recruitment 2026 (Advt. 11/2026) for 145 Posts (E-1 to E-7, ₹50,000–₹2,60,000). Registration closes 19 Dec 5:00 PM at nlcindia.in."
+  },
+  {
     "id": 247,
     "title": "RCF Recruitment of Various Posts Registration From 05-Dec-2026",
     "category": "Latest Jobs,IBPS,Central Jobs",
@@ -90,56 +234,6 @@ const postsData = [
       "Result Declared"
     ],
     "description": "Result Status of Online Main Examination for CRP-SPL-XVI — Verified IBPS (All India) Result Declared update with important dates, eligibility, selection proce"
-  },
-  {
-    "id": 243,
-    "title": "Result Status of Online Preliminary Examination for CRP-RRBs-XV-Officer Scale-I",
-    "category": "Result,IBPS,Central Jobs",
-    "status": "Result Declared",
-    "date": "2026-12-12",
-    "lastUpdated": "2026-12-12",
-    "organization": "Institute of Banking Personnel Selection (IBPS)",
-    "shortName": "IBPS",
-    "state": "All India",
-    "url": "posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html",
-    "officialWebsite": "https://www.ibps.in/",
-    "badge": "Result Out",
-    "priority": true,
-    "keywords": [
-      "Result Status of Online Preliminary Examination for CRP-RRBs-XV-Officer Scale-I",
-      "IBPS 2026",
-      "Result",
-      "All India Govt Exams",
-      "Result Declared"
-    ],
-    "description": "Result Status of Online Preliminary Examination for CRP-RRBs-XV-Officer Scale-I — Verified IBPS (All India) Result Declared update with important dates, eligi"
-  },
-  {
-    "id": 182,
-    "title": "CTET Admit Card 2026 OUT (12–13 Dec Exam) — Direct Link 1 & 2 @ ctet.nic.in, Shift Timings & Rules",
-    "category": "Admit Card,CBSE,Teaching,Central Jobs",
-    "status": "Admit Card Out • Exam LIVE (12–13 Dec)",
-    "date": "2026-12-10",
-    "lastUpdated": "2026-12-12",
-    "organization": "Central Board of Secondary Education (CBSE)",
-    "shortName": "CBSE CTET",
-    "state": "All India",
-    "url": "posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html",
-    "officialWebsite": "https://ctet.nic.in/admit-card-ctet-dec-2026-link1/",
-    "badge": "Exam LIVE • Link 1 & 2",
-    "priority": true,
-    "pinned": true,
-    "keywords": [
-      "CTET Admit Card 2026",
-      "CTET December 2026 Admit Card Download",
-      "ctet.nic.in Link 1 Link 2",
-      "CTET 12 13 December Shift Timings",
-      "CTET Reporting Time Gate Closing",
-      "CTET Exam Pattern 2026",
-      "CTET Qualifying Marks 90 82",
-      "CBSE CTET 22nd Edition"
-    ],
-    "description": "CTET December 2026 Admit Card OUT at ctet.nic.in (Link 1 & 2). Exam LIVE 12–13 Dec: check shift timings, gate closing, documents, pattern & 90/82 passing marks."
   },
   {
     "id": 242,
@@ -764,28 +858,6 @@ const postsData = [
     "description": "UPESSC UP Super TET 2026 (Assistant Teacher Primary, Advt. 05/2026) Provisional Answer Key out for the 3 Dec exam."
   },
   {
-    "id": 213,
-    "title": "UPESSC UP PGT 2026 Exam City Slip Out & Admit Card (12 Dec) — Exam 15–16 Dec",
-    "category": "Admit Card,UPESSC,Teaching",
-    "status": "Admit Card 12 Dec",
-    "date": "2026-12-08",
-    "lastUpdated": "2026-12-08",
-    "organization": "UP Education Service Selection Commission (UPESSC)",
-    "shortName": "UPESSC",
-    "state": "Uttar Pradesh",
-    "url": "posts/admit-card/upessc-up-pgt-2026-exam-city-admit-card.html",
-    "officialWebsite": "https://upessc.up.gov.in/",
-    "badge": "Exam 15–16 Dec",
-    "priority": true,
-    "keywords": [
-      "UPESSC UP PGT Admit Card 2026",
-      "UP PGT Exam City Slip",
-      "upessc.up.gov.in",
-      "Admit Card"
-    ],
-    "description": "UPESSC UP PGT (Lecturer) 2026 (Advt. 06/2026) Exam City Intimation Slip out at upessc.up.gov.in; final Admit Cards release on 12 December 2026 for exams on."
-  },
-  {
     "id": 212,
     "title": "UKSSSC Constable, Fireman, Forest Guard & Jail Warder Recruitment 2026: 1,694 Posts (Apply 8–30 Dec)",
     "category": "Latest Jobs,All India Jobs,Police",
@@ -916,28 +988,6 @@ const postsData = [
       "Result"
     ],
     "description": "IBPS Specialist Officer (SO) Mains Result 2026 (CRP SPL-XVI) declared on 7 December 2026 for the 1 Nov Mains exam."
-  },
-  {
-    "id": 206,
-    "title": "NTA UGC NET December 2026 Admit Card & Exam Schedule (14–18 & 21 Dec)",
-    "category": "Admit Card,NTA,UGC NET",
-    "status": "Admit Card Out",
-    "date": "2026-12-07",
-    "lastUpdated": "2026-12-07",
-    "organization": "National Testing Agency (NTA)",
-    "shortName": "NTA",
-    "state": "All India",
-    "url": "posts/admit-card/nta-ugc-net-december-2026-admit-card.html",
-    "officialWebsite": "https://ugcnet.nta.nic.in/",
-    "badge": "Exam 14–18 & 21 Dec",
-    "priority": true,
-    "keywords": [
-      "UGC NET December 2026 Admit Card",
-      "NTA UGC NET Hall Ticket",
-      "ugcnet.nta.nic.in",
-      "Admit Card"
-    ],
-    "description": "NTA UGC NET December 2026 Admit Card & Exam City Slip update (7 Dec 2026): CBT exams scheduled from 14–18 December and 21 December 2026."
   },
   {
     "id": 205,
