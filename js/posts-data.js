@@ -1,5 +1,52 @@
 const postsData = [
   {
+    "id": 251,
+    "title": "UP Police SI Online Form 2026 (1668 Posts)",
+    "category": "Latest Jobs,UPPBPB,State Exams",
+    "status": "Applications Open",
+    "date": "2026-12-13",
+    "lastUpdated": "2026-12-13",
+    "organization": "Uttar Pradesh Police Recruitment & Promotion Board (UPPBPB)",
+    "shortName": "UPPBPB",
+    "state": "Uttar Pradesh",
+    "url": "posts/jobs/up-police-si-2027.html",
+    "officialWebsite": "https://uppbpb.gov.in/Home/Index",
+    "badge": "Apply Online",
+    "priority": true,
+    "keywords": [
+      "UP Police SI Online Form 2026 (1668 Posts)",
+      "UPPBPB 2026",
+      "Latest Jobs",
+      "Uttar Pradesh Govt Exams",
+      "Application Started",
+      "Advt 25/2026"
+    ],
+    "description": "UP Police SI Online Form 2026 (1668 Posts) — Verified UPPBPB (Uttar Pradesh) Application Started update with important dates, eligibility, selection process, "
+  },
+  {
+    "id": 250,
+    "title": "UP Police Constable Online Form 2026 (2954 Posts)",
+    "category": "Latest Jobs,UPPBPB,State Exams",
+    "status": "Applications Open",
+    "date": "2026-12-13",
+    "lastUpdated": "2026-12-13",
+    "organization": "Uttar Pradesh Police Recruitment & Promotion Board (UPPBPB)",
+    "shortName": "UPPBPB",
+    "state": "Uttar Pradesh",
+    "url": "posts/jobs/up-police-constable-2027.html",
+    "officialWebsite": "https://uppbpb.gov.in/Home/Index",
+    "badge": "Apply Online",
+    "priority": true,
+    "keywords": [
+      "UP Police Constable Online Form 2026 (2954 Posts)",
+      "UPPBPB 2026",
+      "Latest Jobs",
+      "Uttar Pradesh Govt Exams",
+      "Application Started"
+    ],
+    "description": "UP Police Constable Online Form 2026 (2954 Posts) — Verified UPPBPB (Uttar Pradesh) Application Started update with important dates, eligibility, selection pr"
+  },
+  {
     "id": 182,
     "title": "CTET Admit Card 2026 OUT (12–13 Dec Exam) — Direct Link 1 & 2 @ ctet.nic.in, Shift Timings & Rules",
     "category": "Admit Card,CBSE,Teaching,Central Jobs",

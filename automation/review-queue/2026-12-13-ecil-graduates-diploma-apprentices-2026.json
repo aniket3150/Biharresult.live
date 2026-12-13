@@ -1,0 +1,172 @@
+{
+  "detectedAt": "2026-12-13T13:25:28.805Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/ecil-graduates-diploma-apprentices-2026/",
+    "officialUrlHint": "https://www.ecil.co.in/jobs/Advt_12_2026.pdf",
+    "title": "ECIL Graduates / Diploma Apprentices Online Form 2026 – Last Date Today",
+    "slug": "ecil-graduates-diploma-apprentices-2026",
+    "publishedDate": "2026-12-13",
+    "modifiedDate": "2026-12-13",
+    "excerpt": "ECIL Graduates / Diploma Apprentices Online Form 2026 – Last Date Today — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": "12/2026",
+    "wpCategories": [
+      5,
+      7
+    ],
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "24 November 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "13 December 2026"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "13 December 2026"
+        ],
+        [
+          "Document Verification Date",
+          "17 – 19 December 2026"
+        ],
+        [
+          "Offer Letter For Selected Candidates",
+          "23 – 24 December 2026 (By E-mail)"
+        ],
+        [
+          "Apprenticeship Training Start Date",
+          "01 January 2027"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General / OBC / EWS",
+          "₹ 00/-"
+        ],
+        [
+          "For SC / ST",
+          "₹ 00/-"
+        ],
+        [
+          "For PH",
+          "₹ 00/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "N/A"
+        ],
+        [
+          "Maximum Age",
+          "25 Years"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "31 December 2026",
+      "totalVacancies": "242 Posts",
+      "vacancyDetails": [
+        [
+          "Graduates / Diploma Apprentices",
+          "242 posts"
+        ],
+        [
+          "Graduates / Diploma Apprentices",
+          "Candidates must have BE / B.Tech Course in Related Trade / Branches from any recognized University. 3 Years Engineering Diploma."
+        ]
+      ],
+      "eligibility": [
+        "Graduates / Diploma Apprentices: Candidates must have BE / B.Tech Course in Related Trade / Branches from any recognized University. 3 Years Engineering Diploma."
+      ],
+      "selectionProcess": [
+        "Document Verification Merit List"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://ecerecprd01.ecil.gov.in/ecilerec/ereciti#",
+        "notificationPdfUrl": "https://www.ecil.co.in/jobs/Advt_12_2026.pdf",
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://www.ecil.co.in/home",
+        "allCandidates": [
+          {
+            "label": "Apply Online",
+            "url": "https://ecerecprd01.ecil.gov.in/ecilerec/ereciti#",
+            "isPdf": false
+          },
+          {
+            "label": "Apply Online",
+            "url": "https://ecerecprd01.ecil.gov.in/ecilerec/ereciti/reprint",
+            "isPdf": false
+          },
+          {
+            "label": "Check Official Notification",
+            "url": "https://www.ecil.co.in/jobs/Advt_12_2026.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "ECIL Official Website",
+            "url": "https://www.ecil.co.in/home",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": "12/2026"
+    },
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-13T13:25:28.805Z",
+    "examYear": "2026",
+    "lifecycleStage": "APPLICATION_STARTED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/ecil-graduates-diploma-apprentices-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": null,
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-13T13:27:51.785Z",
+    "reasons": [
+      "No official Indian examination authority matched"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "No official Indian examination authority matched"
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-13T00:04:11.304Z",
+  "detectedAt": "2026-12-13T13:23:31.159Z",
   "candidate": {
     "sourceUrl": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_RH.pdf/9b3d472f-1885-0cd4-fd32-7005da82729d?t=1796391966381",
     "officialUrlHint": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_RH.pdf/9b3d472f-1885-0cd4-fd32-7005da82729d?t=1796391966381",
@@ -17,7 +17,7 @@
     "reliability": "primary-official",
     "sourcePriority": 1,
     "authorityHint": "SBI",
-    "detectedAt": "2026-12-13T00:04:11.304Z",
+    "detectedAt": "2026-12-13T13:23:31.159Z",
     "examYear": null,
     "lifecycleStage": "INTERVIEW_UPDATE",
     "isComingSoon": false,
@@ -62,7 +62,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-13T00:06:45.582Z",
+    "verifiedAt": "2026-12-13T13:26:07.013Z",
     "reasons": [
       "Official portal returned HTTP 404"
     ]

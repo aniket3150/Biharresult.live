@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-13T00:04:11.304Z",
+  "detectedAt": "2026-12-13T13:23:31.159Z",
   "candidate": {
     "sourceUrl": "https://sbi.co.in/documents/77530/57941334/01122026_SCO_30_INT_SCH_GM+AI.pdf/49cbfade-c58e-82bf-ada9-9ed6a7ff3675?t=1796104653682",
     "officialUrlHint": "https://sbi.co.in/documents/77530/57941334/01122026_SCO_30_INT_SCH_GM+AI.pdf/49cbfade-c58e-82bf-ada9-9ed6a7ff3675?t=1796104653682",
@@ -17,7 +17,7 @@
     "reliability": "primary-official",
     "sourcePriority": 1,
     "authorityHint": "SBI",
-    "detectedAt": "2026-12-13T00:04:11.304Z",
+    "detectedAt": "2026-12-13T13:23:31.159Z",
     "examYear": null,
     "lifecycleStage": "INTERVIEW_UPDATE",
     "isComingSoon": false,
@@ -62,7 +62,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-13T00:06:30.726Z",
+    "verifiedAt": "2026-12-13T13:25:48.948Z",
     "reasons": [
       "Official portal unreachable (fetch failed)"
     ]

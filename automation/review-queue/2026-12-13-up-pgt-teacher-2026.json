@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-13T00:06:04.482Z",
+  "detectedAt": "2026-12-13T13:25:28.805Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/up-pgt-teacher-2026/",
     "officialUrlHint": null,
@@ -18,7 +18,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-13T00:06:04.482Z",
+    "detectedAt": "2026-12-13T13:25:28.805Z",
     "examYear": "2026",
     "lifecycleStage": "ADMIT_CARD_RELEASED",
     "isComingSoon": false,
@@ -64,7 +64,7 @@
       "officialWebsiteUrl": "https://apply.upessc.org/"
     },
     "conflicts": [],
-    "verifiedAt": "2026-12-13T00:08:31.462Z",
+    "verifiedAt": "2026-12-13T13:28:14.931Z",
     "reasons": [
       "Secondary discovery item lacks verified official notification/portal deep link"
     ]

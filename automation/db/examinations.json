@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T00:06:19.694Z",
+  "updatedAt": "2026-12-13T13:27:49.485Z",
   "items": {
     "exam_mxiscpmm_8e3771fc": {
       "authorityKey": "NTA",
@@ -363,6 +363,80 @@
       ],
       "lastCheckedAt": "2026-12-12T05:55:30.530Z",
       "lastUpdatedAt": "2026-12-12T05:55:30.530Z"
+    },
+    "exam_mxlvpc9y_8f71f502": {
+      "authorityKey": "UPPBPB",
+      "department": "Uttar Pradesh Police Recruitment & Promotion Board (UPPBPB)",
+      "examName": "UP Police Constable Online Form 2026 (2954 Posts)",
+      "normalizedKey": "uppbpb::2954::constable::police::up::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Latest Jobs,UPPBPB,State Exams",
+      "state": "Uttar Pradesh",
+      "lifecycleStage": "APPLICATION_STARTED",
+      "status": "Applications Open",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/up-police-constable-2027.html",
+      "postId": 250,
+      "slug": "up-police-constable-2027",
+      "officialUrls": [
+        "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+        "https://uppbpb.gov.in/Home/Index"
+      ],
+      "firstDetectedAt": "2026-12-13T13:25:28.805Z",
+      "officialReleaseAt": "2026-12-13",
+      "lastSourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxlvpc9y_8f71f502",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "APPLICATION_STARTED",
+          "statusLabel": "Applications Open",
+          "timestamp": "2026-12-13T13:27:47.302Z",
+          "sourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-13T13:27:47.302Z",
+      "lastUpdatedAt": "2026-12-13T13:27:47.302Z"
+    },
+    "exam_mxlvpdyk_23361cb6": {
+      "authorityKey": "UPPBPB",
+      "department": "Uttar Pradesh Police Recruitment & Promotion Board (UPPBPB)",
+      "examName": "UP Police SI Online Form 2026 (1668 Posts)",
+      "normalizedKey": "uppbpb::1668::police::si::up::advt-25-2026::2026",
+      "year": "2026",
+      "advtNo": "25/2026",
+      "category": "Latest Jobs,UPPBPB,State Exams",
+      "state": "Uttar Pradesh",
+      "lifecycleStage": "APPLICATION_STARTED",
+      "status": "Applications Open",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/up-police-si-2027.html",
+      "postId": 251,
+      "slug": "up-police-si-2027",
+      "officialUrls": [
+        "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+        "https://uppbpb.gov.in/Home/Index"
+      ],
+      "firstDetectedAt": "2026-12-13T13:25:28.805Z",
+      "officialReleaseAt": "2026-12-13",
+      "lastSourceUrl": "https://sarkariresult.com.cm/up-police-si-2027/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxlvpdyk_23361cb6",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "APPLICATION_STARTED",
+          "statusLabel": "Applications Open",
+          "timestamp": "2026-12-13T13:27:49.484Z",
+          "sourceUrl": "https://sarkariresult.com.cm/up-police-si-2027/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-13T13:27:49.484Z",
+      "lastUpdatedAt": "2026-12-13T13:27:49.484Z"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T07:15:37.122Z",
+  "updatedAt": "2026-12-13T13:25:41.245Z",
   "items": [
     {
       "jobId": "job_mxis9dyd_47e055e5",
@@ -63,12 +63,12 @@
         "url": "https://joinindianarmy.nic.in/"
       },
       "error": "fetch failed",
-      "attempts": 2,
+      "attempts": 3,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-12T05:53:31.200Z",
-      "lastAttemptAt": "2026-12-13T00:04:35.083Z",
-      "nextRetryAt": "2026-12-13T00:14:35.083Z"
+      "lastAttemptAt": "2026-12-13T13:23:57.902Z",
+      "nextRetryAt": "2026-12-13T13:43:57.902Z"
     },
     {
       "jobId": "job_mxk022wb_f7edc802",
@@ -80,12 +80,12 @@
         "url": "https://www.joinindiannavy.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 2,
+      "attempts": 3,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-12T05:54:07.787Z",
-      "lastAttemptAt": "2026-12-13T00:05:11.671Z",
-      "nextRetryAt": "2026-12-13T00:15:11.671Z"
+      "lastAttemptAt": "2026-12-13T13:24:34.484Z",
+      "nextRetryAt": "2026-12-13T13:44:34.484Z"
     },
     {
       "jobId": "job_mxk02v4h_100ea8e0",
@@ -97,12 +97,12 @@
         "url": "https://upsssc.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 2,
+      "attempts": 3,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-12T05:54:44.369Z",
-      "lastAttemptAt": "2026-12-13T00:05:48.257Z",
-      "nextRetryAt": "2026-12-13T00:15:48.257Z"
+      "lastAttemptAt": "2026-12-13T13:25:11.068Z",
+      "nextRetryAt": "2026-12-13T13:45:11.068Z"
     },
     {
       "jobId": "job_mxk035hq_8e6cca84",
@@ -114,12 +114,12 @@
         "url": "https://rpsc.rajasthan.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 2,
+      "attempts": 3,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-12T05:54:57.806Z",
-      "lastAttemptAt": "2026-12-13T00:06:00.099Z",
-      "nextRetryAt": "2026-12-13T00:16:00.099Z"
+      "lastAttemptAt": "2026-12-13T13:25:24.370Z",
+      "nextRetryAt": "2026-12-13T13:45:24.370Z"
     },
     {
       "jobId": "job_mxl2zvex_e74226a3",
@@ -131,12 +131,12 @@
         "url": "https://www.ibps.in/"
       },
       "error": "fetch failed",
-      "attempts": 1,
+      "attempts": 2,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-13T00:04:09.801Z",
-      "lastAttemptAt": "2026-12-13T00:04:09.801Z",
-      "nextRetryAt": "2026-12-13T00:09:09.801Z"
+      "lastAttemptAt": "2026-12-13T13:23:29.658Z",
+      "nextRetryAt": "2026-12-13T13:33:29.658Z"
     },
     {
       "jobId": "job_mxlicerc_c260a323",
@@ -148,12 +148,12 @@
         "url": "https://bssc.bihar.gov.in/NoticeBoard.htm"
       },
       "error": "fetch failed",
-      "attempts": 1,
+      "attempts": 2,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-13T07:13:48.984Z",
-      "lastAttemptAt": "2026-12-13T07:13:48.984Z",
-      "nextRetryAt": "2026-12-13T07:18:48.984Z"
+      "lastAttemptAt": "2026-12-13T13:21:47.163Z",
+      "nextRetryAt": "2026-12-13T13:31:47.163Z"
     },
     {
       "jobId": "job_mxlid878_ff98fcbf",
@@ -165,12 +165,12 @@
         "url": "https://biharboardonline.bihar.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 1,
+      "attempts": 2,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-13T07:14:27.140Z",
-      "lastAttemptAt": "2026-12-13T07:14:27.140Z",
-      "nextRetryAt": "2026-12-13T07:19:27.140Z"
+      "lastAttemptAt": "2026-12-13T13:22:27.224Z",
+      "nextRetryAt": "2026-12-13T13:32:27.224Z"
     },
     {
       "jobId": "job_mxlie7i0_6458a141",
@@ -182,12 +182,12 @@
         "url": "https://www.rrbcdg.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 1,
+      "attempts": 2,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-13T07:15:12.888Z",
-      "lastAttemptAt": "2026-12-13T07:15:12.888Z",
-      "nextRetryAt": "2026-12-13T07:20:12.888Z"
+      "lastAttemptAt": "2026-12-13T13:23:19.763Z",
+      "nextRetryAt": "2026-12-13T13:33:19.763Z"
     },
     {
       "jobId": "job_mxlieq76_ead2af83",
@@ -201,10 +201,12 @@
       "error": "Skipped per robots.txt: robots.txt fetch error: This operation was aborted",
       "attempts": 1,
       "maxAttempts": 5,
-      "status": "PENDING",
+      "status": "RESOLVED",
       "createdAt": "2026-12-13T07:15:37.122Z",
       "lastAttemptAt": "2026-12-13T07:15:37.122Z",
-      "nextRetryAt": "2026-12-13T07:20:37.122Z"
+      "nextRetryAt": "2026-12-13T07:20:37.122Z",
+      "resolvedAt": "2026-12-13T13:25:41.245Z",
+      "note": "Recovered on 2026-12-13T13:25:41.245Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-13T00:04:11.304Z",
+  "detectedAt": "2026-12-13T13:23:31.159Z",
   "candidate": {
     "sourceUrl": "https://sbi.co.in/webfiles/uploads/files_2627/10/SCO_02_AM_RESULT_10_FORMAT.pdf",
     "officialUrlHint": "https://sbi.co.in/webfiles/uploads/files_2627/10/SCO_02_AM_RESULT_10_FORMAT.pdf",
@@ -24,8 +24,35 @@
       "advtNo": null
     },
     "documentChange": {
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "changeType": "NEW_DOCUMENT",
+      "document": {
+        "docId": "doc_mxlvk0tz_0e0b3dd0",
+        "url": "https://sbi.co.in/webfiles/uploads/files_2627/10/SCO_02_AM_RESULT_10_FORMAT.pdf",
+        "normalizedUrl": "https://sbi.co.in/webfiles/uploads/files_2627/10/sco_02_am_result_10_format.pdf",
+        "examId": null,
+        "sourceId": "sbi-careers",
+        "title": "ASSISTANT MANAGER (LAW)-JMGS-I : LIST OF CANDIDATES PROVISIONALLY SELECTED FOR INTERVIEW",
+        "contentType": "application/pdf",
+        "etag": null,
+        "lastModified": "Tue, 13 Oct 2026 10:25:23 GMT",
+        "contentLength": 139441,
+        "sha256": "d0df992ba29fb9f94b1c98065d658c8bb898c1355ee244976743c36c96a0ae60",
+        "firstSeenAt": "2026-12-13T13:23:39.191Z",
+        "lastCheckedAt": "2026-12-13T13:23:39.191Z",
+        "lastChangedAt": "2026-12-13T13:23:39.191Z",
+        "versionCount": 1,
+        "versions": [
+          {
+            "version": 1,
+            "seenAt": "2026-12-13T13:23:39.191Z",
+            "etag": null,
+            "lastModified": "Tue, 13 Oct 2026 10:25:23 GMT",
+            "contentLength": 139441,
+            "sha256": "d0df992ba29fb9f94b1c98065d658c8bb898c1355ee244976743c36c96a0ae60"
+          }
+        ]
+      }
     },
     "isReplacementPdf": false,
     "sourceId": "sbi-careers",
@@ -33,7 +60,7 @@
     "reliability": "primary-official",
     "sourcePriority": 1,
     "authorityHint": "SBI",
-    "detectedAt": "2026-12-13T00:04:11.304Z",
+    "detectedAt": "2026-12-13T13:23:31.159Z",
     "examYear": null,
     "lifecycleStage": "NOTIFICATION_RELEASED",
     "isComingSoon": false,
@@ -78,7 +105,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-13T00:06:25.881Z",
+    "verifiedAt": "2026-12-13T13:25:45.792Z",
     "reasons": [
       "Official portal returned HTTP 404"
     ]

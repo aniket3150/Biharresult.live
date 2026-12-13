@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T00:04:02.137Z",
+  "updatedAt": "2026-12-13T13:23:39.191Z",
   "items": {
     "https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/important-notice-272026-exploration-excavation-officer-art-culture-dept_bpsc-20261207-k1n7fl.pdf": {
       "docId": "doc_mxis93zx_73e57fc6",
@@ -404,6 +404,33 @@
           "lastModified": "Fri, 16 Oct 2026 12:46:29 GMT",
           "contentLength": 8779761,
           "sha256": null
+        }
+      ]
+    },
+    "https://sbi.co.in/webfiles/uploads/files_2627/10/sco_02_am_result_10_format.pdf": {
+      "docId": "doc_mxlvk0tz_0e0b3dd0",
+      "url": "https://sbi.co.in/webfiles/uploads/files_2627/10/SCO_02_AM_RESULT_10_FORMAT.pdf",
+      "normalizedUrl": "https://sbi.co.in/webfiles/uploads/files_2627/10/sco_02_am_result_10_format.pdf",
+      "examId": null,
+      "sourceId": "sbi-careers",
+      "title": "ASSISTANT MANAGER (LAW)-JMGS-I : LIST OF CANDIDATES PROVISIONALLY SELECTED FOR INTERVIEW",
+      "contentType": "application/pdf",
+      "etag": null,
+      "lastModified": "Tue, 13 Oct 2026 10:25:23 GMT",
+      "contentLength": 139441,
+      "sha256": "d0df992ba29fb9f94b1c98065d658c8bb898c1355ee244976743c36c96a0ae60",
+      "firstSeenAt": "2026-12-13T13:23:39.191Z",
+      "lastCheckedAt": "2026-12-13T13:23:39.191Z",
+      "lastChangedAt": "2026-12-13T13:23:39.191Z",
+      "versionCount": 1,
+      "versions": [
+        {
+          "version": 1,
+          "seenAt": "2026-12-13T13:23:39.191Z",
+          "etag": null,
+          "lastModified": "Tue, 13 Oct 2026 10:25:23 GMT",
+          "contentLength": 139441,
+          "sha256": "d0df992ba29fb9f94b1c98065d658c8bb898c1355ee244976743c36c96a0ae60"
         }
       ]
     }

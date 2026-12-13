@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-13T00:05:49.759Z",
+  "detectedAt": "2026-12-13T13:25:12.570Z",
   "candidate": {
     "sourceUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
     "officialUrlHint": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
@@ -17,7 +17,7 @@
     "reliability": "primary-official",
     "sourcePriority": 1,
     "authorityHint": "UPPSC",
-    "detectedAt": "2026-12-13T00:05:49.759Z",
+    "detectedAt": "2026-12-13T13:25:12.570Z",
     "examYear": null,
     "lifecycleStage": "NOTIFICATION_RELEASED",
     "isComingSoon": false,
@@ -59,7 +59,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-13T00:06:55.926Z",
+    "verifiedAt": "2026-12-13T13:26:17.392Z",
     "reasons": [
       "Official portal returned HTTP 404"
     ]

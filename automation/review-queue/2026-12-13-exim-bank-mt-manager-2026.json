@@ -1,8 +1,8 @@
 {
-  "detectedAt": "2026-12-13T00:06:04.482Z",
+  "detectedAt": "2026-12-13T13:25:28.805Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/exim-bank-mt-manager-2026/",
-    "officialUrlHint": "https://www.eximbankindia.in/sites/default/files/2026-12/Addendum%20%283%29.pdf",
+    "officialUrlHint": null,
     "title": "Exim Bank Management Trainee, Manager Online Form 2026 – Date Extend",
     "slug": "exim-bank-mt-manager-2026",
     "publishedDate": "2026-12-12",
@@ -13,108 +13,13 @@
       5,
       7
     ],
-    "extractedFacts": {
-      "importantDates": [
-        [
-          "Online Apply Start Date",
-          "27 November 2026"
-        ],
-        [
-          "Online Apply Last Date",
-          "20 December 2026 Extended"
-        ],
-        [
-          "Last Date For Fee Payment",
-          "20 December 2026"
-        ],
-        [
-          "Exam Date",
-          "Notify Later"
-        ],
-        [
-          "Admit Card",
-          "Before Exam"
-        ],
-        [
-          "Result Date",
-          "Will Be Updated Here Soon"
-        ]
-      ],
-      "applicationFee": [
-        [
-          "For General/ OBC",
-          "₹ 600/-"
-        ],
-        [
-          "For SC/ ST/ PwBD/ EWS",
-          "₹ 100/-"
-        ],
-        [
-          "Payment Mode",
-          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
-        ]
-      ],
-      "ageLimit": [],
-      "ageAsOn": null,
-      "totalVacancies": "120 Posts",
-      "vacancyDetails": [
-        [
-          "Management Trainee (MT)",
-          "90"
-        ],
-        [
-          "Manager",
-          "30"
-        ],
-        [
-          "Management Trainee (MT)",
-          "Candidates must have secured minimum 60% aggregate marks or equivalent CGPA in Graduation, which should be a full-time course of at least 3 years duration."
-        ]
-      ],
-      "eligibility": [
-        "Management Trainee (MT): Candidates must have secured minimum 60% aggregate marks or equivalent CGPA in Graduation, which should be a full-time course of at least 3 years duration."
-      ],
-      "selectionProcess": [
-        "Written Exam Interview"
-      ],
-      "officialLinks": {
-        "applyUrl": "https://ibpsreg.ibps.in/iebmtmnov26/",
-        "notificationPdfUrl": "https://www.eximbankindia.in/sites/default/files/2026-12/Addendum%20%283%29.pdf",
-        "admitCardUrl": null,
-        "resultUrl": null,
-        "answerKeyUrl": null,
-        "officialWebsiteUrl": "https://www.eximbankindia.in/",
-        "allCandidates": [
-          {
-            "label": "Apply Online Link",
-            "url": "https://ibpsreg.ibps.in/iebmtmnov26/",
-            "isPdf": false
-          },
-          {
-            "label": "Check Date Extend Notice",
-            "url": "https://www.eximbankindia.in/sites/default/files/2026-12/Addendum%20%283%29.pdf",
-            "isPdf": true
-          },
-          {
-            "label": "Download Official Notification",
-            "url": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026.pdf",
-            "isPdf": true
-          },
-          {
-            "label": "Exim Bank Official Website",
-            "url": "https://www.eximbankindia.in/",
-            "isPdf": false
-          }
-        ]
-      },
-      "advtNo": null
-    },
+    "extractedFacts": null,
     "sourceId": "sarkariresult-wp-api",
     "sourceName": "SarkariResult.com.cm Public WP Discovery API",
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-13T00:06:04.482Z",
+    "detectedAt": "2026-12-13T13:25:28.805Z",
     "examYear": "2026",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -139,23 +44,21 @@
     "isComingSoon": false,
     "verificationStatus": "UNVERIFIED",
     "sourcePriority": 4,
-    "httpStatus": 200,
-    "officialPortalReachable": true,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
     "authority": null,
-    "officialUrl": "https://ibpsreg.ibps.in/iebmtmnov26/",
-    "verifiedLinks": {
-      "applyUrl": "https://ibpsreg.ibps.in/iebmtmnov26/"
-    },
+    "officialUrl": null,
+    "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-13T00:08:30.790Z",
+    "verifiedAt": "2026-12-13T13:28:14.311Z",
     "reasons": [
-      "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      "No official Indian examination authority matched"
     ]
   },
   "classification": "NEW",
   "existingPostUrl": null,
   "decision": "NEEDS_REVIEW",
   "reasons": [
-    "Discovered via secondary source without recognized authority directory match (routed for human review)"
+    "No official Indian examination authority matched"
   ]
 }

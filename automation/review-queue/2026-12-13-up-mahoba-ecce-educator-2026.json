@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-13T00:06:04.482Z",
+  "detectedAt": "2026-12-13T13:25:28.805Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/up-mahoba-ecce-educator-2026/",
     "officialUrlHint": null,
@@ -19,7 +19,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-13T00:06:04.482Z",
+    "detectedAt": "2026-12-13T13:25:28.805Z",
     "examYear": "2026",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -56,7 +56,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-13T00:08:30.798Z",
+    "verifiedAt": "2026-12-13T13:28:14.315Z",
     "reasons": [
       "No official Indian examination authority matched"
     ]

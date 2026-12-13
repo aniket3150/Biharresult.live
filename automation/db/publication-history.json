@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T00:06:19.697Z",
+  "updatedAt": "2026-12-13T13:27:49.487Z",
   "items": [
     {
       "pubId": "pub_mxiscpmn_9621650e",
@@ -143,6 +143,28 @@
       "examId": "exam_mxiscpmm_8e3771fc",
       "previousStage": "NOTIFICATION_RELEASED",
       "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxlvpca4_2d953d31",
+      "timestamp": "2026-12-13T13:27:47.308Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/up-police-constable-2027.html",
+      "postId": 250,
+      "examId": "exam_mxlvpc9y_8f71f502",
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxlvpdyn_e11b99e0",
+      "timestamp": "2026-12-13T13:27:49.487Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/up-police-si-2027.html",
+      "postId": 251,
+      "examId": "exam_mxlvpdyk_23361cb6",
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
       "provider": "deterministic-template"
     }
   ]

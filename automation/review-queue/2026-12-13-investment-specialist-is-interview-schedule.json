@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-13T00:04:11.304Z",
+  "detectedAt": "2026-12-13T13:23:31.159Z",
   "candidate": {
     "sourceUrl": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IS.pdf/bf6e5670-0e8b-0bac-074d-c59346695fd4?t=1796391920091",
     "officialUrlHint": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IS.pdf/bf6e5670-0e8b-0bac-074d-c59346695fd4?t=1796391920091",
@@ -17,7 +17,7 @@
     "reliability": "primary-official",
     "sourcePriority": 1,
     "authorityHint": "SBI",
-    "detectedAt": "2026-12-13T00:04:11.304Z",
+    "detectedAt": "2026-12-13T13:23:31.159Z",
     "examYear": null,
     "lifecycleStage": "INTERVIEW_UPDATE",
     "isComingSoon": false,
@@ -42,7 +42,7 @@
     "isComingSoon": false,
     "verificationStatus": "UNVERIFIED",
     "sourcePriority": 1,
-    "httpStatus": 0,
+    "httpStatus": 404,
     "officialPortalReachable": false,
     "authority": {
       "key": "SBI",
@@ -62,15 +62,15 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-13T00:06:38.965Z",
+    "verifiedAt": "2026-12-13T13:25:58.632Z",
     "reasons": [
-      "Official portal unreachable (fetch failed)"
+      "Official portal returned HTTP 404"
     ]
   },
   "classification": "NEW",
   "existingPostUrl": null,
   "decision": "NEEDS_REVIEW",
   "reasons": [
-    "Official portal unreachable (fetch failed)"
+    "Official portal returned HTTP 404"
   ]
 }
