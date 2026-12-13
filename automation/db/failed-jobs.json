@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T00:06:00.099Z",
+  "updatedAt": "2026-12-13T07:15:37.122Z",
   "items": [
     {
       "jobId": "job_mxis9dyd_47e055e5",
@@ -137,6 +137,74 @@
       "createdAt": "2026-12-13T00:04:09.801Z",
       "lastAttemptAt": "2026-12-13T00:04:09.801Z",
       "nextRetryAt": "2026-12-13T00:09:09.801Z"
+    },
+    {
+      "jobId": "job_mxlicerc_c260a323",
+      "key": "source:bssc-notices",
+      "type": "SOURCE_FETCH",
+      "payload": {
+        "key": "source:bssc-notices",
+        "sourceId": "bssc-notices",
+        "url": "https://bssc.bihar.gov.in/NoticeBoard.htm"
+      },
+      "error": "fetch failed",
+      "attempts": 1,
+      "maxAttempts": 5,
+      "status": "PENDING",
+      "createdAt": "2026-12-13T07:13:48.984Z",
+      "lastAttemptAt": "2026-12-13T07:13:48.984Z",
+      "nextRetryAt": "2026-12-13T07:18:48.984Z"
+    },
+    {
+      "jobId": "job_mxlid878_ff98fcbf",
+      "key": "source:bseb-official",
+      "type": "SOURCE_FETCH",
+      "payload": {
+        "key": "source:bseb-official",
+        "sourceId": "bseb-official",
+        "url": "https://biharboardonline.bihar.gov.in/"
+      },
+      "error": "fetch failed",
+      "attempts": 1,
+      "maxAttempts": 5,
+      "status": "PENDING",
+      "createdAt": "2026-12-13T07:14:27.140Z",
+      "lastAttemptAt": "2026-12-13T07:14:27.140Z",
+      "nextRetryAt": "2026-12-13T07:19:27.140Z"
+    },
+    {
+      "jobId": "job_mxlie7i0_6458a141",
+      "key": "source:rrb-cdg-official",
+      "type": "SOURCE_FETCH",
+      "payload": {
+        "key": "source:rrb-cdg-official",
+        "sourceId": "rrb-cdg-official",
+        "url": "https://www.rrbcdg.gov.in/"
+      },
+      "error": "fetch failed",
+      "attempts": 1,
+      "maxAttempts": 5,
+      "status": "PENDING",
+      "createdAt": "2026-12-13T07:15:12.888Z",
+      "lastAttemptAt": "2026-12-13T07:15:12.888Z",
+      "nextRetryAt": "2026-12-13T07:20:12.888Z"
+    },
+    {
+      "jobId": "job_mxlieq76_ead2af83",
+      "key": "source:sarkariresult-wp-api",
+      "type": "SOURCE_FETCH",
+      "payload": {
+        "key": "source:sarkariresult-wp-api",
+        "sourceId": "sarkariresult-wp-api",
+        "url": "https://sarkariresult.com.cm/wp-json/wp/v2/posts?per_page=15&orderby=modified&order=desc&categories=2,3,4,5,6,7,10&_fields=id,date,modified,slug,link,title,categories"
+      },
+      "error": "Skipped per robots.txt: robots.txt fetch error: This operation was aborted",
+      "attempts": 1,
+      "maxAttempts": 5,
+      "status": "PENDING",
+      "createdAt": "2026-12-13T07:15:37.122Z",
+      "lastAttemptAt": "2026-12-13T07:15:37.122Z",
+      "nextRetryAt": "2026-12-13T07:20:37.122Z"
     }
   ]
 }
