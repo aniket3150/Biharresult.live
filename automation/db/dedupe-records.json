@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T13:28:12.153Z",
+  "updatedAt": "2026-12-13T23:02:51.659Z",
   "items": [
     {
       "recordId": "dup_mxisccgz_ce1a2095",
@@ -1197,6 +1197,274 @@
     {
       "recordId": "dup_mxlvpvg9_ddc87649",
       "detectedAt": "2026-12-13T13:28:12.153Z",
+      "incomingTitle": "IBPS SO XVI Interview Letter 2026 – Out",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/ibps-so-xvi-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/results/ibps-so-xvi-2026.html",
+      "matchSignals": [
+        "exact-slug:ibps-so-xvi-2026",
+        "combined-title-similarity:0.67/0.67"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxmg6itk_5ed75a8e",
+      "detectedAt": "2026-12-13T23:01:01.256Z",
+      "incomingTitle": "Important Notice (Updated) regarding Advt No-20/2025 (Dentist) (Letter No. 3885,3887)",
+      "incomingSourceId": "btsc-notices",
+      "incomingSourceUrl": "https://btsc.bihar.gov.in/index.php/node/1245",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "advt-no:20/2025",
+        "combined-title-similarity:0.68/0.67"
+      ],
+      "similarityScore": 0.95,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxmg6itm_ced9270c",
+      "detectedAt": "2026-12-13T23:01:01.258Z",
+      "incomingTitle": "online Counselling Portal of DCECE[PMM]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc4oAjPo6RjLXOzIXlOYKjmacB5MxI6Qc8v3OUE2cfIDZ",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxmg6itn_5f3afc4b",
+      "detectedAt": "2026-12-13T23:01:01.259Z",
+      "incomingTitle": "online Counselling Portal of BCECE[PCM/PCB/PCMB]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc5wulgtLg9pWGm9omP884uPShiS0dtQRvyXb/8/Nx4DK",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxmg6itn_1ed884b8",
+      "detectedAt": "2026-12-13T23:01:01.259Z",
+      "incomingTitle": "online Counselling Portal of BCECE[CBA/MBA/MCA/PCA]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdcxyUH/pwQgFfmwZZGPHvTo7ncObmEq4fTE92BPm3sEfF",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxmg6ito_ee8fa4d1",
+      "detectedAt": "2026-12-13T23:01:01.260Z",
+      "incomingTitle": "online Counselling Portal of ITICAT-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/bihar/applicant/root/home.aspx?enc=89xw0ctRCXfaXHy3CACizBv3STpzp0gmriwwA/xEJOmSIpKXQbSm7LyRPbvqtm5DBPGZoDwrNAaetcdFgBivKg==",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxmg6itp_03aef6b7",
+      "detectedAt": "2026-12-13T23:01:01.261Z",
+      "incomingTitle": "RRB NTPC 10+2 UG Application Status 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "advt-no:07/2026"
+      ],
+      "similarityScore": 0.95,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxmg6itt_47ad787d",
+      "detectedAt": "2026-12-13T23:01:01.265Z",
+      "incomingTitle": "UP Varanasi ECCE Educator Online Form 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/up-varanasi-ecce-educator-form-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "combined-title-similarity:0.67/0.83"
+      ],
+      "similarityScore": 0.75,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxmg6iu1_24d13a99",
+      "detectedAt": "2026-12-13T23:01:01.273Z",
+      "incomingTitle": "Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Conservation)/ Conservation Officer under Art & Culture Dept., Govt. of Bihar. (Advt. No. 27/2026)",
+      "incomingSourceId": "bpsc-notices",
+      "incomingSourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/jobs/bpsc-exploration-excavation-officer-recruitment-2026.html",
+      "matchSignals": [
+        "advt-no:27/2026"
+      ],
+      "similarityScore": 0.95,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxmg6iu4_8a8ea99c",
+      "detectedAt": "2026-12-13T23:01:01.276Z",
+      "incomingTitle": "Final Results : District Statistical Officer/Assistant Director Competitive Examination. (Advt. No. 38/2025)",
+      "incomingSourceId": "bpsc-notices",
+      "incomingSourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Final-Results-382025-District-Statistical-Officer-Assistant-Director_BPSC-20261123-il0j5w.pdf",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/results/final-results-district-statistical-officer-assistant-director-competitive-examin.html",
+      "matchSignals": [
+        "exact-slug:final-results-district-statistical-officer-assistant-director-competitive-examin",
+        "official-url:https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/final-results-382025-district-statistical-officer-assistant-director_bpsc-20261123-il0j5w.pdf",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxmg6iu8_28cf5680",
+      "detectedAt": "2026-12-13T23:01:01.280Z",
+      "incomingTitle": "Results : Prosecution Officer (Preliminary) Competitive Examination. (Advt. No. 13/2026)",
+      "incomingSourceId": "bpsc-notices",
+      "incomingSourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/results/results-prosecution-officer-preliminary-competitive-examination-advt-no-13-2026.html",
+      "matchSignals": [
+        "exact-slug:results-prosecution-officer-preliminary-competitive-examination-advt-no-13-2026",
+        "official-url:https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/results-132026-prosecution-officer-preliminary-examination_bpsc-20261119-d637of.pdf",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxmg6iue_2a0efd6e",
+      "detectedAt": "2026-12-13T23:01:01.286Z",
+      "incomingTitle": "Raise Objection for Advt No-20/2025 (Dentist) (Letter No. 3885, 3887)",
+      "incomingSourceId": "btsc-notices",
+      "incomingSourceUrl": "https://btsc.bihar.gov.in/index.php/node/1246",
+      "matchedExamId": "exam_mxiscsc9_d6690023",
+      "matchedPostUrl": "posts/jobs/raise-objection-for-advt-no-20-2025-dentist-letter-no-3885-3887.html",
+      "matchSignals": [
+        "exact-slug:raise-objection-for-advt-no-20-2025-dentist-letter-no-3885-3887",
+        "advt-no:20/2025",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxmg6iuh_30006670",
+      "detectedAt": "2026-12-13T23:01:01.289Z",
+      "incomingTitle": "online Counselling Portal of DCECE[PM]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc1sjrjFrL0cu3InLn6qCXCuLcNFeQJcZJxvqVjBrkjcw",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/admission/online-counselling-portal-of-dcece-pm-2026.html",
+      "matchSignals": [
+        "exact-slug:online-counselling-portal-of-dcece-pm-2026",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxmg6iuu_c8456798",
+      "detectedAt": "2026-12-13T23:01:01.302Z",
+      "incomingTitle": "RRB NTPC Graduate Level Exam City Details 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
+      "matchSignals": [
+        "exact-slug:rrb-ntpc-graduate-level-06-2026",
+        "advt-no:06/2026"
+      ],
+      "similarityScore": 1,
+      "resolution": "MERGED_UPDATE"
+    },
+    {
+      "recordId": "dup_mxmg8e9m_e3ec204a",
+      "detectedAt": "2026-12-13T23:02:28.667Z",
+      "incomingTitle": "UP Police Constable Online Form 2026 (2954 Posts)",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "matchedExamId": "exam_mxlvpc9y_8f71f502",
+      "matchedPostUrl": "posts/jobs/up-police-constable-2027.html",
+      "matchSignals": [
+        "exact-slug:up-police-constable-2027",
+        "official-url:https://uppbpb.gov.in/filesuploaded/notice/notice_constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxmg8e9q_820561a7",
+      "detectedAt": "2026-12-13T23:02:28.670Z",
+      "incomingTitle": "UP Police SI Online Form 2026 (1668 Posts)",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/up-police-si-2027/",
+      "matchedExamId": "exam_mxlvpdyk_23361cb6",
+      "matchedPostUrl": "posts/jobs/up-police-si-2027.html",
+      "matchSignals": [
+        "exact-slug:up-police-si-2027",
+        "official-url:https://uppbpb.gov.in/filesuploaded/notice/1-%20application%20form%20vigyapti%20dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxmg8g2a_abeb505a",
+      "detectedAt": "2026-12-13T23:02:30.994Z",
+      "incomingTitle": "RBI Bank Officer Grade-A Online Form 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/rbi-officer-grade-a-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/jobs/rbi-officer-grade-a-2026.html",
+      "matchSignals": [
+        "exact-slug:rbi-officer-grade-a-2026",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxmg8g2d_a6d57fc2",
+      "detectedAt": "2026-12-13T23:02:30.997Z",
+      "incomingTitle": "UPTET Exam 2027 Online Form",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/uptet-2027-feb-exam/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/jobs/uptet-2027-feb-exam.html",
+      "matchSignals": [
+        "exact-slug:uptet-2027-feb-exam",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxmg8w0b_03ac9fe2",
+      "detectedAt": "2026-12-13T23:02:51.659Z",
       "incomingTitle": "IBPS SO XVI Interview Letter 2026 – Out",
       "incomingSourceId": "sarkariresult-wp-api",
       "incomingSourceUrl": "https://sarkariresult.com.cm/ibps-so-xvi-2026/",

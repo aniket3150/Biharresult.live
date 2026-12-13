@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-13T13:25:28.805Z",
+  "detectedAt": "2026-12-13T23:00:50.183Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/",
     "officialUrlHint": "https://rrb.indianrailways.gov.in/-/image/1796988633780Notice_regarding_city_intimation_slip_&_helpdesk_link_for_CBT-1_under_CEN-06_2026_(English).pdf/examsDocuments",
@@ -185,7 +185,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-13T13:25:28.805Z",
+    "detectedAt": "2026-12-13T23:00:50.183Z",
     "examYear": "2026",
     "lifecycleStage": "EXAM_CITY_INTIMATION",
     "isComingSoon": false,
@@ -235,7 +235,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-13T13:27:00.910Z",
+    "verifiedAt": "2026-12-13T23:01:44.929Z",
     "reasons": [
       "Official portal unreachable (This operation was aborted)"
     ]

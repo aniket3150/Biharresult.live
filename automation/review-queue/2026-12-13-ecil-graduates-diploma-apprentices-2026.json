@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-13T13:25:28.805Z",
+  "detectedAt": "2026-12-13T23:00:50.183Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/ecil-graduates-diploma-apprentices-2026/",
     "officialUrlHint": "https://www.ecil.co.in/jobs/Advt_12_2026.pdf",
@@ -127,7 +127,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-13T13:25:28.805Z",
+    "detectedAt": "2026-12-13T23:00:50.183Z",
     "examYear": "2026",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -158,7 +158,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-13T13:27:51.785Z",
+    "verifiedAt": "2026-12-13T23:02:30.989Z",
     "reasons": [
       "No official Indian examination authority matched"
     ]

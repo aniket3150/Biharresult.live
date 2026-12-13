@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T13:28:14.931Z",
+  "updatedAt": "2026-12-13T23:02:54.673Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -1140,6 +1140,143 @@
     {
       "verificationId": "ver_mxlvpxlf_bd1faadc",
       "verifiedAt": "2026-12-13T13:28:14.931Z",
+      "candidateTitle": "UP PGT Teacher Admit Card 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-pgt-teacher-2026/",
+      "officialUrl": "https://apply.upessc.org/",
+      "authorityKey": "UPESSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmg7gip_89dee1a0",
+      "verifiedAt": "2026-12-13T23:01:44.929Z",
+      "candidateTitle": "RRB NTPC Graduate Level Exam City Details 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmg8e9g_bfa7a5bf",
+      "verifiedAt": "2026-12-13T23:02:28.660Z",
+      "candidateTitle": "UPESSC UP TGT Exam City Details 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+      "officialUrl": "https://apply.upessc.org/login",
+      "authorityKey": "UPESSC",
+      "verificationStatus": "CONFLICT_REVIEW",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [
+        {
+          "field": "totalVacancies",
+          "primarySource": "sarkariresult-wp-api",
+          "primaryValue": "17,735 Posts",
+          "conflictingSource": "sarkariresult-wp-api",
+          "conflictingValue": "1688 Posts",
+          "resolution": "Prioritized higher-priority/official source"
+        }
+      ],
+      "reasons": [
+        "Conflicting data reported across sources: totalVacancies(17,735 Posts vs 1688 Posts)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmg8g25_f1bbd1fe",
+      "verifiedAt": "2026-12-13T23:02:30.989Z",
+      "candidateTitle": "ECIL Graduates / Diploma Apprentices Online Form 2026 – Last Date Today",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/ecil-graduates-diploma-apprentices-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmg8w06_6c278839",
+      "verifiedAt": "2026-12-13T23:02:51.654Z",
+      "candidateTitle": "Assam Rifles Technical / Tradesman Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/assam-rifles-technical-tradesman-2026/",
+      "officialUrl": null,
+      "authorityKey": "ARMY",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (fetch failed)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmg8xu7_4f0afa39",
+      "verifiedAt": "2026-12-13T23:02:54.031Z",
+      "candidateTitle": "UPPSC Pre Answer Key 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/uppsc-pre-2026/",
+      "officialUrl": null,
+      "authorityKey": "UPPSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 404,
+      "conflicts": [],
+      "reasons": [
+        "Official portal returned HTTP 404"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmg8xud_589bf9a5",
+      "verifiedAt": "2026-12-13T23:02:54.037Z",
+      "candidateTitle": "Exim Bank Management Trainee, Manager Online Form 2026 – Date Extend",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/exim-bank-mt-manager-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmg8xul_ac1f5a34",
+      "verifiedAt": "2026-12-13T23:02:54.045Z",
+      "candidateTitle": "UP Mahoba ECCE Educator Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-mahoba-ecce-educator-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmg8yc1_da65ad3d",
+      "verifiedAt": "2026-12-13T23:02:54.673Z",
       "candidateTitle": "UP PGT Teacher Admit Card 2026",
       "sourceId": "sarkariresult-wp-api",
       "sourceUrl": "https://sarkariresult.com.cm/up-pgt-teacher-2026/",

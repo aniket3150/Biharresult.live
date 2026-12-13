@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-13T13:25:28.805Z",
+  "detectedAt": "2026-12-13T23:00:50.183Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/uppsc-pre-2026/",
     "officialUrlHint": null,
@@ -19,7 +19,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-13T13:25:28.805Z",
+    "detectedAt": "2026-12-13T23:00:50.183Z",
     "examYear": "2026",
     "lifecycleStage": "ANSWER_KEY_RELEASED",
     "isComingSoon": false,
@@ -61,7 +61,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-13T13:28:14.306Z",
+    "verifiedAt": "2026-12-13T23:02:54.031Z",
     "reasons": [
       "Official portal returned HTTP 404"
     ]
