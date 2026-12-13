@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "213",
   "slug": "upessc-up-pgt-2026-exam-city-admit-card",
-  "title": "UPESSC UP PGT 2026 Exam City Slip Out & Admit Card (12 Dec) — Exam 15–16 Dec",
-  "articleTitle": "UPESSC UP PGT 2026 Exam City Slip Out & Admit Card (12 Dec) — Exam 15–16 Dec",
-  "summary": "UPESSC UP PGT (Lecturer) 2026 (Advt. 06/2026) Exam City Intimation Slip out at upessc.up.gov.in; final Admit Cards release on 12 December 2026 for exams on.",
+  "title": "UPESSC UP PGT Admit Card 2026 OUT (2,607 Posts) — Direct Download @ apply.upessc.org, Exam 15–16 Dec",
+  "articleTitle": "UPESSC UP PGT Admit Card 2026 OUT (2,607 Posts, Advt. 06/2026) — Download Hall Ticket for 15–16 Dec Exam",
+  "summary": "UPESSC UP PGT (Pravakta) Admit Card 2026 OUT at upessc.up.gov.in & apply.upessc.org for 2,607 posts (Advt. 06/2026). Check 15–16 Dec shift timings & exam rules.",
   "primaryCategory": "admit-cards",
   "categories": [
     "admit-cards"
@@ -12,46 +12,52 @@
   "tags": [
     "Admit Card",
     "UPESSC",
-    "Teaching"
+    "Teaching",
+    "State Exams"
   ],
-  "status": "Admit Card 12 Dec",
-  "lifecycleStatus": "UPCOMING",
-  "badge": "Exam 15–16 Dec",
+  "status": "Final Admit Card Out",
+  "lifecycleStatus": "ADMIT_CARD_RELEASED",
+  "badge": "Admit Card Out • 15–16 Dec",
   "priority": true,
-  "publishedDate": "2026-12-08",
-  "updatedDate": "2026-12-08",
+  "publishedDate": "2026-12-13",
+  "updatedDate": "2026-12-13",
   "organization": "UP Education Service Selection Commission (UPESSC)",
   "shortName": "UPESSC",
   "state": "Uttar Pradesh",
   "sector": "Teaching",
-  "qualification": "Check Official Notice",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/upessc-up-pgt-2026-exam-city-admit-card.html",
   "relativeUrl": "posts/admit-card/upessc-up-pgt-2026-exam-city-admit-card.html",
-  "officialWebsite": "https://upessc.up.gov.in/",
+  "officialWebsite": "https://apply.upessc.org/",
   "thumbnailUrl": "https://biharresult.live/assets/banners/upessc-up-pgt-2026-admit-card-banner.png",
   "keywords": [
     "UPESSC UP PGT Admit Card 2026",
-    "UP PGT Exam City Slip",
+    "UP PGT Final Hall Ticket 2026",
+    "apply.upessc.org",
     "upessc.up.gov.in",
+    "UP PGT 2607 Posts Exam 15 16 Dec",
     "Admit Card"
   ],
   "sections": [
-    "Exam & Admit Card Schedule (परीक्षा एवं प्रवेश पत्र कार्यक्रम)",
+    "Quick Highlights (मुख्य जानकारी)",
+    "Exam & Admit Card Schedule",
+    "How to Download UPESSC UP PGT Admit Card 2026",
+    "Mandatory Exam-Day Documents & Centre Rules",
+    "Update History & Lifecycle Timeline",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
   ],
   "quickActions": {
-    "downloadUrl": "https://apply.upessc.org/",
-    "downloadLabel": "UPESSC Candidate Portal (City Slip / Admit Card)",
+    "applyUrl": "https://apply.upessc.org/",
+    "applyLabel": "apply.upessc.org",
     "officialUrl": "https://upessc.up.gov.in/",
     "officialLabel": "UPESSC Official Website"
   },
   "links": [
     {
-      "label": "UPESSC Candidate Portal (City Slip / Admit Card)",
-      "action": "Click Here",
+      "label": "apply.upessc.org",
       "url": "https://apply.upessc.org/",
-      "type": "download",
+      "type": "apply",
       "host": "apply.upessc.org"
     },
     {
@@ -60,9 +66,54 @@
       "url": "https://upessc.up.gov.in/",
       "type": "official",
       "host": "upessc.up.gov.in"
+    },
+    {
+      "label": "UP TET 2026 Online Form (Last Date 23 Dec)",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/jobs/up-tet-2026-online-application-form.html",
+      "type": "internal"
+    },
+    {
+      "label": "All Latest Admit Cards 2026",
+      "action": "Click Here",
+      "url": "https://biharresult.live/admit-card.html",
+      "type": "internal"
     }
   ],
   "blocks": [
+    {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "🔴 FINAL ADMIT CARD OUT (Updated 13 December 2026, 4:25 PM IST):",
+          "bold": true
+        },
+        {
+          "text": " UPESSC ने "
+        },
+        {
+          "text": "UP PGT (प्रवक्ता / Lecturer — 2,607 पद, विज्ञापन 06/2026)",
+          "bold": true
+        },
+        {
+          "text": " के अंतिम "
+        },
+        {
+          "text": "Admit Card",
+          "bold": true
+        },
+        {
+          "text": " जारी कर दिए हैं। लिखित परीक्षा "
+        },
+        {
+          "text": "15 और 16 दिसंबर 2026",
+          "bold": true
+        },
+        {
+          "text": " को दो पालियों में आयोजित होगी। नीचे दिए गए OTR पोर्टल लिंक से तुरंत प्रवेश पत्र डाउनलोड करें।"
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "runs": [
@@ -71,14 +122,14 @@
           "bold": true
         },
         {
-          "text": " 2026-12-08 | "
+          "text": " 08 December 2026 | "
         },
         {
           "text": "Updated:",
           "bold": true
         },
         {
-          "text": " 2026-12-08"
+          "text": " 13 December 2026, 4:25 PM IST"
         }
       ]
     },
@@ -86,65 +137,137 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "उत्तर प्रदेश शिक्षा सेवा चयन आयोग (UPESSC)",
+          "text": "The "
+        },
+        {
+          "text": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
           "bold": true
         },
         {
-          "text": " ने "
+          "text": " has officially released the "
         },
         {
-          "text": "UP PGT (प्रवक्ता / Lecturer — विज्ञापन संख्या 06/2026)",
+          "text": "UP PGT (Pravakta / Lecturer) Final Admit Card 2026",
           "bold": true
         },
         {
-          "text": " भर्ती परीक्षा के लिए परीक्षा शहर की सूचना (Exam City Intimation Slip) जारी कर दी है। लिखित परीक्षा "
+          "text": " under "
         },
         {
-          "text": "15 और 16 दिसंबर 2026",
+          "text": "Advertisement No. 06/2026",
           "bold": true
         },
         {
-          "text": " को दो पालियों में आयोजित होगी तथा अंतिम "
+          "text": ". The written examination for "
         },
         {
-          "text": "प्रवेश पत्र (Admit Card) 12 दिसंबर 2026",
+          "text": "2,607 PGT vacancies across 26 subjects",
           "bold": true
         },
         {
-          "text": " से डाउनलोड किए जा सकेंगे।"
+          "text": " will be conducted across Uttar Pradesh on "
+        },
+        {
+          "text": "15 December 2026 (Tuesday)",
+          "bold": true
+        },
+        {
+          "text": " and "
+        },
+        {
+          "text": "16 December 2026 (Wednesday)",
+          "bold": true
+        },
+        {
+          "text": " in two shifts per day."
         }
       ]
     },
     {
-      "type": "notice",
+      "type": "badge",
+      "text": "✅ Final Admit Card OUT (12 Dec) • Exam 15–16 Dec 2026"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Quick Highlights (मुख्य जानकारी)"
+    },
+    {
+      "type": "paragraph",
       "runs": [
         {
-          "text": "शिफ्ट टाइमिंग:",
+          "text": "Commission:",
           "bold": true
         },
         {
-          "text": " Shift 1: "
-        },
+          "text": " UPESSC (Prayagraj, UP)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
         {
-          "text": "09:30 AM – 11:30 AM",
+          "text": "Post & Advt. No.:",
           "bold": true
         },
         {
-          "text": " | Shift 2: "
-        },
+          "text": " UP PGT (Pravakta) — Advt. 06/2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
         {
-          "text": "02:30 PM – 04:30 PM",
+          "text": "Total Vacancies:",
           "bold": true
         },
         {
-          "text": "। अपना जिला देखने और एडमिट कार्ड डाउनलोड करने के लिए OTR ID / Registration Number तैयार रखें।"
+          "text": " 2,607 Posts (26 Subjects)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Admit Card Status:",
+          "bold": true
+        },
+        {
+          "text": " Released 12 December 2026 (LIVE)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Exam Dates:",
+          "bold": true
+        },
+        {
+          "text": " 15 & 16 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Shifts:",
+          "bold": true
+        },
+        {
+          "text": " 09:30–11:30 AM & 02:30–04:30 PM"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Exam & Admit Card Schedule (परीक्षा एवं प्रवेश पत्र कार्यक्रम)"
+      "text": "Exam & Admit Card Schedule"
     },
     {
       "type": "table",
@@ -161,7 +284,7 @@
           {
             "runs": [
               {
-                "text": "Date / तिथि"
+                "text": "Date & Timing"
               }
             ],
             "header": true
@@ -178,7 +301,7 @@
           {
             "runs": [
               {
-                "text": "3 December 2026 (Active Now)"
+                "text": "03 December 2026 (District Info Only)"
               }
             ]
           }
@@ -187,14 +310,14 @@
           {
             "runs": [
               {
-                "text": "Final Admit Card Release Date"
+                "text": "Final Admit Card Released"
               }
             ]
           },
           {
             "runs": [
               {
-                "text": "12 December 2026",
+                "text": "12 December 2026 (LIVE Now)",
                 "bold": true
               }
             ]
@@ -204,7 +327,7 @@
           {
             "runs": [
               {
-                "text": "UP PGT 2026 Exam Dates"
+                "text": "UP PGT 2026 Written Exam Dates"
               }
             ]
           },
@@ -213,9 +336,46 @@
               {
                 "text": "15 & 16 December 2026",
                 "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Shift 1 Timing (Morning)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "09:30 AM – 11:30 AM",
+                "bold": true
               },
               {
-                "text": " (2 Shifts)"
+                "text": " (2 Hours)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Shift 2 Timing (Afternoon)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "02:30 PM – 04:30 PM",
+                "bold": true
+              },
+              {
+                "text": " (2 Hours)"
               }
             ]
           }
@@ -231,9 +391,165 @@
           {
             "runs": [
               {
-                "text": "upessc.up.gov.in / apply.upessc.org"
+                "text": "apply.upessc.org / upessc.up.gov.in"
               }
             ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How to Download UPESSC UP PGT Admit Card 2026"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "Visit "
+          },
+          {
+            "text": "apply.upessc.org",
+            "bold": true,
+            "href": "https://apply.upessc.org/"
+          },
+          {
+            "text": " or "
+          },
+          {
+            "text": "upessc.up.gov.in",
+            "bold": true,
+            "href": "https://upessc.up.gov.in/"
+          },
+          {
+            "text": "."
+          }
+        ],
+        [
+          {
+            "text": "Click on the "
+          },
+          {
+            "text": "UP PGT (Advt. 06/2026) Admit Card Download",
+            "bold": true
+          },
+          {
+            "text": " link."
+          }
+        ],
+        [
+          {
+            "text": "Log in with your "
+          },
+          {
+            "text": "OTR ID / Registration Number",
+            "bold": true
+          },
+          {
+            "text": ", Date of Birth, and verification captcha."
+          }
+        ],
+        [
+          {
+            "text": "Verify your subject code, exam date (15 or 16 Dec), shift timing, and exam centre address, then print 2 clear copies."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Mandatory Exam-Day Documents & Centre Rules"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Printed Final Admit Card",
+            "bold": true
+          },
+          {
+            "text": " (the 3 Dec City Slip is NOT valid for exam hall entry)."
+          }
+        ],
+        [
+          {
+            "text": "One Original Government Photo ID:",
+            "bold": true
+          },
+          {
+            "text": " Aadhaar Card, PAN Card, Voter ID, Passport, or Driving Licence."
+          }
+        ],
+        [
+          {
+            "text": "2 Passport-Size Photographs",
+            "bold": true
+          },
+          {
+            "text": " and a "
+          },
+          {
+            "text": "Blue/Black Ballpoint Pen",
+            "bold": true
+          },
+          {
+            "text": "."
+          }
+        ],
+        [
+          {
+            "text": "Reach the centre at least "
+          },
+          {
+            "text": "60–90 minutes before shift start",
+            "bold": true
+          },
+          {
+            "text": ". Mobile phones, smartwatches, calculators, and notes are strictly prohibited."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Update History & Lifecycle Timeline"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "13 December 2026, 4:25 PM IST — Final Admit Card Live Guide Updated:",
+            "bold": true
+          },
+          {
+            "text": " Upgraded post from City Slip stage to Final Admit Card Released with OTR login steps and exam-day checklist for 15–16 Dec exam."
+          }
+        ],
+        [
+          {
+            "text": "12 December 2026 — Final Admit Card Released:",
+            "bold": true
+          },
+          {
+            "text": " UPESSC activated UP PGT Advt. 06/2026 hall ticket download."
+          }
+        ],
+        [
+          {
+            "text": "08 December 2026 — Initial Post Published:",
+            "bold": true
+          },
+          {
+            "text": " Exam City Intimation Slip (3 Dec) and schedule guide published."
           }
         ]
       ]
@@ -246,40 +562,80 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "When will UPESSC release the UP PGT 2026 final Admit Card?"
+      "text": "Has UPESSC released the UP PGT 2026 Final Admit Card?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "परीक्षा शहर स्लिप जारी हो चुका है तथा अंतिम एडमिट कार्ड "
+          "text": "Yes! UPESSC officially released the final UP PGT (Advt. 06/2026) Admit Card on "
         },
         {
-          "text": "12 दिसंबर 2026",
+          "text": "12 December 2026",
           "bold": true
         },
         {
-          "text": " से upessc.up.gov.in पर डाउनलोड होंगे।"
+          "text": " for exams on 15 and 16 December 2026."
         }
       ]
     },
     {
       "type": "heading",
       "level": 3,
-      "text": "What are the exam dates and shift timings for UP PGT 2026?"
+      "text": "How many posts are covered in UP PGT 2026?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "परीक्षा "
+          "text": "A total of "
         },
         {
-          "text": "15 व 16 दिसंबर 2026",
+          "text": "2,607 Lecturer (PGT) posts",
           "bold": true
         },
         {
-          "text": " को Shift 1 (9:30–11:30 AM) और Shift 2 (2:30–4:30 PM) में होगी।"
+          "text": " across 26 subjects are covered under Advt. 06/2026."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What are the shift timings for UP PGT 2026?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Shift 1 runs from "
+        },
+        {
+          "text": "09:30 AM to 11:30 AM",
+          "bold": true
+        },
+        {
+          "text": " and Shift 2 runs from "
+        },
+        {
+          "text": "02:30 PM to 04:30 PM",
+          "bold": true
+        },
+        {
+          "text": " on 15 and 16 December 2026."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Can I appear with only the Exam City Intimation Slip?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "No. You must carry the printed Final Admit Card with exact centre address and an original photo ID."
         }
       ]
     },
@@ -295,7 +651,7 @@
           {
             "runs": [
               {
-                "text": "UPESSC Candidate Portal (City Slip / Admit Card)"
+                "text": "Download UP PGT Admit Card 2026 (OTR Login)"
               }
             ],
             "header": true
@@ -307,7 +663,7 @@
                 "href": "https://apply.upessc.org/"
               },
               {
-                "text": " OTR Login"
+                "text": " Final Admit Card Live"
               }
             ]
           }
@@ -329,6 +685,42 @@
               }
             ]
           }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "UP TET 2026 Online Form (Last Date 23 Dec)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/jobs/up-tet-2026-online-application-form.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Admit Cards 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admit-card.html"
+              }
+            ]
+          }
         ]
       ],
       "links": true
@@ -341,10 +733,10 @@
           "bold": true
         },
         {
-          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और किसी भी सरकारी संस्था या UPESSC से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव आधिकारिक वेबसाइट से करें।"
+          "text": " BiharResult.Live एक स्वतंत्र सूचना पोर्टल है और UPESSC से संबद्ध नहीं है। कृपया अंतिम पुष्टि सदैव आधिकारिक वेबसाइट upessc.up.gov.in पर करें।"
         }
       ]
     }
   ],
-  "contentHash": "56141efbc24f287c"
+  "contentHash": "598d706d1e05add3"
 }

@@ -92,7 +92,7 @@
     },
     {
       "label": "Home Page",
-      "url": "https://biharresult.live/index.html",
+      "url": "https://biharresult.live/",
       "type": "internal"
     },
     {
@@ -764,7 +764,7 @@
       "runs": [
         {
           "text": "Home Page",
-          "href": "https://biharresult.live/index.html"
+          "href": "https://biharresult.live/"
         },
         {
           "text": " "
@@ -883,5 +883,5 @@
       ]
     }
   ],
-  "contentHash": "a1a65fc6ce2556c9"
+  "contentHash": "1a128d7d96919ab2"
 }

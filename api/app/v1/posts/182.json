@@ -15,12 +15,12 @@
     "Teaching",
     "Central Jobs"
   ],
-  "status": "Admit Card Out • Exam LIVE (12–13 Dec)",
+  "status": "Exam Day 2 LIVE • 13 Dec",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Exam LIVE • Link 1 & 2",
+  "badge": "Exam Day 2 • Link 1 & 2",
   "priority": true,
   "publishedDate": "2026-12-10",
-  "updatedDate": "2026-12-12",
+  "updatedDate": "2026-12-13",
   "organization": "Central Board of Secondary Education (CBSE)",
   "shortName": "CBSE CTET",
   "state": "All India",
@@ -136,7 +136,7 @@
       "type": "notice",
       "runs": [
         {
-          "text": "🔴 LIVE EXAM UPDATE (12 December 2026, 11:10 AM IST):",
+          "text": "🔴 EXAM DAY 2 LIVE (13 December 2026, 4:25 PM IST):",
           "bold": true
         },
         {
@@ -147,42 +147,21 @@
           "bold": true
         },
         {
-          "text": " परीक्षा आज "
+          "text": " की 2-दिवसीय ऑफलाइन OMR परीक्षा आज "
         },
         {
-          "text": "12 दिसंबर (शनिवार)",
+          "text": "13 दिसंबर (रविवार)",
           "bold": true
         },
         {
-          "text": " और कल "
+          "text": " को समाप्त हो रही है। परीक्षा के बाद आधिकारिक "
         },
         {
-          "text": "13 दिसंबर 2026 (रविवार)",
+          "text": "Provisional Answer Key व OMR Response Sheet",
           "bold": true
         },
         {
-          "text": " को देशभर के परीक्षा केंद्रों पर ऑफलाइन OMR मोड में आयोजित हो रही है। जिन अभ्यर्थियों की परीक्षा आज दोपहर (Paper I — 2:30 PM) या कल "
-        },
-        {
-          "text": "13 दिसंबर",
-          "bold": true
-        },
-        {
-          "text": " को है, वे नीचे दिए गए आधिकारिक "
-        },
-        {
-          "text": "Link 1 व Link 2",
-          "bold": true
-        },
-        {
-          "text": " से तुरंत अपना "
-        },
-        {
-          "text": "Final Admit Card PDF",
-          "bold": true
-        },
-        {
-          "text": " डाउनलोड कर लें।"
+          "text": " ctet.nic.in पर जारी होगी—तुरंत अपडेट के लिए इस पेज को बुकमार्क करें।"
         }
       ]
     },
@@ -201,7 +180,7 @@
           "bold": true
         },
         {
-          "text": " 12 December 2026, 11:10 AM IST"
+          "text": " 13 December 2026, 4:25 PM IST"
         }
       ]
     },
@@ -2294,5 +2273,5 @@
       ]
     }
   ],
-  "contentHash": "609c05e8827a1be0"
+  "contentHash": "6851b76766856f5b"
 }
