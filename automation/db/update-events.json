@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T06:32:20.270Z",
+  "updatedAt": "2026-12-14T10:35:43.341Z",
   "items": [
     {
       "eventId": "evt_mxiscexb_26d390af",
@@ -3204,6 +3204,193 @@
             "sourceId": "sarkariresult-wp-api",
             "sourceName": "SarkariResult.com.cm Public WP Discovery API",
             "sourceUrl": "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxn4z4op_6703ae54",
+      "firstDetectedAt": "2026-12-14T10:34:51.247Z",
+      "lastCheckedAt": "2026-12-14T10:35:06.745Z",
+      "officialReleaseAt": "2026-12-14",
+      "examId": "exam_mxn4z4oo_df9eb182",
+      "postUrl": "posts/admit-card/cwc-assistant-manager-junior-executive-2026.html",
+      "title": "CWC Assistant Manager & Junior Executive Admit Card 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/cwc-assistant-manager-junior-executive-2026/",
+      "officialUrl": "https://ibpsreg.ibps.in/cwcaug26/",
+      "previousStatus": null,
+      "newStatus": "Admit Card Released",
+      "previousStage": null,
+      "newStage": "ADMIT_CARD_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "applyUrl": "https://ibpsreg.ibps.in/cwcaug26/"
+        },
+        "sourcePriority": 4
+      }
+    },
+    {
+      "eventId": "evt_mxn4z75s_b672f25e",
+      "firstDetectedAt": "2026-12-14T10:34:51.247Z",
+      "lastCheckedAt": "2026-12-14T10:35:09.952Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Allahabad High Court RO / ARO / CA Answer Key 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/allahabad-high-court-ro-aro-ca-2026/",
+      "officialUrl": "https://examinationservices.nic.in/recsys2026/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFdjoojMEdElwjdIyoUFL7zFG0/iUe3TLUpr8BDubooUX",
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "ANSWER_KEY_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/allahabad-high-court-ro-aro-ca-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxn4zmu6_9dfd77b7",
+      "firstDetectedAt": "2026-12-14T10:34:51.247Z",
+      "lastCheckedAt": "2026-12-14T10:35:30.270Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Assam Rifles Technical / Tradesman Online Form 2026 – Last Date Today",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/assam-rifles-technical-tradesman-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/assam-rifles-technical-tradesman-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxn4zwbv_d92ea5df",
+      "firstDetectedAt": "2026-12-14T10:34:51.247Z",
+      "lastCheckedAt": "2026-12-14T10:35:42.571Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UP Police Constable Online Form 2026 (2954 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "officialUrl": "https://uppbpb.gov.in/",
+      "previousStatus": "Apply Live (11 Dec)",
+      "newStatus": null,
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxn4zwc0_5f72c46e",
+      "firstDetectedAt": "2026-12-14T10:34:51.247Z",
+      "lastCheckedAt": "2026-12-14T10:35:42.576Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "AFCAT 01/2027 Batch Online Form",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/afcat-01-2027-nov26/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official URL domain not on allowlist: https://agnipathvayu.cdac.in/"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/afcat-01-2027-nov26/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxn4zwx9_d05c25db",
+      "firstDetectedAt": "2026-12-14T10:34:51.247Z",
+      "lastCheckedAt": "2026-12-14T10:35:43.341Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UP Police SI Online Form 2026 (1668 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-police-si-2027/",
+      "officialUrl": "https://uppbpb.gov.in/",
+      "previousStatus": "Apply Online",
+      "newStatus": null,
+      "previousStage": "COMING_SOON",
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/up-police-si-2027/",
             "sourcePriority": 4
           }
         ],

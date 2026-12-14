@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T06:32:20.270Z",
+  "updatedAt": "2026-12-14T10:35:43.341Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -1595,6 +1595,100 @@
       "conflicts": [],
       "reasons": [
         "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_mxn4z4ok_bd15c5c4",
+      "verifiedAt": "2026-12-14T10:35:06.740Z",
+      "candidateTitle": "CWC Assistant Manager & Junior Executive Admit Card 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/cwc-assistant-manager-junior-executive-2026/",
+      "officialUrl": "https://ibpsreg.ibps.in/cwcaug26/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxn4z75s_af19f2b3",
+      "verifiedAt": "2026-12-14T10:35:09.952Z",
+      "candidateTitle": "Allahabad High Court RO / ARO / CA Answer Key 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/allahabad-high-court-ro-aro-ca-2026/",
+      "officialUrl": "https://examinationservices.nic.in/recsys2026/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFdjoojMEdElwjdIyoUFL7zFG0/iUe3TLUpr8BDubooUX",
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxn4zmu6_057c6716",
+      "verifiedAt": "2026-12-14T10:35:30.270Z",
+      "candidateTitle": "Assam Rifles Technical / Tradesman Online Form 2026 – Last Date Today",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/assam-rifles-technical-tradesman-2026/",
+      "officialUrl": null,
+      "authorityKey": "ARMY",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (fetch failed)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxn4zwbv_d717ad05",
+      "verifiedAt": "2026-12-14T10:35:42.571Z",
+      "candidateTitle": "UP Police Constable Online Form 2026 (2954 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "officialUrl": "https://uppbpb.gov.in/",
+      "authorityKey": "UPPBPB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ]
+    },
+    {
+      "verificationId": "ver_mxn4zwbz_961369c5",
+      "verifiedAt": "2026-12-14T10:35:42.575Z",
+      "candidateTitle": "AFCAT 01/2027 Batch Online Form",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/afcat-01-2027-nov26/",
+      "officialUrl": null,
+      "authorityKey": "IAF",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official URL domain not on allowlist: https://agnipathvayu.cdac.in/"
+      ]
+    },
+    {
+      "verificationId": "ver_mxn4zwx9_e45dfa96",
+      "verifiedAt": "2026-12-14T10:35:43.341Z",
+      "candidateTitle": "UP Police SI Online Form 2026 (1668 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-police-si-2027/",
+      "officialUrl": "https://uppbpb.gov.in/",
+      "authorityKey": "UPPBPB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
       ]
     }
   ]

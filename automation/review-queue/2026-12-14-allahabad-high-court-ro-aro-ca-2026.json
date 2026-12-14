@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-14T06:28:51.589Z",
+  "detectedAt": "2026-12-14T10:34:51.247Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/allahabad-high-court-ro-aro-ca-2026/",
     "officialUrlHint": "https://www.allahabadhighcourt.in/event/event_27869_14-12-2026.pdf",
@@ -170,7 +170,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-14T06:28:51.589Z",
+    "detectedAt": "2026-12-14T10:34:51.247Z",
     "examYear": "2026",
     "lifecycleStage": "ANSWER_KEY_RELEASED",
     "isComingSoon": false,
@@ -203,7 +203,7 @@
       "applyUrl": "https://examinationservices.nic.in/recsys2026/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFdjoojMEdElwjdIyoUFL7zFG0/iUe3TLUpr8BDubooUX"
     },
     "conflicts": [],
-    "verifiedAt": "2026-12-14T06:29:41.768Z",
+    "verifiedAt": "2026-12-14T10:35:09.952Z",
     "reasons": [
       "Discovered via secondary source without recognized authority directory match (routed for human review)"
     ]

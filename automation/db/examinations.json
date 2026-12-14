@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T06:31:13.901Z",
+  "updatedAt": "2026-12-14T10:35:06.744Z",
   "items": {
     "exam_mxiscpmm_8e3771fc": {
       "authorityKey": "NTA",
@@ -512,6 +512,42 @@
       "firstDetectedAt": "2026-12-14T06:31:13.901Z",
       "lastCheckedAt": "2026-12-14T06:31:13.901Z",
       "lastUpdatedAt": "2026-12-14T06:31:13.901Z"
+    },
+    "exam_mxn4z4oo_df9eb182": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "CWC Assistant Manager & Junior Executive Admit Card 2026",
+      "normalizedKey": "ibps::assistant::cwc::executive::junior::manager::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Admit Card,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "ADMIT_CARD_RELEASED",
+      "status": "Admit Card Released",
+      "isComingSoon": false,
+      "postUrl": "posts/admit-card/cwc-assistant-manager-junior-executive-2026.html",
+      "postId": 255,
+      "slug": "cwc-assistant-manager-junior-executive-2026",
+      "officialUrls": [
+        "https://ibpsreg.ibps.in/cwcaug26/"
+      ],
+      "firstDetectedAt": "2026-12-14T10:34:51.247Z",
+      "officialReleaseAt": "2026-12-14",
+      "lastSourceUrl": "https://sarkariresult.com.cm/cwc-assistant-manager-junior-executive-2026/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxn4z4oo_df9eb182",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "ADMIT_CARD_RELEASED",
+          "statusLabel": "Admit Card Released",
+          "timestamp": "2026-12-14T10:35:06.744Z",
+          "sourceUrl": "https://sarkariresult.com.cm/cwc-assistant-manager-junior-executive-2026/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-14T10:35:06.744Z",
+      "lastUpdatedAt": "2026-12-14T10:35:06.744Z"
     }
   }
 }

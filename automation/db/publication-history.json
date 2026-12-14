@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T06:31:13.904Z",
+  "updatedAt": "2026-12-14T10:35:06.746Z",
   "items": [
     {
       "pubId": "pub_mxiscpmn_9621650e",
@@ -197,6 +197,17 @@
       "postId": 114,
       "examId": "exam_mxmw9hwt_a578df9c",
       "previousStage": "ADMIT_CARD_RELEASED",
+      "newStage": "ADMIT_CARD_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxn4z4oq_9db1c831",
+      "timestamp": "2026-12-14T10:35:06.746Z",
+      "action": "CREATED",
+      "postUrl": "posts/admit-card/cwc-assistant-manager-junior-executive-2026.html",
+      "postId": 255,
+      "examId": "exam_mxn4z4oo_df9eb182",
+      "previousStage": null,
       "newStage": "ADMIT_CARD_RELEASED",
       "provider": "deterministic-template"
     }
