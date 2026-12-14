@@ -428,6 +428,17 @@ ${renderImportantLinksRowsHtml(importantLinksRows)}
     </section>
     <div class="disclaimer-box">BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources.</div>
   </article>
+  <section class="section-card related-updates" data-related-updates="true" aria-label="Related Verified Updates">
+    <h2>Explore More Verified Exam &amp; Job Updates</h2>
+    <ul class="updates-list">
+      <li><a href="../../${escapeHtml(breadcrumbUrl)}">All ${escapeHtml(breadcrumbName)} Updates 2026–27</a></li>
+      <li><a href="../../latest-jobs.html">Latest Government Jobs &amp; New Vacancies 2026–27</a></li>
+      <li><a href="../../admit-card.html">Latest Admit Cards &amp; Exam Date Notices</a></li>
+      <li><a href="../../latest-result.html">Latest Sarkari Results &amp; Merit Lists</a></li>
+      <li><a href="../../answer-key.html">Official Answer Keys &amp; Objection Windows</a></li>
+      <li><a href="../../bihar-updates.html">Bihar Special Hub (BPSC, BSSC, BTSC, BSEB &amp; Universities)</a></li>
+    </ul>
+  </section>
 </main>
 <footer>
   <div class="container footer-grid">

@@ -34,15 +34,27 @@ export function extractExamCodes(text) {
   return new Set(tokens.filter((t) => DISTINCT_EXAM_CODES.includes(t)));
 }
 
+const MONTH_AND_DATE_WORDS = new Set([
+  "jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "sept", "oct", "nov", "dec",
+  "january", "february", "march", "april", "june", "july", "august", "september", "october", "november", "december",
+  "till", "last", "start", "starts", "started", "open", "opens", "closes", "closed", "extended", "today", "tomorrow", "live", "direct", "sub", "inspector"
+]);
+
 export function extractCoreExamTokens(text) {
   return new Set(
     String(text || "")
       .toLowerCase()
-      .replace(/\b20[2-3]\d\b/g, " ")
+      .replace(/(\d),(\d)/g, "$1$2")
+      .replace(/\b20[2-3]\d(?:[–-]\d{2})?\b/g, " ")
       .replace(/\badvt\.?\s*(?:no\.?)?\s*[0-9a-z/-]+/gi, " ")
       .replace(/[^a-z0-9\s]/g, " ")
       .split(/\s+/)
-      .filter((w) => w.length > 1 && !STAGE_AND_GENERIC_WORDS.has(w))
+      .filter((w) => {
+        if (w.length <= 1) return false;
+        if (STAGE_AND_GENERIC_WORDS.has(w) || MONTH_AND_DATE_WORDS.has(w)) return false;
+        if (/^\d{1,2}$/.test(w)) return false; // drop calendar day numbers like 10, 11, 27
+        return true;
+      })
   );
 }
 
@@ -84,9 +96,29 @@ function hasConflictingAdvtNos(advtA, advtB) {
   return String(advtA).trim().toUpperCase() !== String(advtB).trim().toUpperCase();
 }
 
-function hasConflictingYears(yearA, yearB) {
+function extractAllYears(text) {
+  const s = String(text || "");
+  const out = new Set();
+  for (const m of s.matchAll(/\b(20[2-3]\d)\b/g)) out.add(Number(m[1]));
+  // Handle spans like 2026-27 or 2026–27
+  for (const m of s.matchAll(/\b(20[2-3]\d)[–-](\d{2})\b/g)) {
+    const start = Number(m[1]);
+    const end = Number(String(start).slice(0, 2) + m[2]);
+    if (end === start + 1) out.add(end);
+  }
+  return out;
+}
+
+function hasConflictingYears(yearA, yearB, titleA = "", titleB = "") {
   if (!yearA || !yearB) return false;
-  return String(yearA) !== String(yearB);
+  const yA = Number(yearA);
+  const yB = Number(yearB);
+  if (yA === yB) return false;
+  const setA = extractAllYears(`${yearA} ${titleA}`);
+  const setB = extractAllYears(`${yearB} ${titleB}`);
+  // If both share any year (e.g. "2026–27" matches "2026" or "2027"), no conflict
+  for (const y of setA) if (setB.has(y)) return false;
+  return true;
 }
 
 function hasConflictingExamCodes(titleA, titleB) {
@@ -119,10 +151,17 @@ function scoreMatch(candidate, target) {
     return { matched: false, score: 0, signals: ["conflicting-exam-codes"] };
   }
 
-  // Never merge different recruitment years unless same exact advtNo
+  // Never merge different recruitment years unless same exact advtNo, overlapping cycle (2026–27), or identical adjacent-year recruitment
   const candYear = candidate.examYear || extractExamYear(candidate.title);
   const targetYear = target.examYear || extractExamYear(target.title);
-  if (hasConflictingYears(candYear, targetYear) && !(candAdvt && targetAdvt && candAdvt === targetAdvt)) {
+  const preCoreSim = coreExamSimilarity(candidate.title, target.title);
+  const adjacentSameExam =
+    candYear && targetYear && Math.abs(Number(candYear) - Number(targetYear)) === 1 && preCoreSim >= 0.8;
+  if (
+    hasConflictingYears(candYear, targetYear, candidate.title, target.title) &&
+    !(candAdvt && targetAdvt && candAdvt === targetAdvt) &&
+    !adjacentSameExam
+  ) {
     return { matched: false, score: 0, signals: ["conflicting-year"] };
   }
 
