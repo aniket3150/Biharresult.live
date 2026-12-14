@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T06:28:47.144Z",
+  "updatedAt": "2026-12-14T10:34:47.463Z",
   "items": [
     {
       "jobId": "job_mxis9dyd_47e055e5",
@@ -148,12 +148,12 @@
         "url": "https://bssc.bihar.gov.in/NoticeBoard.htm"
       },
       "error": "fetch failed",
-      "attempts": 4,
+      "attempts": 5,
       "maxAttempts": 5,
-      "status": "PENDING",
+      "status": "EXHAUSTED",
       "createdAt": "2026-12-13T07:13:48.984Z",
-      "lastAttemptAt": "2026-12-14T06:25:05.899Z",
-      "nextRetryAt": "2026-12-14T07:05:05.899Z"
+      "lastAttemptAt": "2026-12-14T10:33:18.642Z",
+      "nextRetryAt": null
     },
     {
       "jobId": "job_mxlid878_ff98fcbf",
@@ -165,12 +165,12 @@
         "url": "https://biharboardonline.bihar.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 4,
+      "attempts": 5,
       "maxAttempts": 5,
-      "status": "PENDING",
+      "status": "EXHAUSTED",
       "createdAt": "2026-12-13T07:14:27.140Z",
-      "lastAttemptAt": "2026-12-14T06:25:44.129Z",
-      "nextRetryAt": "2026-12-14T07:05:44.129Z"
+      "lastAttemptAt": "2026-12-14T10:33:56.915Z",
+      "nextRetryAt": null
     },
     {
       "jobId": "job_mxlie7i0_6458a141",
@@ -182,12 +182,12 @@
         "url": "https://www.rrbcdg.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 4,
+      "attempts": 5,
       "maxAttempts": 5,
-      "status": "PENDING",
+      "status": "EXHAUSTED",
       "createdAt": "2026-12-13T07:15:12.888Z",
-      "lastAttemptAt": "2026-12-14T06:26:38.523Z",
-      "nextRetryAt": "2026-12-14T07:06:38.523Z"
+      "lastAttemptAt": "2026-12-14T10:34:47.463Z",
+      "nextRetryAt": null
     },
     {
       "jobId": "job_mxlieq76_ead2af83",
@@ -218,12 +218,12 @@
         "url": "https://bpssc.bihar.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 1,
+      "attempts": 2,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-14T06:25:53.762Z",
-      "lastAttemptAt": "2026-12-14T06:25:53.762Z",
-      "nextRetryAt": "2026-12-14T06:30:53.762Z"
+      "lastAttemptAt": "2026-12-14T10:34:04.681Z",
+      "nextRetryAt": "2026-12-14T10:44:04.681Z"
     }
   ]
 }
