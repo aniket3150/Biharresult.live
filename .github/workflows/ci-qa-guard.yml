@@ -1,0 +1,40 @@
+name: CI Pre-Deploy QA, SEO & Security Guard
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  qa-seo-security:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Syntax check frontend & automation scripts
+        run: |
+          node --check js/main.js
+          node --check js/posts-data.js
+          node --check js/latest-updates-manual.js
+          node --check analytics.js
+          node --check scripts/publish-post.mjs
+          node --check scripts/seo-health-report.mjs
+          node --check automation/lib/qa.mjs
+
+      - name: Run full sitewide QA (links, JSON-LD, sitemaps, .htaccess collisions, mojibake, secrets)
+        run: node automation/lib/qa.mjs
+
+      - name: Run strict continuous SEO health audit
+        run: node scripts/seo-health-report.mjs --strict

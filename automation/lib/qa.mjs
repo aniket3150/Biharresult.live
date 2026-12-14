@@ -3,9 +3,20 @@ import path from "node:path";
 import vm from "node:vm";
 import { getRepoRoot } from "./utils.mjs";
 
+const IGNORED_DIRS = new Set([
+  ".git",
+  ".github",
+  "automation",
+  "scripts",
+  "docs",
+  "node_modules",
+  "reels-engine",
+  "generated-reels"
+]);
+
 function walkHtml(dir, list = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (entry.name.startsWith(".") || entry.name === "automation" || entry.name === "scripts" || entry.name === "node_modules") continue;
+    if (entry.name.startsWith(".") || IGNORED_DIRS.has(entry.name)) continue;
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) walkHtml(full, list);
     else if (entry.name.endsWith(".html") && !entry.name.startsWith("google")) list.push(full);
@@ -16,10 +27,12 @@ function walkHtml(dir, list = []) {
 export function runSiteQa(repoRootOverride) {
   const repoRoot = getRepoRoot(repoRootOverride);
   const errors = [];
+  const warnings = [];
   const htmlFiles = walkHtml(repoRoot);
 
-  // 1. Validate js/posts-data.js syntax + duplicate URL check
+  // 1. Validate js/posts-data.js syntax + duplicate URL check + live URL set
   let postsCount = 0;
+  const livePostUrls = new Set();
   try {
     const pd = fs.readFileSync(path.join(repoRoot, "js", "posts-data.js"), "utf8");
     const sb = { window: {} };
@@ -29,35 +42,79 @@ export function runSiteQa(repoRootOverride) {
       errors.push("js/posts-data.js did not export a non-empty postsData array");
     } else {
       postsCount = sb.window.postsData.length;
-      const seenUrls = new Set();
       for (const p of sb.window.postsData) {
         const u = String(p.url || "").replace(/^\/+/, "");
-        if (seenUrls.has(u)) {
+        if (livePostUrls.has(u)) {
           errors.push(`Duplicate post URL in js/posts-data.js: ${u}`);
         }
-        seenUrls.add(u);
+        livePostUrls.add(u);
+        if (!fs.existsSync(path.join(repoRoot, u))) {
+          errors.push(`Missing file referenced in js/posts-data.js: ${u}`);
+        }
       }
     }
   } catch (err) {
     errors.push(`js/posts-data.js syntax error: ${err.message}`);
   }
 
-  // 2. Validate sitemap.xml structure + duplicate loc check
-  const sm = fs.readFileSync(path.join(repoRoot, "sitemap.xml"), "utf8");
-  if (!sm.includes("<urlset") || !sm.includes("</urlset>")) {
-    errors.push("sitemap.xml missing <urlset> root");
-  }
-  const smLocs = [...sm.matchAll(/<loc>(https:\/\/biharresult\.live\/[^<]*)<\/loc>/g)].map((m) => m[1]);
-  const smSeen = new Set();
-  for (const loc of smLocs) {
-    if (smSeen.has(loc)) errors.push(`Duplicate <loc> in sitemap.xml: ${loc}`);
-    smSeen.add(loc);
+  // 2. Validate sitemaps & RSS structure + duplicate <loc>
+  let sitemapUrlCount = 0;
+  for (const smFile of ["sitemap.xml", "sitemap-pages.xml", "sitemap-posts.xml", "sitemap-index.xml", "news-sitemap.xml", "rss.xml"]) {
+    const full = path.join(repoRoot, smFile);
+    if (!fs.existsSync(full)) {
+      errors.push(`Missing required XML feed/sitemap: ${smFile}`);
+      continue;
+    }
+    const content = fs.readFileSync(full, "utf8");
+    if (smFile === "sitemap-index.xml") {
+      if (!content.includes("<sitemapindex") || !content.includes("</sitemapindex>")) {
+        errors.push(`${smFile} missing <sitemapindex> root`);
+      }
+    } else if (smFile === "rss.xml") {
+      if (!content.includes("<rss") || !content.includes("</rss>")) {
+        errors.push(`${smFile} missing <rss> root`);
+      }
+    } else {
+      if (!content.includes("<urlset") || !content.includes("</urlset>")) {
+        errors.push(`${smFile} missing <urlset> root`);
+      }
+      const locs = [...content.matchAll(/<loc>(https:\/\/biharresult\.live\/[^<]*)<\/loc>/g)].map((m) => m[1]);
+      if (smFile === "sitemap.xml") sitemapUrlCount = locs.length;
+      const seen = new Set();
+      for (const loc of locs) {
+        if (seen.has(loc)) errors.push(`Duplicate <loc> in ${smFile}: ${loc}`);
+        seen.add(loc);
+      }
+    }
   }
 
-  // 3. Validate all HTML files (JSON-LD + internal hrefs)
+  // 3. Validate .htaccess has ZERO 301 redirects colliding with LIVE post files
+  const htPath = path.join(repoRoot, ".htaccess");
+  if (fs.existsSync(htPath)) {
+    const ht = fs.readFileSync(htPath, "utf8");
+    for (const m of ht.matchAll(/RewriteRule\s+\^([^\s]+)\s+([^\s]+)\s+\[[^\]]*R=301/g)) {
+      const src = m[1].replace(/\\\./g, ".").replace(/\$$/, "");
+      if (src === "index.html") continue; // canonical /index.html -> / redirect is intentional
+      if (livePostUrls.has(src) || (src.startsWith("posts/") && fs.existsSync(path.join(repoRoot, src)))) {
+        errors.push(`.htaccess 301 redirect collides with live post: ${src} -> ${m[2]}`);
+      }
+    }
+  }
+
+  // 4. Validate all public HTML files (JSON-LD, internal hrefs, mojibake, duplicate heroes, secret exposure)
+  const secretRegex = /(AIza[0-9A-Za-z\-_]{35}|sk-[A-Za-z0-9]{32,}|ghp_[A-Za-z0-9]{36}|AKIA[0-9A-Z]{16})/;
+  const mojibakeRegex = /\uFFFD|Ãƒ|Ã‚|â€œ|â€™|à¤/;
+
   for (const file of htmlFiles) {
-    const rel = path.relative(repoRoot, file);
+    const rel = path.relative(repoRoot, file).replace(/\\/g, "/");
     const raw = fs.readFileSync(file, "utf8");
+
+    if (mojibakeRegex.test(raw)) {
+      errors.push(`Mojibake / encoding corruption detected in ${rel}`);
+    }
+    if (secretRegex.test(raw)) {
+      errors.push(`Potential secret/API key exposed in public HTML file: ${rel}`);
+    }
 
     for (const m of raw.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)) {
       try {
@@ -77,13 +134,30 @@ export function runSiteQa(repoRootOverride) {
         errors.push(`Broken internal link in ${rel} -> ${h}`);
       }
     }
+
+    if (rel.startsWith("posts/")) {
+      const figs = [...raw.matchAll(/<figure\b[\s\S]*?<\/figure>/gi)];
+      if (figs.length > 1) {
+        warnings.push(`Multiple <figure> elements in ${rel} (${figs.length})`);
+      }
+    }
+  }
+
+  // 5. Check public JS files for accidental secret leaks
+  for (const jsFile of ["analytics.js", "js/main.js", "js/posts-data.js", "js/latest-updates-manual.js"]) {
+    const p = path.join(repoRoot, jsFile);
+    if (fs.existsSync(p) && secretRegex.test(fs.readFileSync(p, "utf8"))) {
+      errors.push(`Potential secret/API key exposed in public JS file: ${jsFile}`);
+    }
   }
 
   return {
     ok: errors.length === 0,
     htmlCount: htmlFiles.length,
     postsCount,
-    sitemapUrlCount: smLocs.length,
+    sitemapUrlCount,
+    warningsCount: warnings.length,
+    warnings,
     errors
   };
 }

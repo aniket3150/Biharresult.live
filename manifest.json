@@ -1,0 +1,49 @@
+{
+  "name": "BiharResult.Live — Pan-India Sarkari Result, Jobs & Admit Card Portal",
+  "short_name": "BiharResult.Live",
+  "description": "Verified Indian Government Jobs, Sarkari Result, Admit Cards, Answer Keys, Bihar Board, BPSC, BSSC, SSC, UPSC, Railway RRB & University Updates.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#0b2a52",
+  "lang": "en-IN",
+  "categories": ["education", "news", "government"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/logo/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Latest Jobs",
+      "short_name": "Jobs",
+      "url": "/latest-jobs.html"
+    },
+    {
+      "name": "Admit Cards",
+      "short_name": "Admit Card",
+      "url": "/admit-card.html"
+    },
+    {
+      "name": "Latest Results",
+      "short_name": "Results",
+      "url": "/latest-result.html"
+    },
+    {
+      "name": "Bihar Special Hub",
+      "short_name": "Bihar Hub",
+      "url": "/bihar-updates.html"
+    }
+  ]
+}

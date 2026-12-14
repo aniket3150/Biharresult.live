@@ -73,6 +73,25 @@
           trackEvent("urgent_last_date_click", { page_path: pagePath, link_url: href, link_text: label });
         }
 
+        // 2b. Track Navigation & Category Hub Engagement
+        if (link.closest("#main-menu") || link.closest(".hot-links-strip") || link.closest(".hub-quick-strip") || link.closest(".category-panel-foot")) {
+          trackEvent("category_hub_click", {
+            page_path: pagePath,
+            target_url: href,
+            hub_label: label
+          });
+        }
+
+        // 2c. Track Official PDF / Notice / Document Downloads
+        if (/\.pdf(?:[?#]|$)/i.test(lowerHref)) {
+          trackEvent("file_download", {
+            file_extension: "pdf",
+            page_path: pagePath,
+            link_url: href,
+            link_text: label
+          });
+        }
+
         // 3. Track Official Government / Exam Portal outbound clicks
         if (
           link.classList.contains("imp-click-link") ||
@@ -113,16 +132,46 @@
       },
       { passive: true }
     );
+    // 5. Track 50% and 90% article scroll depth (passive, zero layout thrash)
+    if (window.location.pathname.includes("/posts/")) {
+      let sent50 = false;
+      let sent90 = false;
+      let scrollTicking = false;
+      const onScrollDepth = () => {
+        if (scrollTicking || (sent50 && sent90)) return;
+        scrollTicking = true;
+        window.requestAnimationFrame(() => {
+          scrollTicking = false;
+          const docH = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+          const pct = (window.scrollY / docH) * 100;
+          if (!sent50 && pct >= 50) {
+            sent50 = true;
+            trackEvent("article_scroll_depth", { percent: 50, page_path: window.location.pathname });
+          }
+          if (!sent90 && pct >= 90) {
+            sent90 = true;
+            trackEvent("article_scroll_depth", { percent: 90, page_path: window.location.pathname });
+            window.removeEventListener("scroll", onScrollDepth);
+          }
+        });
+      };
+      window.addEventListener("scroll", onScrollDepth, { passive: true });
+    }
   }
 
   function loadOneSignal() {
     if (window.__brOneSignalLoaded) return;
+    if (!("serviceWorker" in navigator) || window.top !== window.self) return;
     window.__brOneSignalLoaded = true;
     window.OneSignalDeferred = window.OneSignalDeferred || [];
     window.OneSignalDeferred.push(async function (OneSignal) {
-      await OneSignal.init({
-        appId: "16d3d680-0464-4f0f-8c78-aadd487c6370"
-      });
+      try {
+        await OneSignal.init({
+          appId: "16d3d680-0464-4f0f-8c78-aadd487c6370"
+        });
+      } catch (_) {
+        // Ignore browser notification / SW restrictions gracefully
+      }
     });
     const osScript = document.createElement("script");
     osScript.defer = true;

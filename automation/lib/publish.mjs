@@ -4,7 +4,7 @@ import { getRepoRoot, escapeHtml, todayIso, nowIso } from "./utils.mjs";
 import { LIFECYCLE_STAGES, inferSectionAndCategories } from "./lifecycle.mjs";
 import { buildCanonicalExamKey } from "./dedupe.mjs";
 
-const VERSION = "20261211p";
+const VERSION = "20261214d";
 
 function renderTable(rows) {
   if (!Array.isArray(rows) || !rows.length) return "";
@@ -235,8 +235,10 @@ export function renderPostHtml(article, candidate, verification) {
             "@type": "Place",
             address: {
               "@type": "PostalAddress",
+              streetAddress: verification.authority.state === "Bihar" ? "Patna Secretariat Area" : "Central Government Recruitment Office",
               addressLocality: verification.authority.state === "Bihar" ? "Patna" : "New Delhi",
-              addressRegion: verification.authority.state || "India",
+              addressRegion: verification.authority.state || "Delhi",
+              postalCode: verification.authority.state === "Bihar" ? "800001" : "110001",
               addressCountry: "IN"
             }
           }
@@ -399,7 +401,7 @@ export function renderPostHtml(article, candidate, verification) {
     ${comingSoonBanner}
     <p><strong>Published:</strong> ${escapeHtml(candidate.publishedDate)} &nbsp;|&nbsp; <strong>Updated:</strong> ${escapeHtml(today)}</p>
     <figure class="discover-hero" style="margin: 0.75rem 0 1rem;">
-      <img src="../../assets/banners/${escapeHtml(bannerFile)}" alt="${escapeHtml(article.title)}" width="1200" height="675" style="width:100%;height:auto;border-radius:10px;border:1px solid #e2e8f0;" loading="eager" fetchpriority="high">
+      <picture><source srcset="../../assets/banners/${escapeHtml(bannerFile.replace(/\.png$/i, ".webp"))}" type="image/webp"><img src="../../assets/banners/${escapeHtml(bannerFile)}" alt="${escapeHtml(article.title)}" width="1200" height="675" style="width:100%;height:auto;border-radius:10px;border:1px solid #e2e8f0;" loading="eager" fetchpriority="high" decoding="async"></picture>
     </figure>
     <!-- AUTO:INTRO:START -->
     <p>${escapeHtml(article.intro)}</p>

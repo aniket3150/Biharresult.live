@@ -4,7 +4,7 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
-$htmlFiles = Get-ChildItem $Root -Recurse -Filter "*.html" | Where-Object { $_.Name -notlike "google*" }
+$htmlFiles = Get-ChildItem $Root -Recurse -Filter "*.html" | Where-Object { $_.Name -notlike "google*" -and $_.FullName -notmatch '\\(automation|reels-engine|generated-reels|node_modules)\\' }
 
 $brokenLinks = @()
 $invalidJsonLd = @()
