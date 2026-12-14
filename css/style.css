@@ -2676,9 +2676,9 @@ body {
     min-height: 28px;
   }
 
-  /* Hide duplicate Latest Results panel in Updates by Category on mobile since it's already Row 1 Col 2 */
+  /* Keep all 8 category panels visible in 4 balanced 2-column rows on mobile (Row 1: Jobs + Admit Cards; Row 2: Results + Answer Keys) */
   #latest-results.category-panel {
-    display: none;
+    display: flex;
   }
 
   /* Compact Single-Column Archive / Hub Pages (Jobs, Admit Card, Results, Answer Key) */
