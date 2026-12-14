@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T13:27:49.485Z",
+  "updatedAt": "2026-12-14T06:31:13.901Z",
   "items": {
     "exam_mxiscpmm_8e3771fc": {
       "authorityKey": "NTA",
@@ -35,8 +35,8 @@
         }
       ],
       "firstDetectedAt": "2026-12-11T09:30:40.702Z",
-      "lastCheckedAt": "2026-12-13T00:06:19.694Z",
-      "lastUpdatedAt": "2026-12-13T00:06:19.694Z"
+      "lastCheckedAt": "2026-12-14T06:29:08.984Z",
+      "lastUpdatedAt": "2026-12-14T06:29:08.984Z"
     },
     "exam_mxiscsc9_d6690023": {
       "authorityKey": "BTSC",
@@ -437,6 +437,81 @@
       ],
       "lastCheckedAt": "2026-12-13T13:27:49.484Z",
       "lastUpdatedAt": "2026-12-13T13:27:49.484Z"
+    },
+    "exam_mxmw8gsf_b76c3b9b": {
+      "authorityKey": "UPESSC",
+      "department": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
+      "examName": "UPESSC UP TGT Exam City Details 2026",
+      "normalizedKey": "upessc::details::tgt::up::upessc::advt-07-2026::2026",
+      "year": "2026",
+      "advtNo": "07/2026",
+      "category": "Admit Card,UPESSC,State Exams",
+      "state": "Uttar Pradesh",
+      "lifecycleStage": "EXAM_CITY_INTIMATION",
+      "status": "Exam City Slip Released",
+      "isComingSoon": false,
+      "postUrl": "posts/admit-card/upessc-up-tgt-2026.html",
+      "postId": 250,
+      "slug": "upessc-up-tgt-2026",
+      "officialUrls": [
+        "https://apply.upessc.org/login",
+        "https://apply.upessc.org/"
+      ],
+      "firstDetectedAt": "2026-12-14T06:28:51.589Z",
+      "officialReleaseAt": "2026-12-14",
+      "lastSourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxmw8gsf_b76c3b9b",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "EXAM_CITY_INTIMATION",
+          "statusLabel": "Exam City Slip Released",
+          "timestamp": "2026-12-14T06:30:25.791Z",
+          "sourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-14T06:30:25.791Z",
+      "lastUpdatedAt": "2026-12-14T06:30:25.791Z"
+    },
+    "exam_mxmw9hwt_a578df9c": {
+      "authorityKey": "CBSE",
+      "department": "Central Board of Secondary Education (CBSE)",
+      "examName": "CTET December 2026 Exam City Slip Out: 12–13 Dec Exam & Admit Card Guide",
+      "advtNo": null,
+      "year": "2026",
+      "category": "Admit Card,CBSE,Teaching",
+      "state": "All India",
+      "lifecycleStage": "ADMIT_CARD_RELEASED",
+      "status": "Admit Card Released",
+      "isComingSoon": false,
+      "postUrl": "posts/admit-card/ctet-december-2026-exam-city-admit-card.html",
+      "postId": 114,
+      "slug": "ctet-december-2026-exam-city-admit-card",
+      "officialUrls": [
+        "https://examinationservices.nic.in/examsysctet/downloadadmitcard/LoginCTET.aspx?enc=Ei4cajBkK1gZSfgr53ImFfEytN2I3LFrLvNrMJcZJNmO/XE3+xNuu3rFt9agQvt0",
+        "https://examinationservices.nic.in/ExamSysCTET/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFfEytN2I3LFrLvNrMJcZJNmO/XE3+xNuu3rFt9agQvt0",
+        "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260914325514446.pdf",
+        "https://ctet.nic.in/"
+      ],
+      "officialReleaseAt": "2026-11-27",
+      "lastSourceUrl": "https://sarkariresult.com.cm/ctet-september-2026/",
+      "stageNote": "Admit Card Released verified (CTET Exam Admit Card 2026).",
+      "examId": "exam_mxmw9hwt_a578df9c",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "ADMIT_CARD_RELEASED",
+          "statusLabel": "Admit Card Released",
+          "timestamp": "2026-12-14T06:31:13.901Z",
+          "sourceUrl": "https://sarkariresult.com.cm/ctet-september-2026/",
+          "note": "Admit Card Released verified (CTET Exam Admit Card 2026)."
+        }
+      ],
+      "firstDetectedAt": "2026-12-14T06:31:13.901Z",
+      "lastCheckedAt": "2026-12-14T06:31:13.901Z",
+      "lastUpdatedAt": "2026-12-14T06:31:13.901Z"
     }
   }
 }

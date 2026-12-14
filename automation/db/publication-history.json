@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T13:27:49.487Z",
+  "updatedAt": "2026-12-14T06:31:13.904Z",
   "items": [
     {
       "pubId": "pub_mxiscpmn_9621650e",
@@ -165,6 +165,39 @@
       "examId": "exam_mxlvpdyk_23361cb6",
       "previousStage": null,
       "newStage": "APPLICATION_STARTED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxmw6tiz_3fe4f5e7",
+      "timestamp": "2026-12-14T06:29:08.987Z",
+      "action": "CORRECTED",
+      "postUrl": "posts/jobs/public-notice-corrigendum-to-the-information-bulletin-of-ugc-net-december-2026-e.html",
+      "postId": 177,
+      "examId": "exam_mxiscpmm_8e3771fc",
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxmw8gsi_3016f7d5",
+      "timestamp": "2026-12-14T06:30:25.794Z",
+      "action": "CREATED",
+      "postUrl": "posts/admit-card/upessc-up-tgt-2026.html",
+      "postId": 250,
+      "examId": "exam_mxmw8gsf_b76c3b9b",
+      "previousStage": null,
+      "newStage": "EXAM_CITY_INTIMATION",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxmw9hww_6366abae",
+      "timestamp": "2026-12-14T06:31:13.904Z",
+      "action": "UPDATED",
+      "postUrl": "posts/admit-card/ctet-december-2026-exam-city-admit-card.html",
+      "postId": 114,
+      "examId": "exam_mxmw9hwt_a578df9c",
+      "previousStage": "ADMIT_CARD_RELEASED",
+      "newStage": "ADMIT_CARD_RELEASED",
       "provider": "deterministic-template"
     }
   ]

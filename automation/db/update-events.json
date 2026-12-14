@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T23:02:54.674Z",
+  "updatedAt": "2026-12-14T06:32:20.270Z",
   "items": [
     {
       "eventId": "evt_mxiscexb_26d390af",
@@ -2589,6 +2589,621 @@
             "sourceId": "sarkariresult-wp-api",
             "sourceName": "SarkariResult.com.cm Public WP Discovery API",
             "sourceUrl": "https://sarkariresult.com.cm/up-pgt-teacher-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxmw6tiy_cf6b53e2",
+      "firstDetectedAt": "2026-12-14T06:26:40.025Z",
+      "lastCheckedAt": "2026-12-14T06:29:08.986Z",
+      "officialReleaseAt": "2026-12-14",
+      "examId": "exam_mxiscpmm_8e3771fc",
+      "postUrl": "posts/jobs/public-notice-corrigendum-to-the-information-bulletin-of-ugc-net-december-2026-e.html",
+      "title": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
+      "sourceId": "nta-official",
+      "sourceUrl": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+      "officialUrl": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+      "previousStatus": "Revised / Notification Released",
+      "newStatus": "Revised / Notification Released",
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CORRECTED",
+      "changes": [
+        "Updated status banner to Official Corrigendum / Revised Update (2026-12-14)",
+        "Recorded lifecycle history event (NOTIFICATION_RELEASED -> NOTIFICATION_RELEASED)"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "notificationPdfUrl": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+          "officialWebsiteUrl": "https://nta.ac.in/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxmw6xhe_01baf981",
+      "firstDetectedAt": "2026-12-14T06:26:52.064Z",
+      "lastCheckedAt": "2026-12-14T06:29:14.114Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "ASSISTANT MANAGER (LAW)-JMGS-I : LIST OF CANDIDATES PROVISIONALLY SELECTED FOR INTERVIEW",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/webfiles/uploads/files_2627/10/SCO_02_AM_RESULT_10_FORMAT.pdf",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sbi-careers",
+            "sourceName": "SBI Careers Official Portal",
+            "sourceUrl": "https://sbi.co.in/webfiles/uploads/files_2627/10/SCO_02_AM_RESULT_10_FORMAT.pdf",
+            "sourcePriority": 1
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxmw7053_d866e61b",
+      "firstDetectedAt": "2026-12-14T06:26:52.064Z",
+      "lastCheckedAt": "2026-12-14T06:29:17.559Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/documents/77530/57941334/01122026_SCO_30_INT_SCH_GM+AI.pdf/49cbfade-c58e-82bf-ada9-9ed6a7ff3675?t=1796104653682",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "INTERVIEW_UPDATE",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sbi-careers",
+            "sourceName": "SBI Careers Official Portal",
+            "sourceUrl": "https://sbi.co.in/documents/77530/57941334/01122026_SCO_30_INT_SCH_GM+AI.pdf/49cbfade-c58e-82bf-ada9-9ed6a7ff3675?t=1796104653682",
+            "sourcePriority": 1
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxmw72sd_99e48f42",
+      "firstDetectedAt": "2026-12-14T06:26:52.064Z",
+      "lastCheckedAt": "2026-12-14T06:29:20.989Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "ZONAL HEAD (RETAIL) – INTERVIEW SCHEDULE",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/documents/77530/57941334/06112026_SCO_23_INT_SCH_ZH.pdf/8f9a4e60-78d3-597f-7c20-6c2b09db2142?t=1793962103821",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "INTERVIEW_UPDATE",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sbi-careers",
+            "sourceName": "SBI Careers Official Portal",
+            "sourceUrl": "https://sbi.co.in/documents/77530/57941334/06112026_SCO_23_INT_SCH_ZH.pdf/8f9a4e60-78d3-597f-7c20-6c2b09db2142?t=1793962103821",
+            "sourcePriority": 1
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxmw75fe_31a0fc2a",
+      "firstDetectedAt": "2026-12-14T06:26:52.064Z",
+      "lastCheckedAt": "2026-12-14T06:29:24.410Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "INVESTMENT SPECIALIST (IS) – INTERVIEW SCHEDULE",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IS.pdf/bf6e5670-0e8b-0bac-074d-c59346695fd4?t=1796391920091",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "INTERVIEW_UPDATE",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sbi-careers",
+            "sourceName": "SBI Careers Official Portal",
+            "sourceUrl": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IS.pdf/bf6e5670-0e8b-0bac-074d-c59346695fd4?t=1796391920091",
+            "sourcePriority": 1
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxmw782j_b564a74e",
+      "firstDetectedAt": "2026-12-14T06:26:52.064Z",
+      "lastCheckedAt": "2026-12-14T06:29:27.835Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "INVESTMENT OFFICER (IO) – INTERVIEW SCHEDULE",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IO.pdf/a5c03069-98f4-1af1-10aa-f616e1cbffb5?t=1796391943934",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "INTERVIEW_UPDATE",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sbi-careers",
+            "sourceName": "SBI Careers Official Portal",
+            "sourceUrl": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IO.pdf/a5c03069-98f4-1af1-10aa-f616e1cbffb5?t=1796391943934",
+            "sourcePriority": 1
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxmw7apk_5c4f452c",
+      "firstDetectedAt": "2026-12-14T06:26:52.064Z",
+      "lastCheckedAt": "2026-12-14T06:29:31.256Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "REGIONAL HEAD (RH) – INTERVIEW SCHEDULE",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_RH.pdf/9b3d472f-1885-0cd4-fd32-7005da82729d?t=1796391966381",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "INTERVIEW_UPDATE",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sbi-careers",
+            "sourceName": "SBI Careers Official Portal",
+            "sourceUrl": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_RH.pdf/9b3d472f-1885-0cd4-fd32-7005da82729d?t=1796391966381",
+            "sourcePriority": 1
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxmw7dcs_baf9a537",
+      "firstDetectedAt": "2026-12-14T06:26:52.064Z",
+      "lastCheckedAt": "2026-12-14T06:29:34.684Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "RELATIONSHIP MANAGER-TEAM LEAD – INTERVIEW SCHEDULE",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/documents/77530/57941334/11122026_7_SCO_23_INT_SCH_RMTL.pdf/10f16576-c9cb-2ff4-a81f-d198674853b0?t=1796991419691",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "INTERVIEW_UPDATE",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sbi-careers",
+            "sourceName": "SBI Careers Official Portal",
+            "sourceUrl": "https://sbi.co.in/documents/77530/57941334/11122026_7_SCO_23_INT_SCH_RMTL.pdf/10f16576-c9cb-2ff4-a81f-d198674853b0?t=1796991419691",
+            "sourcePriority": 1
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxmw7fzv_1bb2b700",
+      "firstDetectedAt": "2026-12-14T06:26:52.064Z",
+      "lastCheckedAt": "2026-12-14T06:29:38.106Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "DEPUTY MANAGER (AI SPECIALISTS) - INTERVIEW SCHEDULE",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/documents/77530/57941334/18112026_SCO_11_INT_SCH.pdf/855e83b5-7c8a-3253-7996-57d3085d26e5?t=1795003900788",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "INTERVIEW_UPDATE",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sbi-careers",
+            "sourceName": "SBI Careers Official Portal",
+            "sourceUrl": "https://sbi.co.in/documents/77530/57941334/18112026_SCO_11_INT_SCH.pdf/855e83b5-7c8a-3253-7996-57d3085d26e5?t=1795003900788",
+            "sourcePriority": 1
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxmw7htn_1eec7d37",
+      "firstDetectedAt": "2026-12-14T06:28:34.819Z",
+      "lastCheckedAt": "2026-12-14T06:29:40.475Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order).",
+      "sourceId": "uppsc-official",
+      "sourceUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal returned HTTP 404"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "uppsc-official",
+            "sourceName": "UPPSC Official Portal",
+            "sourceUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+            "sourcePriority": 1
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxmw7itl_e27d317c",
+      "firstDetectedAt": "2026-12-14T06:28:51.589Z",
+      "lastCheckedAt": "2026-12-14T06:29:41.769Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Allahabad High Court RO / ARO / CA Answer Key 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/allahabad-high-court-ro-aro-ca-2026/",
+      "officialUrl": "https://examinationservices.nic.in/recsys2026/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFdjoojMEdElwjdIyoUFL7zFG0/iUe3TLUpr8BDubooUX",
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "ANSWER_KEY_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/allahabad-high-court-ro-aro-ca-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxmw8gsh_e03d8f41",
+      "firstDetectedAt": "2026-12-14T06:28:51.589Z",
+      "lastCheckedAt": "2026-12-14T06:30:25.793Z",
+      "officialReleaseAt": "2026-12-14",
+      "examId": "exam_mxmw8gsf_b76c3b9b",
+      "postUrl": "posts/admit-card/upessc-up-tgt-2026.html",
+      "title": "UPESSC UP TGT Exam City Details 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+      "officialUrl": "https://apply.upessc.org/login",
+      "previousStatus": null,
+      "newStatus": "Exam City Slip Released",
+      "previousStage": null,
+      "newStage": "EXAM_CITY_INTIMATION",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "admitCardUrl": "https://apply.upessc.org/login",
+          "applyUrl": "https://apply.upessc.org/"
+        },
+        "sourcePriority": 4
+      }
+    },
+    {
+      "eventId": "evt_mxmw9eds_78c29878",
+      "firstDetectedAt": "2026-12-14T06:28:51.589Z",
+      "lastCheckedAt": "2026-12-14T06:31:09.328Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "RRB NTPC Graduate Level Exam City Details 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/",
+      "officialUrl": null,
+      "previousStatus": "Exam 23–31 Dec",
+      "newStatus": null,
+      "previousStage": "EXAM_DATE_ANNOUNCED",
+      "newStage": "EXAM_CITY_INTIMATION",
+      "verificationStatus": "UNVERIFIED",
+      "action": "CONFLICT_FLAGGED",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/",
+            "sourcePriority": 4
+          },
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/up-pgt-teacher-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": [
+          {
+            "field": "totalVacancies",
+            "primarySource": "sarkariresult-wp-api",
+            "primaryValue": "3548 Posts",
+            "conflictingSource": "sarkariresult-wp-api",
+            "conflictingValue": "2607 Posts",
+            "resolution": "Prioritized higher-priority/official source"
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "evt_mxmw9hwv_734227b6",
+      "firstDetectedAt": "2026-12-14T06:28:51.589Z",
+      "lastCheckedAt": "2026-12-14T06:31:13.903Z",
+      "officialReleaseAt": "2026-12-14",
+      "examId": "exam_mxmw9hwt_a578df9c",
+      "postUrl": "posts/admit-card/ctet-december-2026-exam-city-admit-card.html",
+      "title": "CTET December 2026 Exam City Slip Out: 12–13 Dec Exam & Admit Card Guide",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/ctet-september-2026/",
+      "officialUrl": "https://examinationservices.nic.in/examsysctet/downloadadmitcard/LoginCTET.aspx?enc=Ei4cajBkK1gZSfgr53ImFfEytN2I3LFrLvNrMJcZJNmO/XE3+xNuu3rFt9agQvt0",
+      "previousStatus": "City Slip Released",
+      "newStatus": "Admit Card Released",
+      "previousStage": "ADMIT_CARD_RELEASED",
+      "newStage": "ADMIT_CARD_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "UPDATED",
+      "changes": [
+        "Updated status banner to Admit Card Released (2026-12-14)",
+        "Recorded lifecycle history event (ADMIT_CARD_RELEASED -> ADMIT_CARD_RELEASED)"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "admitCardUrl": "https://examinationservices.nic.in/examsysctet/downloadadmitcard/LoginCTET.aspx?enc=Ei4cajBkK1gZSfgr53ImFfEytN2I3LFrLvNrMJcZJNmO/XE3+xNuu3rFt9agQvt0",
+          "applyUrl": "https://examinationservices.nic.in/ExamSysCTET/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFfEytN2I3LFrLvNrMJcZJNmO/XE3+xNuu3rFt9agQvt0",
+          "notificationPdfUrl": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260914325514446.pdf",
+          "officialWebsiteUrl": "https://ctet.nic.in/"
+        },
+        "sourcePriority": 4
+      }
+    },
+    {
+      "eventId": "evt_mxmwauzv_331fd623",
+      "firstDetectedAt": "2026-12-14T06:28:51.589Z",
+      "lastCheckedAt": "2026-12-14T06:32:17.515Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Assam Rifles Technical / Tradesman Online Form 2026 – Last Date Today",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/assam-rifles-technical-tradesman-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/assam-rifles-technical-tradesman-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxmwaw7t_7be186a4",
+      "firstDetectedAt": "2026-12-14T06:28:51.589Z",
+      "lastCheckedAt": "2026-12-14T06:32:19.097Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UP Police Constable Online Form 2026 (2954 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "officialUrl": "https://uppbpb.gov.in/",
+      "previousStatus": "Apply Live (11 Dec)",
+      "newStatus": null,
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxmwaw81_3ee4160b",
+      "firstDetectedAt": "2026-12-14T06:28:51.589Z",
+      "lastCheckedAt": "2026-12-14T06:32:19.105Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "AFCAT 01/2027 Batch Online Form",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/afcat-01-2027-nov26/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official URL domain not on allowlist: https://agnipathvayu.cdac.in/"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/afcat-01-2027-nov26/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxmwax3a_150cabe4",
+      "firstDetectedAt": "2026-12-14T06:28:51.589Z",
+      "lastCheckedAt": "2026-12-14T06:32:20.230Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UP Police SI Online Form 2026 (1668 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-police-si-2027/",
+      "officialUrl": "https://uppbpb.gov.in/",
+      "previousStatus": "Apply Online",
+      "newStatus": null,
+      "previousStage": "COMING_SOON",
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/up-police-si-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxmwax4e_fc1f2225",
+      "firstDetectedAt": "2026-12-14T06:28:51.589Z",
+      "lastCheckedAt": "2026-12-14T06:32:20.270Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "ASRB ICAR Technical Assistant Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/",
             "sourcePriority": 4
           }
         ],

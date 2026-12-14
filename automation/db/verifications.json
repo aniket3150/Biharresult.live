@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T23:02:54.673Z",
+  "updatedAt": "2026-12-14T06:32:20.270Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -1288,6 +1288,313 @@
       "conflicts": [],
       "reasons": [
         "Secondary discovery item lacks verified official notification/portal deep link"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmw6tiq_d01e4d82",
+      "verifiedAt": "2026-12-14T06:29:08.978Z",
+      "candidateTitle": "Public Notice Corrigendum to the Information Bulletin of UGC-NET December 2026 Examination",
+      "sourceId": "nta-official",
+      "sourceUrl": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+      "officialUrl": "http://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+      "authorityKey": "NTA",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxmw6xhd_e7e54296",
+      "verifiedAt": "2026-12-14T06:29:14.114Z",
+      "candidateTitle": "ASSISTANT MANAGER (LAW)-JMGS-I : LIST OF CANDIDATES PROVISIONALLY SELECTED FOR INTERVIEW",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/webfiles/uploads/files_2627/10/SCO_02_AM_RESULT_10_FORMAT.pdf",
+      "officialUrl": null,
+      "authorityKey": "SBI",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (fetch failed)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmw7053_73e331c9",
+      "verifiedAt": "2026-12-14T06:29:17.559Z",
+      "candidateTitle": "GM & CHIEF AI OFFICER – INTERVIEW SCHEDULE",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/documents/77530/57941334/01122026_SCO_30_INT_SCH_GM+AI.pdf/49cbfade-c58e-82bf-ada9-9ed6a7ff3675?t=1796104653682",
+      "officialUrl": null,
+      "authorityKey": "SBI",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (fetch failed)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmw72sc_a532c672",
+      "verifiedAt": "2026-12-14T06:29:20.988Z",
+      "candidateTitle": "ZONAL HEAD (RETAIL) – INTERVIEW SCHEDULE",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/documents/77530/57941334/06112026_SCO_23_INT_SCH_ZH.pdf/8f9a4e60-78d3-597f-7c20-6c2b09db2142?t=1793962103821",
+      "officialUrl": null,
+      "authorityKey": "SBI",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (fetch failed)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmw75fe_b59ae8bb",
+      "verifiedAt": "2026-12-14T06:29:24.410Z",
+      "candidateTitle": "INVESTMENT SPECIALIST (IS) – INTERVIEW SCHEDULE",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IS.pdf/bf6e5670-0e8b-0bac-074d-c59346695fd4?t=1796391920091",
+      "officialUrl": null,
+      "authorityKey": "SBI",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (fetch failed)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmw782i_8d7f7975",
+      "verifiedAt": "2026-12-14T06:29:27.834Z",
+      "candidateTitle": "INVESTMENT OFFICER (IO) – INTERVIEW SCHEDULE",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IO.pdf/a5c03069-98f4-1af1-10aa-f616e1cbffb5?t=1796391943934",
+      "officialUrl": null,
+      "authorityKey": "SBI",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (fetch failed)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmw7apj_15796bed",
+      "verifiedAt": "2026-12-14T06:29:31.255Z",
+      "candidateTitle": "REGIONAL HEAD (RH) – INTERVIEW SCHEDULE",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_RH.pdf/9b3d472f-1885-0cd4-fd32-7005da82729d?t=1796391966381",
+      "officialUrl": null,
+      "authorityKey": "SBI",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (fetch failed)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmw7dcr_a5faead5",
+      "verifiedAt": "2026-12-14T06:29:34.683Z",
+      "candidateTitle": "RELATIONSHIP MANAGER-TEAM LEAD – INTERVIEW SCHEDULE",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/documents/77530/57941334/11122026_7_SCO_23_INT_SCH_RMTL.pdf/10f16576-c9cb-2ff4-a81f-d198674853b0?t=1796991419691",
+      "officialUrl": null,
+      "authorityKey": "SBI",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (fetch failed)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmw7fzu_399b862b",
+      "verifiedAt": "2026-12-14T06:29:38.106Z",
+      "candidateTitle": "DEPUTY MANAGER (AI SPECIALISTS) - INTERVIEW SCHEDULE",
+      "sourceId": "sbi-careers",
+      "sourceUrl": "https://sbi.co.in/documents/77530/57941334/18112026_SCO_11_INT_SCH.pdf/855e83b5-7c8a-3253-7996-57d3085d26e5?t=1795003900788",
+      "officialUrl": null,
+      "authorityKey": "SBI",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (fetch failed)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmw7htm_11b92f58",
+      "verifiedAt": "2026-12-14T06:29:40.474Z",
+      "candidateTitle": "Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order).",
+      "sourceId": "uppsc-official",
+      "sourceUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+      "officialUrl": null,
+      "authorityKey": "UPPSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 404,
+      "conflicts": [],
+      "reasons": [
+        "Official portal returned HTTP 404"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmw7itk_1b6f62e1",
+      "verifiedAt": "2026-12-14T06:29:41.768Z",
+      "candidateTitle": "Allahabad High Court RO / ARO / CA Answer Key 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/allahabad-high-court-ro-aro-ca-2026/",
+      "officialUrl": "https://examinationservices.nic.in/recsys2026/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFdjoojMEdElwjdIyoUFL7zFG0/iUe3TLUpr8BDubooUX",
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmw8gs9_58b68075",
+      "verifiedAt": "2026-12-14T06:30:25.785Z",
+      "candidateTitle": "UPESSC UP TGT Exam City Details 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+      "officialUrl": "https://apply.upessc.org/login",
+      "authorityKey": "UPESSC",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxmw9edr_8c71997e",
+      "verifiedAt": "2026-12-14T06:31:09.327Z",
+      "candidateTitle": "RRB NTPC Graduate Level Exam City Details 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [
+        {
+          "field": "totalVacancies",
+          "primarySource": "sarkariresult-wp-api",
+          "primaryValue": "3548 Posts",
+          "conflictingSource": "sarkariresult-wp-api",
+          "conflictingValue": "2607 Posts",
+          "resolution": "Prioritized higher-priority/official source"
+        }
+      ],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmw9hwo_23be8992",
+      "verifiedAt": "2026-12-14T06:31:13.896Z",
+      "candidateTitle": "CTET Exam Admit Card 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/ctet-september-2026/",
+      "officialUrl": "https://examinationservices.nic.in/examsysctet/downloadadmitcard/LoginCTET.aspx?enc=Ei4cajBkK1gZSfgr53ImFfEytN2I3LFrLvNrMJcZJNmO/XE3+xNuu3rFt9agQvt0",
+      "authorityKey": "CBSE",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxmwauzu_c151905e",
+      "verifiedAt": "2026-12-14T06:32:17.514Z",
+      "candidateTitle": "Assam Rifles Technical / Tradesman Online Form 2026 – Last Date Today",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/assam-rifles-technical-tradesman-2026/",
+      "officialUrl": null,
+      "authorityKey": "ARMY",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmwaw7s_33ec3e31",
+      "verifiedAt": "2026-12-14T06:32:19.096Z",
+      "candidateTitle": "UP Police Constable Online Form 2026 (2954 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "officialUrl": "https://uppbpb.gov.in/",
+      "authorityKey": "UPPBPB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmwaw7z_c53fd933",
+      "verifiedAt": "2026-12-14T06:32:19.103Z",
+      "candidateTitle": "AFCAT 01/2027 Batch Online Form",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/afcat-01-2027-nov26/",
+      "officialUrl": null,
+      "authorityKey": "IAF",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official URL domain not on allowlist: https://agnipathvayu.cdac.in/"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmwax39_a36468fd",
+      "verifiedAt": "2026-12-14T06:32:20.229Z",
+      "candidateTitle": "UP Police SI Online Form 2026 (1668 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-police-si-2027/",
+      "officialUrl": "https://uppbpb.gov.in/",
+      "authorityKey": "UPPBPB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ]
+    },
+    {
+      "verificationId": "ver_mxmwax4e_5b388faf",
+      "verifiedAt": "2026-12-14T06:32:20.270Z",
+      "candidateTitle": "ASRB ICAR Technical Assistant Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
       ]
     }
   ]
