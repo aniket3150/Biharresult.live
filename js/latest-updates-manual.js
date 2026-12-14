@@ -1,77 +1,91 @@
-// Manual Latest Updates List for Homepage (13 Dec 2026 — Live Exams, Admit Cards, Results & Active Jobs)
+// Manual Latest Updates List for Homepage (14 Dec 2026 — Urgent Last Dates Today + Live Admit Cards & Bihar Updates)
 window.latestUpdatesManual = [
   {
-    title: "CTET Admit Card 2026 OUT — Direct Link 1 & 2 @ ctet.nic.in (Exam Day 2: 13 Dec)",
-    url: "posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html",
-    updated: "2026-12-13",
-    date: "2026-12-13",
-    urgent: true,
-    badge: "🔴 EXAM DAY 2: 13 DEC"
-  },
-  {
-    title: "NTA UGC NET December 2026 Admit Card OUT — Exam Starts TOMORROW (14–18 & 21 Dec)",
-    url: "posts/admit-card/nta-ugc-net-december-2026-admit-card.html",
-    updated: "2026-12-13",
-    date: "2026-12-13",
-    urgent: true,
-    badge: "🔴 EXAM STARTS 14 DEC"
-  },
-  {
-    title: "UPESSC UP PGT Admit Card 2026 OUT (2,607 Posts, Advt. 06/2026 — Exam 15–16 Dec)",
-    url: "posts/admit-card/upessc-up-pgt-2026-exam-city-admit-card.html",
-    updated: "2026-12-13",
-    date: "2026-12-13",
-    urgent: true,
-    badge: "ADMIT CARD OUT • 15–16 DEC"
-  },
-  {
-    title: "RRB Paramedical CEN 05/2026 Answer Key & Objection (590 Posts — Closes Tomorrow!)",
+    title: "RRB Paramedical CEN 05/2026 Answer Key & Objection (590 Posts — Closes Tonight!)",
     url: "posts/answer-key/rrb-paramedical-cen-05-2026-answer-key.html",
-    updated: "2026-12-13",
-    date: "2026-12-11",
+    updated: "2026-12-14",
+    date: "2026-12-14",
     urgent: true,
-    badge: "⚠️ LAST DATE TOMORROW: 14 DEC"
+    badge: "⚠️ LAST DATE TODAY: 14 DEC"
   },
   {
-    title: "IBPS RRB PO Prelims Result 2026 OUT (CRP-RRBs-XV Officer Scale-I — Till 18 Dec)",
-    url: "posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html",
-    updated: "2026-12-13",
-    date: "2026-12-12",
-    badge: "RESULT OUT • IBPS RRB PO"
+    title: "Bihar BPBCC Lower Division Clerk (LDC) Recruitment 2026 — Closes Tonight!",
+    url: "posts/jobs/bpbcc-lower-division-clerk-recruitment-2026.html",
+    updated: "2026-12-14",
+    date: "2026-12-14",
+    urgent: true,
+    badge: "⚠️ LAST DATE TODAY: 14 DEC"
   },
   {
-    title: "IBPS SO XVI Interview Call Letter 2026 OUT (CRP-SPL-XVI) @ ibps.in",
-    url: "posts/admit-card/ibps-so-xvi-interview-call-letter-2026.html",
-    updated: "2026-12-13",
-    date: "2026-12-13",
-    badge: "INTERVIEW CALL LETTER OUT"
+    title: "RRB NTPC Graduate Level (CEN 06/2026) Exam City Slip OUT (13 Dec) — CBT-1 23–31 Dec",
+    url: "posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
+    updated: "2026-12-14",
+    date: "2026-12-14",
+    urgent: true,
+    badge: "CITY SLIP LIVE • 23–31 DEC"
   },
   {
-    title: "NLC India Executive Recruitment 2026 (Advt. 11/2026 — 145 Posts, Apply Till 19 Dec)",
-    url: "posts/jobs/nlc-india-executive-recruitment-2026-145-posts.html",
-    updated: "2026-12-13",
-    date: "2026-12-13",
-    badge: "145 POSTS • LAST DATE 19 DEC"
+    title: "UPSC EPFO APFC / EO-AO Admit Card 2026 OUT — Exam 20 Dec @ upsconline.nic.in",
+    url: "posts/admit-card/upsc-epfo-apfc-2026-exam-schedule-admit-card.html",
+    updated: "2026-12-14",
+    date: "2026-12-14",
+    urgent: true,
+    badge: "ADMIT CARD OUT • 20 DEC"
   },
   {
-    title: "UP Police Constable Recruitment 2026–27 Apply LIVE (2,954 Posts — Till 10 Jan)",
-    url: "posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
-    updated: "2026-12-13",
-    date: "2026-12-11",
-    badge: "APPLY LIVE • 2,954 POSTS"
+    title: "BPSC Bihar Agriculture Dept Recruitment 2026 (147 Posts) — Apply Starts Tomorrow 15 Dec!",
+    url: "posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
+    updated: "2026-12-14",
+    date: "2026-12-14",
+    badge: "BIHAR BPSC • APPLY 15 DEC"
   },
   {
-    title: "BBOSE Class 10 December 2026 Timetable (15–23 Dec Theory, 10–14 Dec Practical)",
+    title: "BBOSE Bihar Class 10 Dec 2026 Admit Card & Timetable — Theory Exam Starts Tomorrow 15 Dec",
     url: "posts/admit-card/bbose-class-10-december-2026-exam-timetable.html",
-    updated: "2026-12-13",
-    date: "2026-12-11",
-    badge: "EXAM FROM 15 DEC"
+    updated: "2026-12-14",
+    date: "2026-12-14",
+    badge: "BIHAR BBOSE • 15–23 DEC"
   },
   {
-    title: "BPSC Exploration & Excavation Officer / Asst. Director (Advt. 27/2026, Pay L-6)",
-    url: "posts/jobs/bpsc-exploration-excavation-officer-recruitment-2026.html",
-    updated: "2026-12-11",
-    date: "2026-12-11",
-    badge: "NEW BPSC • ₹100 FEE"
+    title: "NTA CSIR UGC NET December 2026 Admit Card OUT — CBT Exam 19, 22 & 27 Dec",
+    url: "posts/admit-card/nta-csir-ugc-net-december-2026.html",
+    updated: "2026-12-14",
+    date: "2026-12-14",
+    badge: "ADMIT CARD OUT • 19–27 DEC"
+  },
+  {
+    title: "NTA UGC NET December 2026 Admit Card OUT — CBT Exam LIVE Today (14–18 & 21 Dec)",
+    url: "posts/admit-card/nta-ugc-net-december-2026-admit-card.html",
+    updated: "2026-12-14",
+    date: "2026-12-14",
+    badge: "EXAM LIVE • 14–21 DEC"
+  },
+  {
+    title: "Indian Coast Guard Assistant Commandant (01/2028): 170 Posts — Apply LIVE Today (14–27 Dec)",
+    url: "posts/jobs/indian-coast-guard-assistant-commandant-01-2028-batch.html",
+    updated: "2026-12-14",
+    date: "2026-12-14",
+    badge: "APPLY LIVE • 170 POSTS"
+  },
+  {
+    title: "IBPS RRB PO Prelims Result 2026 OUT (Officer Scale-I) & IBPS PO/SO Interview Call Letters",
+    url: "posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html",
+    updated: "2026-12-14",
+    date: "2026-12-14",
+    badge: "RESULT OUT • TILL 18 DEC"
+  },
+  {
+    title: "UPESSC UP PGT Admit Card (Exam 15–16 Dec) & UP TGT Exam City Slip OUT (Exam 23–24 Dec)",
+    url: "posts/admit-card/upessc-up-tgt-2026.html",
+    updated: "2026-12-14",
+    date: "2026-12-14",
+    badge: "UP PGT/TGT ADMIT CARD"
+  },
+  {
+    title: "UP Police Constable 2026–27 (2,954 Posts) & NLC India 145 Executive Posts (Till 19 Dec)",
+    url: "posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
+    updated: "2026-12-14",
+    date: "2026-12-14",
+    badge: "APPLY LIVE • 2,954 POSTS"
   }
 ];
