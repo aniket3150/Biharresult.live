@@ -196,6 +196,15 @@ LimitRequestBody 1048576
   RewriteRule ^posts/results/upsc-engineering-services-final-result-2025\.html$ /latest-result.html [L,R=301]
   RewriteRule ^posts/sarkari-yojana/up-free-tablet-smartphone-digishakti-ekyc-portal-2026\.html$ /scholarships.html [L,R=301]
 
+  RewriteRule ^posts/syllabus/rrb-isolated-categories-2026\.html$ /latest-jobs.html [L,R=301]
+  RewriteRule ^posts/jobs/important-notice-regarding-introduction-of-5th-answer-option-e-in-mcq-based-exam\.html$ /bihar-updates.html [L,R=301]
+  RewriteRule ^posts/jobs/raise-objection-for-advt-no-20-2025-dentist-letter-no-3885-3887\.html$ /bihar-updates.html [L,R=301]
+  RewriteRule ^posts/results/bcece-senior-resident-tutor-provisional-list-2026\.html$ /bihar-updates.html [L,R=301]
+  RewriteRule ^posts/results/bssc-block-sub-statistical-officer-not-eligible-list-2026\.html$ /bihar-updates.html [L,R=301]
+  RewriteRule ^posts/admit-card/bpssc-asi-operation-rejection-list-2026-download-pdf\.html$ /bihar-updates.html [L,R=301]
+  RewriteRule ^posts/admit-card/bpssc-si-prohibition-rejection-list-2026-download-pdf\.html$ /bihar-updates.html [L,R=301]
+  RewriteRule ^posts/jobs/bpsc-physics-chemistry-professor-vacancy-2026\.html$ /bihar-updates.html [L,R=301]
+
   # 8. Remove trailing slashes (except for directories)
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^(.+)/$ /$1 [L,R=301]

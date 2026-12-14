@@ -242,7 +242,7 @@ function renderPriorityUpdates() {
   const posts = getSortedPosts()
     .filter((post) => Boolean(post.priority) && statusGroup(post.status) !== "closed")
     .sort((a, b) => Number(isUrgentLastDate(b)) - Number(isUrgentLastDate(a)))
-    .slice(0, 6);
+    .slice(0, 9);
 
   node.innerHTML = posts
     .map((post) => {
