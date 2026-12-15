@@ -3431,6 +3431,23 @@ a.urgent-last-date-link:hover {
 }
 
 @media (max-width: 767px) {
+  .category-panel-head {
+    flex-wrap: wrap;
+    gap: 0.2rem 0.35rem;
+  }
+
+  .panel-live-tag {
+    font-size: 0.56rem;
+    padding: 0.06rem 0.32rem;
+  }
+
+  .category-panel-list .status-badge {
+    white-space: normal;
+    max-width: 100%;
+    text-align: left;
+    line-height: 1.2;
+  }
+
   .hindi-summary-box {
     padding: 0.72rem 0.85rem;
     font-size: 0.91rem;
