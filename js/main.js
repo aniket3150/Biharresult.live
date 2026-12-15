@@ -61,6 +61,11 @@ const __dateFormatter =
     ? new Intl.DateTimeFormat("en-IN", { day: "2-digit", month: "short", year: "numeric" })
     : null;
 
+function isClosedStatus(status) {
+  const key = String(status || "").toLowerCase();
+  return /\b(closed|concluded|exam held|cbt concluded|completed|cycle complete|archive|historical|expired|passed|postponed)\b/.test(key);
+}
+
 function getSortedPosts() {
   const data = Array.isArray(window.postsData)
     ? window.postsData
@@ -70,12 +75,16 @@ function getSortedPosts() {
   }
   const keyed = data.map((item) => ({
     item,
+    closed: isClosedStatus(item.status) ? 1 : 0,
+    trendingRank: Number(item.trendingRank || 0),
     pinned: item.pinned ? 1 : 0,
     updated: parseDate(item.lastUpdated || item.date),
     published: parseDate(item.date),
     id: Number(item.id || 0)
   }));
   keyed.sort((a, b) => {
+    if (a.closed !== b.closed) return a.closed - b.closed;
+    if (b.trendingRank !== a.trendingRank) return b.trendingRank - a.trendingRank;
     if (b.pinned !== a.pinned) return b.pinned - a.pinned;
     if (b.updated !== a.updated) return b.updated - a.updated;
     if (b.published !== a.published) return b.published - a.published;
@@ -134,10 +143,10 @@ function slugify(value) {
 
 function statusClass(status) {
   const key = String(status || "").toLowerCase();
-  if (key.includes("released") || key.includes("available") || key.includes("out")) return "status-released";
-  if (key.includes("open") || key === "new") return "status-new";
-  if (key.includes("expected") || key.includes("soon") || key.includes("apply from")) return "status-expected";
-  if (key.includes("closed") || key.includes("passed") || key.includes("expired")) return "status-closed";
+  if (isClosedStatus(key)) return "status-closed";
+  if (key.includes("released") || key.includes("available") || key.includes("out") || key.includes("declared") || key.includes("scorecard") || key.includes("rank card")) return "status-released";
+  if (key.includes("open") || key.includes("live") || key === "new" || key.includes("apply")) return "status-new";
+  if (key.includes("expected") || key.includes("soon") || key.includes("awaited") || key.includes("apply from")) return "status-expected";
   if (key.includes("latest update")) return "status-latest-update";
   if (key.includes("to be updated")) return "status-to-be-updated";
   return "status-latest-update";
@@ -145,10 +154,10 @@ function statusClass(status) {
 
 function statusGroup(status) {
   const key = String(status || "").toLowerCase();
-  if (key.includes("released")) return "released";
-  if (key.includes("open") || key === "new" || key.includes("latest update")) return "active";
-  if (key.includes("expected") || key.includes("apply from")) return "upcoming";
-  if (key.includes("closed") || key.includes("passed") || key.includes("expired")) return "closed";
+  if (isClosedStatus(key)) return "closed";
+  if (key.includes("released") || key.includes("out") || key.includes("declared") || key.includes("scorecard") || key.includes("rank card")) return "released";
+  if (key.includes("open") || key.includes("live") || key === "new" || key.includes("apply") || key.includes("active") || key.includes("latest update")) return "active";
+  if (key.includes("expected") || key.includes("soon") || key.includes("awaited") || key.includes("apply from")) return "upcoming";
   return "other";
 }
 
@@ -179,19 +188,23 @@ function renderRichUpdateItem(post, showDetailLink = true, showDescription = fal
   const status = badgeText
     ? `<span class="${badgeClass}"${urgentStyle}>${escapeHtml(badgeText)}</span>`
     : "";
+  const trendingPill = !isUrgent && Number(post.trendingRank || 0) >= 90 && !isClosedStatus(post.status)
+    ? `<span class="trending-pill">🔥 Trending</span>`
+    : "";
   const org = post.shortName || post.organization ? `<span>${escapeHtml(post.shortName || post.organization)}</span>` : "";
   const updated = escapeHtml(formatUpdateValue(post.lastUpdated || post.updated || post.date));
   const detailLink = showDetailLink ? `<a class="update-detail-link" href="${href}">View Details &rarr;</a>` : "";
-  const descHtml = showDescription && post.description
-    ? `<p style="margin:0.24rem 0 0.28rem;font-size:0.84rem;line-height:1.48;color:#475569;">${escapeHtml(post.description)}</p>`
+  const descText = post.hindiDescription || post.description || "";
+  const descHtml = showDescription && descText
+    ? `<p class="update-hindi-desc" lang="hi">${escapeHtml(descText)}</p>`
     : "";
 
   return `
-    <li${liClass} data-status-group="${escapeHtml(statusGroup(post.status))}" data-search-text="${escapeHtml(`${post.title} ${post.organization || ""} ${post.shortName || ""} ${post.category || ""} ${post.status || ""} ${post.description || ""}`.toLowerCase())}">
+    <li${liClass} data-status-group="${escapeHtml(statusGroup(post.status))}" data-search-text="${escapeHtml(`${post.title} ${post.organization || ""} ${post.shortName || ""} ${post.category || ""} ${post.status || ""} ${post.description || ""} ${post.hindiDescription || ""}`.toLowerCase())}">
       <div class="update-item">
         <div class="update-item-top">
           <a class="${titleClass}" href="${href}"${titleStyle}>${title}</a>
-          ${status}
+          <span style="display:inline-flex;flex-wrap:wrap;gap:0.3rem;align-items:center;">${trendingPill}${status}</span>
         </div>
         ${descHtml}
         <div class="meta-row">
@@ -382,9 +395,10 @@ function renderCategoryLists() {
           const badgeStyle = isUrgent ? ' style="background:#dc2626;color:#ffffff;border:1px solid #b91c1c;font-weight:700;"' : "";
           const status = post.status ? `<span class="${badgeClass}"${badgeStyle}>${escapeHtml(post.status)}</span>` : "";
           const stateTag = post.state ? `<span class="state-pill">${escapeHtml(post.state)}</span>` : "";
+          const hotPrefix = !isUrgent && Number(post.trendingRank || 0) >= 95 && !isClosedStatus(post.status) ? "🔥 " : "";
           return `
             <li${liClass}>
-              <a href="${href}"${linkAttrs}>${escapeHtml(post.title)}</a>
+              <a href="${href}"${linkAttrs}>${hotPrefix}${escapeHtml(post.title)}</a>
               <div class="meta-row">
                 ${stateTag}
                 <span>${escapeHtml(formatDate(post.lastUpdated || post.date))}</span>
@@ -397,7 +411,7 @@ function renderCategoryLists() {
       return;
     }
 
-    block.innerHTML = filtered.map((post) => renderRichUpdateItem(post, true)).join("");
+    block.innerHTML = filtered.map((post) => renderRichUpdateItem(post, true, true)).join("");
     setupListingFilters(block);
   });
 }
@@ -498,7 +512,7 @@ function setupSearch() {
           <li>
             <a href="${escapeHtml(resolveSiteUrl(post.url))}">
               <strong>${escapeHtml(post.title)}</strong>
-              ${post.description ? `<p style="margin:0.2rem 0 0.22rem;font-size:0.79rem;line-height:1.4;color:#475569;">${escapeHtml(post.description)}</p>` : ""}
+              ${(post.hindiDescription || post.description) ? `<p class="update-hindi-desc" lang="hi" style="margin:0.2rem 0 0.22rem;font-size:0.79rem;">${escapeHtml(post.hindiDescription || post.description)}</p>` : ""}
               <div class="search-result-meta">
                 <span>${escapeHtml(post.state || "India")}</span>
                 <span>&bull;</span>
@@ -595,8 +609,6 @@ function setupFullSearchPage() {
         results.sort((a, b) => parseDate(b.date) - parseDate(a.date));
       } else if (sortBy === "published-asc") {
         results.sort((a, b) => parseDate(a.date) - parseDate(b.date));
-      } else if (sortBy === "updated" && !q) {
-        results.sort((a, b) => parseDate(b.lastUpdated || b.date) - parseDate(a.lastUpdated || a.date));
       }
     }
 

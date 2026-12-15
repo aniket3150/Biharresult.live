@@ -79,8 +79,19 @@ function parseDate(v) {
   return Number.isNaN(t) ? 0 : t;
 }
 
+function isClosedStatus(status) {
+  const key = String(status || "").toLowerCase();
+  return /\b(closed|concluded|exam held|cbt concluded|completed|cycle complete|archive|historical|expired|passed|postponed)\b/.test(key);
+}
+
 function getSortedPosts(posts) {
   return [...posts].sort((a, b) => {
+    const ac = isClosedStatus(a.status) ? 1 : 0;
+    const bc = isClosedStatus(b.status) ? 1 : 0;
+    if (ac !== bc) return ac - bc;
+    const bt = Number(b.trendingRank || 0);
+    const at = Number(a.trendingRank || 0);
+    if (bt !== at) return bt - at;
     const bp = b.pinned ? 1 : 0;
     const ap = a.pinned ? 1 : 0;
     if (bp !== ap) return bp - ap;
@@ -267,7 +278,7 @@ function createPostFromInput(input, posts, version) {
       <picture><source srcset="../../assets/banners/${bannerWebp}" type="image/webp"><img src="../../assets/banners/${bannerPng}" alt="${escHtml(input.title)}" width="1200" height="675" style="width:100%;height:auto;border-radius:10px;border:1px solid #e2e8f0;" loading="eager" fetchpriority="high" decoding="async"></picture>
     </figure>
     <p>${escHtml(input.intro || desc)}</p>
-    ${input.hindiSummary ? `<p><strong>हिंदी सारांश:</strong> ${escHtml(input.hindiSummary)}</p>` : ""}
+    <div class="hindi-summary-box" lang="hi"><span class="hindi-summary-title">📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):</span><p>${escHtml(input.hindiSummary || `${input.title} से जुड़ा यह आधिकारिक अपडेट ${input.organization || "संबंधित विभाग"} द्वारा जारी किया गया है। छात्र नीचे दी गई महत्वपूर्ण तिथियाँ, पात्रता व आवेदन/डाउनलोड प्रक्रिया ध्यान से पढ़ें और आधिकारिक पोर्टल (${input.officialWebsite}) से पुष्टि करें।`)}</p></div>
     ${input.noticeBox ? `<div class="notice-box">${escHtml(input.noticeBox)}</div>` : ""}
     ${input.importantDates ? `<h2>Important Dates</h2>${tableRows(input.importantDates)}` : ""}
     ${input.applicationFee ? `<h2>Application Fee</h2>${tableRows(input.applicationFee)}` : ""}
@@ -318,8 +329,10 @@ function createPostFromInput(input, posts, version) {
     officialWebsite: input.officialWebsite,
     badge: input.badge || input.status || "Latest Update",
     priority: Boolean(input.priority ?? true),
+    trendingRank: Number(input.trendingRank || (folder === "admit-card" ? 90 : 80)),
     keywords: input.keywords || [input.title],
-    description: desc
+    description: desc,
+    hindiDescription: String(input.hindiDescription || input.hindiSummary || desc).slice(0, 180)
   });
   savePosts(posts);
   console.log(`[publish-post] Created ${relUrl} (id=${nextId})`);

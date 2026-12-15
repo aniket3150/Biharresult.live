@@ -4,7 +4,29 @@ import { getRepoRoot, escapeHtml, todayIso, nowIso } from "./utils.mjs";
 import { LIFECYCLE_STAGES, inferSectionAndCategories } from "./lifecycle.mjs";
 import { buildCanonicalExamKey } from "./dedupe.mjs";
 
-const VERSION = "20261214d";
+const VERSION = "20261215b";
+
+function buildAutoHindiSummary(article, candidate, verification) {
+  if (article.hindiSummary) return article.hindiSummary;
+  const org = verification.authority?.name || verification.authority?.key || "संबंधित विभाग";
+  const site = verification.verifiedLinks?.officialWebsiteUrl || verification.officialUrl || "";
+  const domain = site ? site.replace(/^https?:\/\//i, "").replace(/\/.*$/, "") : "";
+  const cat = String(candidate.folder || "").toLowerCase();
+  const status = article.status || "नवीनतम आधिकारिक अपडेट";
+  if (cat === "admit-card") {
+    return `${org} द्वारा ${article.title} से जुड़ा एडमिट कार्ड / परीक्षा अपडेट (${status}) जारी किया गया है। छात्र अपना रजिस्ट्रेशन नंबर व जन्म तिथि तैयार रखें और नीचे दिए गए डायरेक्ट ऑफिशियल लिंक${domain ? ` (${domain})` : ""} से एडमिट कार्ड व परीक्षा केंद्र की जानकारी डाउनलोड करें।`;
+  }
+  if (cat === "results") {
+    return `${org} ने ${article.title} का परिणाम / स्कोरकार्ड अपडेट (${status}) जारी किया है। अभ्यर्थी अपना रोल नंबर व जन्म तिथि डालकर नीचे दिए आधिकारिक पोर्टल${domain ? ` (${domain})` : ""} पर रिजल्ट व कट-ऑफ चेक कर सकते हैं।`;
+  }
+  if (cat === "answer-key") {
+    return `${org} द्वारा ${article.title} की आधिकारिक उत्तर कुंजी (Answer Key — ${status}) जारी की गई है। छात्र अपनी रिस्पॉन्स शीट मिलान करें और निर्धारित अंतिम तिथि से पहले ऑनलाइन आपत्ति (Objection) दर्ज कर सकते हैं${domain ? ` (${domain})` : ""}।`;
+  }
+  if (cat === "admission") {
+    return `${org} ने ${article.title} से संबंधित प्रवेश / काउंसलिंग अपडेट (${status}) जारी किया है। विद्यार्थी पात्रता, महत्वपूर्ण तिथियाँ व आवश्यक दस्तावेज़ नीचे पढ़कर आधिकारिक वेबसाइट${domain ? ` (${domain})` : ""} से आवेदन/काउंसलिंग पूरा करें।`;
+  }
+  return `${org} द्वारा ${article.title} (${status}) के लिए आधिकारिक सूचना जारी की गई है। इच्छुक छात्र नीचे दी गई महत्वपूर्ण तिथियाँ, आवेदन शुल्क, आयु सीमा, शैक्षणिक योग्यता और ऑनलाइन आवेदन लिंक${domain ? ` (${domain})` : ""} ध्यानपूर्वक जांच लें।`;
+}
 
 function renderTable(rows) {
   if (!Array.isArray(rows) || !rows.length) return "";
@@ -406,6 +428,7 @@ export function renderPostHtml(article, candidate, verification) {
     <!-- AUTO:INTRO:START -->
     <p>${escapeHtml(article.intro)}</p>
     <!-- AUTO:INTRO:END -->
+    <div class="hindi-summary-box" lang="hi"><span class="hindi-summary-title">📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):</span><p>${escapeHtml(buildAutoHindiSummary(article, candidate, verification))}</p></div>
     <div class="notice-box" data-primary-notice="true"><strong>${escapeHtml(article.noticeBox || "Verify all final dates and official instructions directly on the issuing authority portal.")}</strong></div>
     <!-- AUTO:SECTIONS:START -->
     ${renderBodySections(article)}
@@ -537,14 +560,16 @@ export function publishPost(article, candidate, verification, existingPosts, opt
     officialWebsite: verification.verifiedLinks?.officialWebsiteUrl || verification.officialUrl,
     badge: article.badge || article.status || "Official Update",
     priority: true,
+    trendingRank: candidate.folder === "admit-card" ? 92 : 82,
     keywords: Array.isArray(article.keywords) ? article.keywords : [article.title],
-    description: article.metaDescription
+    description: article.metaDescription,
+    hindiDescription: buildAutoHindiSummary(article, candidate, verification).slice(0, 175)
   };
 
   const postsDataPath = path.join(repoRoot, "js", "posts-data.js");
   const rawPostsData = fs.readFileSync(postsDataPath, "utf8");
-  const entryStr = JSON.stringify(entry, null, 2).replace(/^/gm, "  ");
-  const updatedPostsData = rawPostsData.replace("const postsData = [", `const postsData = [\n${entryStr},`);
+  const entryStr = JSON.stringify(entry);
+  const updatedPostsData = rawPostsData.replace(/const postsData\s*=\s*\[/, `const postsData=[${entryStr},`);
   fs.writeFileSync(postsDataPath, updatedPostsData, "utf8");
 
   // 4. Append to sitemap.xml (avoid duplicates)

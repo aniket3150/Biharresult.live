@@ -3369,3 +3369,76 @@ a.urgent-last-date-link:hover {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* Student-Friendly Hindi Summary Box & Trending Badges */
+.hindi-summary-box {
+  background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+  border: 1px solid #f59e0b;
+  border-left: 5px solid #d97706;
+  border-radius: 10px;
+  padding: 0.9rem 1.05rem;
+  margin: 0.9rem 0 1.1rem;
+  color: #1e293b;
+  font-size: 0.97rem;
+  line-height: 1.72;
+}
+
+.hindi-summary-box .hindi-summary-title {
+  display: block;
+  color: #92400e;
+  font-size: 0.98rem;
+  font-weight: 800;
+  margin-bottom: 0.35rem;
+}
+
+.hindi-summary-box p {
+  margin: 0.3rem 0 0;
+  color: #1e293b;
+}
+
+.update-hindi-desc {
+  margin: 0.24rem 0 0.3rem;
+  font-size: 0.85rem;
+  line-height: 1.52;
+  color: #334155;
+}
+
+.trending-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.18rem;
+  padding: 0.1rem 0.44rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+  white-space: nowrap;
+}
+
+.panel-live-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.12rem 0.48rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  background: #facc15;
+  color: #7f1d1d;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+@media (max-width: 767px) {
+  .hindi-summary-box {
+    padding: 0.72rem 0.85rem;
+    font-size: 0.91rem;
+    line-height: 1.65;
+  }
+
+  .update-hindi-desc {
+    font-size: 0.8rem;
+    line-height: 1.46;
+  }
+}
