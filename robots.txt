@@ -13,6 +13,9 @@ Disallow: /private/
 Disallow: /automation/
 Disallow: /scripts/
 Disallow: /search
+Disallow: /search.html
+Disallow: /*?q=
+Disallow: /*?state=
 Disallow: /*?*utm_
 Disallow: /*?*fbclid=
 Disallow: /*?*gclid=
@@ -20,6 +23,18 @@ Disallow: /temp/
 
 User-agent: Googlebot
 Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /automation/
+Disallow: /scripts/
+Disallow: /search
+Disallow: /search.html
+Disallow: /*?q=
+Disallow: /*?state=
+Disallow: /*?*utm_
+Disallow: /*?*fbclid=
+Disallow: /*?*gclid=
+Disallow: /temp/
 
 User-agent: Googlebot-News
 Allow: /

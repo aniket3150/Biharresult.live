@@ -371,8 +371,8 @@ function syncHubsAndFeeds(posts, version) {
     html = html.replace(
       /(<ul\b[^>]*data-post-state="([^"]+)"[^>]*data-max="(\d+)"[^>]*>)([\s\S]*?)(<\/ul>)/g,
       (m, open, st, maxStr, inner, close) => {
-        const sf = st.trim().toLowerCase();
-        const items = sorted.filter((p) => String(p.state || "").trim().toLowerCase() === sf).slice(0, parseInt(maxStr, 10) || 10);
+        const allowed = st.split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
+        const items = sorted.filter((p) => allowed.includes(String(p.state || "").trim().toLowerCase())).slice(0, parseInt(maxStr, 10) || 10);
         const lis = items.map((p) => `            <li><a href="${escHtml(p.url)}">${escHtml(p.title)}</a></li>`).join("\n");
         return `${open}\n${lis}\n          ${close}`;
       }

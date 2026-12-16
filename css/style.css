@@ -3396,6 +3396,31 @@ a.urgent-last-date-link:hover {
   color: #1e293b;
 }
 
+.candidate-guide-box,
+.related-posts-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid var(--brand-blue);
+  border-radius: 10px;
+  padding: 0.85rem 1.05rem;
+  margin: 1rem 0;
+}
+
+.candidate-guide-box h2,
+.related-posts-box h2 {
+  margin-top: 0 !important;
+  font-size: 1.04rem;
+}
+
+.related-posts-box ul {
+  margin: 0.4rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.related-posts-box li {
+  margin: 0.3rem 0;
+}
+
 .update-hindi-desc {
   margin: 0.24rem 0 0.3rem;
   font-size: 0.85rem;
