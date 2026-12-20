@@ -74,8 +74,11 @@ jobs:
           else
             DATE_STR=$(date -u +"%Y-%m-%dT%H:%MZ")
             git commit -m "chore(monitor): sync verified exam updates & DB (${DATE_STR})"
-            git pull --rebase origin main
-            git push origin main
+            for attempt in 1 2 3; do
+              git pull --rebase --autostash origin main && git push origin main && break
+              echo "Push attempt $attempt failed, retrying in 5s..."
+              sleep 5
+            done
             echo "PUSHED=true" >> "$GITHUB_ENV"
           fi
 

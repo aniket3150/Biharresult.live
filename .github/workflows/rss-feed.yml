@@ -100,11 +100,15 @@ jobs:
 
           news_count = 0
           news_fallback = []
+          seen_links = set()
 
           for p in posts:
               title = esc(p.get("title", ""))
               rel_url = str(p.get("url", "")).lstrip("/")
               link = f"https://biharresult.live/{rel_url}"
+              if not rel_url or link in seen_links:
+                  continue
+              seen_links.add(link)
               cat = esc(p.get("category", "Latest Updates"))
               org = p.get("organization") or "BiharResult.Live"
               status = p.get("status") or "Latest Update"
@@ -171,8 +175,12 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add rss.xml news-sitemap.xml
           if ! git diff --cached --quiet; then
-            git commit -m "Auto-update rss.xml and news-sitemap.xml feeds"
-            git push
+            git commit -m "Auto-update rss.xml and news-sitemap.xml feeds [skip ci]"
+            for attempt in 1 2 3; do
+              git pull --rebase --autostash origin main && git push origin main && break
+              echo "Push attempt $attempt failed, retrying in 5s..."
+              sleep 5
+            done
           else
             echo "Feeds unchanged."
           fi
