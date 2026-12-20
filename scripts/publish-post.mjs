@@ -397,6 +397,7 @@ function syncHubsAndFeeds(posts, version) {
     { url: "state-exams.html", prio: "0.85" },
     { url: "syllabus.html", prio: "0.85" },
     { url: "previous-year-papers.html", prio: "0.85" },
+    { url: "all-updates.html", prio: "0.85" },
     { url: "age-calculator.html", prio: "0.7" },
     { url: "download-app.html", prio: "0.7" },
     { url: "about.html", prio: "0.5" },

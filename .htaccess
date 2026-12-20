@@ -202,7 +202,8 @@ LimitRequestBody 1048576
   RewriteRule ^posts/admit-card/bpssc-si-prohibition-rejection-list-2026-download-pdf\.html$ /bihar-updates.html [L,R=301]
   RewriteRule ^posts/jobs/bpsc-physics-chemistry-professor-vacancy-2026\.html$ /bihar-updates.html [L,R=301]
 
-  # 7c. Recover remaining GSC legacy 404 URLs (/pages/guides/* & deleted 2023-2025 post slugs)
+  # 7c. Recover remaining GSC legacy 404 URLs (/cdn-cgi/*, /pages/guides/* & deleted 2023-2025 post slugs)
+  RewriteRule ^cdn-cgi/.*$ /contact.html [L,R=301,NC]
   RewriteRule ^pages/guides/.*$ / [L,R=301,NC]
   RewriteRule ^posts/jobs/railway-rrb-alp-recruitment-2026\.html$ /posts/jobs/rrb-alp-recruitment-2026-apply-online-syllabus-pdf.html [L,R=301,NC]
   RewriteRule ^posts/results/nta-jee-mains-.*$ /posts/admission/jee-main-2027-session-1-exam-dates.html [L,R=301,NC]
