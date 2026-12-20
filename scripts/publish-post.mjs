@@ -353,7 +353,10 @@ function syncHubsAndFeeds(posts, version) {
     "latest-jobs.html",
     "state-exams.html",
     "admission.html",
-    "university.html"
+    "university.html",
+    "entrance-exams.html",
+    "scholarships.html",
+    "syllabus.html"
   ];
   for (const rel of hubFiles) {
     const full = path.join(ROOT, rel);
