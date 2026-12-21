@@ -355,16 +355,23 @@ export function renderPostHtml(article, candidate, verification) {
     .join("");
 
   const importantLinksRows = buildImportantLinksList(article, candidate, verification);
+  const rawTitleClean = String(article.title || "").replace(/\s*\|\s*BiharResult\.Live\s*$/i, "").trim();
+  const seoTitle =
+    rawTitleClean.length <= 45
+      ? `${rawTitleClean} | BiharResult.Live`
+      : rawTitleClean.length <= 64
+        ? rawTitleClean
+        : rawTitleClean.slice(0, 62).replace(/\s+\S*$/, "").replace(/[\s,(\-—–:;]+$/, "").trim();
 
   return `<!doctype html><html lang="en"><head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>${escapeHtml(article.title)} | BiharResult.Live</title>
+  <title>${escapeHtml(seoTitle)}</title>
   <meta name="description" content="${escapeHtml(article.metaDescription)}">
   <meta name="keywords" content="${escapeHtml(kw)}">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <link rel="canonical" href="${canonical}">
-  <meta property="og:title" content="${escapeHtml(article.title)}">
+  <meta property="og:title" content="${escapeHtml(seoTitle)}">
   <meta property="og:description" content="${escapeHtml(article.metaDescription)}">
   <meta property="og:type" content="article">
   <meta property="og:url" content="${canonical}">
