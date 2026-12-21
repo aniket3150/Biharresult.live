@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T10:35:43.352Z",
+  "updatedAt": "2026-12-21T05:35:31.871Z",
   "items": [
     {
       "recordId": "dup_mxisccgz_ce1a2095",
@@ -1910,6 +1910,177 @@
       "matchSignals": [
         "exact-slug:up-polytechnic-jeecup-2027",
         "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxwuctrv_cdcde5e6",
+      "detectedAt": "2026-12-21T05:35:31.771Z",
+      "incomingTitle": "Important Notice (Updated) regarding Advt No-20/2025 (Dentist) (Letter No. 3885,3887)",
+      "incomingSourceId": "btsc-notices",
+      "incomingSourceUrl": "https://btsc.bihar.gov.in/node/1245",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "advt-no:20/2025"
+      ],
+      "similarityScore": 0.95,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxwuctry_1a7f5b2d",
+      "detectedAt": "2026-12-21T05:35:31.774Z",
+      "incomingTitle": "online Counselling Portal of DCECE[PMM]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc4oAjPo6RjLXOzIXlOYKjmacB5MxI6Qc8v3OUE2cfIDZ",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxwucts0_5e9290e5",
+      "detectedAt": "2026-12-21T05:35:31.776Z",
+      "incomingTitle": "online Counselling Portal of BCECE[PCM/PCB/PCMB]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc5wulgtLg9pWGm9omP884uPShiS0dtQRvyXb/8/Nx4DK",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxwucts1_a47de0f5",
+      "detectedAt": "2026-12-21T05:35:31.777Z",
+      "incomingTitle": "online Counselling Portal of BCECE[CBA/MBA/MCA/PCA]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdcxyUH/pwQgFfmwZZGPHvTo7ncObmEq4fTE92BPm3sEfF",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxwucts3_3401c0fd",
+      "detectedAt": "2026-12-21T05:35:31.779Z",
+      "incomingTitle": "online Counselling Portal of ITICAT-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/bihar/applicant/root/home.aspx?enc=89xw0ctRCXfaXHy3CACizBv3STpzp0gmriwwA/xEJOmSIpKXQbSm7LyRPbvqtm5DBPGZoDwrNAaetcdFgBivKg==",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxwuctso_98080190",
+      "detectedAt": "2026-12-21T05:35:31.800Z",
+      "incomingTitle": "RRB NTPC Graduate Level Final Result 2026 – Out",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxwuctt3_3c7d1b00",
+      "detectedAt": "2026-12-21T05:35:31.815Z",
+      "incomingTitle": "IBPS Clerk Recruitment 2026 (Prelims Result Out): Check Result for 11,663 CSA Vacancies, Direct Link, Mains Exam Date & Admit Card Updates",
+      "incomingSourceId": "biharhelp-wp-api",
+      "incomingSourceUrl": "https://biharhelp.in/ibps-clerk-recruitment-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "combined-title-similarity:0.64/0.89"
+      ],
+      "similarityScore": 0.762,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxwuctt7_56e95c0a",
+      "detectedAt": "2026-12-21T05:35:31.819Z",
+      "incomingTitle": "UP Police SI Confidential & ASI Clerk Recruitment 2026: 151 पदों पर भर्ती का नोटिफिकेशन जारी, ऑनलाइन आवेदन 18 दिसंबर से शुरू",
+      "incomingSourceId": "biharhelp-wp-api",
+      "incomingSourceUrl": "https://biharhelp.in/up-police-si-confidential-asi-clerk-recruitment-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "core-exam-similarity:0.80"
+      ],
+      "similarityScore": 0.798,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxwucttj_57b85ac8",
+      "detectedAt": "2026-12-21T05:35:31.832Z",
+      "incomingTitle": "Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Conservation)/ Conservation Officer under Art & Culture Dept., Govt. of Bihar. (Advt. No. 27/2026)",
+      "incomingSourceId": "bpsc-notices",
+      "incomingSourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/jobs/bpsc-exploration-excavation-officer-recruitment-2026.html",
+      "matchSignals": [
+        "advt-no:27/2026"
+      ],
+      "similarityScore": 0.95,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxwucttu_bbb2964b",
+      "detectedAt": "2026-12-21T05:35:31.842Z",
+      "incomingTitle": "Results : Prosecution Officer (Preliminary) Competitive Examination. (Advt. No. 13/2026)",
+      "incomingSourceId": "bpsc-notices",
+      "incomingSourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/results/results-prosecution-officer-preliminary-competitive-examination-advt-no-13-2026.html",
+      "matchSignals": [
+        "exact-slug:results-prosecution-officer-preliminary-competitive-examination-advt-no-13-2026",
+        "official-url:https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/results-132026-prosecution-officer-preliminary-examination_bpsc-20261119-d637of.pdf"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxwuctuh_2e3e0bc4",
+      "detectedAt": "2026-12-21T05:35:31.865Z",
+      "incomingTitle": "online Counselling Portal of DCECE[PM]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc1sjrjFrL0cu3InLn6qCXCuLcNFeQJcZJxvqVjBrkjcw",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/admission/online-counselling-portal-of-dcece-pm-2026.html",
+      "matchSignals": [
+        "exact-slug:online-counselling-portal-of-dcece-pm-2026",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxwuctun_c32b0919",
+      "detectedAt": "2026-12-21T05:35:31.871Z",
+      "incomingTitle": "Willingness for ITICAT-2026 Mop-up Round Offline Counselling",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://bceceboard.bihar.gov.in/Willingness/ITICAT_OPTION/ITICAT_option",
+      "matchedExamId": "exam_mxjt8px8_4caecbdd",
+      "matchedPostUrl": "posts/admission/willingness-for-iticat-2026-mop-up-round-offline-counselling.html",
+      "matchSignals": [
+        "exact-slug:willingness-for-iticat-2026-mop-up-round-offline-counselling",
+        "core-exam-similarity:0.86"
       ],
       "similarityScore": 1,
       "resolution": "SKIPPED_DUPLICATE"

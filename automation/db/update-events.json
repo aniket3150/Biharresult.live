@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T10:35:43.341Z",
+  "updatedAt": "2026-12-21T05:35:41.267Z",
   "items": [
     {
       "eventId": "evt_mxiscexb_26d390af",
@@ -3395,6 +3395,141 @@
           }
         ],
         "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxwucv61_ef639f52",
+      "firstDetectedAt": "2026-12-21T05:31:49.852Z",
+      "lastCheckedAt": "2026-12-21T05:35:33.577Z",
+      "officialReleaseAt": "2026-12-21",
+      "examId": "exam_mxwucv5z_55aeb1d7",
+      "postUrl": "posts/jobs/rank-card-of-pgmac-ayurveda-homeopath-unani-2026-stray-vacancy-round-i.html",
+      "title": "Rank Card of PGMAC[AYURVEDA/HOMEOPATH/UNANI]-2026 (Stray Vacancy Round-I)",
+      "sourceId": "bceceb-notices",
+      "sourceUrl": "https://bceceboard.bihar.gov.in/web_RankCard/PGAAC2026_MERIT_R4/PGAAC_MERIT.php",
+      "officialUrl": "https://bceceboard.bihar.gov.in/",
+      "previousStatus": null,
+      "newStatus": "Notification Released",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "officialWebsiteUrl": "https://bceceboard.bihar.gov.in/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxwucw0s_3699cfbc",
+      "firstDetectedAt": "2026-12-21T05:33:19.585Z",
+      "lastCheckedAt": "2026-12-21T05:35:34.684Z",
+      "officialReleaseAt": "2026-12-21",
+      "examId": "exam_mxwucw0q_33a7d808",
+      "postUrl": "posts/results/result-status-of-online-preliminary-examination-for-crp-csa-xvi.html",
+      "title": "Result Status of Online Preliminary Examination for CRP-CSA-XVI",
+      "sourceId": "ibps-official",
+      "sourceUrl": "http://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
+      "officialUrl": "https://www.ibps.in/",
+      "previousStatus": null,
+      "newStatus": "Result Declared",
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "officialWebsiteUrl": "https://www.ibps.in/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxwuczfa_c57051e0",
+      "firstDetectedAt": "2026-12-21T05:33:19.585Z",
+      "lastCheckedAt": "2026-12-21T05:35:39.094Z",
+      "officialReleaseAt": "2026-12-21",
+      "examId": "exam_mxwuczf8_1ee6aabb",
+      "postUrl": "posts/jobs/crnssbl-recruitment-of-junior-officers-clerical-grade-registration-from-12-dec-2.html",
+      "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/crnssbloct26/",
+      "officialUrl": "https://ibpsreg.ibps.in/crnssbloct26/",
+      "previousStatus": null,
+      "newStatus": "Notification Released",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "officialWebsiteUrl": "https://ibpsreg.ibps.in/crnssbloct26/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxwud07y_c0c0d879",
+      "firstDetectedAt": "2026-12-21T05:33:19.585Z",
+      "lastCheckedAt": "2026-12-21T05:35:40.126Z",
+      "officialReleaseAt": "2026-12-21",
+      "examId": "exam_mxwud07w_c9bb3127",
+      "postUrl": "posts/jobs/nsel-direct-recruitment-of-various-posts-registration-from-09-dec-2026.html",
+      "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/nseclnove26/",
+      "officialUrl": "https://www.ibps.in/",
+      "previousStatus": null,
+      "newStatus": "Notification Released",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "officialWebsiteUrl": "https://www.ibps.in/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxwud13n_11629264",
+      "firstDetectedAt": "2026-12-21T05:33:19.585Z",
+      "lastCheckedAt": "2026-12-21T05:35:41.267Z",
+      "officialReleaseAt": "2026-12-21",
+      "examId": "exam_mxwud13l_c2387d7c",
+      "postUrl": "posts/jobs/ippb-recruitment-of-cyber-security-experts-registration-from-05-dec-2026.html",
+      "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/ippbcsenov26/",
+      "officialUrl": "https://www.ibps.in/",
+      "previousStatus": null,
+      "newStatus": "Notification Released",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "officialWebsiteUrl": "https://www.ibps.in/"
+        },
+        "sourcePriority": 1
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T10:35:06.744Z",
+  "updatedAt": "2026-12-21T05:35:41.265Z",
   "items": {
     "exam_mxiscpmm_8e3771fc": {
       "authorityKey": "NTA",
@@ -548,6 +548,186 @@
       ],
       "lastCheckedAt": "2026-12-14T10:35:06.744Z",
       "lastUpdatedAt": "2026-12-14T10:35:06.744Z"
+    },
+    "exam_mxwucv5z_55aeb1d7": {
+      "authorityKey": "BCECEB",
+      "department": "Bihar Combined Entrance Competitive Examination Board (BCECEB)",
+      "examName": "Rank Card of PGMAC[AYURVEDA/HOMEOPATH/UNANI]-2026 (Stray Vacancy Round-I)",
+      "normalizedKey": "bceceb::ayurveda::homeopath::of::pgmac::rank::round::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Latest Jobs,BCECEB,Bihar",
+      "state": "Bihar",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Notification Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/rank-card-of-pgmac-ayurveda-homeopath-unani-2026-stray-vacancy-round-i.html",
+      "postId": 279,
+      "slug": "rank-card-of-pgmac-ayurveda-homeopath-unani-2026-stray-vacancy-round-i",
+      "officialUrls": [
+        "https://bceceboard.bihar.gov.in/"
+      ],
+      "firstDetectedAt": "2026-12-21T05:31:49.852Z",
+      "officialReleaseAt": "2026-12-21",
+      "lastSourceUrl": "https://bceceboard.bihar.gov.in/web_RankCard/PGAAC2026_MERIT_R4/PGAAC_MERIT.php",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxwucv5z_55aeb1d7",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Notification Released",
+          "timestamp": "2026-12-21T05:35:33.575Z",
+          "sourceUrl": "https://bceceboard.bihar.gov.in/web_RankCard/PGAAC2026_MERIT_R4/PGAAC_MERIT.php",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-21T05:35:33.575Z",
+      "lastUpdatedAt": "2026-12-21T05:35:33.575Z"
+    },
+    "exam_mxwucw0q_33a7d808": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "Result Status of Online Preliminary Examination for CRP-CSA-XVI",
+      "normalizedKey": "ibps::crp::csa::of::preliminary::xvi",
+      "year": null,
+      "advtNo": null,
+      "category": "Result,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "RESULT_DECLARED",
+      "status": "Result Declared",
+      "isComingSoon": false,
+      "postUrl": "posts/results/result-status-of-online-preliminary-examination-for-crp-csa-xvi.html",
+      "postId": 280,
+      "slug": "result-status-of-online-preliminary-examination-for-crp-csa-xvi",
+      "officialUrls": [
+        "https://www.ibps.in/"
+      ],
+      "firstDetectedAt": "2026-12-21T05:33:19.585Z",
+      "officialReleaseAt": "2026-12-21",
+      "lastSourceUrl": "http://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxwucw0q_33a7d808",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "RESULT_DECLARED",
+          "statusLabel": "Result Declared",
+          "timestamp": "2026-12-21T05:35:34.682Z",
+          "sourceUrl": "http://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-21T05:35:34.682Z",
+      "lastUpdatedAt": "2026-12-21T05:35:34.682Z"
+    },
+    "exam_mxwuczf8_1ee6aabb": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
+      "normalizedKey": "ibps::clerical::crnssbl::grade::junior::of::officers::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Latest Jobs,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Notification Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/crnssbl-recruitment-of-junior-officers-clerical-grade-registration-from-12-dec-2.html",
+      "postId": 281,
+      "slug": "crnssbl-recruitment-of-junior-officers-clerical-grade-registration-from-12-dec-2",
+      "officialUrls": [
+        "https://ibpsreg.ibps.in/crnssbloct26/"
+      ],
+      "firstDetectedAt": "2026-12-21T05:33:19.585Z",
+      "officialReleaseAt": "2026-12-21",
+      "lastSourceUrl": "https://ibpsreg.ibps.in/crnssbloct26/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxwuczf8_1ee6aabb",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Notification Released",
+          "timestamp": "2026-12-21T05:35:39.092Z",
+          "sourceUrl": "https://ibpsreg.ibps.in/crnssbloct26/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-21T05:35:39.092Z",
+      "lastUpdatedAt": "2026-12-21T05:35:39.092Z"
+    },
+    "exam_mxwud07w_c9bb3127": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+      "normalizedKey": "ibps::nsel::of::registration::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Latest Jobs,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Notification Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/nsel-direct-recruitment-of-various-posts-registration-from-09-dec-2026.html",
+      "postId": 282,
+      "slug": "nsel-direct-recruitment-of-various-posts-registration-from-09-dec-2026",
+      "officialUrls": [
+        "https://www.ibps.in/"
+      ],
+      "firstDetectedAt": "2026-12-21T05:33:19.585Z",
+      "officialReleaseAt": "2026-12-21",
+      "lastSourceUrl": "https://ibpsreg.ibps.in/nseclnove26/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxwud07w_c9bb3127",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Notification Released",
+          "timestamp": "2026-12-21T05:35:40.124Z",
+          "sourceUrl": "https://ibpsreg.ibps.in/nseclnove26/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-21T05:35:40.124Z",
+      "lastUpdatedAt": "2026-12-21T05:35:40.124Z"
+    },
+    "exam_mxwud13l_c2387d7c": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+      "normalizedKey": "ibps::cyber::experts::ippb::of::registration::security::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Latest Jobs,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Notification Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/ippb-recruitment-of-cyber-security-experts-registration-from-05-dec-2026.html",
+      "postId": 283,
+      "slug": "ippb-recruitment-of-cyber-security-experts-registration-from-05-dec-2026",
+      "officialUrls": [
+        "https://www.ibps.in/"
+      ],
+      "firstDetectedAt": "2026-12-21T05:33:19.585Z",
+      "officialReleaseAt": "2026-12-21",
+      "lastSourceUrl": "https://ibpsreg.ibps.in/ippbcsenov26/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxwud13l_c2387d7c",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Notification Released",
+          "timestamp": "2026-12-21T05:35:41.265Z",
+          "sourceUrl": "https://ibpsreg.ibps.in/ippbcsenov26/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-21T05:35:41.265Z",
+      "lastUpdatedAt": "2026-12-21T05:35:41.265Z"
     }
   }
 }
