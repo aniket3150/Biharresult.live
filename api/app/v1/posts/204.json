@@ -39,7 +39,8 @@
     "Vacancy Details (रिक्तियों का विवरण — कुल 56 पद)",
     "Eligibility Criteria (पात्रता मानदंड), Age Limit & Application Fee",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "applyUrl": "https://www.nlcindia.in/new_website/careers/CAREER.htm",
@@ -61,9 +62,71 @@
       "url": "https://www.nlcindia.in/",
       "type": "official",
       "host": "www.nlcindia.in"
+    },
+    {
+      "label": "RRC Eastern Railway Apprentice Recruitment 2026 (3,304 Posts — Jamalpur Bihar 667) — Apply 22 Dec – 21 Jan @ rrcer.org",
+      "url": "https://biharresult.live/posts/jobs/rrc-er-eastern-railway-apprentice-recruitment-2026-3304-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bank of Maharashtra Generalist Officer (Scale-II) Recruitment 2026 (500 Posts) — Apply LIVE Today (16–31 Dec)",
+      "url": "https://biharresult.live/posts/jobs/bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "UP Police Constable Recruitment 2026–27 Notification Out (2,954 Posts) — Apply 11 Dec–10 Jan",
+      "url": "https://biharresult.live/posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "UP Police Sub Inspector (SI) Recruitment 2026 Online Form: 1,668 Posts, Apply From 5 Dec",
+      "url": "https://biharresult.live/posts/jobs/up-police-si-recruitment-2026-online-form.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSC NDA & NA-I Online Form 2027 (394 Posts) — ⚠️ Last Date 22 Dec (6 PM), Exam 11 April 2027",
+      "url": "https://biharresult.live/posts/jobs/upsc-nda-na-i-2027.html",
+      "type": "internal"
     }
   ],
   "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "NLC India Limited (NLCIL) द्वारा "
+        },
+        {
+          "text": "NLC India Nurse & Paramedical Staff Recruitment 2026: 56 Posts Online Form (Last Date 4 Jan 2027)",
+          "bold": true
+        },
+        {
+          "text": " (कुल पद: "
+        },
+        {
+          "text": "56",
+          "bold": true
+        },
+        {
+          "text": ") के लिए आधिकारिक भर्ती अपडेट ("
+        },
+        {
+          "text": "Apply Till 4 Jan",
+          "bold": true
+        },
+        {
+          "text": ") जारी किया गया है। सरकारी नौकरी की तैयारी कर रहे छात्र नीचे दी गई शैक्षणिक योग्यता, आयु सीमा, आवेदन शुल्क, चयन प्रक्रिया और ऑनलाइन आवेदन लिंक (nlcindia.in) ध्यान से पढ़कर समय से पहले फॉर्म भरें।"
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "runs": [
@@ -538,6 +601,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "RRC Eastern Railway Apprentice Recruitment 2026 (3,304 Posts — Jamalpur Bihar 667) — Apply 22 Dec – 21 Jan @ rrcer.org",
+            "href": "https://biharresult.live/posts/jobs/rrc-er-eastern-railway-apprentice-recruitment-2026-3304-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "Bank of Maharashtra Generalist Officer (Scale-II) Recruitment 2026 (500 Posts) — Apply LIVE Today (16–31 Dec)",
+            "href": "https://biharresult.live/posts/jobs/bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "UP Police Constable Recruitment 2026–27 Notification Out (2,954 Posts) — Apply 11 Dec–10 Jan",
+            "href": "https://biharresult.live/posts/jobs/up-police-constable-recruitment-2026-2954-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "UP Police Sub Inspector (SI) Recruitment 2026 Online Form: 1,668 Posts, Apply From 5 Dec",
+            "href": "https://biharresult.live/posts/jobs/up-police-si-recruitment-2026-online-form.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSC NDA & NA-I Online Form 2027 (394 Posts) — ⚠️ Last Date 22 Dec (6 PM), Exam 11 April 2027",
+            "href": "https://biharresult.live/posts/jobs/upsc-nda-na-i-2027.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -550,5 +654,5 @@
       ]
     }
   ],
-  "contentHash": "b22f7d5c50153da3"
+  "contentHash": "0b1c1bf76b4449c2"
 }

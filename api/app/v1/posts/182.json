@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "182",
   "slug": "ctet-december-2026-admit-card-exam-pattern-qualifying-marks",
-  "title": "CTET Admit Card 2026 OUT (12–13 Dec Exam) — Direct Link 1 & 2 @ ctet.nic.in, Shift Timings & Rules",
-  "articleTitle": "CTET Admit Card 2026 OUT (12–13 Dec Exam) — Direct Link 1 & 2 @ ctet.nic.in, Shift Timings, Exam-Day Rules & Qualifying Marks",
-  "summary": "CTET December 2026 Admit Card OUT at ctet.nic.in (Link 1 & 2). Exam LIVE 12–13 Dec: check shift timings, gate closing, documents, pattern & 90/82 passing marks.",
+  "title": "CTET December 2026 Exam Held (12–13 Dec) — Answer Key Date, Qualifying Marks & Admit Card @ ctet.nic.in",
+  "articleTitle": "CTET December 2026 Exam Held (12–13 Dec) — Answer Key, Qualifying Marks (90/82) & Result Guide",
+  "summary": "CBSE CTET December 2026 Paper-1 & Paper-2 exams concluded on 12 & 13 Dec. Check expected provisional answer key date, passing marks (90 Gen / 82.",
   "primaryCategory": "admit-cards",
   "categories": [
     "admit-cards"
@@ -15,12 +15,12 @@
     "Teaching",
     "Central Jobs"
   ],
-  "status": "Exam Day 2 LIVE • 13 Dec",
-  "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Exam Day 2 • Link 1 & 2",
-  "priority": true,
-  "publishedDate": "2026-12-10",
-  "updatedDate": "2026-12-13",
+  "status": "Exam Concluded (12–13 Dec) • Key Soon",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Exam Held • Key Soon",
+  "priority": false,
+  "publishedDate": "2026-12-14",
+  "updatedDate": "2026-12-14",
   "organization": "Central Board of Secondary Education (CBSE)",
   "shortName": "CBSE CTET",
   "state": "All India",
@@ -43,7 +43,7 @@
   "sections": [
     "Quick Highlights (मुख्य झलकियाँ)",
     "CTET December 2026 Important Dates & Complete Timeline",
-    "CTET December 2026 Exact Shift Timings, Reporting & Gate Closing Schedule",
+    "CTET December 2026 Shift Timings Reference (12 & 13 Dec Schedule)",
     "How to Download CTET December 2026 Admit Card (Step-by-Step)",
     "Details to Check Immediately on Your CTET Hall Ticket",
     "Exam-Day Checklist: Mandatory Documents vs. Barred Items (CBSE Do's & Don'ts)",
@@ -53,24 +53,31 @@
     "Troubleshooting: Admit Card Not Downloading or Mistake on Hall Ticket?",
     "Update History & Lifecycle Timeline",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "downloadUrl": "https://ctet.nic.in/admit-card-ctet-dec-2026-link1/",
-    "downloadLabel": "Download CTET Dec 2026 Admit Card (Server Link 1)",
+    "downloadLabel": "CTET Dec 2026 Admit Card Portal (Server Link 1)",
     "officialUrl": "https://ctet.nic.in/documents/",
     "officialLabel": "CBSE Official Do's & Don'ts / Public Notices"
   },
   "links": [
     {
-      "label": "Download CTET Dec 2026 Admit Card (Server Link 1)",
+      "label": "CTET Dec 2026 Answer Key, OMR Sheet & Result Guide",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html",
+      "type": "internal"
+    },
+    {
+      "label": "CTET Dec 2026 Admit Card Portal (Server Link 1)",
       "action": "Click Here",
       "url": "https://ctet.nic.in/admit-card-ctet-dec-2026-link1/",
       "type": "download",
       "host": "ctet.nic.in"
     },
     {
-      "label": "Download CTET Dec 2026 Admit Card (Server Link 2)",
+      "label": "CTET Dec 2026 Admit Card Portal (Server Link 2)",
       "action": "Click Here",
       "url": "https://ctet.nic.in/admit-card-ctet-dec-2026-link2/",
       "type": "download",
@@ -100,12 +107,6 @@
     {
       "label": "CTET City Intimation Slip Guide",
       "action": "Click Here",
-      "url": "https://biharresult.live/posts/admit-card/ctet-december-2026-exam-city-admit-card.html",
-      "type": "internal"
-    },
-    {
-      "label": "All Latest Admit Cards 2026",
-      "action": "Click Here",
       "url": "https://biharresult.live/admit-card.html",
       "type": "internal"
     },
@@ -129,6 +130,31 @@
       "label": "UP TET 2026 Online Form",
       "url": "https://biharresult.live/posts/jobs/up-tet-2026-online-application-form.html",
       "type": "internal"
+    },
+    {
+      "label": "IBPS RRB PO (Officer Scale-I) Mains & Scale-II/III Admit Card 2026 OUT (15 Dec) — Exam 20 Dec @ ibps.in",
+      "url": "https://biharresult.live/posts/admit-card/ibps-rrb-po-scale-1-2-3-mains-admit-card-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "RRB NTPC Graduate Level (CEN 06/2026) Exam City Slip OUT (13 Dec) & CBT-1 Admit Card — Exam 23–31 Dec",
+      "url": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSC EPFO APFC / EO-AO Admit Card 2026 OUT (Exam 20 Dec) — Download Hall Ticket @ upsconline.nic.in",
+      "url": "https://biharresult.live/posts/admit-card/upsc-epfo-apfc-2026-exam-schedule-admit-card.html",
+      "type": "internal"
+    },
+    {
+      "label": "SSC CHSL Tier-1 Admit Card 2026 Out (2,536 Posts) — Exam 3–31 Dec at ssc.gov.in",
+      "url": "https://biharresult.live/posts/admit-card/ssc-chsl-tier-1-admit-card-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "NTA UGC NET December 2026 Admit Card OUT — Exam Ongoing (14–18 & 21 Dec) @ ugcnet.nta.nic.in",
+      "url": "https://biharresult.live/posts/admit-card/nta-ugc-net-december-2026-admit-card.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -136,7 +162,7 @@
       "type": "notice",
       "runs": [
         {
-          "text": "🔴 EXAM DAY 2 LIVE (13 December 2026, 4:25 PM IST):",
+          "text": "✅ EXAM CONCLUDED (Updated 14 December 2026):",
           "bold": true
         },
         {
@@ -147,21 +173,36 @@
           "bold": true
         },
         {
-          "text": " की 2-दिवसीय ऑफलाइन OMR परीक्षा आज "
+          "text": " की दोनों दिन ("
         },
         {
-          "text": "13 दिसंबर (रविवार)",
+          "text": "12 व 13 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": " को समाप्त हो रही है। परीक्षा के बाद आधिकारिक "
+          "text": ") की ऑफलाइन OMR परीक्षा सफलतापूर्वक संपन्न हो चुकी है। अब CBSE द्वारा "
         },
         {
-          "text": "Provisional Answer Key व OMR Response Sheet",
+          "text": "Provisional Answer Key व Scanned OMR Response Sheet (Late Dec 2026 / Early Jan 2027)",
           "bold": true
         },
         {
-          "text": " ctet.nic.in पर जारी होगी—तुरंत अपडेट के लिए इस पेज को बुकमार्क करें।"
+          "text": " और "
+        },
+        {
+          "text": "Final Result (Jan 2027)",
+          "bold": true
+        },
+        {
+          "text": " ctet.nic.in पर जारी किए जाएंगे — 👉 "
+        },
+        {
+          "text": "CTET Dec 2026 Answer Key, Result & Qualifying Marks Direct Guide देखें",
+          "bold": true,
+          "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
+        },
+        {
+          "text": "।"
         }
       ]
     },
@@ -180,7 +221,7 @@
           "bold": true
         },
         {
-          "text": " 13 December 2026, 4:25 PM IST"
+          "text": " 14 December 2026"
         }
       ]
     },
@@ -195,36 +236,14 @@
           "bold": true
         },
         {
-          "text": " has activated two official download servers ("
+          "text": " successfully conducted the "
         },
         {
-          "text": "Link 1",
+          "text": "22nd Edition of CTET December 2026",
           "bold": true
         },
         {
-          "text": " and "
-        },
-        {
-          "text": "Link 2",
-          "bold": true
-        },
-        {
-          "text": ") for the "
-        },
-        {
-          "text": "CTET December 2026 Final Admit Card (22nd Edition)",
-          "bold": true
-        },
-        {
-          "text": " on "
-        },
-        {
-          "text": "ctet.nic.in",
-          "bold": true,
-          "href": "https://ctet.nic.in/"
-        },
-        {
-          "text": ". The national-level offline (OMR pen-and-paper) examination is being conducted across India on "
+          "text": " offline (OMR pen-and-paper) examination across India on "
         },
         {
           "text": "12 December 2026 (Saturday)",
@@ -238,7 +257,23 @@
           "bold": true
         },
         {
-          "text": " in two shifts each day."
+          "text": " in two shifts each day. Candidates who downloaded their Admit Card from "
+        },
+        {
+          "text": "ctet.nic.in",
+          "bold": true,
+          "href": "https://ctet.nic.in/"
+        },
+        {
+          "text": " and appeared in Paper I or Paper II should keep their Roll Number and Application Number safely for the upcoming "
+        },
+        {
+          "text": "CTET December 2026 Provisional Answer Key, OMR Response Sheet & Result",
+          "bold": true,
+          "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
+        },
+        {
+          "text": "."
         }
       ]
     },
@@ -246,7 +281,15 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "हिंदी सारांश (CTET Admit Card 2026):",
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "हिंदी सारांश (CTET December 2026 ताज़ा स्थिति):",
           "bold": true
         },
         {
@@ -257,62 +300,63 @@
           "bold": true
         },
         {
-          "text": " को जारी किया गया "
+          "text": " को जारी एडमिट कार्ड के आधार पर "
         },
         {
-          "text": "CTET दिसंबर 2026 फाइनल एडमिट कार्ड",
+          "text": "12 और 13 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": " अब आधिकारिक वेबसाइट ctet.nic.in पर "
-        },
-        {
-          "text": "Link 1 और Link 2",
-          "bold": true
-        },
-        {
-          "text": " दोनों के माध्यम से डाउनलोड के लिए उपलब्ध है। याद रखें कि "
+          "text": " को "
         },
         {
           "text": "Paper II (कक्षा 6–8)",
           "bold": true
         },
         {
-          "text": " सुबह की शिफ्ट ("
-        },
-        {
-          "text": "9:30 AM – 12:00 PM",
-          "bold": true
-        },
-        {
-          "text": ") में और "
+          "text": " सुबह की शिफ्ट और "
         },
         {
           "text": "Paper I (कक्षा 1–5)",
           "bold": true
         },
         {
-          "text": " दोपहर की शिफ्ट ("
+          "text": " दोपहर की शिफ्ट में परीक्षा आयोजित की गई। अब अभ्यर्थी आधिकारिक पोर्टल ctet.nic.in पर "
         },
         {
-          "text": "2:30 PM – 5:00 PM",
+          "text": "Provisional Answer Key व OMR Response Sheet",
           "bold": true
         },
         {
-          "text": ") में होता है। परीक्षा केंद्र पर गेट बंद होने के बाद किसी भी स्थिति में प्रवेश नहीं दिया जाएगा। (सिटी स्लिप की जानकारी के लिए "
+          "text": " जारी होने का इंतज़ार कर रहे हैं। पूरी Answer Key, ₹1,000 आपत्ति नियम, "
         },
         {
-          "text": "CTET City Slip Guide",
-          "href": "https://biharresult.live/posts/admit-card/ctet-december-2026-exam-city-admit-card.html"
+          "text": "90/82 Qualifying Marks",
+          "bold": true
         },
         {
-          "text": " देखें।)"
+          "text": " और "
+        },
+        {
+          "text": "DigiLocker Certificate",
+          "bold": true
+        },
+        {
+          "text": " की जानकारी के लिए "
+        },
+        {
+          "text": "CTET December 2026 Answer Key & Result Guide",
+          "bold": true,
+          "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
+        },
+        {
+          "text": " पढ़ें।"
         }
       ]
     },
     {
       "type": "badge",
-      "text": "✅ Final Admit Card LIVE (Link 1 & 2) • Exam 12 & 13 Dec 2026"
+      "text": "✅ Exam Concluded (12–13 Dec 2026) • Answer Key & Result Expected Soon"
     },
     {
       "type": "heading",
@@ -335,11 +379,11 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Admit Card Status:",
+          "text": "Current Status (14 Dec):",
           "bold": true
         },
         {
-          "text": " Released 9 Dec 2026 (Link 1 & 2 Live)"
+          "text": " Exam Concluded • Provisional Key Soon"
         }
       ]
     },
@@ -347,7 +391,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Exam Dates:",
+          "text": "Exam Dates Held:",
           "bold": true
         },
         {
@@ -359,11 +403,11 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Shift Timings:",
+          "text": "Expected Answer Key:",
           "bold": true
         },
         {
-          "text": " Paper II: 9:30–12:00 | Paper I: 2:30–5:00"
+          "text": " Late Dec 2026 / Early Jan 2027"
         }
       ]
     },
@@ -371,11 +415,11 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Reporting Time:",
+          "text": "Expected Final Result:",
           "bold": true
         },
         {
-          "text": " 7:30 AM (Paper II) | 12:30 PM (Paper I)"
+          "text": " January 2027 (ctet.nic.in + DigiLocker)"
         }
       ]
     },
@@ -445,25 +489,7 @@
           {
             "runs": [
               {
-                "text": "09 December 2026 (Active — Link 1 & Link 2)",
-                "bold": true
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "CBSE Do's & Don'ts Press Release"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Published at ctet.nic.in"
+                "text": "09 December 2026 (Released via Link 1 & Link 2)"
               }
             ]
           }
@@ -480,7 +506,7 @@
           {
             "runs": [
               {
-                "text": "12 December 2026 (Saturday — Today)",
+                "text": "12 December 2026 (Saturday — Concluded)",
                 "bold": true
               }
             ]
@@ -498,7 +524,7 @@
           {
             "runs": [
               {
-                "text": "13 December 2026 (Sunday — Tomorrow)",
+                "text": "13 December 2026 (Sunday — Concluded)",
                 "bold": true
               }
             ]
@@ -533,7 +559,11 @@
           {
             "runs": [
               {
-                "text": "To Be Announced on ctet.nic.in after exams"
+                "text": "Expected Late Dec 2026 / Early Jan 2027",
+                "bold": true
+              },
+              {
+                "text": " at ctet.nic.in (₹1,000/question objection fee)"
               }
             ]
           }
@@ -542,7 +572,7 @@
           {
             "runs": [
               {
-                "text": "CTET December 2026 Result Date"
+                "text": "CTET December 2026 Result & Certificate"
               }
             ],
             "header": true
@@ -550,7 +580,11 @@
           {
             "runs": [
               {
-                "text": "To Be Announced on ctet.nic.in"
+                "text": "Expected January 2027",
+                "bold": true
+              },
+              {
+                "text": " at ctet.nic.in (Digital Certificate via DigiLocker — Lifetime Valid)"
               }
             ]
           }
@@ -560,40 +594,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "CTET December 2026 Exact Shift Timings, Reporting & Gate Closing Schedule"
-    },
-    {
-      "type": "notice",
-      "runs": [
-        {
-          "text": "⚠️ Strict Gate Closing Alert:",
-          "bold": true
-        },
-        {
-          "text": " CBSE follows zero-tolerance entry timing. Candidates must reach the examination centre "
-        },
-        {
-          "text": "2 hours before the exam",
-          "bold": true
-        },
-        {
-          "text": " (7:30 AM for Paper II and 12:30 PM for Paper I). No entry is allowed after "
-        },
-        {
-          "text": "9:30 AM (Morning Shift)",
-          "bold": true
-        },
-        {
-          "text": " and "
-        },
-        {
-          "text": "2:30 PM (Afternoon Shift)",
-          "bold": true
-        },
-        {
-          "text": " under any circumstances."
-        }
-      ]
+      "text": "CTET December 2026 Shift Timings Reference (12 & 13 Dec Schedule)"
     },
     {
       "type": "table",
@@ -1829,11 +1830,27 @@
       "items": [
         [
           {
-            "text": "12 December 2026, 11:10 AM IST — Exam Day 1 Live & Guide Updated:",
+            "text": "14 December 2026 — Exam Concluded & Answer Key / Result Tracker Linked:",
             "bold": true
           },
           {
-            "text": " Added verified direct Link 1 & Link 2 download URLs, minute-by-minute gate closing timetable, CBSE Do's & Don'ts checklist, OMR rules, and troubleshooting helpline for 12 & 13 Dec candidates."
+            "text": " Updated post-exam status after successful completion of 12–13 Dec OMR exams; added direct link to dedicated "
+          },
+          {
+            "text": "CTET Dec 2026 Answer Key & Result Guide",
+            "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
+          },
+          {
+            "text": ", ₹1,000 challenge rules, and DigiLocker timeline."
+          }
+        ],
+        [
+          {
+            "text": "12 December 2026 — Exam Day 1 & Day 2 Shift Reference:",
+            "bold": true
+          },
+          {
+            "text": " Added verified Link 1 & Link 2 download URLs, gate closing timetable, CBSE Do's & Don'ts checklist, and OMR instructions."
           }
         ],
         [
@@ -2105,7 +2122,28 @@
           {
             "runs": [
               {
-                "text": "Download CTET Dec 2026 Admit Card (Server Link 1)"
+                "text": "CTET Dec 2026 Answer Key, OMR Sheet & Result Guide"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
+              },
+              {
+                "text": " NEW • Expected Late Dec / Jan"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CTET Dec 2026 Admit Card Portal (Server Link 1)"
               }
             ],
             "header": true
@@ -2117,7 +2155,7 @@
                 "href": "https://ctet.nic.in/admit-card-ctet-dec-2026-link1/"
               },
               {
-                "text": " Official Link 1 — Active"
+                "text": " Exam Concluded (12–13 Dec)"
               }
             ]
           }
@@ -2126,7 +2164,7 @@
           {
             "runs": [
               {
-                "text": "Download CTET Dec 2026 Admit Card (Server Link 2)"
+                "text": "CTET Dec 2026 Admit Card Portal (Server Link 2)"
               }
             ],
             "header": true
@@ -2138,7 +2176,7 @@
                 "href": "https://ctet.nic.in/admit-card-ctet-dec-2026-link2/"
               },
               {
-                "text": " Official Link 2 — Alternate Server"
+                "text": " Alternate Official Server"
               }
             ]
           }
@@ -2216,7 +2254,7 @@
             "runs": [
               {
                 "text": "Click Here",
-                "href": "https://biharresult.live/posts/admit-card/ctet-december-2026-exam-city-admit-card.html"
+                "href": "https://biharresult.live/admit-card.html"
               }
             ]
           }
@@ -2261,6 +2299,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "IBPS RRB PO (Officer Scale-I) Mains & Scale-II/III Admit Card 2026 OUT (15 Dec) — Exam 20 Dec @ ibps.in",
+            "href": "https://biharresult.live/posts/admit-card/ibps-rrb-po-scale-1-2-3-mains-admit-card-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "RRB NTPC Graduate Level (CEN 06/2026) Exam City Slip OUT (13 Dec) & CBT-1 Admit Card — Exam 23–31 Dec",
+            "href": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSC EPFO APFC / EO-AO Admit Card 2026 OUT (Exam 20 Dec) — Download Hall Ticket @ upsconline.nic.in",
+            "href": "https://biharresult.live/posts/admit-card/upsc-epfo-apfc-2026-exam-schedule-admit-card.html"
+          }
+        ],
+        [
+          {
+            "text": "SSC CHSL Tier-1 Admit Card 2026 Out (2,536 Posts) — Exam 3–31 Dec at ssc.gov.in",
+            "href": "https://biharresult.live/posts/admit-card/ssc-chsl-tier-1-admit-card-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "NTA UGC NET December 2026 Admit Card OUT — Exam Ongoing (14–18 & 21 Dec) @ ugcnet.nta.nic.in",
+            "href": "https://biharresult.live/posts/admit-card/nta-ugc-net-december-2026-admit-card.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -2273,5 +2352,5 @@
       ]
     }
   ],
-  "contentHash": "6851b76766856f5b"
+  "contentHash": "547e1d38962c061d"
 }

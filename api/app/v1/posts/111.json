@@ -25,7 +25,7 @@
   "shortName": "CBSE",
   "state": "All India",
   "sector": "Teaching",
-  "qualification": "12th Pass",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/results/cbse-class-10-12-date-sheet-2027.html",
   "relativeUrl": "posts/results/cbse-class-10-12-date-sheet-2027.html",
   "officialWebsite": "https://www.cbse.gov.in/",
@@ -38,15 +38,35 @@
   ],
   "sections": [
     "CBSE 2027 Board Exam Highlights",
+    "Admit Card, Practical Exams & Exam-Day Guidelines",
     "How to Download Subject-Wise CBSE Date Sheet 2027 PDF",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Official Links"
+    "Official Links",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
-    "officialUrl": "https://www.cbse.gov.in/",
-    "officialLabel": "CBSE Official Portal (cbse.gov.in)"
+    "officialUrl": "https://cbseacademic.nic.in/",
+    "officialLabel": "Official Sample Papers"
   },
   "links": [
+    {
+      "label": "Official Sample Papers",
+      "action": "cbseacademic.nic.in",
+      "url": "https://cbseacademic.nic.in/",
+      "type": "official",
+      "host": "cbseacademic.nic.in"
+    },
+    {
+      "label": "Official Sample Papers",
+      "action": "Previous Year Papers Hub",
+      "url": "https://biharresult.live/previous-year-papers.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Board 10th & 12th Timetable 2027",
+      "url": "https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html",
+      "type": "internal"
+    },
     {
       "label": "CBSE Official Portal (cbse.gov.in)",
       "url": "https://www.cbse.gov.in/",
@@ -58,6 +78,31 @@
       "url": "https://results.cbse.nic.in/",
       "type": "official",
       "host": "results.cbse.nic.in"
+    },
+    {
+      "label": "IBPS Clerk (CRP CSA-XVI) Prelims Result 2026 OUT (15 Dec) — 11,403 Posts, Mains 27 Dec @ ibps.in",
+      "url": "https://biharresult.live/posts/results/ibps-clerk-16th-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "CTET December 2026 Answer Key, OMR Sheet & Result Date — Qualifying Marks (90/82) & DigiLocker @ ctet.nic.in",
+      "url": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html",
+      "type": "internal"
+    },
+    {
+      "label": "IBPS RRB PO Prelims Result 2026 OUT (CRP-RRBs-XV Officer Scale-I) — Check Result Status Till 18 Dec @ ibps.in",
+      "url": "https://biharresult.live/posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSC IES / ISS Final Result 2026 Declared (48 Recommended: 15 IES + 33 ISS) — Download Merit PDF",
+      "url": "https://biharresult.live/posts/results/upsc-ies-iss-final-result-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "Cotton Corporation of India (CCI) Result & Scorecard 2026 Out (Download Till 31 Dec)",
+      "url": "https://biharresult.live/posts/results/cci-cotton-corporation-of-india-scorecard-result-2026.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -76,7 +121,7 @@
           "bold": true
         },
         {
-          "text": " 30 November 2026"
+          "text": " 14 December 2026"
         }
       ]
     },
@@ -98,7 +143,56 @@
           "bold": true
         },
         {
-          "text": ". Both Class 10 and Class 12 theory examinations will begin on 16 February 2027 at 10:30 AM IST."
+          "text": ". Both Class 10 and Class 12 theory examinations begin on "
+        },
+        {
+          "text": "16 February 2027 at 10:30 AM IST",
+          "bold": true
+        },
+        {
+          "text": ", with sufficient gap days between major subjects to help students revise effectively."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "हिंदी सारांश (CBSE Board Exam 2027):",
+          "bold": true
+        },
+        {
+          "text": " केंद्रीय माध्यमिक शिक्षा बोर्ड (CBSE) की कक्षा 10वीं (83 विषय) की परीक्षाएँ "
+        },
+        {
+          "text": "16 फरवरी से 9 मार्च 2027",
+          "bold": true
+        },
+        {
+          "text": " तक तथा कक्षा 12वीं (121 विषय) की परीक्षाएँ "
+        },
+        {
+          "text": "16 फरवरी से 9 अप्रैल 2027",
+          "bold": true
+        },
+        {
+          "text": " तक आयोजित होंगी। सभी नियमित छात्रों के फाइनल एडमिट कार्ड स्कूल लॉगिन से प्राप्त होंगे, जबकि प्राइवेट छात्र cbse.gov.in से सीधे डाउनलोड कर सकेंगे। बिहार बोर्ड के छात्र "
+        },
+        {
+          "text": "Bihar Board 10th & 12th Timetable 2027",
+          "bold": true,
+          "href": "https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html"
+        },
+        {
+          "text": " भी देख सकते हैं।"
         }
       ]
     },
@@ -124,7 +218,7 @@
           "bold": true
         },
         {
-          "text": " (121 subjects)."
+          "text": " (121 subjects). Reporting time is typically 10:00 AM IST with 15 minutes of question paper reading time (10:15 AM – 10:30 AM)."
         }
       ]
     },
@@ -233,7 +327,49 @@
           {
             "runs": [
               {
-                "text": "10:30 AM IST"
+                "text": "10:30 AM IST (Reading time: 10:15 AM – 10:30 AM)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Passing Criteria"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Minimum 33% marks required in each subject (Theory + Practical/Internal per CBSE norms)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Official Sample Papers"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "cbseacademic.nic.in",
+                "href": "https://cbseacademic.nic.in/"
+              },
+              {
+                "text": " • "
+              },
+              {
+                "text": "Previous Year Papers Hub",
+                "href": "https://biharresult.live/previous-year-papers.html"
               }
             ]
           }
@@ -253,6 +389,44 @@
                 "text": "cbse.gov.in"
               }
             ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Admit Card, Practical Exams & Exam-Day Guidelines"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Regular Candidates:",
+            "bold": true
+          },
+          {
+            "text": " Must collect their signed CBSE 2027 Final Admit Card directly from their respective school principal after verification of subject codes and photograph."
+          }
+        ],
+        [
+          {
+            "text": "Private Candidates:",
+            "bold": true
+          },
+          {
+            "text": " Download the CBSE 2027 Admit Card online via cbse.gov.in (Personal/Private Candidate Portal) once activated before theory exams."
+          }
+        ],
+        [
+          {
+            "text": "Mandatory Exam-Day Items:",
+            "bold": true
+          },
+          {
+            "text": " School Identity Card, printed CBSE Admit Card, transparent stationery pouch with blue/royal-blue ballpoint or gel pens, and transparent water bottle. Electronic gadgets and smartwatches are strictly prohibited."
           }
         ]
       ]
@@ -307,6 +481,11 @@
           },
           {
             "text": " PDF link and save it for reference."
+          }
+        ],
+        [
+          {
+            "text": "Cross-check your exact subject codes with your CBSE Registration / List of Candidates (LOC) slip and practice official Sample Question Papers from cbseacademic.nic.in."
           }
         ]
       ]
@@ -366,6 +545,47 @@
       ]
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "IBPS Clerk (CRP CSA-XVI) Prelims Result 2026 OUT (15 Dec) — 11,403 Posts, Mains 27 Dec @ ibps.in",
+            "href": "https://biharresult.live/posts/results/ibps-clerk-16th-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "CTET December 2026 Answer Key, OMR Sheet & Result Date — Qualifying Marks (90/82) & DigiLocker @ ctet.nic.in",
+            "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
+          }
+        ],
+        [
+          {
+            "text": "IBPS RRB PO Prelims Result 2026 OUT (CRP-RRBs-XV Officer Scale-I) — Check Result Status Till 18 Dec @ ibps.in",
+            "href": "https://biharresult.live/posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSC IES / ISS Final Result 2026 Declared (48 Recommended: 15 IES + 33 ISS) — Download Merit PDF",
+            "href": "https://biharresult.live/posts/results/upsc-ies-iss-final-result-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "Cotton Corporation of India (CCI) Result & Scorecard 2026 Out (Download Till 31 Dec)",
+            "href": "https://biharresult.live/posts/results/cci-cotton-corporation-of-india-scorecard-result-2026.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -374,5 +594,5 @@
       ]
     }
   ],
-  "contentHash": "b3504381f40d55a9"
+  "contentHash": "ef65599dd82f4f8a"
 }

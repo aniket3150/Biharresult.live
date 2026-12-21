@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "174",
   "slug": "uppsc-pcs-prelims-admit-card-2026",
-  "title": "UPPSC PCS Prelims Admit Card 2026 Out: 6 December Exam Schedule & OTR Download Link",
-  "articleTitle": "UPPSC PCS Prelims Admit Card 2026 Out: 6 December Exam Schedule & OTR Download Link",
-  "summary": "UPPSC PCS Prelims 2026 Admit Card is live on uppsc.up.nic.in. Exam on 6 December 2026 across all 75 UP districts in two shifts (9:30 AM & 2:30 PM).",
+  "title": "UPPSC PCS Prelims 2026 — Exam Concluded (6 Dec), Answer Key & Prelims Result Update",
+  "articleTitle": "UPPSC PCS Prelims 2026 — Exam Concluded (6 Dec), Answer Key & Result Update",
+  "summary": "UPPSC PCS Prelims 2026 exam was conducted on 6 December 2026. Check official OTR portal updates for answer key and prelims result at uppsc.up.nic.in.",
   "primaryCategory": "admit-cards",
   "categories": [
     "admit-cards"
@@ -13,17 +13,17 @@
     "Admit Card",
     "UPPSC"
   ],
-  "status": "Admit Card Out",
-  "lifecycleStatus": "ADMIT_CARD_RELEASED",
+  "status": "Exam Concluded (6 Dec)",
+  "lifecycleStatus": "ARCHIVED",
   "badge": "Exam on 6 Dec",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-12-03",
-  "updatedDate": "2026-12-03",
+  "updatedDate": "2026-12-14",
   "organization": "Uttar Pradesh Public Service Commission (UPPSC)",
   "shortName": "UPPSC",
   "state": "Uttar Pradesh",
   "sector": "State Govt",
-  "qualification": "Check Official Notice",
+  "qualification": "Graduate",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/uppsc-pcs-prelims-admit-card-2026.html",
   "relativeUrl": "posts/admit-card/uppsc-pcs-prelims-admit-card-2026.html",
   "officialWebsite": "https://uppsc.up.nic.in/",
@@ -40,7 +40,8 @@
     "How to Download UPPSC PCS Prelims Admit Card 2026",
     "Mandatory Exam Day Checklist",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "downloadUrl": "https://uppsc.up.nic.in/",
@@ -67,6 +68,31 @@
       "action": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
+    },
+    {
+      "label": "UPESSC UP PGT Admit Card 2026 OUT (2,607 Posts) — Exam Day 2 LIVE Today (16 Dec) @ apply.upessc.org",
+      "url": "https://biharresult.live/posts/admit-card/upessc-up-pgt-2026-exam-city-admit-card.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPESSC UP TGT 2026 (17,735 Posts) Exam City Slip OUT & Admit Card on 20 Dec — Exam 23–24 Dec",
+      "url": "https://biharresult.live/posts/admit-card/upessc-up-tgt-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "IBPS RRB PO (Officer Scale-I) Mains & Scale-II/III Admit Card 2026 OUT (15 Dec) — Exam 20 Dec @ ibps.in",
+      "url": "https://biharresult.live/posts/admit-card/ibps-rrb-po-scale-1-2-3-mains-admit-card-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "RRB NTPC Graduate Level (CEN 06/2026) Exam City Slip OUT (13 Dec) & CBT-1 Admit Card — Exam 23–31 Dec",
+      "url": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSC EPFO APFC / EO-AO Admit Card 2026 OUT (Exam 20 Dec) — Download Hall Ticket @ upsconline.nic.in",
+      "url": "https://biharresult.live/posts/admit-card/upsc-epfo-apfc-2026-exam-schedule-admit-card.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -85,7 +111,37 @@
           "bold": true
         },
         {
-          "text": " 2026-12-03"
+          "text": " 14 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Uttar Pradesh Public Service Commission (UPPSC) से जुड़ी "
+        },
+        {
+          "text": "UPPSC PCS Prelims 2026",
+          "bold": true
+        },
+        {
+          "text": " की वर्तमान आधिकारिक स्थिति "
+        },
+        {
+          "text": "Exam Concluded (6 Dec)",
+          "bold": true
+        },
+        {
+          "text": " है। छात्र इस पृष्ठ पर परीक्षा/भर्ती की पूर्व महत्वपूर्ण तिथियाँ, पात्रता, चयन प्रक्रिया और अगले चरण (आंसर की / रिजल्ट / कट-ऑफ) से जुड़े आधिकारिक अपडेट (uppsc.up.nic.in) सरल भाषा में देख सकते हैं।"
         }
       ]
     },
@@ -122,25 +178,18 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Exam Day Alert:",
+          "text": "✅ EXAM CONCLUDED (Updated 14 Dec 2026):",
           "bold": true
         },
         {
-          "text": " Entry gates close strictly 45 minutes before each shift — "
+          "text": " UPPSC PCS Prelims 2026 exam "
         },
         {
-          "text": "8:45 AM",
+          "text": "6 December 2026",
           "bold": true
         },
         {
-          "text": " for Shift 1 and "
-        },
-        {
-          "text": "1:45 PM",
-          "bold": true
-        },
-        {
-          "text": " for Shift 2. Download and print two clear A4 copies of your admit card in advance."
+          "text": " ko aayojit ho chuka hai! Official Answer Key aur Prelims Result PDF jald hi uppsc.up.nic.in par jari hoga."
         }
       ]
     },
@@ -497,6 +546,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "UPESSC UP PGT Admit Card 2026 OUT (2,607 Posts) — Exam Day 2 LIVE Today (16 Dec) @ apply.upessc.org",
+            "href": "https://biharresult.live/posts/admit-card/upessc-up-pgt-2026-exam-city-admit-card.html"
+          }
+        ],
+        [
+          {
+            "text": "UPESSC UP TGT 2026 (17,735 Posts) Exam City Slip OUT & Admit Card on 20 Dec — Exam 23–24 Dec",
+            "href": "https://biharresult.live/posts/admit-card/upessc-up-tgt-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "IBPS RRB PO (Officer Scale-I) Mains & Scale-II/III Admit Card 2026 OUT (15 Dec) — Exam 20 Dec @ ibps.in",
+            "href": "https://biharresult.live/posts/admit-card/ibps-rrb-po-scale-1-2-3-mains-admit-card-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "RRB NTPC Graduate Level (CEN 06/2026) Exam City Slip OUT (13 Dec) & CBT-1 Admit Card — Exam 23–31 Dec",
+            "href": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSC EPFO APFC / EO-AO Admit Card 2026 OUT (Exam 20 Dec) — Download Hall Ticket @ upsconline.nic.in",
+            "href": "https://biharresult.live/posts/admit-card/upsc-epfo-apfc-2026-exam-schedule-admit-card.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -509,5 +599,5 @@
       ]
     }
   ],
-  "contentHash": "af8d06ca4fa22331"
+  "contentHash": "6d2db722f0ea1ce1"
 }

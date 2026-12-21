@@ -39,7 +39,9 @@
     "Disciplines & GATE Requirement (ब्रांच व GATE आवश्यकता)",
     "Age Limit (आयु सीमा), Eligibility & Fee (शुल्क)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "applyUrl": "https://www.nhpcindia.com/welcome/job",
@@ -61,9 +63,64 @@
       "url": "https://www.nhpcindia.com/",
       "type": "official",
       "host": "www.nhpcindia.com"
+    },
+    {
+      "label": "RRC Eastern Railway Apprentice Recruitment 2026 (3,304 Posts — Jamalpur Bihar 667) — Apply 22 Dec – 21 Jan @ rrcer.org",
+      "url": "https://biharresult.live/posts/jobs/rrc-er-eastern-railway-apprentice-recruitment-2026-3304-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bank of Maharashtra Generalist Officer (Scale-II) Recruitment 2026 (500 Posts) — Apply LIVE Today (16–31 Dec)",
+      "url": "https://biharresult.live/posts/jobs/bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSC NDA & NA-I Online Form 2027 (394 Posts) — ⚠️ Last Date 22 Dec (6 PM), Exam 11 April 2027",
+      "url": "https://biharresult.live/posts/jobs/upsc-nda-na-i-2027.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSC CDS-I Online Form 2027 (451 Posts) — ⚠️ Last Date 22 Dec (6 PM), Exam 11 April 2027",
+      "url": "https://biharresult.live/posts/jobs/upsc-cds-i-2027.html",
+      "type": "internal"
+    },
+    {
+      "label": "NLC India Executive Recruitment 2026 (Advt. 11/2026, 145 Posts) — ⚠️ Last Date 19 Dec (3 Days Left!)",
+      "url": "https://biharresult.live/posts/jobs/nlc-india-executive-recruitment-2026-145-posts.html",
+      "type": "internal"
     }
   ],
   "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "NHPC Limited (Navratna PSU) द्वारा "
+        },
+        {
+          "text": "NHPC Trainee Engineer & Officer Recruitment 2026 (GATE 2025/2026): ₹50,000–₹1,60,000, Last Date 26 Dec",
+          "bold": true
+        },
+        {
+          "text": " के लिए आधिकारिक भर्ती अपडेट ("
+        },
+        {
+          "text": "Apply Till 26 Dec",
+          "bold": true
+        },
+        {
+          "text": ") जारी किया गया है। सरकारी नौकरी की तैयारी कर रहे छात्र नीचे दी गई शैक्षणिक योग्यता, आयु सीमा, आवेदन शुल्क, चयन प्रक्रिया और ऑनलाइन आवेदन लिंक (nhpcindia.com) ध्यान से पढ़कर समय से पहले फॉर्म भरें।"
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "runs": [
@@ -351,6 +408,66 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Students tracking "
+        },
+        {
+          "text": "NHPC Trainee Engineer & Officer Recruitment 2026 (GATE 2025/2026): ₹50,000–₹1,60,000, Last Date 26 Dec",
+          "bold": true
+        },
+        {
+          "text": " issued by "
+        },
+        {
+          "text": "NHPC Limited (Navratna PSU)",
+          "bold": true
+        },
+        {
+          "text": " should follow these verified steps to avoid common mistakes during online login, application, or exam-day reporting:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Cross-Check Official Notification PDF:",
+            "bold": true
+          },
+          {
+            "text": " Before submitting your form or downloading call letters on nhpcindia.com, verify category-wise eligibility, age relaxation cut-off date, and required certificates in the official advertisement."
+          }
+        ],
+        [
+          {
+            "text": "Avoid Last-Day Server Rush:",
+            "bold": true
+          },
+          {
+            "text": " Complete registration, document upload, and fee payment at least 48 hours before the official closing time and keep the final confirmation receipt PDF safe for future stages."
+          }
+        ],
+        [
+          {
+            "text": "हिंदी अभ्यर्थी मार्गदर्शन:",
+            "bold": true
+          },
+          {
+            "text": " फॉर्म या दस्तावेज़ सत्यापन के समय अपना नाम, पिता का नाम, जन्म तिथि और श्रेणी (UR/EWS/OBC/SC/ST) मैट्रिक (10वीं) प्रमाण-पत्र के अनुसार बिल्कुल सही भरें ताकि आगे डॉक्यूमेंट वेरिफिकेशन में कोई परेशानी न हो।"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
@@ -399,6 +516,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "RRC Eastern Railway Apprentice Recruitment 2026 (3,304 Posts — Jamalpur Bihar 667) — Apply 22 Dec – 21 Jan @ rrcer.org",
+            "href": "https://biharresult.live/posts/jobs/rrc-er-eastern-railway-apprentice-recruitment-2026-3304-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "Bank of Maharashtra Generalist Officer (Scale-II) Recruitment 2026 (500 Posts) — Apply LIVE Today (16–31 Dec)",
+            "href": "https://biharresult.live/posts/jobs/bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSC NDA & NA-I Online Form 2027 (394 Posts) — ⚠️ Last Date 22 Dec (6 PM), Exam 11 April 2027",
+            "href": "https://biharresult.live/posts/jobs/upsc-nda-na-i-2027.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSC CDS-I Online Form 2027 (451 Posts) — ⚠️ Last Date 22 Dec (6 PM), Exam 11 April 2027",
+            "href": "https://biharresult.live/posts/jobs/upsc-cds-i-2027.html"
+          }
+        ],
+        [
+          {
+            "text": "NLC India Executive Recruitment 2026 (Advt. 11/2026, 145 Posts) — ⚠️ Last Date 19 Dec (3 Days Left!)",
+            "href": "https://biharresult.live/posts/jobs/nlc-india-executive-recruitment-2026-145-posts.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -411,5 +569,5 @@
       ]
     }
   ],
-  "contentHash": "d658005b9ca76567"
+  "contentHash": "ec18dc45be804f8f"
 }

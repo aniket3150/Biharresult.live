@@ -40,7 +40,9 @@
     "Major UPSC 2027 Exam Dates",
     "How to Download Official UPSC Calendar PDF",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Official Links"
+    "Official Links",
+    "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "applyUrl": "https://upsconline.nic.in/",
@@ -68,6 +70,31 @@
       "url": "https://upsconline.nic.in/",
       "type": "apply",
       "host": "upsconline.nic.in"
+    },
+    {
+      "label": "RRC Eastern Railway Apprentice Recruitment 2026 (3,304 Posts — Jamalpur Bihar 667) — Apply 22 Dec – 21 Jan @ rrcer.org",
+      "url": "https://biharresult.live/posts/jobs/rrc-er-eastern-railway-apprentice-recruitment-2026-3304-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bank of Maharashtra Generalist Officer (Scale-II) Recruitment 2026 (500 Posts) — Apply LIVE Today (16–31 Dec)",
+      "url": "https://biharresult.live/posts/jobs/bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSC NDA & NA-I Online Form 2027 (394 Posts) — ⚠️ Last Date 22 Dec (6 PM), Exam 11 April 2027",
+      "url": "https://biharresult.live/posts/jobs/upsc-nda-na-i-2027.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSC CDS-I Online Form 2027 (451 Posts) — ⚠️ Last Date 22 Dec (6 PM), Exam 11 April 2027",
+      "url": "https://biharresult.live/posts/jobs/upsc-cds-i-2027.html",
+      "type": "internal"
+    },
+    {
+      "label": "NLC India Executive Recruitment 2026 (Advt. 11/2026, 145 Posts) — ⚠️ Last Date 19 Dec (3 Days Left!)",
+      "url": "https://biharresult.live/posts/jobs/nlc-india-executive-recruitment-2026-145-posts.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -87,6 +114,36 @@
         },
         {
           "text": " 30 November 2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Union Public Service Commission (UPSC) की तैयारी कर रहे विद्यार्थियों के लिए "
+        },
+        {
+          "text": "UPSC Annual Exam Calendar 2027: CSE Prelims, NDA I & II, CDS Official Schedule",
+          "bold": true
+        },
+        {
+          "text": " ("
+        },
+        {
+          "text": "Calendar Released",
+          "bold": true
+        },
+        {
+          "text": ") का संपूर्ण विषयवार सिलेबस, परीक्षा पैटर्न, अंक वितरण और चयन प्रक्रिया यहाँ आसान भाषा में दी गई है। छात्र नीचे दी गई तालिका से तैयारी की रणनीति बनाएं और आधिकारिक वेबसाइट (upsc.gov.in) से नवीनतम नोटिस जरूर जांचें।"
         }
       ]
     },
@@ -433,6 +490,107 @@
       ]
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Students tracking "
+        },
+        {
+          "text": "UPSC Annual Exam Calendar 2027: CSE Prelims, NDA I & II, CDS Official Schedule",
+          "bold": true
+        },
+        {
+          "text": " issued by "
+        },
+        {
+          "text": "Union Public Service Commission (UPSC)",
+          "bold": true
+        },
+        {
+          "text": " should follow these verified steps to avoid common mistakes during online login, application, or exam-day reporting:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Cross-Check Official Notification PDF:",
+            "bold": true
+          },
+          {
+            "text": " Before submitting your form or downloading call letters on upsc.gov.in, verify category-wise eligibility, age relaxation cut-off date, and required certificates in the official advertisement."
+          }
+        ],
+        [
+          {
+            "text": "Avoid Last-Day Server Rush:",
+            "bold": true
+          },
+          {
+            "text": " Complete registration, document upload, and fee payment at least 48 hours before the official closing time and keep the final confirmation receipt PDF safe for future stages."
+          }
+        ],
+        [
+          {
+            "text": "हिंदी अभ्यर्थी मार्गदर्शन:",
+            "bold": true
+          },
+          {
+            "text": " फॉर्म या दस्तावेज़ सत्यापन के समय अपना नाम, पिता का नाम, जन्म तिथि और श्रेणी (UR/EWS/OBC/SC/ST) मैट्रिक (10वीं) प्रमाण-पत्र के अनुसार बिल्कुल सही भरें ताकि आगे डॉक्यूमेंट वेरिफिकेशन में कोई परेशानी न हो।"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "RRC Eastern Railway Apprentice Recruitment 2026 (3,304 Posts — Jamalpur Bihar 667) — Apply 22 Dec – 21 Jan @ rrcer.org",
+            "href": "https://biharresult.live/posts/jobs/rrc-er-eastern-railway-apprentice-recruitment-2026-3304-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "Bank of Maharashtra Generalist Officer (Scale-II) Recruitment 2026 (500 Posts) — Apply LIVE Today (16–31 Dec)",
+            "href": "https://biharresult.live/posts/jobs/bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSC NDA & NA-I Online Form 2027 (394 Posts) — ⚠️ Last Date 22 Dec (6 PM), Exam 11 April 2027",
+            "href": "https://biharresult.live/posts/jobs/upsc-nda-na-i-2027.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSC CDS-I Online Form 2027 (451 Posts) — ⚠️ Last Date 22 Dec (6 PM), Exam 11 April 2027",
+            "href": "https://biharresult.live/posts/jobs/upsc-cds-i-2027.html"
+          }
+        ],
+        [
+          {
+            "text": "NLC India Executive Recruitment 2026 (Advt. 11/2026, 145 Posts) — ⚠️ Last Date 19 Dec (3 Days Left!)",
+            "href": "https://biharresult.live/posts/jobs/nlc-india-executive-recruitment-2026-145-posts.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -441,5 +599,5 @@
       ]
     }
   ],
-  "contentHash": "faedb340678222b8"
+  "contentHash": "e5b95557520bd7f7"
 }

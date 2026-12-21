@@ -25,7 +25,7 @@
   "shortName": "BSEB",
   "state": "Bihar",
   "sector": "Board Exams",
-  "qualification": "12th Pass",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/bihar-board-scrutiny-result-2026-class-10th-12th-download.html",
   "relativeUrl": "bihar-board-scrutiny-result-2026-class-10th-12th-download.html",
   "officialWebsite": "https://biharboardonline.bihar.gov.in/",
@@ -44,7 +44,9 @@
     "Important Links",
     "Important Dates",
     "Details Required",
-    "FAQs"
+    "FAQs",
+    "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "downloadUrl": "https://matric.biharboardscrutiny.com/",
@@ -78,9 +80,64 @@
       "label": "View All Results",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
+    },
+    {
+      "label": "Bihar STET Result 2026 Date, Final Answer Key, Scorecard & Passing Marks (BPSC TRE 4.0)",
+      "url": "https://biharresult.live/posts/results/bihar-stet-result-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar STET 2026 Answer Key (Objection Closed 12 Dec): Final Key, Passing Marks & Normalization",
+      "url": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Board 10th & 12th Exam 2027: Full Exam Dates, Passing Marks (33%), 50% OMR Pattern & Model Paper Guide",
+      "url": "https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html",
+      "type": "internal"
+    },
+    {
+      "label": "BBOSE Class 10 December 2026 Admit Card & Timetable — Theory Exam Ongoing (15–23 Dec)",
+      "url": "https://biharresult.live/posts/admit-card/bbose-class-10-december-2026-exam-timetable.html",
+      "type": "internal"
+    },
+    {
+      "label": "BTSC Bihar Result & Recommendation Notices 2026 (Staff Nurse 23/2025, Dresser 21/2025 & JE @ btsc.bihar.gov.in)",
+      "url": "https://biharresult.live/posts/results/btsc-bihar-staff-nurse-dresser-result-notices-2026.html",
+      "type": "internal"
     }
   ],
   "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Bihar School Examination Board से जुड़ी "
+        },
+        {
+          "text": "Bihar Board Scrutiny Result 2026 (Class 10th & 12th): Official Archive",
+          "bold": true
+        },
+        {
+          "text": " की वर्तमान आधिकारिक स्थिति "
+        },
+        {
+          "text": "Archive",
+          "bold": true
+        },
+        {
+          "text": " है। छात्र इस पृष्ठ पर परीक्षा/भर्ती की पूर्व महत्वपूर्ण तिथियाँ, पात्रता, चयन प्रक्रिया और अगले चरण (आंसर की / रिजल्ट / कट-ऑफ) से जुड़े आधिकारिक अपडेट (biharboardonline.bihar.gov.in) सरल भाषा में देख सकते हैं।"
+        }
+      ]
+    },
     {
       "type": "notice",
       "runs": [
@@ -582,6 +639,107 @@
       ]
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Students tracking "
+        },
+        {
+          "text": "Bihar Board Scrutiny Result 2026 (Class 10th & 12th): Official Archive",
+          "bold": true
+        },
+        {
+          "text": " issued by "
+        },
+        {
+          "text": "Bihar School Examination Board",
+          "bold": true
+        },
+        {
+          "text": " should follow these verified steps to avoid common mistakes during online login, application, or exam-day reporting:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Cross-Check Official Notification PDF:",
+            "bold": true
+          },
+          {
+            "text": " Before submitting your form or downloading call letters on biharboardonline.bihar.gov.in, verify category-wise eligibility, age relaxation cut-off date, and required certificates in the official advertisement."
+          }
+        ],
+        [
+          {
+            "text": "Avoid Last-Day Server Rush:",
+            "bold": true
+          },
+          {
+            "text": " Complete registration, document upload, and fee payment at least 48 hours before the official closing time and keep the final confirmation receipt PDF safe for future stages."
+          }
+        ],
+        [
+          {
+            "text": "हिंदी अभ्यर्थी मार्गदर्शन:",
+            "bold": true
+          },
+          {
+            "text": " फॉर्म या दस्तावेज़ सत्यापन के समय अपना नाम, पिता का नाम, जन्म तिथि और श्रेणी (UR/EWS/OBC/SC/ST) मैट्रिक (10वीं) प्रमाण-पत्र के अनुसार बिल्कुल सही भरें ताकि आगे डॉक्यूमेंट वेरिफिकेशन में कोई परेशानी न हो।"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Bihar STET Result 2026 Date, Final Answer Key, Scorecard & Passing Marks (BPSC TRE 4.0)",
+            "href": "https://biharresult.live/posts/results/bihar-stet-result-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar STET 2026 Answer Key (Objection Closed 12 Dec): Final Key, Passing Marks & Normalization",
+            "href": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Board 10th & 12th Exam 2027: Full Exam Dates, Passing Marks (33%), 50% OMR Pattern & Model Paper Guide",
+            "href": "https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html"
+          }
+        ],
+        [
+          {
+            "text": "BBOSE Class 10 December 2026 Admit Card & Timetable — Theory Exam Ongoing (15–23 Dec)",
+            "href": "https://biharresult.live/posts/admit-card/bbose-class-10-december-2026-exam-timetable.html"
+          }
+        ],
+        [
+          {
+            "text": "BTSC Bihar Result & Recommendation Notices 2026 (Staff Nurse 23/2025, Dresser 21/2025 & JE @ btsc.bihar.gov.in)",
+            "href": "https://biharresult.live/posts/results/btsc-bihar-staff-nurse-dresser-result-notices-2026.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -590,5 +748,5 @@
       ]
     }
   ],
-  "contentHash": "e3e4b38b4d7c1956"
+  "contentHash": "24e29acd80d4a2b7"
 }

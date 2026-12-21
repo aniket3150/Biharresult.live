@@ -40,7 +40,8 @@
     "BPSC AEDO Mains Exam Pattern",
     "Detailed Topic-Wise Syllabus",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "officialUrl": "https://www.bpsc.bihar.gov.in/",
@@ -71,6 +72,26 @@
       "action": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
+    },
+    {
+      "label": "BPSC Agriculture Department Recruitment 2026 (147 Posts, Advt. 17–21/2026) — Apply LIVE (15 Dec – 12 Jan)",
+      "url": "https://biharresult.live/posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC AGEQD Online Form 2026 (Advt. 22/2026, Home Dept) — Apply LIVE (15 Dec – 14 Jan)",
+      "url": "https://biharresult.live/posts/jobs/bpsc-ageqd-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC Exploration & Excavation Officer / Assistant Director Recruitment 2026 (Advt. 27/2026)",
+      "url": "https://biharresult.live/posts/jobs/bpsc-exploration-excavation-officer-recruitment-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC District Arts & Culture Officer Recruitment 2026 (Advt. 26/2026): Pay ₹35,400–₹1,12,400",
+      "url": "https://biharresult.live/posts/jobs/bpsc-district-arts-culture-officer-recruitment-2026.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -90,6 +111,36 @@
         },
         {
           "text": " 2026-12-05"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Bihar Public Service Commission (BPSC) की तैयारी कर रहे विद्यार्थियों के लिए "
+        },
+        {
+          "text": "BPSC AEDO Syllabus 2026 & Exam Pattern: 935 Posts Prelims, Mains, Negative Marking & Selection",
+          "bold": true
+        },
+        {
+          "text": " ("
+        },
+        {
+          "text": "Syllabus Guide",
+          "bold": true
+        },
+        {
+          "text": ") का संपूर्ण विषयवार सिलेबस, परीक्षा पैटर्न, अंक वितरण और चयन प्रक्रिया यहाँ आसान भाषा में दी गई है। छात्र नीचे दी गई तालिका से तैयारी की रणनीति बनाएं और आधिकारिक वेबसाइट (bpsc.bihar.gov.in) से नवीनतम नोटिस जरूर जांचें।"
         }
       ]
     },
@@ -611,6 +662,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "BPSC Agriculture Department Recruitment 2026 (147 Posts, Advt. 17–21/2026) — Apply LIVE (15 Dec – 12 Jan)",
+            "href": "https://biharresult.live/posts/jobs/bpsc-agriculture-department-recruitment-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC AEDO Recruitment 2026 (935 Posts, Advt. 16/2026) — Apply LIVE Till 31 Dec @ onlinebpsc.bihar.gov.in",
+            "href": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC AGEQD Online Form 2026 (Advt. 22/2026, Home Dept) — Apply LIVE (15 Dec – 14 Jan)",
+            "href": "https://biharresult.live/posts/jobs/bpsc-ageqd-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC Exploration & Excavation Officer / Assistant Director Recruitment 2026 (Advt. 27/2026)",
+            "href": "https://biharresult.live/posts/jobs/bpsc-exploration-excavation-officer-recruitment-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC District Arts & Culture Officer Recruitment 2026 (Advt. 26/2026): Pay ₹35,400–₹1,12,400",
+            "href": "https://biharresult.live/posts/jobs/bpsc-district-arts-culture-officer-recruitment-2026.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -623,5 +715,5 @@
       ]
     }
   ],
-  "contentHash": "753b9b0e7bb56ea6"
+  "contentHash": "6518c24af12d320e"
 }

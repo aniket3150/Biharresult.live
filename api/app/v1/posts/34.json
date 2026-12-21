@@ -18,7 +18,7 @@
   "badge": "Current syllabus on BPSC site",
   "priority": false,
   "publishedDate": "2026-05-04",
-  "updatedDate": "2026-11-30",
+  "updatedDate": "2026-12-16",
   "organization": "Bihar Public Service Commission",
   "shortName": "BPSC",
   "state": "Bihar",
@@ -37,7 +37,9 @@
     "How to Use This Page",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links",
-    "Online Application & Eligibility Verification Checklist (ऑनलाइन आवेदन व पात्रता जाँच गाइड)"
+    "Online Application & Eligibility Verification Checklist (ऑनलाइन आवेदन व पात्रता जाँच गाइड)",
+    "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "notificationUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Misc/Syllabus-CC-Exam-Updated.pdf",
@@ -93,9 +95,64 @@
       "label": "Admit Cards",
       "url": "https://biharresult.live/admit-card.html",
       "type": "internal"
+    },
+    {
+      "label": "BPSC Agriculture Department Recruitment 2026 (147 Posts, Advt. 17–21/2026) — Apply LIVE (15 Dec – 12 Jan)",
+      "url": "https://biharresult.live/posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC AEDO Recruitment 2026 (935 Posts, Advt. 16/2026) — Apply LIVE Till 31 Dec @ onlinebpsc.bihar.gov.in",
+      "url": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC AGEQD Online Form 2026 (Advt. 22/2026, Home Dept) — Apply LIVE (15 Dec – 14 Jan)",
+      "url": "https://biharresult.live/posts/jobs/bpsc-ageqd-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC TRE 4.0 Exam Date 2027, Admit Card & 150-MCQ Syllabus (33,320 Posts, Advt. 15/2026)",
+      "url": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC Exploration & Excavation Officer / Assistant Director Recruitment 2026 (Advt. 27/2026)",
+      "url": "https://biharresult.live/posts/jobs/bpsc-exploration-excavation-officer-recruitment-2026.html",
+      "type": "internal"
     }
   ],
   "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Bihar Public Service Commission से जुड़ी "
+        },
+        {
+          "text": "BPSC 67th CCE Syllabus: Historical Reference and Current Syllabus",
+          "bold": true
+        },
+        {
+          "text": " की वर्तमान आधिकारिक स्थिति "
+        },
+        {
+          "text": "Historical Reference",
+          "bold": true
+        },
+        {
+          "text": " है। छात्र इस पृष्ठ पर परीक्षा/भर्ती की पूर्व महत्वपूर्ण तिथियाँ, पात्रता, चयन प्रक्रिया और अगले चरण (आंसर की / रिजल्ट / कट-ऑफ) से जुड़े आधिकारिक अपडेट (bpsc.bihar.gov.in) सरल भाषा में देख सकते हैं।"
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "runs": [
@@ -340,6 +397,107 @@
       ]
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Students tracking "
+        },
+        {
+          "text": "BPSC 67th CCE Syllabus: Historical Reference and Current Syllabus",
+          "bold": true
+        },
+        {
+          "text": " issued by "
+        },
+        {
+          "text": "Bihar Public Service Commission",
+          "bold": true
+        },
+        {
+          "text": " should follow these verified steps to avoid common mistakes during online login, application, or exam-day reporting:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Cross-Check Official Notification PDF:",
+            "bold": true
+          },
+          {
+            "text": " Before submitting your form or downloading call letters on bpsc.bihar.gov.in, verify category-wise eligibility, age relaxation cut-off date, and required certificates in the official advertisement."
+          }
+        ],
+        [
+          {
+            "text": "Avoid Last-Day Server Rush:",
+            "bold": true
+          },
+          {
+            "text": " Complete registration, document upload, and fee payment at least 48 hours before the official closing time and keep the final confirmation receipt PDF safe for future stages."
+          }
+        ],
+        [
+          {
+            "text": "हिंदी अभ्यर्थी मार्गदर्शन:",
+            "bold": true
+          },
+          {
+            "text": " फॉर्म या दस्तावेज़ सत्यापन के समय अपना नाम, पिता का नाम, जन्म तिथि और श्रेणी (UR/EWS/OBC/SC/ST) मैट्रिक (10वीं) प्रमाण-पत्र के अनुसार बिल्कुल सही भरें ताकि आगे डॉक्यूमेंट वेरिफिकेशन में कोई परेशानी न हो।"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "BPSC Agriculture Department Recruitment 2026 (147 Posts, Advt. 17–21/2026) — Apply LIVE (15 Dec – 12 Jan)",
+            "href": "https://biharresult.live/posts/jobs/bpsc-agriculture-department-recruitment-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC AEDO Recruitment 2026 (935 Posts, Advt. 16/2026) — Apply LIVE Till 31 Dec @ onlinebpsc.bihar.gov.in",
+            "href": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC AGEQD Online Form 2026 (Advt. 22/2026, Home Dept) — Apply LIVE (15 Dec – 14 Jan)",
+            "href": "https://biharresult.live/posts/jobs/bpsc-ageqd-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC TRE 4.0 Exam Date 2027, Admit Card & 150-MCQ Syllabus (33,320 Posts, Advt. 15/2026)",
+            "href": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC Exploration & Excavation Officer / Assistant Director Recruitment 2026 (Advt. 27/2026)",
+            "href": "https://biharresult.live/posts/jobs/bpsc-exploration-excavation-officer-recruitment-2026.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -348,5 +506,5 @@
       ]
     }
   ],
-  "contentHash": "8a134c0267879a03"
+  "contentHash": "e4e4bdc6bf7f02d3"
 }

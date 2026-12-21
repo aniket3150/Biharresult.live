@@ -5,25 +5,25 @@
       "id": "latest-jobs",
       "name": "Latest Jobs",
       "topic": "latest_jobs",
-      "postCount": 56
+      "postCount": 52
     },
     {
       "id": "latest-results",
       "name": "Latest Results",
       "topic": "latest_results",
-      "postCount": 31
+      "postCount": 27
     },
     {
       "id": "admit-cards",
       "name": "Admit Cards",
       "topic": "admit_cards",
-      "postCount": 51
+      "postCount": 43
     },
     {
       "id": "bihar-board",
       "name": "Bihar Board",
       "topic": "bihar_board",
-      "postCount": 24
+      "postCount": 23
     },
     {
       "id": "admissions",
@@ -35,31 +35,31 @@
       "id": "university",
       "name": "University",
       "topic": "university",
-      "postCount": 10
+      "postCount": 11
     },
     {
       "id": "answer-keys",
       "name": "Answer Keys",
       "topic": "answer_keys",
-      "postCount": 11
+      "postCount": 13
     },
     {
       "id": "syllabus",
       "name": "Syllabus",
       "topic": "syllabus",
-      "postCount": 2
+      "postCount": 1
     },
     {
       "id": "scholarships",
       "name": "Scholarships",
       "topic": "scholarships",
-      "postCount": 5
+      "postCount": 4
     },
     {
       "id": "sarkari-yojana",
       "name": "Sarkari Yojana",
       "topic": "sarkari_yojana",
-      "postCount": 7
+      "postCount": 6
     }
   ]
 }

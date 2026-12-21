@@ -23,7 +23,7 @@
   "shortName": "NTA",
   "state": "All India",
   "sector": "University & Entrance",
-  "qualification": "Check Official Notice",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/admission/common-university-entrance-test-ug-cuet-ug.html",
   "relativeUrl": "posts/admission/common-university-entrance-test-ug-cuet-ug.html",
   "officialWebsite": "https://cuet.nta.nic.in/",
@@ -40,7 +40,9 @@
     "Eligibility & Key Requirements (पात्रता मानदंड)",
     "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Official Links"
+    "Official Links",
+    "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "officialUrl": "https://cuet.nta.nic.in/",
@@ -52,6 +54,31 @@
       "url": "https://cuet.nta.nic.in/",
       "type": "official",
       "host": "cuet.nta.nic.in"
+    },
+    {
+      "label": "NTA NEET UG 2027 Application Form, Eligibility, Age Limit, 720-Mark Exam Pattern & Syllabus",
+      "url": "https://biharresult.live/posts/admission/neet-ug-2027-application-form-eligibility-syllabus-exam-pattern.html",
+      "type": "internal"
+    },
+    {
+      "label": "JEE Main 2027 Session 1: Exam Window, Shift Timings & Admit Card Guide",
+      "url": "https://biharresult.live/posts/admission/jee-main-2027-session-1-exam-dates.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar D.El.Ed. 2027 Syllabus, Exam Pattern, Qualifying Marks & Documents Guide",
+      "url": "https://biharresult.live/posts/admission/bihar-deled-2027-syllabus-exam-pattern-documents-guide.html",
+      "type": "internal"
+    },
+    {
+      "label": "BCECEB Bihar ITICAT 2026 Mop-Up Round Offline Counselling Willingness Notice",
+      "url": "https://biharresult.live/posts/admission/willingness-for-iticat-2026-mop-up-round-offline-counselling.html",
+      "type": "internal"
+    },
+    {
+      "label": "NTA UGC NET December 2026 Admit Card OUT — Exam Ongoing (14–18 & 21 Dec) @ ugcnet.nta.nic.in",
+      "url": "https://biharresult.live/posts/admit-card/nta-ugc-net-december-2026-admit-card.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -71,6 +98,36 @@
         },
         {
           "text": " 2026-12-01"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "National Testing Agency (NTA) के अंतर्गत "
+        },
+        {
+          "text": "Common University Entrance Test-UG (CUET-UG)",
+          "bold": true
+        },
+        {
+          "text": " ("
+        },
+        {
+          "text": "Admission Update",
+          "bold": true
+        },
+        {
+          "text": ") में प्रवेश/काउंसलिंग लेने वाले छात्रों के लिए यह संपूर्ण गाइड है। विद्यार्थी नीचे दी गई पात्रता शर्तें, परीक्षा पैटर्न, आवश्यक दस्तावेज़ और आधिकारिक वेबसाइट लिंक (cuet.nta.nic.in) पढ़कर समय से आवेदन या चॉइस फिलिंग पूरा करें।"
         }
       ]
     },
@@ -374,6 +431,107 @@
       ]
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Students tracking "
+        },
+        {
+          "text": "Common University Entrance Test-UG (CUET-UG)",
+          "bold": true
+        },
+        {
+          "text": " issued by "
+        },
+        {
+          "text": "National Testing Agency (NTA)",
+          "bold": true
+        },
+        {
+          "text": " should follow these verified steps to avoid common mistakes during online login, application, or exam-day reporting:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Keep Academic Certificates Scanned:",
+            "bold": true
+          },
+          {
+            "text": " Keep 10th/12th marksheets, transfer/migration certificate, domicile, caste/EWS/income certificate, and recent passport photograph ready before counselling or registration at cuet.nta.nic.in."
+          }
+        ],
+        [
+          {
+            "text": "Verify Seat Allotment & Reporting Dates:",
+            "bold": true
+          },
+          {
+            "text": " Missing document verification or seat confirmation fee deadlines can forfeit your allotted seat; double-check every round schedule directly on cuet.nta.nic.in."
+          }
+        ],
+        [
+          {
+            "text": "हिंदी प्रवेश निर्देश:",
+            "bold": true
+          },
+          {
+            "text": " काउंसलिंग, मेरिट लिस्ट या परीक्षा फॉर्म भरने से पहले अपने सभी शैक्षणिक दस्तावेज़ों की मूल प्रति व फोटोकॉपी तैयार रखें तथा अंतिम तिथि से कम से कम 2 दिन पहले आवेदन पूरा करें।"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "NTA NEET UG 2027 Application Form, Eligibility, Age Limit, 720-Mark Exam Pattern & Syllabus",
+            "href": "https://biharresult.live/posts/admission/neet-ug-2027-application-form-eligibility-syllabus-exam-pattern.html"
+          }
+        ],
+        [
+          {
+            "text": "JEE Main 2027 Session 1: Exam Window, Shift Timings & Admit Card Guide",
+            "href": "https://biharresult.live/posts/admission/jee-main-2027-session-1-exam-dates.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar D.El.Ed. 2027 Syllabus, Exam Pattern, Qualifying Marks & Documents Guide",
+            "href": "https://biharresult.live/posts/admission/bihar-deled-2027-syllabus-exam-pattern-documents-guide.html"
+          }
+        ],
+        [
+          {
+            "text": "BCECEB Bihar ITICAT 2026 Mop-Up Round Offline Counselling Willingness Notice",
+            "href": "https://biharresult.live/posts/admission/willingness-for-iticat-2026-mop-up-round-offline-counselling.html"
+          }
+        ],
+        [
+          {
+            "text": "NTA UGC NET December 2026 Admit Card OUT — Exam Ongoing (14–18 & 21 Dec) @ ugcnet.nta.nic.in",
+            "href": "https://biharresult.live/posts/admit-card/nta-ugc-net-december-2026-admit-card.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -382,5 +540,5 @@
       ]
     }
   ],
-  "contentHash": "dd4660c99c8b5aaa"
+  "contentHash": "75aeeb2459affab5"
 }

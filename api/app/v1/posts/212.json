@@ -12,33 +12,31 @@
   "tags": [
     "Latest Jobs",
     "All India Jobs",
-    "Police"
+    "Police",
+    "State Exams"
   ],
-  "status": "Apply Starts 8 Dec",
-  "lifecycleStatus": "UPCOMING",
-  "badge": "1,694 Posts • 12th Pass",
+  "status": "Apply Live (Till 30 Dec • 1,694 Posts)",
+  "lifecycleStatus": "ACTIVE",
+  "badge": "",
   "priority": true,
   "publishedDate": "2026-12-08",
-  "updatedDate": "2026-12-08",
-  "organization": "Uttarakhand SSSC (UKSSSC)",
-  "shortName": "UKSSSC",
+  "updatedDate": "2026-12-14",
+  "organization": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+  "shortName": "UKSSSC Police",
   "state": "Uttarakhand",
   "sector": "Police",
-  "qualification": "12th Pass",
+  "qualification": "Graduate",
   "canonicalUrl": "https://biharresult.live/posts/jobs/uksssc-constable-fireman-forest-guard-recruitment-2026.html",
   "relativeUrl": "posts/jobs/uksssc-constable-fireman-forest-guard-recruitment-2026.html",
   "officialWebsite": "https://sssc.uk.gov.in/",
   "thumbnailUrl": "https://biharresult.live/assets/banners/uksssc-constable-1694-2026-banner.png",
-  "keywords": [
-    "UKSSSC Constable Recruitment 2026",
-    "UKSSSC 1694 Posts",
-    "sssc.uk.gov.in",
-    "Latest Jobs"
-  ],
+  "keywords": [],
   "sections": [
     "Age Limit (आयु सीमा — 1 जुलाई 2026 के अनुसार) & Application Fee",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "applyUrl": "https://sssc.uk.gov.in/",
@@ -53,9 +51,64 @@
       "url": "https://sssc.uk.gov.in/",
       "type": "apply",
       "host": "sssc.uk.gov.in"
+    },
+    {
+      "label": "UKSSSC Graduate Level Recruitment 2026 (293 Posts — Patwari, ARO, GPDO, Lekhpal) — Apply Till 10 Jan 2027",
+      "url": "https://biharresult.live/posts/jobs/uksssc-graduate-level-recruitment-2026-293-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "RRC Eastern Railway Apprentice Recruitment 2026 (3,304 Posts — Jamalpur Bihar 667) — Apply 22 Dec – 21 Jan @ rrcer.org",
+      "url": "https://biharresult.live/posts/jobs/rrc-er-eastern-railway-apprentice-recruitment-2026-3304-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bank of Maharashtra Generalist Officer (Scale-II) Recruitment 2026 (500 Posts) — Apply LIVE Today (16–31 Dec)",
+      "url": "https://biharresult.live/posts/jobs/bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "UP Police Constable Recruitment 2026–27 Notification Out (2,954 Posts) — Apply 11 Dec–10 Jan",
+      "url": "https://biharresult.live/posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "UP Police Sub Inspector (SI) Recruitment 2026 Online Form: 1,668 Posts, Apply From 5 Dec",
+      "url": "https://biharresult.live/posts/jobs/up-police-si-recruitment-2026-online-form.html",
+      "type": "internal"
     }
   ],
   "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Uttarakhand Subordinate Service Selection Commission (UKSSSC) द्वारा "
+        },
+        {
+          "text": "UKSSSC Constable, Fireman, Forest Guard & Jail Warder Recruitment 2026: 1,694 Posts (Apply 8–30 Dec)",
+          "bold": true
+        },
+        {
+          "text": " के लिए आधिकारिक भर्ती अपडेट ("
+        },
+        {
+          "text": "Apply Live (Till 30 Dec • 1,694 Posts)",
+          "bold": true
+        },
+        {
+          "text": ") जारी किया गया है। सरकारी नौकरी की तैयारी कर रहे छात्र नीचे दी गई शैक्षणिक योग्यता, आयु सीमा, आवेदन शुल्क, चयन प्रक्रिया और ऑनलाइन आवेदन लिंक ध्यान से पढ़कर समय से पहले फॉर्म भरें।"
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "runs": [
@@ -356,6 +409,66 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Students tracking "
+        },
+        {
+          "text": "UKSSSC Constable, Fireman, Forest Guard & Jail Warder Recruitment 2026: 1,694 Posts (Apply 8–30 Dec)",
+          "bold": true
+        },
+        {
+          "text": " issued by "
+        },
+        {
+          "text": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+          "bold": true
+        },
+        {
+          "text": " should follow these verified steps to avoid common mistakes during online login, application, or exam-day reporting:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Cross-Check Official Notification PDF:",
+            "bold": true
+          },
+          {
+            "text": " Before submitting your form or downloading call letters on official portal, verify category-wise eligibility, age relaxation cut-off date, and required certificates in the official advertisement."
+          }
+        ],
+        [
+          {
+            "text": "Avoid Last-Day Server Rush:",
+            "bold": true
+          },
+          {
+            "text": " Complete registration, document upload, and fee payment at least 48 hours before the official closing time and keep the final confirmation receipt PDF safe for future stages."
+          }
+        ],
+        [
+          {
+            "text": "हिंदी अभ्यर्थी मार्गदर्शन:",
+            "bold": true
+          },
+          {
+            "text": " फॉर्म या दस्तावेज़ सत्यापन के समय अपना नाम, पिता का नाम, जन्म तिथि और श्रेणी (UR/EWS/OBC/SC/ST) मैट्रिक (10वीं) प्रमाण-पत्र के अनुसार बिल्कुल सही भरें ताकि आगे डॉक्यूमेंट वेरिफिकेशन में कोई परेशानी न हो।"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
@@ -386,6 +499,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "UKSSSC Graduate Level Recruitment 2026 (293 Posts — Patwari, ARO, GPDO, Lekhpal) — Apply Till 10 Jan 2027",
+            "href": "https://biharresult.live/posts/jobs/uksssc-graduate-level-recruitment-2026-293-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "RRC Eastern Railway Apprentice Recruitment 2026 (3,304 Posts — Jamalpur Bihar 667) — Apply 22 Dec – 21 Jan @ rrcer.org",
+            "href": "https://biharresult.live/posts/jobs/rrc-er-eastern-railway-apprentice-recruitment-2026-3304-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "Bank of Maharashtra Generalist Officer (Scale-II) Recruitment 2026 (500 Posts) — Apply LIVE Today (16–31 Dec)",
+            "href": "https://biharresult.live/posts/jobs/bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "UP Police Constable Recruitment 2026–27 Notification Out (2,954 Posts) — Apply 11 Dec–10 Jan",
+            "href": "https://biharresult.live/posts/jobs/up-police-constable-recruitment-2026-2954-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "UP Police Sub Inspector (SI) Recruitment 2026 Online Form: 1,668 Posts, Apply From 5 Dec",
+            "href": "https://biharresult.live/posts/jobs/up-police-si-recruitment-2026-online-form.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -398,5 +552,5 @@
       ]
     }
   ],
-  "contentHash": "e37e21b1481795cf"
+  "contentHash": "7f292bc441a33ff1"
 }

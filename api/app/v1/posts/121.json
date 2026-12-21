@@ -45,7 +45,8 @@
     "Selection Process (चयन प्रक्रिया)",
     "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "applyUrl": "https://rrccr.com/TradeApp/login/Index",
@@ -82,6 +83,31 @@
       "url": "http://www.rrccr.com/Home/Home",
       "type": "official",
       "host": "www.rrccr.com"
+    },
+    {
+      "label": "RRC Eastern Railway Apprentice Recruitment 2026 (3,304 Posts — Jamalpur Bihar 667) — Apply 22 Dec – 21 Jan @ rrcer.org",
+      "url": "https://biharresult.live/posts/jobs/rrc-er-eastern-railway-apprentice-recruitment-2026-3304-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bank of Maharashtra Generalist Officer (Scale-II) Recruitment 2026 (500 Posts) — Apply LIVE Today (16–31 Dec)",
+      "url": "https://biharresult.live/posts/jobs/bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSC NDA & NA-I Online Form 2027 (394 Posts) — ⚠️ Last Date 22 Dec (6 PM), Exam 11 April 2027",
+      "url": "https://biharresult.live/posts/jobs/upsc-nda-na-i-2027.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSC CDS-I Online Form 2027 (451 Posts) — ⚠️ Last Date 22 Dec (6 PM), Exam 11 April 2027",
+      "url": "https://biharresult.live/posts/jobs/upsc-cds-i-2027.html",
+      "type": "internal"
+    },
+    {
+      "label": "NLC India Executive Recruitment 2026 (Advt. 11/2026, 145 Posts) — ⚠️ Last Date 19 Dec (3 Days Left!)",
+      "url": "https://biharresult.live/posts/jobs/nlc-india-executive-recruitment-2026-145-posts.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -101,6 +127,43 @@
         },
         {
           "text": " 2026-12-02"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Railway Recruitment Boards / Cells (RRB / RRC) द्वारा "
+        },
+        {
+          "text": "Railway RRC CR Apprentice Online Form 2026 (2861 Posts)",
+          "bold": true
+        },
+        {
+          "text": " (कुल पद: "
+        },
+        {
+          "text": "2861 Posts",
+          "bold": true
+        },
+        {
+          "text": ") के लिए आधिकारिक भर्ती अपडेट ("
+        },
+        {
+          "text": "Active Update",
+          "bold": true
+        },
+        {
+          "text": ") जारी किया गया है। अंतिम तिथि 02 December 2026 है। सरकारी नौकरी की तैयारी कर रहे छात्र नीचे दी गई शैक्षणिक योग्यता, आयु सीमा, आवेदन शुल्क, चयन प्रक्रिया और ऑनलाइन आवेदन लिंक (rrccr.com) ध्यान से पढ़कर समय से पहले फॉर्म भरें।"
         }
       ]
     },
@@ -729,6 +792,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "RRC Eastern Railway Apprentice Recruitment 2026 (3,304 Posts — Jamalpur Bihar 667) — Apply 22 Dec – 21 Jan @ rrcer.org",
+            "href": "https://biharresult.live/posts/jobs/rrc-er-eastern-railway-apprentice-recruitment-2026-3304-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "Bank of Maharashtra Generalist Officer (Scale-II) Recruitment 2026 (500 Posts) — Apply LIVE Today (16–31 Dec)",
+            "href": "https://biharresult.live/posts/jobs/bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSC NDA & NA-I Online Form 2027 (394 Posts) — ⚠️ Last Date 22 Dec (6 PM), Exam 11 April 2027",
+            "href": "https://biharresult.live/posts/jobs/upsc-nda-na-i-2027.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSC CDS-I Online Form 2027 (451 Posts) — ⚠️ Last Date 22 Dec (6 PM), Exam 11 April 2027",
+            "href": "https://biharresult.live/posts/jobs/upsc-cds-i-2027.html"
+          }
+        ],
+        [
+          {
+            "text": "NLC India Executive Recruitment 2026 (Advt. 11/2026, 145 Posts) — ⚠️ Last Date 19 Dec (3 Days Left!)",
+            "href": "https://biharresult.live/posts/jobs/nlc-india-executive-recruitment-2026-145-posts.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -741,5 +845,5 @@
       ]
     }
   ],
-  "contentHash": "92167d338a14132c"
+  "contentHash": "14e74e46702f8395"
 }

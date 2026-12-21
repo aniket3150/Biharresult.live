@@ -17,7 +17,7 @@
   "badge": "2026 exam cycle complete",
   "priority": true,
   "publishedDate": "2026-05-16",
-  "updatedDate": "2026-11-30",
+  "updatedDate": "2026-12-16",
   "organization": "Bihar Combined Entrance Competitive Examination Board",
   "shortName": "BCECEB",
   "state": "Bihar",
@@ -40,6 +40,8 @@
     "How Candidates Downloaded the 2026 Admit Card",
     "Official DCECE 2026 Notices and Current Updates",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
   ],
   "quickActions": {
@@ -69,9 +71,64 @@
       "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_DCECE26_01.pdf",
       "type": "notification",
       "host": "bceceboard.bihar.gov.in"
+    },
+    {
+      "label": "BBOSE Class 10 December 2026 Admit Card & Timetable — Theory Exam Ongoing (15–23 Dec)",
+      "url": "https://biharresult.live/posts/admit-card/bbose-class-10-december-2026-exam-timetable.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC TRE 4.0 Exam Date 2027, Admit Card & 150-MCQ Syllabus (33,320 Posts, Advt. 15/2026)",
+      "url": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Board 10th & 12th Exam 2027: Full Subject-Wise Timetable (1–12 Feb & 17–26 Feb), Practicals & Admit Card",
+      "url": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html",
+      "type": "internal"
+    },
+    {
+      "label": "IBPS RRB PO (Officer Scale-I) Mains & Scale-II/III Admit Card 2026 OUT (15 Dec) — Exam 20 Dec @ ibps.in",
+      "url": "https://biharresult.live/posts/admit-card/ibps-rrb-po-scale-1-2-3-mains-admit-card-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "RRB NTPC Graduate Level (CEN 06/2026) Exam City Slip OUT (13 Dec) & CBT-1 Admit Card — Exam 23–31 Dec",
+      "url": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
+      "type": "internal"
     }
   ],
   "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Bihar Combined Entrance Competitive Examination Board से जुड़ी "
+        },
+        {
+          "text": "DCECE Bihar Polytechnic Admit Card 2026: Download and Exam Status",
+          "bold": true
+        },
+        {
+          "text": " की वर्तमान आधिकारिक स्थिति "
+        },
+        {
+          "text": "Exam Completed",
+          "bold": true
+        },
+        {
+          "text": " है। छात्र इस पृष्ठ पर परीक्षा/भर्ती की पूर्व महत्वपूर्ण तिथियाँ, पात्रता, चयन प्रक्रिया और अगले चरण (आंसर की / रिजल्ट / कट-ऑफ) से जुड़े आधिकारिक अपडेट (bceceboard.bihar.gov.in) सरल भाषा में देख सकते हैं।"
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "runs": [
@@ -1049,6 +1106,114 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Students tracking "
+        },
+        {
+          "text": "DCECE Bihar Polytechnic Admit Card 2026: Download and Exam Status",
+          "bold": true
+        },
+        {
+          "text": " issued by "
+        },
+        {
+          "text": "Bihar Combined Entrance Competitive Examination Board",
+          "bold": true
+        },
+        {
+          "text": " should follow these verified steps to avoid common mistakes during online login, application, or exam-day reporting:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Verify Candidate Details Immediately:",
+            "bold": true
+          },
+          {
+            "text": " After downloading from bceceboard.bihar.gov.in, verify your name spelling, Roll Number, Registration Number, photograph, exam date, shift timing, and reporting gate closing time."
+          }
+        ],
+        [
+          {
+            "text": "Mandatory Documents at Exam Centre:",
+            "bold": true
+          },
+          {
+            "text": " Carry a clear printout of your official call letter along with one original valid government Photo ID (Aadhaar Card / PAN / Passport / Voter ID / Driving Licence) and 2 recent passport photographs."
+          }
+        ],
+        [
+          {
+            "text": "हिंदी महत्वपूर्ण निर्देश:",
+            "bold": true
+          },
+          {
+            "text": " परीक्षा केंद्र पर रिपोर्टिंग समय से कम से कम 45 मिनट पहले पहुँचें। यदि प्रवेश पत्र में नाम, जन्म तिथि या फोटो में कोई त्रुटि हो तो तुरंत "
+          },
+          {
+            "text": "Bihar Combined Entrance Competitive Examination Board",
+            "bold": true
+          },
+          {
+            "text": " की आधिकारिक हेल्पलाइन या पोर्टल (bceceboard.bihar.gov.in) पर संपर्क करें।"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "BBOSE Class 10 December 2026 Admit Card & Timetable — Theory Exam Ongoing (15–23 Dec)",
+            "href": "https://biharresult.live/posts/admit-card/bbose-class-10-december-2026-exam-timetable.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC TRE 4.0 Exam Date 2027, Admit Card & 150-MCQ Syllabus (33,320 Posts, Advt. 15/2026)",
+            "href": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Board 10th & 12th Exam 2027: Full Subject-Wise Timetable (1–12 Feb & 17–26 Feb), Practicals & Admit Card",
+            "href": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html"
+          }
+        ],
+        [
+          {
+            "text": "IBPS RRB PO (Officer Scale-I) Mains & Scale-II/III Admit Card 2026 OUT (15 Dec) — Exam 20 Dec @ ibps.in",
+            "href": "https://biharresult.live/posts/admit-card/ibps-rrb-po-scale-1-2-3-mains-admit-card-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "RRB NTPC Graduate Level (CEN 06/2026) Exam City Slip OUT (13 Dec) & CBT-1 Admit Card — Exam 23–31 Dec",
+            "href": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
     },
     {
@@ -1112,5 +1277,5 @@
       ]
     }
   ],
-  "contentHash": "b3f2faab3439ca01"
+  "contentHash": "0c9739742e6786c8"
 }

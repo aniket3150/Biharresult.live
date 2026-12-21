@@ -1,49 +1,41 @@
 {
   "schemaVersion": 2,
   "id": "251",
-  "slug": "up-police-si-2027",
-  "title": "UP Police SI Online Form 2026 (1668 Posts)",
-  "articleTitle": "UP Police SI Online Form 2026 (1668 Posts)",
-  "summary": "UP Police SI Online Form 2026 (1668 Posts) — Verified UPPBPB (Uttar Pradesh) Application Started update with important dates, eligibility, selection process,",
-  "primaryCategory": "latest-jobs",
+  "slug": "nta-csir-ugc-net-december-2026",
+  "title": "NTA CSIR UGC NET December 2026 Admit Card OUT — Exam Ongoing (19, 22 & 27 Dec) @ csirnet.nta.nic.in",
+  "articleTitle": "NTA CSIR UGC NET December 2026 Admit Card OUT (Exam 19, 22 & 27 Dec)",
+  "summary": "NTA CSIR UGC NET December Admit Card 2026 – Out — Verified NTA (All India) Admit Card Released update with important dates, eligibility, selection process, an",
+  "primaryCategory": "admit-cards",
   "categories": [
-    "latest-jobs"
+    "admit-cards"
   ],
   "tags": [
-    "Latest Jobs",
-    "UPPBPB",
-    "State Exams"
+    "Admit Card",
+    "NTA",
+    "Central Jobs"
   ],
-  "status": "Applications Open",
-  "lifecycleStatus": "ACTIVE",
-  "badge": "Apply Online",
+  "status": "Exam Ongoing (19, 22, 27 Dec)",
+  "lifecycleStatus": "ADMIT_CARD_RELEASED",
+  "badge": "Exam Ongoing",
   "priority": true,
-  "publishedDate": "2026-12-13",
-  "updatedDate": "2026-12-13",
-  "applicationDeadline": "2027-01-04",
-  "organization": "Uttar Pradesh Police Recruitment & Promotion Board (UPPBPB)",
-  "shortName": "UPPBPB",
-  "state": "Uttar Pradesh",
-  "sector": "Police",
+  "publishedDate": "2026-12-14",
+  "updatedDate": "2026-12-20",
+  "applicationDeadline": "2026-11-09",
+  "organization": "National Testing Agency (NTA)",
+  "shortName": "NTA CSIR NET",
+  "state": "All India",
+  "sector": "Central Govt",
   "qualification": "Graduate",
-  "canonicalUrl": "https://biharresult.live/posts/jobs/up-police-si-2027.html",
-  "relativeUrl": "posts/jobs/up-police-si-2027.html",
-  "officialWebsite": "https://uppbpb.gov.in/Home/Index",
-  "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
-  "keywords": [
-    "UP Police SI Online Form 2026 (1668 Posts)",
-    "UPPBPB 2026",
-    "Latest Jobs",
-    "Uttar Pradesh Govt Exams",
-    "Application Started",
-    "Advt 25/2026"
-  ],
+  "canonicalUrl": "https://biharresult.live/posts/admit-card/nta-csir-ugc-net-december-2026.html",
+  "relativeUrl": "posts/admit-card/nta-csir-ugc-net-december-2026.html",
+  "officialWebsite": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01",
+  "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
+  "keywords": [],
   "sections": [
     "Important Highlights",
     "Important Dates",
     "Application Fee",
-    "Age Limit (As on 1 July 2026)",
-    "Vacancy Details",
+    "Age Limit",
     "Educational Qualification & Eligibility",
     "Selection Process",
     "Required Documents",
@@ -51,37 +43,100 @@
     "Important Instructions",
     "Update History & Lifecycle Timeline",
     "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Some Useful Important Links",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
-    "applyUrl": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
-    "applyLabel": "Official Update / Apply Online",
-    "officialUrl": "https://uppbpb.gov.in/Home/Index",
-    "officialLabel": "UPPBPB Official Website"
+    "applyUrl": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFTqGsyg38PlGNCGSuvSzsiU0N2QIZeKq/cbFBgqeJZQh",
+    "applyLabel": "Apply Online / Official Portal",
+    "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/12/20261211530609952.pdf",
+    "notificationLabel": "Download Official Notification PDF",
+    "downloadUrl": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01",
+    "downloadLabel": "Download Official Admit Card",
+    "officialUrl": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01",
+    "officialLabel": "Download Official Admit Card"
   },
   "links": [
     {
-      "label": "Official Update / Apply Online",
+      "label": "Download Official Admit Card",
       "action": "Click Here",
-      "url": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
-      "type": "apply",
-      "host": "uppbpb.gov.in"
+      "url": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01",
+      "type": "download",
+      "host": "cnr.nic.in"
     },
     {
-      "label": "UPPBPB Official Website",
+      "label": "Apply Online / Official Portal",
       "action": "Click Here",
-      "url": "https://uppbpb.gov.in/Home/Index",
-      "type": "official",
-      "host": "uppbpb.gov.in"
+      "url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFTqGsyg38PlGNCGSuvSzsiU0N2QIZeKq/cbFBgqeJZQh",
+      "type": "apply",
+      "host": "examinationservices.nic.in"
+    },
+    {
+      "label": "Download Official Notification PDF",
+      "action": "Click Here",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/12/20261211530609952.pdf",
+      "type": "notification",
+      "host": "cdnbbsr.s3waas.gov.in"
     },
     {
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
+    },
+    {
+      "label": "IBPS RRB PO (Officer Scale-I) Mains & Scale-II/III Admit Card 2026 OUT (15 Dec) — Exam 20 Dec @ ibps.in",
+      "url": "https://biharresult.live/posts/admit-card/ibps-rrb-po-scale-1-2-3-mains-admit-card-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "RRB NTPC Graduate Level (CEN 06/2026) Exam City Slip OUT (13 Dec) & CBT-1 Admit Card — Exam 23–31 Dec",
+      "url": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSC EPFO APFC / EO-AO Admit Card 2026 OUT (Exam 20 Dec) — Download Hall Ticket @ upsconline.nic.in",
+      "url": "https://biharresult.live/posts/admit-card/upsc-epfo-apfc-2026-exam-schedule-admit-card.html",
+      "type": "internal"
+    },
+    {
+      "label": "SSC CHSL Tier-1 Admit Card 2026 Out (2,536 Posts) — Exam 3–31 Dec at ssc.gov.in",
+      "url": "https://biharresult.live/posts/admit-card/ssc-chsl-tier-1-admit-card-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "NTA UGC NET December 2026 Admit Card OUT — Exam Ongoing (14–18 & 21 Dec) @ ugcnet.nta.nic.in",
+      "url": "https://biharresult.live/posts/admit-card/nta-ugc-net-december-2026-admit-card.html",
+      "type": "internal"
     }
   ],
   "blocks": [
+    {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "🔥 ADMIT CARD OUT (Updated 14 Dec 2026):",
+          "bold": true
+        },
+        {
+          "text": " NTA ne Joint CSIR-UGC NET December 2026 ka "
+        },
+        {
+          "text": "Admit Card release kar diya hai!",
+          "bold": true
+        },
+        {
+          "text": " CBT Exam "
+        },
+        {
+          "text": "19, 22 aur 27 December 2026",
+          "bold": true
+        },
+        {
+          "text": " ko hoga. Apne Application Number aur DOB ke saath csirnet.nta.nic.in se hall ticket download karein."
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "runs": [
@@ -90,14 +145,14 @@
           "bold": true
         },
         {
-          "text": " 2026-12-13 | "
+          "text": " 2026-12-11 | "
         },
         {
           "text": "Updated:",
           "bold": true
         },
         {
-          "text": " 2026-12-13"
+          "text": " 2026-12-12"
         }
       ]
     },
@@ -105,7 +160,37 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Uttar Pradesh Police Recruitment & Promotion Board (UPPBPB) has released an official recruitment/examination update for UP Police SI Online Form 2026 (1668 Posts) covering 1668 Posts (Uttar Pradesh). Eligible candidates can review the verified highlights, important dates, eligibility criteria, selection process, and direct official links below. The reported closing date is 04 January 2027."
+          "text": "National Testing Agency (NTA) has issued the official admit card (hall ticket) for NTA CSIR UGC NET December Admit Card 2026 – Out. Registered candidates can check exam dates, reporting instructions, and download their hall ticket directly through the official NTA portal."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "National Testing Agency (NTA) ने "
+        },
+        {
+          "text": "NTA CSIR UGC NET December 2026 Admit Card OUT (11 Dec)",
+          "bold": true
+        },
+        {
+          "text": " का आधिकारिक प्रवेश पत्र (Admit Card) जारी कर दिया है — वर्तमान स्थिति: "
+        },
+        {
+          "text": "Admit Card OUT (Exam 19–27 Dec)",
+          "bold": true
+        },
+        {
+          "text": "। परीक्षा तिथि 19, 22 & 27 December 2026 है। अभ्यर्थी अपना रजिस्ट्रेशन नंबर / रोल नंबर और जन्म तिथि तैयार रखें तथा नीचे दिए गए आधिकारिक पोर्टल लिंक से एडमिट कार्ड डाउनलोड कर परीक्षा केंद्र व रिपोर्टिंग समय की पुष्टि जरूर करें।"
         }
       ]
     },
@@ -113,7 +198,7 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Official Source Verified (https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf): Current stage is Application Started. Always confirm final deadlines, eligibility rules, and instructions directly on the official UPPBPB portal.",
+          "text": "Official Source Verified (https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01): Current stage is Admit Card Released. Always confirm final deadlines, eligibility rules, and instructions directly on the official NTA portal.",
           "bold": true
         }
       ]
@@ -138,7 +223,7 @@
           {
             "runs": [
               {
-                "text": "Uttar Pradesh Police Recruitment & Promotion Board (UPPBPB)"
+                "text": "National Testing Agency (NTA)"
               }
             ]
           }
@@ -155,7 +240,7 @@
           {
             "runs": [
               {
-                "text": "UP Police SI Online Form 2026 (1668 Posts)"
+                "text": "NTA CSIR UGC NET December Admit Card 2026 – Out"
               }
             ]
           }
@@ -172,7 +257,7 @@
           {
             "runs": [
               {
-                "text": "Latest Jobs"
+                "text": "Admit Card"
               }
             ]
           }
@@ -189,7 +274,7 @@
           {
             "runs": [
               {
-                "text": "Applications Open"
+                "text": "Admit Card Released"
               }
             ]
           }
@@ -206,7 +291,7 @@
           {
             "runs": [
               {
-                "text": "Uttar Pradesh"
+                "text": "All India"
               }
             ]
           }
@@ -223,24 +308,7 @@
           {
             "runs": [
               {
-                "text": "1668 Posts"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Advertisement / Reference No."
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "25/2026"
+                "text": "Not Available"
               }
             ]
           }
@@ -257,7 +325,7 @@
           {
             "runs": [
               {
-                "text": "2026-12-13"
+                "text": "2026-12-11"
               }
             ]
           }
@@ -274,7 +342,7 @@
           {
             "runs": [
               {
-                "text": "https://uppbpb.gov.in/Home/Index"
+                "text": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01"
               }
             ]
           }
@@ -293,7 +361,7 @@
           {
             "runs": [
               {
-                "text": "Online Apply Start Date"
+                "text": "Apply Online Start Date"
               }
             ],
             "header": true
@@ -301,7 +369,7 @@
           {
             "runs": [
               {
-                "text": "05 December 2026"
+                "text": "07 October 2026"
               }
             ]
           }
@@ -310,7 +378,7 @@
           {
             "runs": [
               {
-                "text": "Online Apply Last Date"
+                "text": "Apply Online Last Date"
               }
             ],
             "header": true
@@ -318,7 +386,7 @@
           {
             "runs": [
               {
-                "text": "04 January 2027"
+                "text": "09 November 2026 Extended"
               }
             ]
           }
@@ -327,7 +395,7 @@
           {
             "runs": [
               {
-                "text": "Last Date For Fee Payment"
+                "text": "Fee Payment Last Date"
               }
             ],
             "header": true
@@ -335,7 +403,24 @@
           {
             "runs": [
               {
-                "text": "04 January 2027"
+                "text": "09 November 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Correction Date"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "10-12 November2026"
               }
             ]
           }
@@ -352,7 +437,24 @@
           {
             "runs": [
               {
-                "text": "Notify Later"
+                "text": "19, 22 & 27 December 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Exam City Details"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "27 November 2026"
               }
             ]
           }
@@ -369,7 +471,7 @@
           {
             "runs": [
               {
-                "text": "Before Exam"
+                "text": "11 December 2026 Available Now"
               }
             ]
           }
@@ -378,7 +480,7 @@
           {
             "runs": [
               {
-                "text": "Result Date"
+                "text": "Result"
               }
             ],
             "header": true
@@ -405,7 +507,7 @@
           {
             "runs": [
               {
-                "text": "For General/ EWS/ OBC"
+                "text": "For General"
               }
             ],
             "header": true
@@ -413,7 +515,7 @@
           {
             "runs": [
               {
-                "text": "₹ 500/-"
+                "text": "₹ 1150/-"
               }
             ]
           }
@@ -422,7 +524,7 @@
           {
             "runs": [
               {
-                "text": "For SC / ST"
+                "text": "For OBC , EWS, NCL"
               }
             ],
             "header": true
@@ -430,7 +532,41 @@
           {
             "runs": [
               {
-                "text": "₹ 400/-"
+                "text": "₹ 600/-"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "For SC/ ST"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "₹ 325/-"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "For Late Fees"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "₹ 500/-"
               }
             ]
           }
@@ -457,28 +593,11 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Age Limit (As on 1 July 2026)"
+      "text": "Age Limit"
     },
     {
       "type": "table",
       "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Minimum Age"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "21 Years"
-              }
-            ]
-          }
-        ],
         [
           {
             "runs": [
@@ -491,7 +610,7 @@
           {
             "runs": [
               {
-                "text": "28 Years"
+                "text": "30 Years (JRF)"
               }
             ]
           }
@@ -518,33 +637,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Vacancy Details"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "UP Police Sub Inspector SI"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Candidates must hold a Graduation (Bachelor’s) degree from a recognized university or institution in India or an equivalent qualification recognized by the Government. Important points : It is mandatory to upload the graduation mark sheet. If the graduation degree (certificate) is not available, then the provisional graduation degree must be uploaded. If the provisional graduation degree is also not available, the candidate should upload their mark sheets in its place. During document verification and physical standard test, it will be mandatory for the candidates to present the original graduation degree (certificate) along with the graduation mark sheets. Preference Qualification (Not Mandatory) : Passing the “O” Level Computer Examination conducted by NIELIT (formerly DOEACC) or an equivalent, recognized certification A minimum of two years of service in the Territorial Army. A “B” certificate from the National Cadet Corps (NCC). All candidates must read the official information completely before applying."
-              }
-            ]
-          }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Educational Qualification & Eligibility"
     },
     {
@@ -553,7 +645,7 @@
       "items": [
         [
           {
-            "text": "Verify post-wise educational qualification, minimum percentage, and reservation rules in the official UPPBPB notification."
+            "text": "Verify post-wise educational qualification, minimum percentage, and reservation rules in the official NTA notification."
           }
         ]
       ]
@@ -569,7 +661,7 @@
       "items": [
         [
           {
-            "text": "Written Exam Physical Efficiency Test (PET) Physical Standard Test (PST) Document Verification Medical Test"
+            "text": "based on Online Examination"
           }
         ]
       ]
@@ -616,22 +708,22 @@
       "items": [
         [
           {
-            "text": "Visit the official UPPBPB portal at https://uppbpb.gov.in/Home/Index."
+            "text": "Open the official NTA portal at https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01 or use the direct verified link in the Important Links table."
           }
         ],
         [
           {
-            "text": "Download and read the official notification PDF for UP Police SI Online Form 2026 (1668 Posts) carefully before applying."
+            "text": "Click on the link for NTA CSIR UGC NET December Admit Card 2026 – Out."
           }
         ],
         [
           {
-            "text": "Complete online registration using an active mobile number and email address."
+            "text": "Enter your Registration Number / Application ID and Date of Birth / Password."
           }
         ],
         [
           {
-            "text": "Fill in personal and educational details, upload required documents, pay the applicable fee, and save the confirmation printout."
+            "text": "Verify exam date, shift timing, and exam centre details, then print a clear copy of the admit card."
           }
         ]
       ]
@@ -647,7 +739,7 @@
       "items": [
         [
           {
-            "text": "Always cross-check dates, vacancy breakups, and instructions against the official UPPBPB notification PDF at https://uppbpb.gov.in/Home/Index."
+            "text": "Always cross-check dates, vacancy breakups, and instructions against the official NTA notification PDF at https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01."
           }
         ],
         [
@@ -668,15 +760,15 @@
       "items": [
         [
           {
-            "text": "2026-12-13 — Application Started:",
+            "text": "2026-12-12 — Admit Card Released:",
             "bold": true
           },
           {
-            "text": " Initial verified update published (Applications Open). ("
+            "text": " Initial verified update published (Admit Card Released). ("
           },
           {
             "text": "Official Source",
-            "href": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf"
+            "href": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01"
           },
           {
             "text": ")"
@@ -692,39 +784,26 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "What is the current status of UP Police SI Online Form 2026 (1668 Posts)?"
+      "text": "What is the current status of NTA CSIR UGC NET December Admit Card 2026 – Out?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "The current verified status is \"Applications Open\" as issued by Uttar Pradesh Police Recruitment & Promotion Board (UPPBPB). Check the Important Links table for official portal access."
+          "text": "The current verified status is \"Admit Card Released\" as issued by National Testing Agency (NTA). Check the Important Links table for official portal access."
         }
       ]
     },
     {
       "type": "heading",
       "level": 3,
-      "text": "Where can I check the official notification and direct links for UPPBPB?"
+      "text": "Where can I check the official notification and direct links for NTA?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "All official notifications, corrigendums, admit cards, and results are published directly on https://uppbpb.gov.in/Home/Index."
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "How many total vacancies are announced in UP Police SI Online Form 2026 (1668 Posts)?"
-    },
-    {
-      "type": "paragraph",
-      "runs": [
-        {
-          "text": "According to the verified recruitment update, there are 1668 Posts. Check the official notification PDF for detailed category-wise posts."
+          "text": "All official notifications, corrigendums, admit cards, and results are published directly on https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01."
         }
       ]
     },
@@ -737,7 +816,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "No. BiharResult.Live is an independent educational information portal. Always verify official notices and final deadlines at https://uppbpb.gov.in/Home/Index."
+          "text": "No. BiharResult.Live is an independent educational information portal. Always verify official notices and final deadlines at https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01."
         }
       ]
     },
@@ -753,7 +832,7 @@
           {
             "runs": [
               {
-                "text": "Official Update / Apply Online"
+                "text": "Download Official Admit Card"
               }
             ],
             "header": true
@@ -762,10 +841,10 @@
             "runs": [
               {
                 "text": "Click Here",
-                "href": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf"
+                "href": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01"
               },
               {
-                "text": " Apply Online"
+                "text": " Admit Card Out"
               }
             ]
           }
@@ -774,7 +853,7 @@
           {
             "runs": [
               {
-                "text": "UPPBPB Official Website"
+                "text": "Apply Online / Official Portal"
               }
             ],
             "header": true
@@ -783,7 +862,31 @@
             "runs": [
               {
                 "text": "Click Here",
-                "href": "https://uppbpb.gov.in/Home/Index"
+                "href": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFTqGsyg38PlGNCGSuvSzsiU0N2QIZeKq/cbFBgqeJZQh"
+              },
+              {
+                "text": " Admit Card Out"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Download Official Notification PDF"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/12/20261211530609952.pdf"
+              },
+              {
+                "text": " Official PDF"
               }
             ]
           }
@@ -810,6 +913,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "IBPS RRB PO (Officer Scale-I) Mains & Scale-II/III Admit Card 2026 OUT (15 Dec) — Exam 20 Dec @ ibps.in",
+            "href": "https://biharresult.live/posts/admit-card/ibps-rrb-po-scale-1-2-3-mains-admit-card-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "RRB NTPC Graduate Level (CEN 06/2026) Exam City Slip OUT (13 Dec) & CBT-1 Admit Card — Exam 23–31 Dec",
+            "href": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSC EPFO APFC / EO-AO Admit Card 2026 OUT (Exam 20 Dec) — Download Hall Ticket @ upsconline.nic.in",
+            "href": "https://biharresult.live/posts/admit-card/upsc-epfo-apfc-2026-exam-schedule-admit-card.html"
+          }
+        ],
+        [
+          {
+            "text": "SSC CHSL Tier-1 Admit Card 2026 Out (2,536 Posts) — Exam 3–31 Dec at ssc.gov.in",
+            "href": "https://biharresult.live/posts/admit-card/ssc-chsl-tier-1-admit-card-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "NTA UGC NET December 2026 Admit Card OUT — Exam Ongoing (14–18 & 21 Dec) @ ugcnet.nta.nic.in",
+            "href": "https://biharresult.live/posts/admit-card/nta-ugc-net-december-2026-admit-card.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -818,5 +962,5 @@
       ]
     }
   ],
-  "contentHash": "0c7328f3510bd256"
+  "contentHash": "8ab1c2da1177f370"
 }

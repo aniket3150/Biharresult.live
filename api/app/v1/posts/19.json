@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "19",
   "slug": "ppu-semester-2-admit-card-2026-download-session-2025-29",
-  "title": "Patliputra University (PPU) Admit Card, Exam Form & Result 2026–27 (@ ppuponline.in)",
+  "title": "Patliputra University (PPU) UG Registration (2026–30), Admit Card & Exam Form Updates @ ppuponline.in",
   "articleTitle": "Patliputra University (PPU) Admit Card, Exam Form & Result 2026–27 (@ ppup.ac.in & ppuponline.in)",
   "summary": "Download Patliputra University (PPU) UG/PG Semester 2, Semester 3 & Semester 5 Admit Cards, check exam forms and results directly at ppup.ac.in and.",
   "primaryCategory": "university",
@@ -13,12 +13,12 @@
     "University",
     "Bihar"
   ],
-  "status": "Portal Live",
+  "status": "UG Registration & Exam Form Live",
   "lifecycleStatus": "ACTIVE",
-  "badge": "PPU Sem 2/3/5 & Result",
+  "badge": "Registration Live",
   "priority": true,
   "publishedDate": "2026-05-17",
-  "updatedDate": "2026-12-10",
+  "updatedDate": "2026-12-20",
   "organization": "Patliputra University (PPU), Patna",
   "shortName": "PPU",
   "state": "Bihar",
@@ -41,7 +41,8 @@
     "How to Download PPU Admit Card (या Form Number खोजें)",
     "All Bihar Universities Direct Links (बिहार के सभी विश्वविद्यालय पोर्टल)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "notificationUrl": "https://ppup.ac.in/examination-notice",
@@ -129,6 +130,36 @@
         },
         {
           "text": " 2026-12-10"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Patliputra University (PPU), Patna के स्नातक (UG CBCS / Part I-III) एवं स्नातकोत्तर (PG) विद्यार्थियों के लिए "
+        },
+        {
+          "text": "Patliputra University (PPU) Admit Card, Exam Form & Result 2026–27",
+          "bold": true
+        },
+        {
+          "text": " से जुड़ी सभी ताज़ा सूचनाएँ ("
+        },
+        {
+          "text": "Portal Live",
+          "bold": true
+        },
+        {
+          "text": ") यहाँ संकलित की गई हैं। छात्र नीचे दिए गए आधिकारिक विश्वविद्यालय पोर्टल (ppup.ac.in) से अपना रिजल्ट, मार्कशीट, एडमिट कार्ड या परीक्षा फॉर्म सीधे चेक कर सकते हैं।"
         }
       ]
     },
@@ -481,6 +512,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "BRABU Muzaffarpur Result, Admit Card & UMIS Portal 2026–27 (UG CBCS & PG @ result.brabu.ac.in)",
+            "href": "https://biharresult.live/posts/university/brabu-result-admit-card-umis-portal-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "Magadh University Result & Admit Card 2026 (UG Sem 2 Result & Sem 3 Session 2025–29 @ magadhonline.in)",
+            "href": "https://biharresult.live/posts/university/magadh-university-result-admit-card-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "VKSU Ara Admit Card, Exam Form & Result 2026 (LLB Sem 2, UG & PG CBCS @ vksuexams.com)",
+            "href": "https://biharresult.live/posts/university/vksu-ara-admit-card-exam-form-result-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "Purnea University Exam Form, Samarth Admit Card & Result 2026 (UG Sem 5 & 7th Sem 2023–27)",
+            "href": "https://biharresult.live/posts/university/purnea-university-exam-admit-card-result-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "Munger University Exam Form, UMIS Result & Vocational Updates 2026 (UG Sem 3 & Part 3 Backlog)",
+            "href": "https://biharresult.live/posts/university/munger-university-exam-form-result-2026.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -493,5 +565,5 @@
       ]
     }
   ],
-  "contentHash": "de65134fc54f0531"
+  "contentHash": "63019600875cf4ab"
 }

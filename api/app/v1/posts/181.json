@@ -40,7 +40,8 @@
     "UPTET Paper 2 Exam Pattern (Classes 6 to 8 — Upper Primary Level)",
     "Qualifying Marks & Certificate Validity",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "officialUrl": "https://updeled.gov.in/",
@@ -71,6 +72,31 @@
       "action": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
+    },
+    {
+      "label": "UP Police Constable Recruitment 2026–27 Notification Out (2,954 Posts) — Apply 11 Dec–10 Jan",
+      "url": "https://biharresult.live/posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "UP Police Sub Inspector (SI) Recruitment 2026 Online Form: 1,668 Posts, Apply From 5 Dec",
+      "url": "https://biharresult.live/posts/jobs/up-police-si-recruitment-2026-online-form.html",
+      "type": "internal"
+    },
+    {
+      "label": "RRC NCR Prayagraj Group C & D Recruitment 2026 Online Form: Apply by 31 December",
+      "url": "https://biharresult.live/posts/jobs/rrc-ncr-group-c-d-scouts-guides-recruitment-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "RRC Eastern Railway Apprentice Recruitment 2026 (3,304 Posts — Jamalpur Bihar 667) — Apply 22 Dec – 21 Jan @ rrcer.org",
+      "url": "https://biharresult.live/posts/jobs/rrc-er-eastern-railway-apprentice-recruitment-2026-3304-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bank of Maharashtra Generalist Officer (Scale-II) Recruitment 2026 (500 Posts) — Apply LIVE Today (16–31 Dec)",
+      "url": "https://biharresult.live/posts/jobs/bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -90,6 +116,36 @@
         },
         {
           "text": " 2026-12-05"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Uttar Pradesh Education Service Selection Commission (UPESSC) की तैयारी कर रहे विद्यार्थियों के लिए "
+        },
+        {
+          "text": "UP TET 2026 Syllabus, Paper 1 & Paper 2 Exam Pattern, Qualifying Marks & Validity",
+          "bold": true
+        },
+        {
+          "text": " ("
+        },
+        {
+          "text": "Syllabus Guide",
+          "bold": true
+        },
+        {
+          "text": ") का संपूर्ण विषयवार सिलेबस, परीक्षा पैटर्न, अंक वितरण और चयन प्रक्रिया यहाँ आसान भाषा में दी गई है। छात्र नीचे दी गई तालिका से तैयारी की रणनीति बनाएं और आधिकारिक वेबसाइट (updeled.gov.in) से नवीनतम नोटिस जरूर जांचें।"
         }
       ]
     },
@@ -708,6 +764,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "UP Police Constable Recruitment 2026–27 Notification Out (2,954 Posts) — Apply 11 Dec–10 Jan",
+            "href": "https://biharresult.live/posts/jobs/up-police-constable-recruitment-2026-2954-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "UP Police Sub Inspector (SI) Recruitment 2026 Online Form: 1,668 Posts, Apply From 5 Dec",
+            "href": "https://biharresult.live/posts/jobs/up-police-si-recruitment-2026-online-form.html"
+          }
+        ],
+        [
+          {
+            "text": "RRC NCR Prayagraj Group C & D Recruitment 2026 Online Form: Apply by 31 December",
+            "href": "https://biharresult.live/posts/jobs/rrc-ncr-group-c-d-scouts-guides-recruitment-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "RRC Eastern Railway Apprentice Recruitment 2026 (3,304 Posts — Jamalpur Bihar 667) — Apply 22 Dec – 21 Jan @ rrcer.org",
+            "href": "https://biharresult.live/posts/jobs/rrc-er-eastern-railway-apprentice-recruitment-2026-3304-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "Bank of Maharashtra Generalist Officer (Scale-II) Recruitment 2026 (500 Posts) — Apply LIVE Today (16–31 Dec)",
+            "href": "https://biharresult.live/posts/jobs/bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -720,5 +817,5 @@
       ]
     }
   ],
-  "contentHash": "a6c760a52c987ed2"
+  "contentHash": "152c9ac29c2e0aac"
 }

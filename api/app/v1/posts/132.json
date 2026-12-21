@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "132",
   "slug": "national-scholarship-portal-nsp-2026-27-otr-registration",
-  "title": "National Scholarship Portal (NSP) 2026–27: OTR Registration, Central & State Schemes",
+  "title": "National Scholarship Portal (NSP) 2026–27 OTR & Central Schemes — ⚠️ Last Date 31 Dec 2026 @ scholarships.gov.in",
   "articleTitle": "National Scholarship Portal (NSP) 2026–27: OTR Registration, Central & State Schemes",
-  "summary": "Apply for Central Sector, Pre-Matric, Post-Matric, UGC & AICTE scholarships on scholarships.gov.in with One-Time Registration (OTR), eligibility & documents.",
+  "summary": "Apply for Central Sector, Pre-Matric, Post-Matric, UGC & AICTE scholarships on scholarships.gov.in with One-Time Registration (OTR), eligibility &amp.",
   "primaryCategory": "scholarships",
   "categories": [
     "scholarships"
@@ -13,17 +13,17 @@
     "Scholarships",
     "NSP"
   ],
-  "status": "Registration Active",
+  "status": "⚠️ Last Date 31 Dec (Central Schemes)",
   "lifecycleStatus": "ACTIVE",
-  "badge": "NSP Official Portal",
+  "badge": "⚠️ Last Date: 31 Dec",
   "priority": true,
   "publishedDate": "2026-12-02",
-  "updatedDate": "2026-12-02",
+  "updatedDate": "2026-12-20",
   "organization": "National Scholarship Portal (Ministry of Electronics & IT, Govt. of India)",
   "shortName": "NSP",
   "state": "All India",
   "sector": "Welfare & Schemes",
-  "qualification": "12th Pass",
+  "qualification": "Graduate",
   "canonicalUrl": "https://biharresult.live/posts/scholarships/national-scholarship-portal-nsp-2026-27-otr-registration.html",
   "relativeUrl": "posts/scholarships/national-scholarship-portal-nsp-2026-27-otr-registration.html",
   "officialWebsite": "https://scholarships.gov.in/",
@@ -43,7 +43,8 @@
     "Selection Process (चयन प्रक्रिया)",
     "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "applyUrl": "https://scholarships.gov.in/",
@@ -64,6 +65,31 @@
       "action": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
+    },
+    {
+      "label": "UP Scholarship 2026–27: Pre-Matric, Post-Matric & Dashmottar Online Registration & Status",
+      "url": "https://biharresult.live/posts/scholarships/up-scholarship-2026-27-pre-post-matric-online-form.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Mukhyamantri Kanya Utthan & MedhaSoft Scholarship 2026: 10th (₹10,000), 12th (₹25,000) & Graduation (₹50,000)",
+      "url": "https://biharresult.live/posts/scholarships/bihar-mukhyamantri-kanya-utthan-medhasoft-scholarship-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Post Matric Scholarship (PMS) 2026–27: SC, ST, BC & EBC Online Apply & Documents",
+      "url": "https://biharresult.live/posts/scholarships/bihar-post-matric-scholarship-pms-2026-27-online-apply.html",
+      "type": "internal"
+    },
+    {
+      "label": "SSC CPO SI & CAPF Paper-I Answer Key 2026 OUT (15 Dec) — ⚠️ Objection Last Date 18 Dec (6 PM) @ ssc.gov.in",
+      "url": "https://biharresult.live/posts/answer-key/ssc-cpo-si-capf-paper-1-answer-key-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "RRC Eastern Railway Apprentice Recruitment 2026 (3,304 Posts — Jamalpur Bihar 667) — Apply 22 Dec – 21 Jan @ rrcer.org",
+      "url": "https://biharresult.live/posts/jobs/rrc-er-eastern-railway-apprentice-recruitment-2026-3304-posts.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -82,7 +108,56 @@
           "bold": true
         },
         {
-          "text": " 2026-12-02"
+          "text": " 20 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "⚠️ NSP 2026–27 DEADLINE ALERT (20 Dec 2026):",
+          "bold": true
+        },
+        {
+          "text": " Major Central, UGC (PM-USP CSSS), and AICTE (Pragati/Saksham) scholarship applications on scholarships.gov.in close on "
+        },
+        {
+          "text": "31 December 2026",
+          "bold": true
+        },
+        {
+          "text": " (Aadhaar OTR mandatory)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "National Scholarship Portal (Ministry of Electronics & IT, Govt. of India) द्वारा संचालित "
+        },
+        {
+          "text": "National Scholarship Portal (NSP) 2026–27: OTR Registration, Central & State Schemes",
+          "bold": true
+        },
+        {
+          "text": " ("
+        },
+        {
+          "text": "Registration Active",
+          "bold": true
+        },
+        {
+          "text": ") के लिए पात्र छात्रों व नागरिकों को यहाँ पूरी जानकारी सरल हिंदी में दी गई है। नीचे दी गई पात्रता शर्तें, आवश्यक दस्तावेज़ (आधार, बैंक खाता, आय/जाति प्रमाण पत्र आदि) जांचकर आधिकारिक पोर्टल (scholarships.gov.in) से ऑनलाइन आवेदन या स्टेटस चेक करें।"
         }
       ]
     },
@@ -574,6 +649,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "UP Scholarship 2026–27: Pre-Matric, Post-Matric & Dashmottar Online Registration & Status",
+            "href": "https://biharresult.live/posts/scholarships/up-scholarship-2026-27-pre-post-matric-online-form.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Mukhyamantri Kanya Utthan & MedhaSoft Scholarship 2026: 10th (₹10,000), 12th (₹25,000) & Graduation (₹50,000)",
+            "href": "https://biharresult.live/posts/scholarships/bihar-mukhyamantri-kanya-utthan-medhasoft-scholarship-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Post Matric Scholarship (PMS) 2026–27: SC, ST, BC & EBC Online Apply & Documents",
+            "href": "https://biharresult.live/posts/scholarships/bihar-post-matric-scholarship-pms-2026-27-online-apply.html"
+          }
+        ],
+        [
+          {
+            "text": "SSC CPO SI & CAPF Paper-I Answer Key 2026 OUT (15 Dec) — ⚠️ Objection Last Date 18 Dec (6 PM) @ ssc.gov.in",
+            "href": "https://biharresult.live/posts/answer-key/ssc-cpo-si-capf-paper-1-answer-key-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "RRC Eastern Railway Apprentice Recruitment 2026 (3,304 Posts — Jamalpur Bihar 667) — Apply 22 Dec – 21 Jan @ rrcer.org",
+            "href": "https://biharresult.live/posts/jobs/rrc-er-eastern-railway-apprentice-recruitment-2026-3304-posts.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -586,5 +702,5 @@
       ]
     }
   ],
-  "contentHash": "fe802378f6a6a9a6"
+  "contentHash": "e0ddbdfc360c7499"
 }

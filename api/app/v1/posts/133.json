@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "133",
   "slug": "bihar-post-matric-scholarship-pms-2026-27-online-apply",
-  "title": "Bihar Post Matric Scholarship (PMS) 2026–27: SC, ST, BC & EBC Online Apply & Documents",
+  "title": "Bihar Post Matric Scholarship (PMS) 2026–27: Check Finalized Status & Aadhaar DBT @ pmsonline.bihar.gov.in",
   "articleTitle": "Bihar Post Matric Scholarship (PMS) 2026–27: SC, ST, BC & EBC Online Apply & Documents",
   "summary": "Bihar Post Matric Scholarship (PMS) 2026–27 guide for SC, ST, BC & EBC students: eligibility, required certificates.",
   "primaryCategory": "scholarships",
@@ -15,12 +15,12 @@
     "Bihar Board",
     "PMS Bihar"
   ],
-  "status": "Official Portal Active",
+  "status": "Check Finalized & DBT Status",
   "lifecycleStatus": "ACTIVE",
-  "badge": "Bihar SC/ST/BC/EBC",
+  "badge": "Check DBT Status",
   "priority": true,
   "publishedDate": "2026-12-02",
-  "updatedDate": "2026-12-02",
+  "updatedDate": "2026-12-20",
   "organization": "Education Department, Government of Bihar (PMS)",
   "shortName": "PMS Bihar",
   "state": "Bihar",
@@ -44,7 +44,8 @@
     "Selection Process (चयन प्रक्रिया)",
     "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "applyUrl": "https://pmsonline.bihar.gov.in/",
@@ -65,6 +66,31 @@
       "action": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
+    },
+    {
+      "label": "Bihar Mukhyamantri Kanya Utthan & MedhaSoft Scholarship 2026: 10th (₹10,000), 12th (₹25,000) & Graduation (₹50,000)",
+      "url": "https://biharresult.live/posts/scholarships/bihar-mukhyamantri-kanya-utthan-medhasoft-scholarship-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar STET Result 2026 Date, Final Answer Key, Scorecard & Passing Marks (BPSC TRE 4.0)",
+      "url": "https://biharresult.live/posts/results/bihar-stet-result-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar STET 2026 Answer Key (Objection Closed 12 Dec): Final Key, Passing Marks & Normalization",
+      "url": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Board 10th & 12th Exam 2027: Full Exam Dates, Passing Marks (33%), 50% OMR Pattern & Model Paper Guide",
+      "url": "https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html",
+      "type": "internal"
+    },
+    {
+      "label": "BBOSE Class 10 December 2026 Admit Card & Timetable — Theory Exam Ongoing (15–23 Dec)",
+      "url": "https://biharresult.live/posts/admit-card/bbose-class-10-december-2026-exam-timetable.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -84,6 +110,36 @@
         },
         {
           "text": " 2026-12-02"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Education Department, Government of Bihar (PMS) द्वारा संचालित "
+        },
+        {
+          "text": "Bihar Post Matric Scholarship (PMS) 2026–27: SC, ST, BC & EBC Online Apply & Documents",
+          "bold": true
+        },
+        {
+          "text": " ("
+        },
+        {
+          "text": "Official Portal Active",
+          "bold": true
+        },
+        {
+          "text": ") के लिए पात्र छात्रों व नागरिकों को यहाँ पूरी जानकारी सरल हिंदी में दी गई है। नीचे दी गई पात्रता शर्तें, आवश्यक दस्तावेज़ (आधार, बैंक खाता, आय/जाति प्रमाण पत्र आदि) जांचकर आधिकारिक पोर्टल (pmsonline.bihar.gov.in) से ऑनलाइन आवेदन या स्टेटस चेक करें।"
         }
       ]
     },
@@ -516,6 +572,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Bihar Mukhyamantri Kanya Utthan & MedhaSoft Scholarship 2026: 10th (₹10,000), 12th (₹25,000) & Graduation (₹50,000)",
+            "href": "https://biharresult.live/posts/scholarships/bihar-mukhyamantri-kanya-utthan-medhasoft-scholarship-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar STET Result 2026 Date, Final Answer Key, Scorecard & Passing Marks (BPSC TRE 4.0)",
+            "href": "https://biharresult.live/posts/results/bihar-stet-result-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar STET 2026 Answer Key (Objection Closed 12 Dec): Final Key, Passing Marks & Normalization",
+            "href": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Board 10th & 12th Exam 2027: Full Exam Dates, Passing Marks (33%), 50% OMR Pattern & Model Paper Guide",
+            "href": "https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html"
+          }
+        ],
+        [
+          {
+            "text": "BBOSE Class 10 December 2026 Admit Card & Timetable — Theory Exam Ongoing (15–23 Dec)",
+            "href": "https://biharresult.live/posts/admit-card/bbose-class-10-december-2026-exam-timetable.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -528,5 +625,5 @@
       ]
     }
   ],
-  "contentHash": "d3f5c790e52f4e0c"
+  "contentHash": "9f137378bfa205bd"
 }
