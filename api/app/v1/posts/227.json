@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "227",
   "slug": "upsc-epfo-apfc-2026-exam-schedule-admit-card",
-  "title": "UPSC EPFO APFC / EO-AO Admit Card 2026 — Exam LIVE Today (20 Dec) @ upsconline.nic.in",
+  "title": "UPSC EPFO APFC / EO-AO Exam 2026 Concluded (20 Dec) — Answer Key & Result Tracker @ upsc.gov.in",
   "articleTitle": "UPSC EPFO APFC / EO-AO Admit Card 2026 OUT (Exam 20 Dec) — Download Hall Ticket",
   "summary": "UPSC EPFO Assistant Provident Fund Commissioner (APFC) Advt. 52/2026 Recruitment Test runs on 20 December 2026 (11:30 AM–1:30 PM).",
   "primaryCategory": "admit-cards",
@@ -14,12 +14,12 @@
     "UPSC",
     "Central Exams"
   ],
-  "status": "Exam LIVE Today (20 Dec)",
-  "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Exam LIVE Today (20 Dec)",
-  "priority": true,
+  "status": "Exam Concluded (20 Dec) • Result Soon",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Exam Held (20 Dec)",
+  "priority": false,
   "publishedDate": "2026-12-14",
-  "updatedDate": "2026-12-20",
+  "updatedDate": "2026-12-21",
   "organization": "Union Public Service Commission (UPSC)",
   "shortName": "UPSC EPFO",
   "state": "All India",
@@ -565,5 +565,5 @@
       ]
     }
   ],
-  "contentHash": "de9444b458f63f82"
+  "contentHash": "831d8187d47603d2"
 }

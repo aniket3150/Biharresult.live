@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "209",
   "slug": "sbi-sco-rajbhasha-adhikari-recruitment-2026",
-  "title": "SBI SCO Rajbhasha Adhikari Recruitment 2026 (21 Posts) — ⚠️ LAST DATE TODAY (20 Dec)!",
+  "title": "SBI SCO Rajbhasha Adhikari Recruitment 2026 — Application Closed (20 Dec)",
   "articleTitle": "SBI SCO Rajbhasha Adhikari Recruitment 2026: 21 Posts (₹48,480–₹85,920, Last Date 20 Dec)",
   "summary": "State Bank of India (SBI) SCO Rajbhasha Adhikari Recruitment 2026 (Advt. CRPD/SCO/2026-27/32) for 21 regular JMGS-I posts.",
   "primaryCategory": "latest-jobs",
@@ -14,12 +14,12 @@
     "All India Jobs",
     "Banking"
   ],
-  "status": "⚠️ LAST DATE TODAY (20 Dec)",
-  "lifecycleStatus": "ACTIVE",
-  "badge": "⚠️ CLOSES TODAY (20 Dec)",
-  "priority": true,
+  "status": "Closed (20 Dec)",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Application Closed",
+  "priority": false,
   "publishedDate": "2026-12-08",
-  "updatedDate": "2026-12-20",
+  "updatedDate": "2026-12-21",
   "organization": "State Bank of India (SBI)",
   "shortName": "SBI",
   "state": "All India",
@@ -645,5 +645,5 @@
       ]
     }
   ],
-  "contentHash": "b544b0f3376edab8"
+  "contentHash": "0367b061d2c94799"
 }
