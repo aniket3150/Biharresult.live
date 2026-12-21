@@ -38,7 +38,8 @@
     "What to Check",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links",
-    "How to Calculate Score & Raise Official Objections (स्कोर गणना और आपत्ति दर्ज करने की प्रक्रिया)"
+    "How to Calculate Score & Raise Official Objections (स्कोर गणना और आपत्ति दर्ज करने की प्रक्रिया)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "officialUrl": "https://form.bsebdled.com/login",
@@ -86,9 +87,64 @@
       "label": "Admit Cards",
       "url": "https://biharresult.live/admit-card.html",
       "type": "internal"
+    },
+    {
+      "label": "BSSC Stenographer / Steno Typist Grade-III Answer Key 2026 OUT (Advt. 07/25) — ⚠️ Objection Closes 18 Dec (2 Days Left)",
+      "url": "https://biharresult.live/posts/answer-key/bssc-stenographer-answer-key-2026-advt-07-25.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar STET 2026 Answer Key (Objection Closed 12 Dec): Final Key, Passing Marks & Normalization",
+      "url": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
+      "type": "internal"
+    },
+    {
+      "label": "SSC CPO SI & CAPF Paper-I Answer Key 2026 OUT (15 Dec) — ⚠️ Objection Last Date 18 Dec (6 PM) @ ssc.gov.in",
+      "url": "https://biharresult.live/posts/answer-key/ssc-cpo-si-capf-paper-1-answer-key-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSSSC PET 2026 Final Answer Key OUT (15 Dec) — Download All 6 Shifts Master PDF @ upsssc.gov.in",
+      "url": "https://biharresult.live/posts/answer-key/upsssc-pet-2026-final-answer-key-pdf.html",
+      "type": "internal"
+    },
+    {
+      "label": "BSF Constable Tradesman Answer Key & Response Sheet 2026: 2 Dec CBT Download Steps",
+      "url": "https://biharresult.live/posts/answer-key/bsf-constable-tradesman-answer-key-2026.html",
+      "type": "internal"
     }
   ],
   "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Bihar School Examination Board द्वारा "
+        },
+        {
+          "text": "Bihar DElEd Answer Key 2026: Official Portal and Status",
+          "bold": true
+        },
+        {
+          "text": " की आधिकारिक उत्तर कुंजी (Answer Key) अपडेट — "
+        },
+        {
+          "text": "Portal Status",
+          "bold": true
+        },
+        {
+          "text": " जारी किया गया है। परीक्षा में शामिल छात्र नीचे दिए गए डायरेक्ट लिंक (form.bsebdled.com) से अपनी प्रश्न-पत्र व रिस्पॉन्स शीट मिलान करें, संभावित अंकों की गणना करें और आवश्यकता होने पर ऑनलाइन आपत्ति (Objection) दर्ज करें।"
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "runs": [
@@ -340,6 +396,47 @@
       ]
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "BSSC Stenographer / Steno Typist Grade-III Answer Key 2026 OUT (Advt. 07/25) — ⚠️ Objection Closes 18 Dec (2 Days Left)",
+            "href": "https://biharresult.live/posts/answer-key/bssc-stenographer-answer-key-2026-advt-07-25.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar STET 2026 Answer Key (Objection Closed 12 Dec): Final Key, Passing Marks & Normalization",
+            "href": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html"
+          }
+        ],
+        [
+          {
+            "text": "SSC CPO SI & CAPF Paper-I Answer Key 2026 OUT (15 Dec) — ⚠️ Objection Last Date 18 Dec (6 PM) @ ssc.gov.in",
+            "href": "https://biharresult.live/posts/answer-key/ssc-cpo-si-capf-paper-1-answer-key-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSSSC PET 2026 Final Answer Key OUT (15 Dec) — Download All 6 Shifts Master PDF @ upsssc.gov.in",
+            "href": "https://biharresult.live/posts/answer-key/upsssc-pet-2026-final-answer-key-pdf.html"
+          }
+        ],
+        [
+          {
+            "text": "BSF Constable Tradesman Answer Key & Response Sheet 2026: 2 Dec CBT Download Steps",
+            "href": "https://biharresult.live/posts/answer-key/bsf-constable-tradesman-answer-key-2026.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -348,5 +445,5 @@
       ]
     }
   ],
-  "contentHash": "9035ffb9bce39909"
+  "contentHash": "4fa696843ef387cb"
 }

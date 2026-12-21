@@ -47,7 +47,8 @@
     "How to Apply (Application Closed)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Related Posts",
-    "Official Links"
+    "Official Links",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "notificationUrl": "https://bpsc.bihar.gov.in/exam-calendar/",
@@ -97,6 +98,21 @@
       "url": "https://bpsc.bihar.gov.in/exam-calendar/",
       "type": "notification",
       "host": "bpsc.bihar.gov.in"
+    },
+    {
+      "label": "BPSC AGEQD Online Form 2026 (Advt. 22/2026, Home Dept) — Apply LIVE (15 Dec – 14 Jan)",
+      "url": "https://biharresult.live/posts/jobs/bpsc-ageqd-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC Exploration & Excavation Officer / Assistant Director Recruitment 2026 (Advt. 27/2026)",
+      "url": "https://biharresult.live/posts/jobs/bpsc-exploration-excavation-officer-recruitment-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC District Arts & Culture Officer Recruitment 2026 (Advt. 26/2026): Pay ₹35,400–₹1,12,400",
+      "url": "https://biharresult.live/posts/jobs/bpsc-district-arts-culture-officer-recruitment-2026.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -116,6 +132,43 @@
         },
         {
           "text": " 08 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Bihar Public Service Commission द्वारा "
+        },
+        {
+          "text": "BPSC TRE 4.0 Recruitment 2026: 33,320 Teacher Posts (Advt. 15/2026)",
+          "bold": true
+        },
+        {
+          "text": " (कुल पद: "
+        },
+        {
+          "text": "~33,320",
+          "bold": true
+        },
+        {
+          "text": ") के लिए आधिकारिक भर्ती अपडेट ("
+        },
+        {
+          "text": "Exam Date Awaited",
+          "bold": true
+        },
+        {
+          "text": ") जारी किया गया है। अंतिम तिथि 2 November 2026 (extended) है। सरकारी नौकरी की तैयारी कर रहे छात्र नीचे दी गई शैक्षणिक योग्यता, आयु सीमा, आवेदन शुल्क, चयन प्रक्रिया और ऑनलाइन आवेदन लिंक (bpsc.bihar.gov.in) ध्यान से पढ़कर समय से पहले फॉर्म भरें।"
         }
       ]
     },
@@ -1023,6 +1076,47 @@
       ]
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "BPSC Agriculture Department Recruitment 2026 (147 Posts, Advt. 17–21/2026) — Apply LIVE (15 Dec – 12 Jan)",
+            "href": "https://biharresult.live/posts/jobs/bpsc-agriculture-department-recruitment-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC AEDO Recruitment 2026 (935 Posts, Advt. 16/2026) — Apply LIVE Till 31 Dec @ onlinebpsc.bihar.gov.in",
+            "href": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC AGEQD Online Form 2026 (Advt. 22/2026, Home Dept) — Apply LIVE (15 Dec – 14 Jan)",
+            "href": "https://biharresult.live/posts/jobs/bpsc-ageqd-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC Exploration & Excavation Officer / Assistant Director Recruitment 2026 (Advt. 27/2026)",
+            "href": "https://biharresult.live/posts/jobs/bpsc-exploration-excavation-officer-recruitment-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC District Arts & Culture Officer Recruitment 2026 (Advt. 26/2026): Pay ₹35,400–₹1,12,400",
+            "href": "https://biharresult.live/posts/jobs/bpsc-district-arts-culture-officer-recruitment-2026.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -1031,5 +1125,5 @@
       ]
     }
   ],
-  "contentHash": "9d05a2c8cb432cfa"
+  "contentHash": "6492b42572bccb34"
 }

@@ -40,7 +40,8 @@
     "Eligibility Criteria (पात्रता मानदंड) & Age Limit (आयु सीमा)",
     "Selection Process (चयन प्रक्रिया) & Syllabus",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "officialUrl": "https://neet.nta.nic.in/",
@@ -71,9 +72,64 @@
       "action": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
+    },
+    {
+      "label": "JEE Main 2027 Session 1: Exam Window, Shift Timings & Admit Card Guide",
+      "url": "https://biharresult.live/posts/admission/jee-main-2027-session-1-exam-dates.html",
+      "type": "internal"
+    },
+    {
+      "label": "Common University Entrance Test-UG (CUET-UG)",
+      "url": "https://biharresult.live/posts/admission/common-university-entrance-test-ug-cuet-ug.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar D.El.Ed. 2027 Syllabus, Exam Pattern, Qualifying Marks & Documents Guide",
+      "url": "https://biharresult.live/posts/admission/bihar-deled-2027-syllabus-exam-pattern-documents-guide.html",
+      "type": "internal"
+    },
+    {
+      "label": "BCECEB Bihar ITICAT 2026 Mop-Up Round Offline Counselling Willingness Notice",
+      "url": "https://biharresult.live/posts/admission/willingness-for-iticat-2026-mop-up-round-offline-counselling.html",
+      "type": "internal"
+    },
+    {
+      "label": "online Counselling Portal of DCECE[PM]-2026",
+      "url": "https://biharresult.live/posts/admission/online-counselling-portal-of-dcece-pm-2026.html",
+      "type": "internal"
     }
   ],
   "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "National Testing Agency (NTA) के अंतर्गत "
+        },
+        {
+          "text": "NTA NEET UG 2027 Application Form, Eligibility, Age Limit, 720-Mark Exam Pattern & Syllabus",
+          "bold": true
+        },
+        {
+          "text": " ("
+        },
+        {
+          "text": "2027 Guide",
+          "bold": true
+        },
+        {
+          "text": ") में प्रवेश/काउंसलिंग लेने वाले छात्रों के लिए यह संपूर्ण गाइड है। विद्यार्थी नीचे दी गई पात्रता शर्तें, परीक्षा पैटर्न, आवश्यक दस्तावेज़ और आधिकारिक वेबसाइट लिंक (neet.nta.nic.in) पढ़कर समय से आवेदन या चॉइस फिलिंग पूरा करें।"
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "runs": [
@@ -545,6 +601,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "JEE Main 2027 Session 1: Exam Window, Shift Timings & Admit Card Guide",
+            "href": "https://biharresult.live/posts/admission/jee-main-2027-session-1-exam-dates.html"
+          }
+        ],
+        [
+          {
+            "text": "Common University Entrance Test-UG (CUET-UG)",
+            "href": "https://biharresult.live/posts/admission/common-university-entrance-test-ug-cuet-ug.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar D.El.Ed. 2027 Syllabus, Exam Pattern, Qualifying Marks & Documents Guide",
+            "href": "https://biharresult.live/posts/admission/bihar-deled-2027-syllabus-exam-pattern-documents-guide.html"
+          }
+        ],
+        [
+          {
+            "text": "BCECEB Bihar ITICAT 2026 Mop-Up Round Offline Counselling Willingness Notice",
+            "href": "https://biharresult.live/posts/admission/willingness-for-iticat-2026-mop-up-round-offline-counselling.html"
+          }
+        ],
+        [
+          {
+            "text": "online Counselling Portal of DCECE[PM]-2026",
+            "href": "https://biharresult.live/posts/admission/online-counselling-portal-of-dcece-pm-2026.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -557,5 +654,5 @@
       ]
     }
   ],
-  "contentHash": "ff0af130b402018f"
+  "contentHash": "4879f4799a8a5549"
 }

@@ -41,7 +41,8 @@
     "Selection Process (चयन प्रक्रिया)",
     "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "applyUrl": "https://pmkisan.gov.in/",
@@ -62,6 +63,31 @@
       "action": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
+    },
+    {
+      "label": "PM Awas Yojana (PMAY) & e-Shram Card 2026: Official Portals, Eligibility & Status Check",
+      "url": "https://biharresult.live/posts/sarkari-yojana/pm-awas-yojana-eshram-card-2026-official-portals-guide.html",
+      "type": "internal"
+    },
+    {
+      "label": "PM Vishwakarma Yojana 2026: 18 Traditional Trades, ₹15,000 Toolkit Incentive & ₹3 Lakh Loan",
+      "url": "https://biharresult.live/posts/sarkari-yojana/pm-vishwakarma-yojana-2026-18-trades-toolkit-loan-apply.html",
+      "type": "internal"
+    },
+    {
+      "label": "Ayushman Bharat PM-JAY Card 2026: ₹5 Lakh Cashless Health Cover & Senior Citizen (70+) Card",
+      "url": "https://biharresult.live/posts/sarkari-yojana/ayushman-bharat-pmjay-card-2026-5-lakh-health-cover-apply.html",
+      "type": "internal"
+    },
+    {
+      "label": "Mukhyamantri Udyami Yojana Bihar 2026: ₹10 Lakh Financial Aid (₹5 Lakh Subsidy + ₹5 Lakh Loan)",
+      "url": "https://biharresult.live/posts/sarkari-yojana/mukhyamantri-udyami-yojana-bihar-2026-10-lakh-subsidy-loan.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Student Credit Card Yojana 2026: Up to ₹4 Lakh Education Loan, Eligibility & Apply Online",
+      "url": "https://biharresult.live/posts/sarkari-yojana/bihar-student-credit-card-yojana-2026-online-apply-4-lakh-loan.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -81,6 +107,36 @@
         },
         {
           "text": " 2026-12-02"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Ministry of Agriculture & Farmers Welfare, Government of India द्वारा संचालित "
+        },
+        {
+          "text": "PM-KISAN Samman Nidhi Yojana 2026: ₹6,000 Annual Benefit, e-KYC, Registration & Status Check",
+          "bold": true
+        },
+        {
+          "text": " ("
+        },
+        {
+          "text": "Portal Active",
+          "bold": true
+        },
+        {
+          "text": ") के लिए पात्र छात्रों व नागरिकों को यहाँ पूरी जानकारी सरल हिंदी में दी गई है। नीचे दी गई पात्रता शर्तें, आवश्यक दस्तावेज़ (आधार, बैंक खाता, आय/जाति प्रमाण पत्र आदि) जांचकर आधिकारिक पोर्टल (pmkisan.gov.in) से ऑनलाइन आवेदन या स्टेटस चेक करें।"
         }
       ]
     },
@@ -436,6 +492,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "PM Awas Yojana (PMAY) & e-Shram Card 2026: Official Portals, Eligibility & Status Check",
+            "href": "https://biharresult.live/posts/sarkari-yojana/pm-awas-yojana-eshram-card-2026-official-portals-guide.html"
+          }
+        ],
+        [
+          {
+            "text": "PM Vishwakarma Yojana 2026: 18 Traditional Trades, ₹15,000 Toolkit Incentive & ₹3 Lakh Loan",
+            "href": "https://biharresult.live/posts/sarkari-yojana/pm-vishwakarma-yojana-2026-18-trades-toolkit-loan-apply.html"
+          }
+        ],
+        [
+          {
+            "text": "Ayushman Bharat PM-JAY Card 2026: ₹5 Lakh Cashless Health Cover & Senior Citizen (70+) Card",
+            "href": "https://biharresult.live/posts/sarkari-yojana/ayushman-bharat-pmjay-card-2026-5-lakh-health-cover-apply.html"
+          }
+        ],
+        [
+          {
+            "text": "Mukhyamantri Udyami Yojana Bihar 2026: ₹10 Lakh Financial Aid (₹5 Lakh Subsidy + ₹5 Lakh Loan)",
+            "href": "https://biharresult.live/posts/sarkari-yojana/mukhyamantri-udyami-yojana-bihar-2026-10-lakh-subsidy-loan.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Student Credit Card Yojana 2026: Up to ₹4 Lakh Education Loan, Eligibility & Apply Online",
+            "href": "https://biharresult.live/posts/sarkari-yojana/bihar-student-credit-card-yojana-2026-online-apply-4-lakh-loan.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -448,5 +545,5 @@
       ]
     }
   ],
-  "contentHash": "ba3be33e315dfbc7"
+  "contentHash": "98eb4e69c9391e0a"
 }

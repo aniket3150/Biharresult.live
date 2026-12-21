@@ -24,7 +24,7 @@
   "shortName": "IBPS",
   "state": "All India",
   "sector": "Banking",
-  "qualification": "Check Official Notice",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/results/ibps-so-mains-result-2026-scorecard.html",
   "relativeUrl": "posts/results/ibps-so-mains-result-2026-scorecard.html",
   "officialWebsite": "https://www.ibps.in/",
@@ -39,7 +39,9 @@
     "Key Dates & Selection Roadmap (महत्वपूर्ण तिथियाँ)",
     "How to Check IBPS SO Mains Result 2026 (रिजल्ट कैसे चेक करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "downloadUrl": "https://www.ibps.in/",
@@ -61,9 +63,64 @@
       "url": "https://www.ibps.in/index.php/specialist-officers-xvi/",
       "type": "other",
       "host": "www.ibps.in"
+    },
+    {
+      "label": "IBPS Clerk (CRP CSA-XVI) Prelims Result 2026 OUT (15 Dec) — 11,403 Posts, Mains 27 Dec @ ibps.in",
+      "url": "https://biharresult.live/posts/results/ibps-clerk-16th-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "CTET December 2026 Answer Key, OMR Sheet & Result Date — Qualifying Marks (90/82) & DigiLocker @ ctet.nic.in",
+      "url": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html",
+      "type": "internal"
+    },
+    {
+      "label": "IBPS RRB PO Prelims Result 2026 OUT (CRP-RRBs-XV Officer Scale-I) — Check Result Status Till 18 Dec @ ibps.in",
+      "url": "https://biharresult.live/posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSC IES / ISS Final Result 2026 Declared (48 Recommended: 15 IES + 33 ISS) — Download Merit PDF",
+      "url": "https://biharresult.live/posts/results/upsc-ies-iss-final-result-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "Cotton Corporation of India (CCI) Result & Scorecard 2026 Out (Download Till 31 Dec)",
+      "url": "https://biharresult.live/posts/results/cci-cotton-corporation-of-india-scorecard-result-2026.html",
+      "type": "internal"
     }
   ],
   "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Institute of Banking Personnel Selection (IBPS) से जुड़ा "
+        },
+        {
+          "text": "IBPS SO Mains Result 2026 (CRP SPL-XVI) Declared: Download Scorecard & Interview Schedule",
+          "bold": true
+        },
+        {
+          "text": " का रिजल्ट व मेरिट अपडेट ("
+        },
+        {
+          "text": "Result Out",
+          "bold": true
+        },
+        {
+          "text": ") यहाँ उपलब्ध है। अभ्यर्थी अपना रोल नंबर / रजिस्ट्रेशन नंबर और जन्म तिथि डालकर नीचे दिए गए आधिकारिक पोर्टल (ibps.in) पर स्कोरकार्ड, कट-ऑफ और अगले चरण की प्रक्रिया आसानी से चेक कर सकते हैं।"
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "runs": [
@@ -353,6 +410,66 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Students tracking "
+        },
+        {
+          "text": "IBPS SO Mains Result 2026 (CRP SPL-XVI) Declared: Download Scorecard & Interview Schedule",
+          "bold": true
+        },
+        {
+          "text": " issued by "
+        },
+        {
+          "text": "Institute of Banking Personnel Selection (IBPS)",
+          "bold": true
+        },
+        {
+          "text": " should follow these verified steps to avoid common mistakes during online login, application, or exam-day reporting:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Keep Login Credentials Ready:",
+            "bold": true
+          },
+          {
+            "text": " Keep your Registration Number / Roll Number, Date of Birth (DD-MM-YYYY), and registered mobile number handy before opening ibps.in."
+          }
+        ],
+        [
+          {
+            "text": "Save PDF Copy Immediately:",
+            "bold": true
+          },
+          {
+            "text": " Result status links, scorecards, and answer key objection portals stay active only for a limited official window. Save a PDF copy and print it for Document Verification / Mains / Interview rounds."
+          }
+        ],
+        [
+          {
+            "text": "हिंदी छात्र मार्गदर्शन:",
+            "bold": true
+          },
+          {
+            "text": " यदि आधिकारिक वेबसाइट पर अधिक ट्रैफिक के कारण पेज धीरे खुले तो कुछ मिनट बाद दोबारा प्रयास करें और हमेशा केवल आधिकारिक पोर्टल (ibps.in) पर ही अपना रोल नंबर या लॉगिन विवरण दर्ज करें।"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
@@ -401,6 +518,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "IBPS Clerk (CRP CSA-XVI) Prelims Result 2026 OUT (15 Dec) — 11,403 Posts, Mains 27 Dec @ ibps.in",
+            "href": "https://biharresult.live/posts/results/ibps-clerk-16th-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "CTET December 2026 Answer Key, OMR Sheet & Result Date — Qualifying Marks (90/82) & DigiLocker @ ctet.nic.in",
+            "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
+          }
+        ],
+        [
+          {
+            "text": "IBPS RRB PO Prelims Result 2026 OUT (CRP-RRBs-XV Officer Scale-I) — Check Result Status Till 18 Dec @ ibps.in",
+            "href": "https://biharresult.live/posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSC IES / ISS Final Result 2026 Declared (48 Recommended: 15 IES + 33 ISS) — Download Merit PDF",
+            "href": "https://biharresult.live/posts/results/upsc-ies-iss-final-result-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "Cotton Corporation of India (CCI) Result & Scorecard 2026 Out (Download Till 31 Dec)",
+            "href": "https://biharresult.live/posts/results/cci-cotton-corporation-of-india-scorecard-result-2026.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -413,5 +571,5 @@
       ]
     }
   ],
-  "contentHash": "7dcc2b1c44902b87"
+  "contentHash": "9e4936b2728a730b"
 }

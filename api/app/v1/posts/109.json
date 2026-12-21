@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "109",
   "slug": "ssc-cgl-admit-card-2026",
-  "title": "SSC CGL Admit Card 2026: Tier-I Exam City Slip, Dates & Download Guide",
-  "articleTitle": "SSC CGL Admit Card 2026: Tier-I Exam City Slip, Dates & Download Guide",
-  "summary": "SSC CGL 2026 Tier-I Admit Card and Exam City Slip released at ssc.gov.in for 12,256 posts. Check Tier-I exam dates (30 September to 30 October 2026).",
+  "title": "SSC CGL 2026 Tier-1 Result & Tier-2 Admit Card Update (Dec 2026 / Jan 2027) @ ssc.gov.in",
+  "articleTitle": "SSC CGL 2026 Tier-1 Result & Tier-2 Admit Card Update (Dec 2026 / Jan 2027)",
+  "summary": "Check SSC CGL 2026 Tier-1 result date (exam held 30 Sep–30 Oct), expected Tier-2 schedule (Dec 2026 / Jan 2027), and Tier-2 admit card download steps at.",
   "primaryCategory": "admit-cards",
   "categories": [
     "admit-cards"
@@ -13,12 +13,12 @@
     "Admit Card",
     "SSC"
   ],
-  "status": "Tier-II Dec 2026",
-  "lifecycleStatus": "UPCOMING",
+  "status": "Tier-1 Result Soon • Tier-2 Dec/Jan",
+  "lifecycleStatus": "ADMIT_CARD_EXPECTED",
   "badge": "12,256 vacancies",
   "priority": true,
   "publishedDate": "2026-10-05",
-  "updatedDate": "2026-11-30",
+  "updatedDate": "2026-12-14",
   "applicationDeadline": "2026-06-25",
   "organization": "Staff Selection Commission (SSC)",
   "shortName": "SSC",
@@ -42,7 +42,8 @@
     "How to Download SSC CGL Admit Card 2026",
     "Important Instructions",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Official Links"
+    "Official Links",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "officialUrl": "https://ssc.gov.in/",
@@ -54,6 +55,31 @@
       "url": "https://ssc.gov.in/",
       "type": "official",
       "host": "ssc.gov.in"
+    },
+    {
+      "label": "IBPS RRB PO (Officer Scale-I) Mains & Scale-II/III Admit Card 2026 OUT (15 Dec) — Exam 20 Dec @ ibps.in",
+      "url": "https://biharresult.live/posts/admit-card/ibps-rrb-po-scale-1-2-3-mains-admit-card-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "RRB NTPC Graduate Level (CEN 06/2026) Exam City Slip OUT (13 Dec) & CBT-1 Admit Card — Exam 23–31 Dec",
+      "url": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSC EPFO APFC / EO-AO Admit Card 2026 OUT (Exam 20 Dec) — Download Hall Ticket @ upsconline.nic.in",
+      "url": "https://biharresult.live/posts/admit-card/upsc-epfo-apfc-2026-exam-schedule-admit-card.html",
+      "type": "internal"
+    },
+    {
+      "label": "SSC CHSL Tier-1 Admit Card 2026 Out (2,536 Posts) — Exam 3–31 Dec at ssc.gov.in",
+      "url": "https://biharresult.live/posts/admit-card/ssc-chsl-tier-1-admit-card-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "NTA UGC NET December 2026 Admit Card OUT — Exam Ongoing (14–18 & 21 Dec) @ ugcnet.nta.nic.in",
+      "url": "https://biharresult.live/posts/admit-card/nta-ugc-net-december-2026-admit-card.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -72,7 +98,37 @@
           "bold": true
         },
         {
-          "text": " 30 November 2026"
+          "text": " 14 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Staff Selection Commission (SSC) ने "
+        },
+        {
+          "text": "SSC CGL 2026 Tier-1 Result & Tier-2 Admit Card Update (Dec 2026 / Jan 2027) @ ssc.gov.in",
+          "bold": true
+        },
+        {
+          "text": " (12,256 posts) का आधिकारिक प्रवेश पत्र (Admit Card) जारी कर दिया है — वर्तमान स्थिति: "
+        },
+        {
+          "text": "Tier-1 Result Soon • Tier-2 Dec/Jan",
+          "bold": true
+        },
+        {
+          "text": "। अभ्यर्थी अपना रजिस्ट्रेशन नंबर / रोल नंबर और जन्म तिथि तैयार रखें तथा नीचे दिए गए आधिकारिक पोर्टल लिंक (ssc.gov.in) से एडमिट कार्ड डाउनलोड कर परीक्षा केंद्र व रिपोर्टिंग समय की पुष्टि जरूर करें।"
         }
       ]
     },
@@ -88,8 +144,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Tier-I exam window (30 September – 30 October 2026) has concluded. Tier-II is scheduled for December 2026. Check ssc.gov.in for Tier-I result and Tier-II admit card updates.",
+          "text": "📢 LATEST SSC CGL UPDATE (14 Dec 2026):",
           "bold": true
+        },
+        {
+          "text": " SSC CGL 2026 Tier-1 CBT (30 Sep–30 Oct) ka result & category-wise cut-off PDF jald hi ssc.gov.in par jari hone wala hai. "
+        },
+        {
+          "text": "Tier-2 Exam",
+          "bold": true
+        },
+        {
+          "text": " tentatively "
+        },
+        {
+          "text": "December 2026 / January 2027",
+          "bold": true
+        },
+        {
+          "text": " me hoga — City Slip exam se 7–10 din pehle aur Tier-2 Admit Card 3–4 din pehle download hoga."
         }
       ]
     },
@@ -650,6 +723,47 @@
       ]
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "IBPS RRB PO (Officer Scale-I) Mains & Scale-II/III Admit Card 2026 OUT (15 Dec) — Exam 20 Dec @ ibps.in",
+            "href": "https://biharresult.live/posts/admit-card/ibps-rrb-po-scale-1-2-3-mains-admit-card-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "RRB NTPC Graduate Level (CEN 06/2026) Exam City Slip OUT (13 Dec) & CBT-1 Admit Card — Exam 23–31 Dec",
+            "href": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSC EPFO APFC / EO-AO Admit Card 2026 OUT (Exam 20 Dec) — Download Hall Ticket @ upsconline.nic.in",
+            "href": "https://biharresult.live/posts/admit-card/upsc-epfo-apfc-2026-exam-schedule-admit-card.html"
+          }
+        ],
+        [
+          {
+            "text": "SSC CHSL Tier-1 Admit Card 2026 Out (2,536 Posts) — Exam 3–31 Dec at ssc.gov.in",
+            "href": "https://biharresult.live/posts/admit-card/ssc-chsl-tier-1-admit-card-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "NTA UGC NET December 2026 Admit Card OUT — Exam Ongoing (14–18 & 21 Dec) @ ugcnet.nta.nic.in",
+            "href": "https://biharresult.live/posts/admit-card/nta-ugc-net-december-2026-admit-card.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -658,5 +772,5 @@
       ]
     }
   ],
-  "contentHash": "4cd3979d18a7d26f"
+  "contentHash": "dfc38c9e1b753bf6"
 }

@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "219",
   "slug": "rrb-paramedical-cen-05-2026-answer-key",
-  "title": "RRB Paramedical CEN 05/2026 Answer Key & Response Sheet Out (590 Posts) — ⚠️ Last Date 14 Dec",
-  "articleTitle": "RRB Paramedical CEN 05/2026 Answer Key & Response Sheet Out (590 Posts) — Last Date 14 Dec",
-  "summary": "RRB Paramedical Categories (CEN 05/2026, 590 Posts) Provisional Answer Key, Question Paper & Response Sheet released on 8 December 2026.",
+  "title": "RRB Paramedical CEN 05/2026 Answer Key (590 Posts) — Objection Closed 14 Dec, Final Key & Result Awaited",
+  "articleTitle": "RRB Paramedical CEN 05/2026 Answer Key (590 Posts) — Objection Closed 14 Dec, Final Key & Result Awaited",
+  "summary": "RRB Paramedical CEN 05/2026 (590 Posts) Answer Key objection window closed on 14 Dec. Check Final Answer Key & CBT Result updates @ rrbcdg.gov.in.",
   "primaryCategory": "answer-keys",
   "categories": [
     "answer-keys"
@@ -14,12 +14,12 @@
     "RRB",
     "Railway"
   ],
-  "status": "⚠️ Last Date 14 Dec",
-  "lifecycleStatus": "ANSWER_KEY_RELEASED",
-  "badge": "⚠️ Last Date 14 Dec",
-  "priority": true,
+  "status": "Objection Closed (14 Dec)",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Objection Closed • Result Soon",
+  "priority": false,
   "publishedDate": "2026-12-08",
-  "updatedDate": "2026-12-08",
+  "updatedDate": "2026-12-15",
   "applicationDeadline": "2026-12-14",
   "organization": "Railway Recruitment Board (RRB)",
   "shortName": "RRB",
@@ -40,7 +40,8 @@
     "RRB Paramedical CEN 05/2026 — Key Dates & Summary",
     "How to Check Response Sheet & Raise Objection (उत्तर कुंजी कैसे जाँचें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "officialUrl": "https://www.rrbcdg.gov.in/",
@@ -66,6 +67,31 @@
       "action": "Click Here",
       "url": "https://biharresult.live/answer-key.html",
       "type": "internal"
+    },
+    {
+      "label": "SSC CPO SI & CAPF Paper-I Answer Key 2026 OUT (15 Dec) — ⚠️ Objection Last Date 18 Dec (6 PM) @ ssc.gov.in",
+      "url": "https://biharresult.live/posts/answer-key/ssc-cpo-si-capf-paper-1-answer-key-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BSF Constable Tradesman Answer Key & Response Sheet 2026: 2 Dec CBT Download Steps",
+      "url": "https://biharresult.live/posts/answer-key/bsf-constable-tradesman-answer-key-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BSSC Stenographer / Steno Typist Grade-III Answer Key 2026 OUT (Advt. 07/25) — ⚠️ Objection Closes 18 Dec (2 Days Left)",
+      "url": "https://biharresult.live/posts/answer-key/bssc-stenographer-answer-key-2026-advt-07-25.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSSSC PET 2026 Final Answer Key OUT (15 Dec) — Download All 6 Shifts Master PDF @ upsssc.gov.in",
+      "url": "https://biharresult.live/posts/answer-key/upsssc-pet-2026-final-answer-key-pdf.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar STET 2026 Answer Key (Objection Closed 12 Dec): Final Key, Passing Marks & Normalization",
+      "url": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -77,14 +103,44 @@
           "bold": true
         },
         {
-          "text": " 2026-12-08 | "
+          "text": " 08 December 2026 | "
         },
         {
           "text": "Updated:",
           "bold": true
         },
         {
-          "text": " 2026-12-08"
+          "text": " 15 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Railway Recruitment Board (RRB) से जुड़ी "
+        },
+        {
+          "text": "RRB Paramedical CEN 05/2026 Answer Key (590 Posts)",
+          "bold": true
+        },
+        {
+          "text": " की वर्तमान आधिकारिक स्थिति "
+        },
+        {
+          "text": "Objection Closed (14 Dec)",
+          "bold": true
+        },
+        {
+          "text": " है। छात्र इस पृष्ठ पर परीक्षा/भर्ती की पूर्व महत्वपूर्ण तिथियाँ, पात्रता, चयन प्रक्रिया और अगले चरण (आंसर की / रिजल्ट / कट-ऑफ) से जुड़े आधिकारिक अपडेट (rrbcdg.gov.in) सरल भाषा में देख सकते हैं।"
         }
       ]
     },
@@ -96,28 +152,28 @@
           "bold": true
         },
         {
-          "text": " ने "
+          "text": " द्वारा 23 व 25 नवंबर 2026 को आयोजित "
         },
         {
           "text": "पैरामेडिकल श्रेणियाँ (CEN 05/2026 — कुल 590 पद)",
           "bold": true
         },
         {
-          "text": " की 23 और 25 नवंबर 2026 को आयोजित कंप्यूटर आधारित परीक्षा (CBT) की "
+          "text": " CBT परीक्षा की प्रोविजनल उत्तर कुंजी 8 दिसंबर को जारी की गई थी और ऑनलाइन आपत्ति विंडो "
         },
         {
-          "text": "प्रोविजनल उत्तर कुंजी (Answer Key), प्रश्न-पत्र एवं रिस्पॉन्स शीट 8 दिसंबर 2026",
+          "text": "14 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": " को जारी कर दी है। अभ्यर्थी "
+          "text": " को समाप्त हो चुकी है। अब आपत्तियों की समीक्षा के बाद "
         },
         {
-          "text": "14 दिसंबर 2026 (रात 11:59 बजे तक)",
+          "text": "Final Answer Key व CBT Result",
           "bold": true
         },
         {
-          "text": " ऑनलाइन आपत्ति (Objection) दर्ज कर सकते हैं।"
+          "text": " क्षेत्रीय RRB पोर्टल पर जारी किया जाएगा।"
         }
       ]
     },
@@ -125,25 +181,18 @@
       "type": "notice",
       "runs": [
         {
-          "text": "⚠️ अंतिम तिथि चेतावनी (Last Date 14 Dec 2026):",
+          "text": "✅ OBJECTION WINDOW CLOSED (Updated 15 Dec 2026):",
           "bold": true
         },
         {
-          "text": " यदि किसी प्रश्न या उत्तर विकल्प में त्रुटि है, तो "
+          "text": " RRB Paramedical CEN 05/2026 (590 Posts) ऑनलाइन आपत्ति विंडो (₹50 प्रति प्रश्न) "
         },
         {
-          "text": "14 दिसंबर 2026 रात 11:59 बजे",
+          "text": "14 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": " से पहले Objection Tracker के माध्यम से "
-        },
-        {
-          "text": "₹50 प्रति प्रश्न",
-          "bold": true
-        },
-        {
-          "text": " शुल्क के साथ ऑनलाइन आपत्ति अवश्य दर्ज करें। सही आपत्ति पर शुल्क वापस (Refund) किया जाता है।"
+          "text": " को बंद हो चुकी है। अब RRB द्वारा Final Answer Key और CBT Result जल्द ही rrbcdg.gov.in व क्षेत्रीय RRB वेबसाइटों पर जारी होगा।"
         }
       ]
     },
@@ -531,6 +580,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "SSC CPO SI & CAPF Paper-I Answer Key 2026 OUT (15 Dec) — ⚠️ Objection Last Date 18 Dec (6 PM) @ ssc.gov.in",
+            "href": "https://biharresult.live/posts/answer-key/ssc-cpo-si-capf-paper-1-answer-key-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BSF Constable Tradesman Answer Key & Response Sheet 2026: 2 Dec CBT Download Steps",
+            "href": "https://biharresult.live/posts/answer-key/bsf-constable-tradesman-answer-key-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BSSC Stenographer / Steno Typist Grade-III Answer Key 2026 OUT (Advt. 07/25) — ⚠️ Objection Closes 18 Dec (2 Days Left)",
+            "href": "https://biharresult.live/posts/answer-key/bssc-stenographer-answer-key-2026-advt-07-25.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSSSC PET 2026 Final Answer Key OUT (15 Dec) — Download All 6 Shifts Master PDF @ upsssc.gov.in",
+            "href": "https://biharresult.live/posts/answer-key/upsssc-pet-2026-final-answer-key-pdf.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar STET 2026 Answer Key (Objection Closed 12 Dec): Final Key, Passing Marks & Normalization",
+            "href": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -543,5 +633,5 @@
       ]
     }
   ],
-  "contentHash": "5b866ac891eef946"
+  "contentHash": "65aa1dfd2286aedd"
 }

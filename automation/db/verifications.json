@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T10:35:43.341Z",
+  "updatedAt": "2026-12-21T05:35:41.262Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -1690,6 +1690,76 @@
       "reasons": [
         "Secondary discovery item lacks verified official notification/portal deep link"
       ]
+    },
+    {
+      "verificationId": "ver_mxwucv5s_d1412046",
+      "verifiedAt": "2026-12-21T05:35:33.568Z",
+      "candidateTitle": "Rank Card of PGMAC[AYURVEDA/HOMEOPATH/UNANI]-2026 (Stray Vacancy Round-I)",
+      "sourceId": "bceceb-notices",
+      "sourceUrl": "https://bceceboard.bihar.gov.in/web_RankCard/PGAAC2026_MERIT_R4/PGAAC_MERIT.php",
+      "officialUrl": "https://bceceboard.bihar.gov.in/",
+      "authorityKey": "BCECEB",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxwucw0n_278046b1",
+      "verifiedAt": "2026-12-21T05:35:34.679Z",
+      "candidateTitle": "Result Status of Online Preliminary Examination for CRP-CSA-XVI",
+      "sourceId": "ibps-official",
+      "sourceUrl": "http://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php?appid=de18468dfe13a1be466a9b57ee91ea3d",
+      "officialUrl": "https://www.ibps.in/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxwuczf4_5284d7af",
+      "verifiedAt": "2026-12-21T05:35:39.088Z",
+      "candidateTitle": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/crnssbloct26/",
+      "officialUrl": "https://ibpsreg.ibps.in/crnssbloct26/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxwud07t_8cbbce2c",
+      "verifiedAt": "2026-12-21T05:35:40.121Z",
+      "candidateTitle": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/nseclnove26/",
+      "officialUrl": "https://www.ibps.in/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxwud13i_1fd0c8fe",
+      "verifiedAt": "2026-12-21T05:35:41.262Z",
+      "candidateTitle": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/ippbcsenov26/",
+      "officialUrl": "https://www.ibps.in/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
     }
   ]
 }

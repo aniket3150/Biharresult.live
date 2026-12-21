@@ -40,7 +40,8 @@
     "Important Dates & Fee Details (महत्वपूर्ण तिथियाँ एवं शुल्क)",
     "Eligibility Criteria & Age Limit (पात्रता एवं आयु सीमा — 01 Aug 2026 को)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "applyUrl": "https://onlinebpsc.bihar.gov.in/",
@@ -70,6 +71,31 @@
       "action": "Click Here",
       "url": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html",
       "type": "internal"
+    },
+    {
+      "label": "BPSC Agriculture Department Recruitment 2026 (147 Posts, Advt. 17–21/2026) — Apply LIVE (15 Dec – 12 Jan)",
+      "url": "https://biharresult.live/posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC AEDO Recruitment 2026 (935 Posts, Advt. 16/2026) — Apply LIVE Till 31 Dec @ onlinebpsc.bihar.gov.in",
+      "url": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC AGEQD Online Form 2026 (Advt. 22/2026, Home Dept) — Apply LIVE (15 Dec – 14 Jan)",
+      "url": "https://biharresult.live/posts/jobs/bpsc-ageqd-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC Exploration & Excavation Officer / Assistant Director Recruitment 2026 (Advt. 27/2026)",
+      "url": "https://biharresult.live/posts/jobs/bpsc-exploration-excavation-officer-recruitment-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC 72nd CCE 2026: 1,189 Posts, Prelims in January 2027",
+      "url": "https://biharresult.live/posts/jobs/bpsc-72nd-pre-recruitment-2026.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -89,6 +115,36 @@
         },
         {
           "text": " 2026-12-09"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Bihar Public Service Commission (BPSC) द्वारा "
+        },
+        {
+          "text": "BPSC District Arts & Culture Officer Recruitment 2026 (Advt. 26/2026): Pay ₹35,400–₹1,12,400",
+          "bold": true
+        },
+        {
+          "text": " के लिए आधिकारिक भर्ती अपडेट ("
+        },
+        {
+          "text": "Apply 23 Dec–22 Jan",
+          "bold": true
+        },
+        {
+          "text": ") जारी किया गया है। अंतिम तिथि 21 January 2027 है। सरकारी नौकरी की तैयारी कर रहे छात्र नीचे दी गई शैक्षणिक योग्यता, आयु सीमा, आवेदन शुल्क, चयन प्रक्रिया और ऑनलाइन आवेदन लिंक (bpsc.bihar.gov.in) ध्यान से पढ़कर समय से पहले फॉर्म भरें।"
         }
       ]
     },
@@ -574,6 +630,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "BPSC Agriculture Department Recruitment 2026 (147 Posts, Advt. 17–21/2026) — Apply LIVE (15 Dec – 12 Jan)",
+            "href": "https://biharresult.live/posts/jobs/bpsc-agriculture-department-recruitment-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC AEDO Recruitment 2026 (935 Posts, Advt. 16/2026) — Apply LIVE Till 31 Dec @ onlinebpsc.bihar.gov.in",
+            "href": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC AGEQD Online Form 2026 (Advt. 22/2026, Home Dept) — Apply LIVE (15 Dec – 14 Jan)",
+            "href": "https://biharresult.live/posts/jobs/bpsc-ageqd-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC Exploration & Excavation Officer / Assistant Director Recruitment 2026 (Advt. 27/2026)",
+            "href": "https://biharresult.live/posts/jobs/bpsc-exploration-excavation-officer-recruitment-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC 72nd CCE 2026: 1,189 Posts, Prelims in January 2027",
+            "href": "https://biharresult.live/posts/jobs/bpsc-72nd-pre-recruitment-2026.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -586,5 +683,5 @@
       ]
     }
   ],
-  "contentHash": "9ef8b6052d9ba6c6"
+  "contentHash": "d4ae399d1b3412fc"
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "135",
   "slug": "up-scholarship-2026-27-pre-post-matric-online-form",
-  "title": "UP Scholarship 2026–27: Pre-Matric, Post-Matric & Dashmottar Online Registration & Status",
+  "title": "UP Scholarship 2026–27 Payment Status: Fresh Disbursement Starts Tomorrow (21 Dec) @ scholarship.up.gov.in",
   "articleTitle": "UP Scholarship 2026–27: Pre-Matric, Post-Matric & Dashmottar Online Registration & Status",
   "summary": "Uttar Pradesh Scholarship 2026–27 official guide on scholarship.up.gov.in: Pre-Matric (Class 9–10), Post-Matric (11–12 & UG/PG), OTR.",
   "primaryCategory": "scholarships",
@@ -13,12 +13,12 @@
     "Scholarships",
     "UP Scholarship"
   ],
-  "status": "Official Portal Live",
-  "lifecycleStatus": "ACTIVE",
-  "badge": "UP Govt Scholarship",
+  "status": "Fresh Fund Disbursement Starts Today (21 Dec)",
+  "lifecycleStatus": "UPCOMING",
+  "badge": "🔴 Fund Transfer Starts 21 Dec",
   "priority": true,
   "publishedDate": "2026-12-01",
-  "updatedDate": "2026-12-02",
+  "updatedDate": "2026-12-21",
   "organization": "Social Welfare Department, Government of Uttar Pradesh",
   "shortName": "UP Scholarship",
   "state": "Uttar Pradesh",
@@ -42,7 +42,8 @@
     "Selection Process (चयन प्रक्रिया)",
     "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "applyUrl": "https://scholarship.up.gov.in/",
@@ -63,6 +64,31 @@
       "action": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
       "type": "internal"
+    },
+    {
+      "label": "Bihar Mukhyamantri Kanya Utthan & MedhaSoft Scholarship 2026: 10th (₹10,000), 12th (₹25,000) & Graduation (₹50,000)",
+      "url": "https://biharresult.live/posts/scholarships/bihar-mukhyamantri-kanya-utthan-medhasoft-scholarship-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Post Matric Scholarship (PMS) 2026–27: SC, ST, BC & EBC Online Apply & Documents",
+      "url": "https://biharresult.live/posts/scholarships/bihar-post-matric-scholarship-pms-2026-27-online-apply.html",
+      "type": "internal"
+    },
+    {
+      "label": "National Scholarship Portal (NSP) 2026–27: OTR Registration, Central & State Schemes",
+      "url": "https://biharresult.live/posts/scholarships/national-scholarship-portal-nsp-2026-27-otr-registration.html",
+      "type": "internal"
+    },
+    {
+      "label": "UP Police Constable Recruitment 2026–27 Notification Out (2,954 Posts) — Apply 11 Dec–10 Jan",
+      "url": "https://biharresult.live/posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSSSC PET 2026 Final Answer Key OUT (15 Dec) — Download All 6 Shifts Master PDF @ upsssc.gov.in",
+      "url": "https://biharresult.live/posts/answer-key/upsssc-pet-2026-final-answer-key-pdf.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -81,7 +107,63 @@
           "bold": true
         },
         {
-          "text": " 2026-12-02"
+          "text": " 20 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "✅ UP SCHOLARSHIP 2026–27 DISBURSEMENT UPDATE (20 Dec 2026):",
+          "bold": true
+        },
+        {
+          "text": " Official fund transfer for verified "
+        },
+        {
+          "text": "Fresh Applicants",
+          "bold": true
+        },
+        {
+          "text": " begins tomorrow, "
+        },
+        {
+          "text": "21 December 2026",
+          "bold": true
+        },
+        {
+          "text": " (Renewal disbursement began 1 Dec). Track PFMS / portal status at scholarship.up.gov.in."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Social Welfare Department, Government of Uttar Pradesh द्वारा संचालित "
+        },
+        {
+          "text": "UP Scholarship 2026–27: Pre-Matric, Post-Matric & Dashmottar Online Registration & Status",
+          "bold": true
+        },
+        {
+          "text": " ("
+        },
+        {
+          "text": "Official Portal Live",
+          "bold": true
+        },
+        {
+          "text": ") के लिए पात्र छात्रों व नागरिकों को यहाँ पूरी जानकारी सरल हिंदी में दी गई है। नीचे दी गई पात्रता शर्तें, आवश्यक दस्तावेज़ (आधार, बैंक खाता, आय/जाति प्रमाण पत्र आदि) जांचकर आधिकारिक पोर्टल (scholarship.up.gov.in) से ऑनलाइन आवेदन या स्टेटस चेक करें।"
         }
       ]
     },
@@ -433,6 +515,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Bihar Mukhyamantri Kanya Utthan & MedhaSoft Scholarship 2026: 10th (₹10,000), 12th (₹25,000) & Graduation (₹50,000)",
+            "href": "https://biharresult.live/posts/scholarships/bihar-mukhyamantri-kanya-utthan-medhasoft-scholarship-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Post Matric Scholarship (PMS) 2026–27: SC, ST, BC & EBC Online Apply & Documents",
+            "href": "https://biharresult.live/posts/scholarships/bihar-post-matric-scholarship-pms-2026-27-online-apply.html"
+          }
+        ],
+        [
+          {
+            "text": "National Scholarship Portal (NSP) 2026–27: OTR Registration, Central & State Schemes",
+            "href": "https://biharresult.live/posts/scholarships/national-scholarship-portal-nsp-2026-27-otr-registration.html"
+          }
+        ],
+        [
+          {
+            "text": "UP Police Constable Recruitment 2026–27 Notification Out (2,954 Posts) — Apply 11 Dec–10 Jan",
+            "href": "https://biharresult.live/posts/jobs/up-police-constable-recruitment-2026-2954-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSSSC PET 2026 Final Answer Key OUT (15 Dec) — Download All 6 Shifts Master PDF @ upsssc.gov.in",
+            "href": "https://biharresult.live/posts/answer-key/upsssc-pet-2026-final-answer-key-pdf.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -445,5 +568,5 @@
       ]
     }
   ],
-  "contentHash": "955aeeeb0c74dbeb"
+  "contentHash": "8e2320dad1a903b3"
 }

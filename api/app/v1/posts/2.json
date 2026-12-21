@@ -24,7 +24,7 @@
   "shortName": "BSEB",
   "state": "Bihar",
   "sector": "Board Exams",
-  "qualification": "ITI / Diploma / Engg",
+  "qualification": "B.Ed / TET",
   "canonicalUrl": "https://biharresult.live/posts/results/bihar-board-10th-result-2026.html",
   "relativeUrl": "posts/results/bihar-board-10th-result-2026.html",
   "officialWebsite": "https://result.biharboardonline.org/",
@@ -39,7 +39,8 @@
     "Result Details",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links",
-    "Step-by-Step Result & Document Verification Guide (परिणाम एवं डॉक्यूमेंट जाँच गाइड)"
+    "Step-by-Step Result & Document Verification Guide (परिणाम एवं डॉक्यूमेंट जाँच गाइड)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "downloadUrl": "https://result.biharboardonline.org/",
@@ -89,9 +90,64 @@
       "label": "Admit Cards",
       "url": "https://biharresult.live/admit-card.html",
       "type": "internal"
+    },
+    {
+      "label": "Bihar STET Result 2026 Date, Final Answer Key, Scorecard & Passing Marks (BPSC TRE 4.0)",
+      "url": "https://biharresult.live/posts/results/bihar-stet-result-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Board 10th & 12th Exam 2027: Full Exam Dates, Passing Marks (33%), 50% OMR Pattern & Model Paper Guide",
+      "url": "https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html",
+      "type": "internal"
+    },
+    {
+      "label": "BTSC Bihar Result & Recommendation Notices 2026 (Staff Nurse 23/2025, Dresser 21/2025 & JE @ btsc.bihar.gov.in)",
+      "url": "https://biharresult.live/posts/results/btsc-bihar-staff-nurse-dresser-result-notices-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "IBPS Clerk (CRP CSA-XVI) Prelims Result 2026 OUT (15 Dec) — 11,403 Posts, Mains 27 Dec @ ibps.in",
+      "url": "https://biharresult.live/posts/results/ibps-clerk-16th-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "CTET December 2026 Answer Key, OMR Sheet & Result Date — Qualifying Marks (90/82) & DigiLocker @ ctet.nic.in",
+      "url": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html",
+      "type": "internal"
     }
   ],
   "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Bihar School Examination Board से जुड़ा "
+        },
+        {
+          "text": "Bihar Board 10th Result 2026: Matric Result Declared",
+          "bold": true
+        },
+        {
+          "text": " का रिजल्ट व मेरिट अपडेट ("
+        },
+        {
+          "text": "Released",
+          "bold": true
+        },
+        {
+          "text": ") यहाँ उपलब्ध है। अभ्यर्थी अपना रोल नंबर / रजिस्ट्रेशन नंबर और जन्म तिथि डालकर नीचे दिए गए आधिकारिक पोर्टल (result.biharboardonline.org) पर स्कोरकार्ड, कट-ऑफ और अगले चरण की प्रक्रिया आसानी से चेक कर सकते हैं।"
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "runs": [
@@ -443,6 +499,47 @@
       ]
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Bihar STET Result 2026 Date, Final Answer Key, Scorecard & Passing Marks (BPSC TRE 4.0)",
+            "href": "https://biharresult.live/posts/results/bihar-stet-result-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Board 10th & 12th Exam 2027: Full Exam Dates, Passing Marks (33%), 50% OMR Pattern & Model Paper Guide",
+            "href": "https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html"
+          }
+        ],
+        [
+          {
+            "text": "BTSC Bihar Result & Recommendation Notices 2026 (Staff Nurse 23/2025, Dresser 21/2025 & JE @ btsc.bihar.gov.in)",
+            "href": "https://biharresult.live/posts/results/btsc-bihar-staff-nurse-dresser-result-notices-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "IBPS Clerk (CRP CSA-XVI) Prelims Result 2026 OUT (15 Dec) — 11,403 Posts, Mains 27 Dec @ ibps.in",
+            "href": "https://biharresult.live/posts/results/ibps-clerk-16th-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "CTET December 2026 Answer Key, OMR Sheet & Result Date — Qualifying Marks (90/82) & DigiLocker @ ctet.nic.in",
+            "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -451,5 +548,5 @@
       ]
     }
   ],
-  "contentHash": "cc5bda5511851bae"
+  "contentHash": "07c88c35a5d20461"
 }

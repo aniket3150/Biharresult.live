@@ -20,7 +20,7 @@
   "badge": "33,320 Posts • Syllabus",
   "priority": true,
   "publishedDate": "2026-12-08",
-  "updatedDate": "2026-12-08",
+  "updatedDate": "2026-12-14",
   "organization": "Bihar Public Service Commission (BPSC)",
   "shortName": "BPSC TRE 4.0",
   "state": "Bihar",
@@ -45,7 +45,8 @@
     "How to Download BPSC TRE 4.0 e-Admit Card (एडमिट कार्ड डाउनलोड प्रक्रिया)",
     "Related Bihar Teacher & Board Guides (महत्वपूर्ण गाइड्स)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "notificationUrl": "https://bpsc.bihar.gov.in/",
@@ -77,8 +78,13 @@
       "type": "internal"
     },
     {
-      "label": "Bihar STET 2026 Result Timeline",
+      "label": "Bihar STET 2026 Result Timeline (Objection Closed 12 Dec)",
       "url": "https://biharresult.live/posts/results/bihar-stet-result-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "CTET December 2026 Answer Key & Result Guide",
+      "url": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html",
       "type": "internal"
     },
     {
@@ -89,6 +95,26 @@
     {
       "label": "Bihar Board 10th & 12th Exam 2027 Full Subject-Wise Timetable (BSEB)",
       "url": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html",
+      "type": "internal"
+    },
+    {
+      "label": "BBOSE Class 10 December 2026 Admit Card & Timetable — Theory Exam Ongoing (15–23 Dec)",
+      "url": "https://biharresult.live/posts/admit-card/bbose-class-10-december-2026-exam-timetable.html",
+      "type": "internal"
+    },
+    {
+      "label": "IBPS RRB PO (Officer Scale-I) Mains & Scale-II/III Admit Card 2026 OUT (15 Dec) — Exam 20 Dec @ ibps.in",
+      "url": "https://biharresult.live/posts/admit-card/ibps-rrb-po-scale-1-2-3-mains-admit-card-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "RRB NTPC Graduate Level (CEN 06/2026) Exam City Slip OUT (13 Dec) & CBT-1 Admit Card — Exam 23–31 Dec",
+      "url": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSC EPFO APFC / EO-AO Admit Card 2026 OUT (Exam 20 Dec) — Download Hall Ticket @ upsconline.nic.in",
+      "url": "https://biharresult.live/posts/admit-card/upsc-epfo-apfc-2026-exam-schedule-admit-card.html",
       "type": "internal"
     }
   ],
@@ -101,14 +127,44 @@
           "bold": true
         },
         {
-          "text": " 2026-12-08 | "
+          "text": " 08 December 2026 | "
         },
         {
           "text": "Updated:",
           "bold": true
         },
         {
-          "text": " 2026-12-08"
+          "text": " 14 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Bihar Public Service Commission (BPSC) द्वारा "
+        },
+        {
+          "text": "BPSC TRE 4.0 Exam Date 2027, Admit Card & 150-MCQ Syllabus (33,320 Posts, Advt. 15/2026)",
+          "bold": true
+        },
+        {
+          "text": " का परीक्षा कार्यक्रम / एग्जाम सिटी स्लिप अपडेट ("
+        },
+        {
+          "text": "Exam Jan 2027+",
+          "bold": true
+        },
+        {
+          "text": ") जारी किया गया है। सभी अभ्यर्थी नीचे दिए गए डायरेक्ट ऑफिशियल लिंक (bpsc.bihar.gov.in) से अपनी परीक्षा तिथि, शिफ्ट, एडमिट कार्ड डाउनलोड प्रक्रिया और जरूरी दस्तावेज़ों की सूची ध्यान से पढ़ लें।"
         }
       ]
     },
@@ -156,7 +212,7 @@
       "type": "notice",
       "runs": [
         {
-          "text": "ताज़ा अपडेट (8 दिसंबर 2026):",
+          "text": "ताज़ा अपडेट (14 दिसंबर 2026):",
           "bold": true
         },
         {
@@ -170,17 +226,17 @@
           "text": " सूचीबद्ध हैं। आधिकारिक परीक्षा तिथि और शिफ्ट शेड्यूल की घोषणा होते ही सीधा लिंक यहाँ तथा bpsc.bihar.gov.in पर लाइव कर दिया जाएगा। साथ ही "
         },
         {
-          "text": "Bihar STET 2026 Answer Key (Last Date 12 Dec)",
+          "text": "Bihar STET 2026 Result Timeline (Objection Closed 12 Dec)",
           "bold": true,
-          "href": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html"
+          "href": "https://biharresult.live/posts/results/bihar-stet-result-2026.html"
         },
         {
           "text": " और "
         },
         {
-          "text": "Bihar STET 2026 Result Timeline",
+          "text": "CTET December 2026 Answer Key & Result Guide",
           "bold": true,
-          "href": "https://biharresult.live/posts/results/bihar-stet-result-2026.html"
+          "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
         },
         {
           "text": " भी अवश्य देखें।"
@@ -1041,6 +1097,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "BBOSE Class 10 December 2026 Admit Card & Timetable — Theory Exam Ongoing (15–23 Dec)",
+            "href": "https://biharresult.live/posts/admit-card/bbose-class-10-december-2026-exam-timetable.html"
+          }
+        ],
+        [
+          {
+            "text": "Bihar Board 10th & 12th Exam 2027: Full Subject-Wise Timetable (1–12 Feb & 17–26 Feb), Practicals & Admit Card",
+            "href": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html"
+          }
+        ],
+        [
+          {
+            "text": "IBPS RRB PO (Officer Scale-I) Mains & Scale-II/III Admit Card 2026 OUT (15 Dec) — Exam 20 Dec @ ibps.in",
+            "href": "https://biharresult.live/posts/admit-card/ibps-rrb-po-scale-1-2-3-mains-admit-card-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "RRB NTPC Graduate Level (CEN 06/2026) Exam City Slip OUT (13 Dec) & CBT-1 Admit Card — Exam 23–31 Dec",
+            "href": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSC EPFO APFC / EO-AO Admit Card 2026 OUT (Exam 20 Dec) — Download Hall Ticket @ upsconline.nic.in",
+            "href": "https://biharresult.live/posts/admit-card/upsc-epfo-apfc-2026-exam-schedule-admit-card.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -1053,5 +1150,5 @@
       ]
     }
   ],
-  "contentHash": "461d26c62ff44ffe"
+  "contentHash": "6f93e54b5ed9a0ef"
 }

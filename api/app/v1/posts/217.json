@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "217",
   "slug": "bhel-artisan-grade-4-admit-card-2026",
-  "title": "BHEL Artisan Grade-IV Admit Card 2026 Out (660 Posts) — CBT Exam 11 Dec",
-  "articleTitle": "BHEL Artisan Grade-IV Admit Card 2026 Out (660 Posts) — CBT Exam 11 Dec",
-  "summary": "BHEL Artisan Grade-IV Admit Card 2026 (Advt. 01/2026, 660 Posts) released on 8 December 2026 for CBT exam on 11 December 2026.",
+  "title": "BHEL Artisan Grade-IV 2026 (660 Posts) — CBT Concluded (11 Dec), Answer Key & Result Update",
+  "articleTitle": "BHEL Artisan Grade-IV 2026 (660 Posts) — CBT Concluded (11 Dec) & Answer Key Update",
+  "summary": "BHEL Artisan Grade-IV (660 Posts) CBT exam was conducted on 11 December 2026. Check official answer key, response sheet & result status at careers.bhel.in.",
   "primaryCategory": "admit-cards",
   "categories": [
     "admit-cards"
@@ -14,12 +14,12 @@
     "PSU",
     "BHEL"
   ],
-  "status": "Exam 11 Dec",
-  "lifecycleStatus": "ADMIT_CARD_RELEASED",
+  "status": "Exam Concluded (11 Dec)",
+  "lifecycleStatus": "ARCHIVED",
   "badge": "Exam 11 Dec • 660 Posts",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-12-08",
-  "updatedDate": "2026-12-08",
+  "updatedDate": "2026-12-14",
   "organization": "Bharat Heavy Electricals Limited (BHEL)",
   "shortName": "BHEL",
   "state": "All India",
@@ -40,7 +40,8 @@
     "Trade-Wise Vacancy Details (ट्रेड-वार रिक्तियों का विवरण — कुल 660 पद)",
     "How to Download BHEL Artisan Admit Card 2026 (एडमिट कार्ड कैसे डाउनलोड करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "notificationUrl": "https://careers.bhel.in/ar_2027/Artisan_Detailed%20AD.pdf",
@@ -77,6 +78,31 @@
       "action": "Click Here",
       "url": "https://biharresult.live/admit-card.html",
       "type": "internal"
+    },
+    {
+      "label": "IBPS RRB PO (Officer Scale-I) Mains & Scale-II/III Admit Card 2026 OUT (15 Dec) — Exam 20 Dec @ ibps.in",
+      "url": "https://biharresult.live/posts/admit-card/ibps-rrb-po-scale-1-2-3-mains-admit-card-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "RRB NTPC Graduate Level (CEN 06/2026) Exam City Slip OUT (13 Dec) & CBT-1 Admit Card — Exam 23–31 Dec",
+      "url": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSC EPFO APFC / EO-AO Admit Card 2026 OUT (Exam 20 Dec) — Download Hall Ticket @ upsconline.nic.in",
+      "url": "https://biharresult.live/posts/admit-card/upsc-epfo-apfc-2026-exam-schedule-admit-card.html",
+      "type": "internal"
+    },
+    {
+      "label": "SSC CHSL Tier-1 Admit Card 2026 Out (2,536 Posts) — Exam 3–31 Dec at ssc.gov.in",
+      "url": "https://biharresult.live/posts/admit-card/ssc-chsl-tier-1-admit-card-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "NTA UGC NET December 2026 Admit Card OUT — Exam Ongoing (14–18 & 21 Dec) @ ugcnet.nta.nic.in",
+      "url": "https://biharresult.live/posts/admit-card/nta-ugc-net-december-2026-admit-card.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -95,7 +121,37 @@
           "bold": true
         },
         {
-          "text": " 2026-12-08"
+          "text": " 14 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Bharat Heavy Electricals Limited (BHEL) से जुड़ी "
+        },
+        {
+          "text": "BHEL Artisan Grade-IV 2026 (660 Posts)",
+          "bold": true
+        },
+        {
+          "text": " (660 Posts (7 Technical Trades)) की वर्तमान आधिकारिक स्थिति "
+        },
+        {
+          "text": "Exam Concluded (11 Dec)",
+          "bold": true
+        },
+        {
+          "text": " है। छात्र इस पृष्ठ पर परीक्षा/भर्ती की पूर्व महत्वपूर्ण तिथियाँ, पात्रता, चयन प्रक्रिया और अगले चरण (आंसर की / रिजल्ट / कट-ऑफ) से जुड़े आधिकारिक अपडेट (careers.bhel.in) सरल भाषा में देख सकते हैं।"
         }
       ]
     },
@@ -136,11 +192,18 @@
       "type": "notice",
       "runs": [
         {
-          "text": "तत्काल सूचना (Exam on 11 Dec 2026):",
+          "text": "✅ CBT EXAM CONCLUDED (Updated 14 Dec 2026):",
           "bold": true
         },
         {
-          "text": " परीक्षा में केवल 3 दिन शेष हैं। अभ्यर्थी नीचे दिए गए सीधे Digialm लिंक या careers.bhel.in से तुरंत अपना एडमिट कार्ड डाउनलोड कर लें और परीक्षा केंद्र पर मूल फोटो पहचान पत्र (Aadhaar / PAN / Voter ID) व 2 पासपोर्ट फोटो साथ ले जाएँ।"
+          "text": " BHEL Artisan Grade-IV (660 Posts) ki CBT pariksha "
+        },
+        {
+          "text": "11 December 2026",
+          "bold": true
+        },
+        {
+          "text": " ko sampann ho chuki hai! Provisional Answer Key aur Result updates ke liye careers.bhel.in check karein."
         }
       ]
     },
@@ -701,6 +764,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "IBPS RRB PO (Officer Scale-I) Mains & Scale-II/III Admit Card 2026 OUT (15 Dec) — Exam 20 Dec @ ibps.in",
+            "href": "https://biharresult.live/posts/admit-card/ibps-rrb-po-scale-1-2-3-mains-admit-card-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "RRB NTPC Graduate Level (CEN 06/2026) Exam City Slip OUT (13 Dec) & CBT-1 Admit Card — Exam 23–31 Dec",
+            "href": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSC EPFO APFC / EO-AO Admit Card 2026 OUT (Exam 20 Dec) — Download Hall Ticket @ upsconline.nic.in",
+            "href": "https://biharresult.live/posts/admit-card/upsc-epfo-apfc-2026-exam-schedule-admit-card.html"
+          }
+        ],
+        [
+          {
+            "text": "SSC CHSL Tier-1 Admit Card 2026 Out (2,536 Posts) — Exam 3–31 Dec at ssc.gov.in",
+            "href": "https://biharresult.live/posts/admit-card/ssc-chsl-tier-1-admit-card-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "NTA UGC NET December 2026 Admit Card OUT — Exam Ongoing (14–18 & 21 Dec) @ ugcnet.nta.nic.in",
+            "href": "https://biharresult.live/posts/admit-card/nta-ugc-net-december-2026-admit-card.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -713,5 +817,5 @@
       ]
     }
   ],
-  "contentHash": "b9f0f09cc2332c01"
+  "contentHash": "cc0b97a94e6e45d1"
 }

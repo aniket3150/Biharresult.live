@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T10:35:06.746Z",
+  "updatedAt": "2026-12-21T05:35:41.268Z",
   "items": [
     {
       "pubId": "pub_mxiscpmn_9621650e",
@@ -209,6 +209,61 @@
       "examId": "exam_mxn4z4oo_df9eb182",
       "previousStage": null,
       "newStage": "ADMIT_CARD_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxwucv62_2ef98971",
+      "timestamp": "2026-12-21T05:35:33.578Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/rank-card-of-pgmac-ayurveda-homeopath-unani-2026-stray-vacancy-round-i.html",
+      "postId": 279,
+      "examId": "exam_mxwucv5z_55aeb1d7",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxwucw0t_d41c018d",
+      "timestamp": "2026-12-21T05:35:34.685Z",
+      "action": "CREATED",
+      "postUrl": "posts/results/result-status-of-online-preliminary-examination-for-crp-csa-xvi.html",
+      "postId": 280,
+      "examId": "exam_mxwucw0q_33a7d808",
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxwuczfc_7518ba85",
+      "timestamp": "2026-12-21T05:35:39.096Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/crnssbl-recruitment-of-junior-officers-clerical-grade-registration-from-12-dec-2.html",
+      "postId": 281,
+      "examId": "exam_mxwuczf8_1ee6aabb",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxwud07z_09cd262e",
+      "timestamp": "2026-12-21T05:35:40.127Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/nsel-direct-recruitment-of-various-posts-registration-from-09-dec-2026.html",
+      "postId": 282,
+      "examId": "exam_mxwud07w_c9bb3127",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxwud13o_8f029aaf",
+      "timestamp": "2026-12-21T05:35:41.268Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/ippb-recruitment-of-cyber-security-experts-registration-from-05-dec-2026.html",
+      "postId": 283,
+      "examId": "exam_mxwud13l_c2387d7c",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
       "provider": "deterministic-template"
     }
   ]

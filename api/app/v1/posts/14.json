@@ -39,7 +39,8 @@
     "Recruitment Snapshot",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links",
-    "Online Application & Eligibility Verification Checklist (ऑनलाइन आवेदन व पात्रता जाँच गाइड)"
+    "Online Application & Eligibility Verification Checklist (ऑनलाइन आवेदन व पात्रता जाँच गाइड)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "officialUrl": "https://bpssc.bihar.gov.in/",
@@ -87,9 +88,64 @@
       "label": "Admit Cards",
       "url": "https://biharresult.live/admit-card.html",
       "type": "internal"
+    },
+    {
+      "label": "BPSC Agriculture Department Recruitment 2026 (147 Posts, Advt. 17–21/2026) — Apply LIVE (15 Dec – 12 Jan)",
+      "url": "https://biharresult.live/posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC AEDO Recruitment 2026 (935 Posts, Advt. 16/2026) — Apply LIVE Till 31 Dec @ onlinebpsc.bihar.gov.in",
+      "url": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC AGEQD Online Form 2026 (Advt. 22/2026, Home Dept) — Apply LIVE (15 Dec – 14 Jan)",
+      "url": "https://biharresult.live/posts/jobs/bpsc-ageqd-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC Exploration & Excavation Officer / Assistant Director Recruitment 2026 (Advt. 27/2026)",
+      "url": "https://biharresult.live/posts/jobs/bpsc-exploration-excavation-officer-recruitment-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC District Arts & Culture Officer Recruitment 2026 (Advt. 26/2026): Pay ₹35,400–₹1,12,400",
+      "url": "https://biharresult.live/posts/jobs/bpsc-district-arts-culture-officer-recruitment-2026.html",
+      "type": "internal"
     }
   ],
   "blocks": [
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Bihar Police Subordinate Services Commission से जुड़ी "
+        },
+        {
+          "text": "BPSSC ASI Technical Recruitment 2026: Application Closed, Exam Notice",
+          "bold": true
+        },
+        {
+          "text": " की वर्तमान आधिकारिक स्थिति "
+        },
+        {
+          "text": "Exam Postponed",
+          "bold": true
+        },
+        {
+          "text": " है। छात्र इस पृष्ठ पर परीक्षा/भर्ती की पूर्व महत्वपूर्ण तिथियाँ, पात्रता, चयन प्रक्रिया और अगले चरण (आंसर की / रिजल्ट / कट-ऑफ) से जुड़े आधिकारिक अपडेट (bpssc.bihar.gov.in) सरल भाषा में देख सकते हैं।"
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "runs": [
@@ -410,6 +466,47 @@
       ]
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "BPSC Agriculture Department Recruitment 2026 (147 Posts, Advt. 17–21/2026) — Apply LIVE (15 Dec – 12 Jan)",
+            "href": "https://biharresult.live/posts/jobs/bpsc-agriculture-department-recruitment-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC AEDO Recruitment 2026 (935 Posts, Advt. 16/2026) — Apply LIVE Till 31 Dec @ onlinebpsc.bihar.gov.in",
+            "href": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC AGEQD Online Form 2026 (Advt. 22/2026, Home Dept) — Apply LIVE (15 Dec – 14 Jan)",
+            "href": "https://biharresult.live/posts/jobs/bpsc-ageqd-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC Exploration & Excavation Officer / Assistant Director Recruitment 2026 (Advt. 27/2026)",
+            "href": "https://biharresult.live/posts/jobs/bpsc-exploration-excavation-officer-recruitment-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "BPSC District Arts & Culture Officer Recruitment 2026 (Advt. 26/2026): Pay ₹35,400–₹1,12,400",
+            "href": "https://biharresult.live/posts/jobs/bpsc-district-arts-culture-officer-recruitment-2026.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -418,5 +515,5 @@
       ]
     }
   ],
-  "contentHash": "dac486700e2fd5c1"
+  "contentHash": "b76a286bc2b4fb7e"
 }

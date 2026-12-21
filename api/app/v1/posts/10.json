@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "10",
   "slug": "bihar-stet-result-2026",
-  "title": "Bihar STET 2026 Result Date, Scorecard, Passing Marks & BPSC TRE 4.0 Eligibility",
-  "articleTitle": "Bihar STET Result 2026 Date, Scorecard, Passing Marks & BPSC TRE 4.0 Eligibility",
-  "summary": "Bihar STET 2026 Result Date & Scorecard latest update (8 Dec 2026): Provisional Answer Key out at bsebstet.org (objection till 12 Dec).",
+  "title": "Bihar STET Result 2026 Date, Final Answer Key, Scorecard & Passing Marks (BPSC TRE 4.0)",
+  "articleTitle": "Bihar STET Result 2026 Date, Final Answer Key, Scorecard & Passing Marks (BPSC TRE 4.0)",
+  "summary": "Bihar STET 2026 Result Date & Scorecard (14 Dec Update): Objection closed 12 Dec; Final Key & Result expected soon @ bsebstet.org.",
   "primaryCategory": "latest-results",
   "categories": [
     "latest-results",
@@ -15,13 +15,12 @@
     "Bihar Board",
     "BSEB"
   ],
-  "status": "Result Expected Soon",
-  "lifecycleStatus": "UPCOMING",
-  "badge": "STET 2026 + TRE 4.0",
-  "priority": true,
-  "publishedDate": "2026-12-08",
-  "updatedDate": "2026-12-08",
-  "applicationDeadline": "2026-12-12",
+  "status": "Final Key & Result Soon",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Objection Closed • Result Soon",
+  "priority": false,
+  "publishedDate": "2026-12-14",
+  "updatedDate": "2026-12-14",
   "organization": "Bihar School Examination Board (BSEB)",
   "shortName": "BSEB STET",
   "state": "Bihar",
@@ -39,12 +38,13 @@
     "bsebstet.org"
   ],
   "sections": [
-    "Bihar STET 2026 Result Timeline & Highlights (मुख्य तिथियाँ)",
+    "Bihar STET 2026 Complete Exam, Admit Card, Answer Key & Result Timeline",
     "Category-Wise Qualifying Marks & Normalization (उत्तीर्णांक — 150 अंकों में से)",
     "How to Check Bihar STET 2026 Scorecard (रिजल्ट कैसे चेक करें)",
-    "Related High-Demand Bihar Guides",
+    "Related High-Demand Bihar & Teaching Exam Guides",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "downloadUrl": "https://bsebstet.org/",
@@ -68,13 +68,19 @@
       "host": "stetqrs.cbrt.co.in"
     },
     {
+      "label": "CTET December 2026 Answer Key & Result Guide",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html",
+      "type": "internal"
+    },
+    {
       "label": "Check BPSC TRE 4.0 Exam Date 2027 & Syllabus",
       "action": "Click Here",
       "url": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html",
       "type": "internal"
     },
     {
-      "label": "Bihar STET 2026 Answer Key & Objection Portal (₹50/प्रश्न)",
+      "label": "STET Answer Key & Normalization Guide देखें",
       "url": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
       "type": "internal"
     },
@@ -87,6 +93,26 @@
       "label": "Bihar Board (BSEB) 2027 All Updates Hub",
       "url": "https://biharresult.live/bihar-board.html",
       "type": "internal"
+    },
+    {
+      "label": "Bihar Board 10th & 12th Exam 2027: Full Exam Dates, Passing Marks (33%), 50% OMR Pattern & Model Paper Guide",
+      "url": "https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html",
+      "type": "internal"
+    },
+    {
+      "label": "BTSC Bihar Result & Recommendation Notices 2026 (Staff Nurse 23/2025, Dresser 21/2025 & JE @ btsc.bihar.gov.in)",
+      "url": "https://biharresult.live/posts/results/btsc-bihar-staff-nurse-dresser-result-notices-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "IBPS Clerk (CRP CSA-XVI) Prelims Result 2026 OUT (15 Dec) — 11,403 Posts, Mains 27 Dec @ ibps.in",
+      "url": "https://biharresult.live/posts/results/ibps-clerk-16th-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "IBPS RRB PO Prelims Result 2026 OUT (CRP-RRBs-XV Officer Scale-I) — Check Result Status Till 18 Dec @ ibps.in",
+      "url": "https://biharresult.live/posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html",
+      "type": "internal"
     }
   ],
   "blocks": [
@@ -98,14 +124,44 @@
           "bold": true
         },
         {
-          "text": " 2026-02-18 | "
+          "text": " 18 February 2026 | "
         },
         {
           "text": "Updated:",
           "bold": true
         },
         {
-          "text": " 2026-12-08"
+          "text": " 14 December 2026"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Bihar School Examination Board (BSEB) से जुड़ा "
+        },
+        {
+          "text": "Bihar STET Result 2026 Date, Final Answer Key, Scorecard & Passing Marks (BPSC TRE 4.0)",
+          "bold": true
+        },
+        {
+          "text": " का रिजल्ट व मेरिट अपडेट ("
+        },
+        {
+          "text": "Final Key & Result Soon",
+          "bold": true
+        },
+        {
+          "text": ") यहाँ उपलब्ध है। अभ्यर्थी अपना रोल नंबर / रजिस्ट्रेशन नंबर और जन्म तिथि डालकर नीचे दिए गए आधिकारिक पोर्टल (bsebstet.org) पर स्कोरकार्ड, कट-ऑफ और अगले चरण की प्रक्रिया आसानी से चेक कर सकते हैं।"
         }
       ]
     },
@@ -131,14 +187,21 @@
           "bold": true
         },
         {
-          "text": " को जारी हो चुकी है। ऑनलाइन आपत्ति विंडो "
+          "text": " को जारी हुई थी और ऑनलाइन आपत्ति विंडो "
         },
         {
           "text": "12 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": " को बंद होने के बाद विशेषज्ञ समिति द्वारा फाइनल आंसर की और "
+          "text": " को बंद हो चुकी है। अब विषय-विशेषज्ञ समिति द्वारा आपत्तियों के निस्तारण के बाद "
+        },
+        {
+          "text": "Final Answer Key",
+          "bold": true
+        },
+        {
+          "text": " तथा "
         },
         {
           "text": "Bihar STET 2026 Result & Scorecard",
@@ -153,33 +216,47 @@
       "type": "notice",
       "runs": [
         {
-          "text": "⚠️ महत्वपूर्ण चेतावनी (Last Date 12 Dec 2026):",
+          "text": "🔥 LIVE RESULT UPDATE (14 December 2026):",
           "bold": true
         },
         {
-          "text": " यदि अभी तक आपने अपनी रिस्पॉन्स शीट डाउनलोड नहीं की है या गलत उत्तर पर आपत्ति दर्ज नहीं की है, तो "
+          "text": " Bihar STET 2026 ऑनलाइन आपत्ति विंडो "
         },
         {
           "text": "12 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": " से पहले "
+          "text": " को समाप्त हो चुकी है। अब BSEB द्वारा Final Answer Key और "
         },
         {
-          "text": "Bihar STET 2026 Answer Key & Objection Portal (₹50/प्रश्न)",
+          "text": "Bihar STET 2026 Scorecard / Result",
+          "bold": true
+        },
+        {
+          "text": " जल्द ही bsebstet.org पर घोषित होने की उम्मीद है। अपने "
+        },
+        {
+          "text": "Application Number और Date of Birth (DDMMYYYY)",
+          "bold": true
+        },
+        {
+          "text": " तैयार रखें। ("
+        },
+        {
+          "text": "STET Answer Key & Normalization Guide देखें",
           "bold": true,
           "href": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html"
         },
         {
-          "text": " पर प्रक्रिया पूरी कर लें।"
+          "text": ")"
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Bihar STET 2026 Result Timeline & Highlights (मुख्य तिथियाँ)"
+      "text": "Bihar STET 2026 Complete Exam, Admit Card, Answer Key & Result Timeline"
     },
     {
       "type": "table",
@@ -222,14 +299,18 @@
           {
             "runs": [
               {
-                "text": "CBT Examination Conducted"
+                "text": "STET 2026 Admit Card & CBT Exam"
               }
             ]
           },
           {
             "runs": [
               {
-                "text": "25 October – 20 November 2026 (Multi-Shift CBT)"
+                "text": "25 October – 20 November 2026",
+                "bold": true
+              },
+              {
+                "text": " (Multi-Shift CBT — Concluded)"
               }
             ]
           }
@@ -255,18 +336,15 @@
           {
             "runs": [
               {
-                "text": "Objection Window Last Date"
+                "text": "Objection Window (₹50 per question)"
               }
             ]
           },
           {
             "runs": [
               {
-                "text": "12 December 2026",
+                "text": "08 – 12 December 2026 (Closed)",
                 "bold": true
-              },
-              {
-                "text": " (Fee: ₹50 per question)"
               }
             ]
           }
@@ -275,18 +353,19 @@
           {
             "runs": [
               {
-                "text": "Final Answer Key & STET 2026 Result"
+                "text": "Final Answer Key & STET 2026 Result",
+                "bold": true
               }
             ]
           },
           {
             "runs": [
               {
-                "text": "Expected Shortly After 12 December 2026",
+                "text": "Expected Soon (Late December 2026)",
                 "bold": true
               },
               {
-                "text": " (Official date at bsebstet.org)"
+                "text": " — Official link at bsebstet.org"
               }
             ]
           }
@@ -306,7 +385,7 @@
                 "bold": true
               },
               {
-                "text": " — Mandatory for BPSC TRE 4.0 (TGT / PGT)"
+                "text": " — Mandatory for BPSC TRE 4.0 (TGT 9–10 / PGT 11–12)"
               }
             ]
           }
@@ -553,7 +632,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Related High-Demand Bihar Guides"
+      "text": "Related High-Demand Bihar & Teaching Exam Guides"
     },
     {
       "type": "list",
@@ -561,9 +640,16 @@
       "items": [
         [
           {
-            "text": "Bihar STET 2026 Answer Key OUT — Direct Link & ₹50 Objection Steps (Last Date 12 Dec)",
+            "text": "Bihar STET 2026 Answer Key (Objection Closed 12 Dec) — Final Key, Passing Marks & Normalization",
             "bold": true,
             "href": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html"
+          }
+        ],
+        [
+          {
+            "text": "CTET December 2026 Answer Key, OMR Sheet & Result Date — Qualifying Marks (90/82) & DigiLocker",
+            "bold": true,
+            "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
           }
         ],
         [
@@ -720,7 +806,28 @@
                 "href": "https://stetqrs.cbrt.co.in/"
               },
               {
-                "text": " Open Till 12 Dec 2026"
+                "text": " Objection Closed (12 Dec 2026)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CTET December 2026 Answer Key & Result Guide"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
+              },
+              {
+                "text": " Exam Concluded 12–13 Dec"
               }
             ]
           }
@@ -750,6 +857,47 @@
       "links": true
     },
     {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Bihar Board 10th & 12th Exam 2027: Full Exam Dates, Passing Marks (33%), 50% OMR Pattern & Model Paper Guide",
+            "href": "https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html"
+          }
+        ],
+        [
+          {
+            "text": "BTSC Bihar Result & Recommendation Notices 2026 (Staff Nurse 23/2025, Dresser 21/2025 & JE @ btsc.bihar.gov.in)",
+            "href": "https://biharresult.live/posts/results/btsc-bihar-staff-nurse-dresser-result-notices-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "IBPS Clerk (CRP CSA-XVI) Prelims Result 2026 OUT (15 Dec) — 11,403 Posts, Mains 27 Dec @ ibps.in",
+            "href": "https://biharresult.live/posts/results/ibps-clerk-16th-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "CTET December 2026 Answer Key, OMR Sheet & Result Date — Qualifying Marks (90/82) & DigiLocker @ ctet.nic.in",
+            "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
+          }
+        ],
+        [
+          {
+            "text": "IBPS RRB PO Prelims Result 2026 OUT (CRP-RRBs-XV Officer Scale-I) — Check Result Status Till 18 Dec @ ibps.in",
+            "href": "https://biharresult.live/posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html"
+          }
+        ]
+      ]
+    },
+    {
       "type": "disclaimer",
       "runs": [
         {
@@ -762,5 +910,5 @@
       ]
     }
   ],
-  "contentHash": "29da4ebaad1128d1"
+  "contentHash": "16b14b486cdfd8ea"
 }
