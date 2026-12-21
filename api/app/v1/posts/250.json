@@ -39,6 +39,7 @@
     "Advt 07/2026"
   ],
   "sections": [
+    "Some Useful Important Links",
     "Important Highlights",
     "Important Dates",
     "Application Fee",
@@ -51,7 +52,6 @@
     "Important Instructions",
     "Update History & Lifecycle Timeline",
     "Frequently Asked Questions",
-    "Some Useful Important Links",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -265,6 +265,77 @@
           "bold": true
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Exam City / Application Status"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://apply.upessc.org/login"
+              },
+              {
+                "text": " Exam City Slip"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Apply Online / Official Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://apply.upessc.org/"
+              },
+              {
+                "text": " Exam City Slip"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -810,27 +881,88 @@
       "text": "How to Apply / Check Official Update"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Open the official UPESSC portal at https://apply.upessc.org/login or use the direct verified link in the Important Links table."
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Click on the link for UPESSC UP TGT Exam City Details 2026."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Open the official UPESSC portal at https://apply.upessc.org/login or use the direct verified link in the Important Links table."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Enter your Registration Number / Application ID and Date of Birth / Password."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Click on the link for UPESSC UP TGT Exam City Details 2026."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Verify exam date, shift timing, and exam centre details, then print a clear copy of the admit card."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Enter your Registration Number / Application ID and Date of Birth / Password."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Verify exam date, shift timing, and exam centre details, then print a clear copy of the admit card."
+              }
+            ]
           }
         ]
       ]
@@ -943,77 +1075,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Exam City / Application Status"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://apply.upessc.org/login"
-              },
-              {
-                "text": " Exam City Slip"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Apply Online / Official Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://apply.upessc.org/"
-              },
-              {
-                "text": " Exam City Slip"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -1061,5 +1122,5 @@
       ]
     }
   ],
-  "contentHash": "e2bfb89b8f83e9c6"
+  "contentHash": "586e0b6b64cec258"
 }

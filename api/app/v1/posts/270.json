@@ -36,10 +36,10 @@
     "rrbcdg.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "RRB Section Controller (CEN 03/2026) Result — Key Details",
     "How to Download RRB Section Controller Result PDF & Scorecard",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -239,6 +239,77 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Check RRB Section Controller Result & Scorecard (RRB Chandigarh)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.rrbcdg.gov.in/"
+              },
+              {
+                "text": " LIVE 19 Dec"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "RRB Patna Official Notice Board (Bihar Zone)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.rrbpatna.gov.in/"
+              },
+              {
+                "text": " Bihar Zone"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "RRB ALP CEN 01/2025 CBAT Result & Scorecard"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/rrb-alp-cen-01-2025-cbat-result-dv-shortlist-scorecard-2026.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "RRB Section Controller (CEN 03/2026) Result — Key Details"
     },
     {
@@ -357,71 +428,132 @@
       "text": "How to Download RRB Section Controller Result PDF & Scorecard"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit your applied regional RRB official website (such as "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "rrbcdg.gov.in",
-            "bold": true,
-            "href": "https://www.rrbcdg.gov.in/"
-          },
-          {
-            "text": " or "
-          },
-          {
-            "text": "rrbpatna.gov.in",
-            "bold": true,
-            "href": "https://www.rrbpatna.gov.in/"
-          },
-          {
-            "text": ")."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Click on the "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "CEN 03/2026 Section Controller — CBT Result / Merit List & Cut-Off PDF",
-            "bold": true
-          },
-          {
-            "text": " link to search your Roll Number."
+            "runs": [
+              {
+                "text": "Visit your applied regional RRB official website (such as "
+              },
+              {
+                "text": "rrbcdg.gov.in",
+                "bold": true,
+                "href": "https://www.rrbcdg.gov.in/"
+              },
+              {
+                "text": " or "
+              },
+              {
+                "text": "rrbpatna.gov.in",
+                "bold": true,
+                "href": "https://www.rrbpatna.gov.in/"
+              },
+              {
+                "text": ")."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Open the "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Individual Scorecard Login Link",
-            "bold": true
-          },
-          {
-            "text": ", enter your "
-          },
-          {
-            "text": "Registration Number and Date of Birth",
-            "bold": true
-          },
-          {
-            "text": ", and save your normalized marks PDF."
+            "runs": [
+              {
+                "text": "Click on the "
+              },
+              {
+                "text": "CEN 03/2026 Section Controller — CBT Result / Merit List & Cut-Off PDF",
+                "bold": true
+              },
+              {
+                "text": " link to search your Roll Number."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Shortlisted candidates should begin CBAT practice immediately ahead of the tentative "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "27 January 2027",
-            "bold": true
+            "runs": [
+              {
+                "text": "Open the "
+              },
+              {
+                "text": "Individual Scorecard Login Link",
+                "bold": true
+              },
+              {
+                "text": ", enter your "
+              },
+              {
+                "text": "Registration Number and Date of Birth",
+                "bold": true
+              },
+              {
+                "text": ", and save your normalized marks PDF."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": " test date."
+            "runs": [
+              {
+                "text": "Shortlisted candidates should begin CBAT practice immediately ahead of the tentative "
+              },
+              {
+                "text": "27 January 2027",
+                "bold": true
+              },
+              {
+                "text": " test date."
+              }
+            ]
           }
         ]
       ]
@@ -456,77 +588,6 @@
           "text": "The Computer-Based Aptitude Test (CBAT) for CBT-qualified candidates is tentatively scheduled for 27 January 2027."
         }
       ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Check RRB Section Controller Result & Scorecard (RRB Chandigarh)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.rrbcdg.gov.in/"
-              },
-              {
-                "text": " LIVE 19 Dec"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "RRB Patna Official Notice Board (Bihar Zone)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.rrbpatna.gov.in/"
-              },
-              {
-                "text": " Bihar Zone"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "RRB ALP CEN 01/2025 CBAT Result & Scorecard"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/results/rrb-alp-cen-01-2025-cbat-result-dv-shortlist-scorecard-2026.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
     },
     {
       "type": "heading",
@@ -578,5 +639,5 @@
       ]
     }
   ],
-  "contentHash": "21b39e9f778af6a7"
+  "contentHash": "3c7722387a2b6252"
 }

@@ -35,6 +35,7 @@
     "UP Scholarship Status"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Highlights (मुख्य जानकारी)",
     "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Application Fee (आवेदन शुल्क)",
@@ -42,7 +43,6 @@
     "Selection Process (चयन प्रक्रिया)",
     "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -183,6 +183,56 @@
           "bold": true
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Apply Online / Official Form"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://scholarship.up.gov.in/"
+              },
+              {
+                "text": " UP Govt Scholarship"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -408,27 +458,88 @@
       "text": "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Go to the official UP Scholarship website at https://scholarship.up.gov.in/."
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Open 'Student' → 'Registration' and select your category and Pre-Matric or Post-Matric link."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Go to the official UP Scholarship website at https://scholarship.up.gov.in/."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Complete registration, verify via DigiLocker/Aadhaar, and fill academic & bank details."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Open 'Student' → 'Registration' and select your category and Pre-Matric or Post-Matric link."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Lock the final form after checking the preview printout and submit the signed copy to your institution."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Complete registration, verify via DigiLocker/Aadhaar, and fill academic & bank details."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Lock the final form after checking the preview printout and submit the signed copy to your institution."
+              }
+            ]
           }
         ]
       ]
@@ -463,56 +574,6 @@
           "text": "Yes, scholarship funds are credited through Aadhaar-based DBT, so your bank account must be NPCI-mapped with Aadhaar."
         }
       ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Apply Online / Official Form"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://scholarship.up.gov.in/"
-              },
-              {
-                "text": " UP Govt Scholarship"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
     },
     {
       "type": "heading",
@@ -568,5 +629,5 @@
       ]
     }
   ],
-  "contentHash": "a5ba6cf9c54aa6d8"
+  "contentHash": "46af113fc2299018"
 }

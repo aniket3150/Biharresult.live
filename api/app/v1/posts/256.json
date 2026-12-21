@@ -37,11 +37,11 @@
     "Bihar Answer Key"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "BSSC Stenographer Advt. 07/25 — Key Highlights & Schedule",
     "How to Download BSSC Advt. 07/25 Response Sheet & Raise Objection",
     "What Happens After 18 December 2026?",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -269,6 +269,95 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "BSSC Official Notice Board & Objection Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bssc.bihar.gov.in/NoticeBoard.htm"
+              },
+              {
+                "text": " ⚠️ Open 14–18 Dec"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BSSC Bihar Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bssc.bihar.gov.in/"
+              },
+              {
+                "text": " bssc.bihar.gov.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Bihar Special Updates (BPSC, BSSC, BSEB)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/bihar-updates.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Official Answer Keys 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/answer-key.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "BSSC Stenographer Advt. 07/25 — Key Highlights & Schedule"
     },
     {
@@ -453,82 +542,154 @@
       "text": "How to Download BSSC Advt. 07/25 Response Sheet & Raise Objection"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official BSSC Notice Board at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "bssc.bihar.gov.in",
-            "bold": true,
-            "href": "https://bssc.bihar.gov.in/"
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Click on the active link for "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "\"Objection Portal / Answer Key for Advt. No. 07/25 (Stenographer / Steno Typist Grade-III)\"",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Visit the official BSSC Notice Board at "
+              },
+              {
+                "text": "bssc.bihar.gov.in",
+                "bold": true,
+                "href": "https://bssc.bihar.gov.in/"
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Enter your "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Roll Number",
-            "bold": true
-          },
-          {
-            "text": " and "
-          },
-          {
-            "text": "Date of Birth (DDMMYYYY)",
-            "bold": true
-          },
-          {
-            "text": " to open your candidate dashboard."
+            "runs": [
+              {
+                "text": "Click on the active link for "
+              },
+              {
+                "text": "\"Objection Portal / Answer Key for Advt. No. 07/25 (Stenographer / Steno Typist Grade-III)\"",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Download your "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "Question Paper PDF, Recorded Response Sheet, and Provisional Answer Key",
-            "bold": true
-          },
-          {
-            "text": " immediately for future reference."
+            "runs": [
+              {
+                "text": "Enter your "
+              },
+              {
+                "text": "Roll Number",
+                "bold": true
+              },
+              {
+                "text": " and "
+              },
+              {
+                "text": "Date of Birth (DDMMYYYY)",
+                "bold": true
+              },
+              {
+                "text": " to open your candidate dashboard."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "To challenge any incorrect key, select the specific Question ID, upload clear documentary proof (NCERT/standard textbook reference), pay "
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": "₹50 per question",
-            "bold": true
+            "runs": [
+              {
+                "text": "Download your "
+              },
+              {
+                "text": "Question Paper PDF, Recorded Response Sheet, and Provisional Answer Key",
+                "bold": true
+              },
+              {
+                "text": " immediately for future reference."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
           },
           {
-            "text": " online, and submit before "
-          },
-          {
-            "text": "18 December 2026",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "To challenge any incorrect key, select the specific Question ID, upload clear documentary proof (NCERT/standard textbook reference), pay "
+              },
+              {
+                "text": "₹50 per question",
+                "bold": true
+              },
+              {
+                "text": " online, and submit before "
+              },
+              {
+                "text": "18 December 2026",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ]
       ]
@@ -643,95 +804,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "BSSC Official Notice Board & Objection Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bssc.bihar.gov.in/NoticeBoard.htm"
-              },
-              {
-                "text": " ⚠️ Open 14–18 Dec"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "BSSC Bihar Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bssc.bihar.gov.in/"
-              },
-              {
-                "text": " bssc.bihar.gov.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Bihar Special Updates (BPSC, BSSC, BSEB)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/bihar-updates.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Official Answer Keys 2026"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/answer-key.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -783,5 +855,5 @@
       ]
     }
   ],
-  "contentHash": "69f5261b08891934"
+  "contentHash": "1aaa9c7c281282ff"
 }

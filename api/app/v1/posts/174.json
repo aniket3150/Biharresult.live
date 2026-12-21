@@ -36,11 +36,11 @@
     "Admit Card"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "UPPSC PCS Prelims 2026 Exam Schedule",
     "How to Download UPPSC PCS Prelims Admit Card 2026",
     "Mandatory Exam Day Checklist",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -196,6 +196,74 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download UPPSC PCS Admit Card 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://uppsc.up.nic.in/"
+              },
+              {
+                "text": " Via OTR Number"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Admit Cards"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admit-card.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "UPPSC PCS Prelims 2026 Exam Schedule"
     },
     {
@@ -307,55 +375,116 @@
       "text": "How to Download UPPSC PCS Prelims Admit Card 2026"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official UPPSC portal at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "https://uppsc.up.nic.in/",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Under the "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "Candidate's Help Desk / Activity Dashboard",
-            "bold": true
-          },
-          {
-            "text": ", click on the link for "
-          },
-          {
-            "text": "\"Download Admit Card for Combined State / Upper Subordinate Services (PCS) (Pre.) Exam 2026\"",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Visit the official UPPSC portal at "
+              },
+              {
+                "text": "https://uppsc.up.nic.in/",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Enter your "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "OTR (One Time Registration) Number",
-            "bold": true
-          },
-          {
-            "text": ", Date of Birth, Gender, and Captcha verification code."
+            "runs": [
+              {
+                "text": "Under the "
+              },
+              {
+                "text": "Candidate's Help Desk / Activity Dashboard",
+                "bold": true
+              },
+              {
+                "text": ", click on the link for "
+              },
+              {
+                "text": "\"Download Admit Card for Combined State / Upper Subordinate Services (PCS) (Pre.) Exam 2026\"",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Submit to view your hall ticket, verify your exam center address and shift timings, and take at least two clean A4 printouts."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Enter your "
+              },
+              {
+                "text": "OTR (One Time Registration) Number",
+                "bold": true
+              },
+              {
+                "text": ", Date of Birth, Gender, and Captcha verification code."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Submit to view your hall ticket, verify your exam center address and shift timings, and take at least two clean A4 printouts."
+              }
+            ]
           }
         ]
       ]
@@ -480,74 +609,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Download UPPSC PCS Admit Card 2026"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://uppsc.up.nic.in/"
-              },
-              {
-                "text": " Via OTR Number"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Admit Cards"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/admit-card.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -599,5 +660,5 @@
       ]
     }
   ],
-  "contentHash": "1a30a913b30f1332"
+  "contentHash": "939f9ebb24b85db2"
 }

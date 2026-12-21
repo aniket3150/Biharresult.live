@@ -36,11 +36,11 @@
     "Admit Card"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "IBPS Clerk Mains 2026 Exam Pattern (परीक्षा पैटर्न)",
     "How to Download IBPS Clerk Mains Call Letter (कॉल लेटर कैसे डाउनलोड करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -240,6 +240,74 @@
           "text": " Mains परीक्षा का Admit Card जल्द ibps.in पर जारी होगा।"
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "IBPS Official Website (Call Letter)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.ibps.in/"
+              },
+              {
+                "text": " Exam: 27 Dec 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Admit Cards"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admit-card.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -445,54 +513,104 @@
       "text": "How to Download IBPS Clerk Mains Call Letter (कॉल लेटर कैसे डाउनलोड करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "आधिकारिक पोर्टल "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "https://www.ibps.in/",
-            "bold": true
-          },
-          {
-            "text": " पर जाएँ और "
-          },
-          {
-            "text": "CRP Clerical (CRP CSA-XVI)",
-            "bold": true
-          },
-          {
-            "text": " सेक्शन खोलें।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "\"Online Main Exam Call Letter for CRP-CSA-XVI\"",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": " लिंक पर क्लिक करें।"
+            "runs": [
+              {
+                "text": "आधिकारिक पोर्टल "
+              },
+              {
+                "text": "https://www.ibps.in/",
+                "bold": true
+              },
+              {
+                "text": " पर जाएँ और "
+              },
+              {
+                "text": "CRP Clerical (CRP CSA-XVI)",
+                "bold": true
+              },
+              {
+                "text": " सेक्शन खोलें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपना "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Registration No. / Roll No.",
-            "bold": true
+            "runs": [
+              {
+                "text": "\"Online Main Exam Call Letter for CRP-CSA-XVI\"",
+                "bold": true
+              },
+              {
+                "text": " लिंक पर क्लिक करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": " तथा "
-          },
-          {
-            "text": "Password / DOB (DD-MM-YY)",
-            "bold": true
-          },
-          {
-            "text": " दर्ज करके कॉल लेटर डाउनलोड व प्रिंट करें।"
+            "runs": [
+              {
+                "text": "अपना "
+              },
+              {
+                "text": "Registration No. / Roll No.",
+                "bold": true
+              },
+              {
+                "text": " तथा "
+              },
+              {
+                "text": "Password / DOB (DD-MM-YY)",
+                "bold": true
+              },
+              {
+                "text": " दर्ज करके कॉल लेटर डाउनलोड व प्रिंट करें।"
+              }
+            ]
           }
         ]
       ]
@@ -619,74 +737,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "IBPS Official Website (Call Letter)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.ibps.in/"
-              },
-              {
-                "text": " Exam: 27 Dec 2026"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Admit Cards"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/admit-card.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -738,5 +788,5 @@
       ]
     }
   ],
-  "contentHash": "7624d02d625fe4c2"
+  "contentHash": "e58954ba1166badf"
 }

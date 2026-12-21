@@ -36,11 +36,11 @@
     "Latest Jobs"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Vacancy Details (रिक्तियों का विवरण — कुल 324 पद)",
     "Eligibility Criteria (पात्रता मानदंड) & Selection Process (चयन प्रक्रिया)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -235,6 +235,92 @@
           "text": " के बीच होगा।"
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Apply Online (NATS Portal)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://nats.education.gov.in/student_login.php"
+              },
+              {
+                "text": " Last Date: 20 Dec"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Apply Online (NAPS Portal)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.apprenticeshipindia.gov.in/candidate-login"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Official Notification PDF (IOCL)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "IOCL Official Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://iocl.com/apprenticeships"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -614,92 +700,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Apply Online (NATS Portal)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://nats.education.gov.in/student_login.php"
-              },
-              {
-                "text": " Last Date: 20 Dec"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Apply Online (NAPS Portal)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.apprenticeshipindia.gov.in/candidate-login"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Official Notification PDF (IOCL)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "IOCL Official Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://iocl.com/apprenticeships"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -751,5 +751,5 @@
       ]
     }
   ],
-  "contentHash": "f3a46dff9f4ba0a8"
+  "contentHash": "013db37d36b22a1e"
 }

@@ -37,12 +37,12 @@
     "Admission"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Bihar D.El.Ed. 2027 Exam Pattern (CBT Mode)",
     "Minimum Qualifying Marks",
     "Subject-Wise Syllabus (Class 10 / Matric Standard)",
     "Documents Required for Bihar D.El.Ed. 2027 Form & Counselling",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -207,6 +207,92 @@
           "text": " अवश्य हल करें ताकि सरकारी DIET कॉलेज की सीट मिलने की संभावना बढ़े।"
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Bihar D.El.Ed. 2027–29 Online Form (Apply)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/admission/bihar-deled-joint-entrance-exam-2027-29-online-form.html"
+              },
+              {
+                "text": " Last Date: 10 Dec 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Official BSEB D.El.Ed. Registration Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://deledregistration.cbrt.co.in/"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Bihar Board Hub"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/bihar-board.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -681,92 +767,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Bihar D.El.Ed. 2027–29 Online Form (Apply)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/admission/bihar-deled-joint-entrance-exam-2027-29-online-form.html"
-              },
-              {
-                "text": " Last Date: 10 Dec 2026"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Official BSEB D.El.Ed. Registration Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://deledregistration.cbrt.co.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Bihar Board Hub"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/bihar-board.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -818,5 +818,5 @@
       ]
     }
   ],
-  "contentHash": "2b0898a200c37ab2"
+  "contentHash": "3ba980d0c20c057c"
 }

@@ -39,6 +39,7 @@
     "Interview Update"
   ],
   "sections": [
+    "Some Useful Important Links",
     "Important Highlights",
     "Important Dates",
     "Educational Qualification & Eligibility",
@@ -48,7 +49,6 @@
     "Update History & Lifecycle Timeline",
     "Frequently Asked Questions",
     "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
-    "Some Useful Important Links",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -163,6 +163,56 @@
           "bold": true
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Official Update / Apply Online"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.ibps.in/"
+              },
+              {
+                "text": " Interview Update"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -407,27 +457,88 @@
       "text": "How to Apply / Check Official Update"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official IBPS portal at https://www.ibps.in/."
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Download and read the official notification PDF for Interview Call Letter for CRP-PO/MTs-XVI carefully before applying."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Visit the official IBPS portal at https://www.ibps.in/."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Complete online registration using an active mobile number and email address."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Download and read the official notification PDF for Interview Call Letter for CRP-PO/MTs-XVI carefully before applying."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Fill in personal and educational details, upload required documents, pay the applicable fee, and save the confirmation printout."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Complete online registration using an active mobile number and email address."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Fill in personal and educational details, upload required documents, pay the applicable fee, and save the confirmation printout."
+              }
+            ]
           }
         ]
       ]
@@ -587,56 +698,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Official Update / Apply Online"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.ibps.in/"
-              },
-              {
-                "text": " Interview Update"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -684,5 +745,5 @@
       ]
     }
   ],
-  "contentHash": "33a4ba0b1aa7ea6c"
+  "contentHash": "ee1da39e3bbe5586"
 }

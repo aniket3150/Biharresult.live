@@ -36,12 +36,12 @@
     "bnmu.ac.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य झलकियाँ)",
     "BNMU Active Exam Forms & Admit Cards",
     "How to Submit BNMU Exam Form & Download Admit Card",
     "All Bihar Universities Direct Links (बिहार के सभी विश्वविद्यालय पोर्टल)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -220,6 +220,59 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "BNMU UMIS Student Portal (Form & Admit Card)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bnmuumis.in/"
+              },
+              {
+                "text": " bnmuumis.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BNMU Madhepura Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bnmu.ac.in/"
+              },
+              {
+                "text": " bnmu.ac.in"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Quick Highlights (मुख्य झलकियाँ)"
     },
     {
@@ -354,22 +407,72 @@
       "text": "How to Submit BNMU Exam Form & Download Admit Card"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "BNMU UMIS छात्र पोर्टल bnmuumis.in या मुख्य साइट bnmu.ac.in खोलें।"
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Student Login में अपना आईडी/पासवर्ड दर्ज करें।"
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "BNMU UMIS छात्र पोर्टल bnmuumis.in या मुख्य साइट bnmu.ac.in खोलें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Sem 3/5 परीक्षा फॉर्म भरें या जारी CBCS सेमेस्टर एडमिट कार्ड डाउनलोड करें।"
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Student Login में अपना आईडी/पासवर्ड दर्ज करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Sem 3/5 परीक्षा फॉर्म भरें या जारी CBCS सेमेस्टर एडमिट कार्ड डाउनलोड करें।"
+              }
+            ]
           }
         ]
       ]
@@ -460,59 +563,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "BNMU UMIS Student Portal (Form & Admit Card)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bnmuumis.in/"
-              },
-              {
-                "text": " bnmuumis.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "BNMU Madhepura Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bnmu.ac.in/"
-              },
-              {
-                "text": " bnmu.ac.in"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -564,5 +614,5 @@
       ]
     }
   ],
-  "contentHash": "05141854c224a7f0"
+  "contentHash": "c682be573fea0fca"
 }

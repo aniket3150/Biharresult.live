@@ -36,13 +36,13 @@
     "All India Exams"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Highlights (मुख्य जानकारी)",
     "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Eligibility & Key Requirements (पात्रता मानदंड)",
     "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -157,6 +157,92 @@
           "bold": true
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Result / Merit List"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf"
+              },
+              {
+                "text": " OFFICIAL Official Update"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Download Official Notification"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "OFFICIAL Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -343,27 +429,88 @@
       "text": "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official OFFICIAL website at https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf."
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Open the latest notices or recruitment/examination section for Results : Prosecution Officer (Preliminary) Competitive Examination. (Advt. No. 13/2026)."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Visit the official OFFICIAL website at https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Download the official PDF notification and carefully verify eligibility, dates, and fee instructions."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Open the latest notices or recruitment/examination section for Results : Prosecution Officer (Preliminary) Competitive Examination. (Advt. No. 13/2026)."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Complete the required online step using valid registration credentials and save a copy for future reference."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Download the official PDF notification and carefully verify eligibility, dates, and fee instructions."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Complete the required online step using valid registration credentials and save a copy for future reference."
+              }
+            ]
           }
         ]
       ]
@@ -503,92 +650,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Result / Merit List"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf"
-              },
-              {
-                "text": " OFFICIAL Official Update"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Download Official Notification"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "OFFICIAL Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -636,5 +697,5 @@
       ]
     }
   ],
-  "contentHash": "ac95c2d60d543e13"
+  "contentHash": "8449a69b6aa59ba9"
 }

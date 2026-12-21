@@ -39,13 +39,13 @@
     "Latest Jobs"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य जानकारी)",
     "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Vacancy Disciplines & Eligibility Overview",
     "How to Apply Online for NLC India Executive Recruitment 2026",
     "Update History & Lifecycle Timeline",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -244,6 +244,92 @@
     {
       "type": "badge",
       "text": "✅ Apply Online Live • Last Date 19 Dec 2026 (5 PM)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "NLC India Official Careers & Apply Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.nlcindia.in/new_website/careers/CAREER.htm"
+              },
+              {
+                "text": " Advt. 11/2026 — Till 19 Dec"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "NLC India Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.nlcindia.in/"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "NLC India Paramedical Staff Recruitment 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/jobs/nlc-india-paramedical-staff-recruitment-2026.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Central & State Govt Jobs"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-jobs.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -497,68 +583,140 @@
       "text": "How to Apply Online for NLC India Executive Recruitment 2026"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official NLC India Limited portal at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "nlcindia.in",
-            "bold": true,
-            "href": "https://www.nlcindia.in/"
-          },
-          {
-            "text": " and open the "
-          },
-          {
-            "text": "Careers → Current Openings",
-            "bold": true
-          },
-          {
-            "text": " section."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Download and carefully read the detailed "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "Advertisement No. 11/2026 PDF",
-            "bold": true
-          },
-          {
-            "text": " to confirm grade-wise qualification, experience, and application fee."
+            "runs": [
+              {
+                "text": "Visit the official NLC India Limited portal at "
+              },
+              {
+                "text": "nlcindia.in",
+                "bold": true,
+                "href": "https://www.nlcindia.in/"
+              },
+              {
+                "text": " and open the "
+              },
+              {
+                "text": "Careers → Current Openings",
+                "bold": true
+              },
+              {
+                "text": " section."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Complete online registration before "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "19 December 2026 (5:00 PM)",
-            "bold": true
-          },
-          {
-            "text": " using an active email ID and mobile number."
+            "runs": [
+              {
+                "text": "Download and carefully read the detailed "
+              },
+              {
+                "text": "Advertisement No. 11/2026 PDF",
+                "bold": true
+              },
+              {
+                "text": " to confirm grade-wise qualification, experience, and application fee."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Fill personal, academic, and work experience details accurately, upload required scanned certificates, and pay the applicable fee by "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "19 December 2026 (11:45 PM)",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Complete online registration before "
+              },
+              {
+                "text": "19 December 2026 (5:00 PM)",
+                "bold": true
+              },
+              {
+                "text": " using an active email ID and mobile number."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Submit the final application form (window open till 22 Dec 5:00 PM for registered & paid candidates) and save a printout for interview verification."
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Fill personal, academic, and work experience details accurately, upload required scanned certificates, and pay the applicable fee by "
+              },
+              {
+                "text": "19 December 2026 (11:45 PM)",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Submit the final application form (window open till 22 Dec 5:00 PM for registered & paid candidates) and save a printout for interview verification."
+              }
+            ]
           }
         ]
       ]
@@ -673,92 +831,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "NLC India Official Careers & Apply Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.nlcindia.in/new_website/careers/CAREER.htm"
-              },
-              {
-                "text": " Advt. 11/2026 — Till 19 Dec"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "NLC India Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.nlcindia.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "NLC India Paramedical Staff Recruitment 2026"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/jobs/nlc-india-paramedical-staff-recruitment-2026.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Central & State Govt Jobs"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-jobs.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -810,5 +882,5 @@
       ]
     }
   ],
-  "contentHash": "9e3a5fbf79cf87a3"
+  "contentHash": "a4820326664ff70b"
 }

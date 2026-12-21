@@ -38,13 +38,13 @@
     "Admission"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य झलकियाँ)",
     "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Application Fee (आवेदन शुल्क)",
     "Eligibility Criteria & Age Limit (पात्रता मानदंड व आयु सीमा)",
     "How to Apply Online for Bihar D.El.Ed. 2027–29",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -204,6 +204,92 @@
     {
       "type": "badge",
       "text": "⚠️ LAST DATE TODAY: 10 DEC 2026"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Apply Online (BSEB D.El.Ed. 2027–29)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://deledregistration.cbrt.co.in/"
+              },
+              {
+                "text": " Last Date: 10 Dec 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BSEB Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharboardonline.com/"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Bihar Board Hub"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/bihar-board.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -503,46 +589,118 @@
       "text": "How to Apply Online for Bihar D.El.Ed. 2027–29"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official BSEB D.El.Ed. registration portal at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "https://deledregistration.cbrt.co.in/",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Complete "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "New Registration",
-            "bold": true
+            "runs": [
+              {
+                "text": "Visit the official BSEB D.El.Ed. registration portal at "
+              },
+              {
+                "text": "https://deledregistration.cbrt.co.in/",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": " using your active mobile number, email ID, and basic personal details."
+            "runs": [
+              {
+                "text": "Complete "
+              },
+              {
+                "text": "New Registration",
+                "bold": true
+              },
+              {
+                "text": " using your active mobile number, email ID, and basic personal details."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Log in with your credentials and fill out the application form with accurate Class 10/12 details and category information."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Log in with your credentials and fill out the application form with accurate Class 10/12 details and category information."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Upload scanned copies of your recent passport photograph, signature, and required certificates in the prescribed format."
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Upload scanned copies of your recent passport photograph, signature, and required certificates in the prescribed format."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Pay the application fee (₹960 or ₹760 as applicable) online and download the confirmation receipt for future reference."
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Pay the application fee (₹960 or ₹760 as applicable) online and download the confirmation receipt for future reference."
+              }
+            ]
           }
         ]
       ]
@@ -635,92 +793,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Apply Online (BSEB D.El.Ed. 2027–29)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://deledregistration.cbrt.co.in/"
-              },
-              {
-                "text": " Last Date: 10 Dec 2026"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "BSEB Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharboardonline.com/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Bihar Board Hub"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/bihar-board.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -772,5 +844,5 @@
       ]
     }
   ],
-  "contentHash": "aae0747ca329eddd"
+  "contentHash": "5fbf5304177a793e"
 }

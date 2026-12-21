@@ -350,43 +350,104 @@
       ]
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Verify Admit Card Entries Early:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": " Check Candidate Name, Roll Number, Exam Date, Reporting Time, Gate Closing Time, and full Exam Centre Address at least 2–3 days before the exam."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Mandatory Documents at Gate:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": " Carry a clear printout of the official Admit Card along with one original valid government photo ID (Aadhaar Card, PAN Card, Passport, or Voter ID) and 2 recent passport-size photographs matching the application form."
+            "runs": [
+              {
+                "text": "Verify Admit Card Entries Early:",
+                "bold": true
+              },
+              {
+                "text": " Check Candidate Name, Roll Number, Exam Date, Reporting Time, Gate Closing Time, and full Exam Centre Address at least 2–3 days before the exam."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Reporting & Biometric Verification:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": " Reach the exam venue well before the reporting time mentioned on the call letter to complete frisking, biometric attendance, and seat verification smoothly."
+            "runs": [
+              {
+                "text": "Mandatory Documents at Gate:",
+                "bold": true
+              },
+              {
+                "text": " Carry a clear printout of the official Admit Card along with one original valid government photo ID (Aadhaar Card, PAN Card, Passport, or Voter ID) and 2 recent passport-size photographs matching the application form."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Prohibited Items:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": " Do not carry mobile phones, smartwatches, Bluetooth devices, calculators, or loose notes inside the examination hall unless explicitly permitted on the official admit card instructions."
+            "runs": [
+              {
+                "text": "Reporting & Biometric Verification:",
+                "bold": true
+              },
+              {
+                "text": " Reach the exam venue well before the reporting time mentioned on the call letter to complete frisking, biometric attendance, and seat verification smoothly."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Prohibited Items:",
+                "bold": true
+              },
+              {
+                "text": " Do not carry mobile phones, smartwatches, Bluetooth devices, calculators, or loose notes inside the examination hall unless explicitly permitted on the official admit card instructions."
+              }
+            ]
           }
         ]
       ]
@@ -499,5 +560,5 @@
       ]
     }
   ],
-  "contentHash": "87032295ce16287d"
+  "contentHash": "869d15f8be90f203"
 }

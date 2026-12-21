@@ -36,11 +36,11 @@
     "Answer Key"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "BSF Constable Tradesman 2026 Key Overview",
     "How to Download BSF Tradesman Answer Key 2026 (डाउनलोड कैसे करें)",
     "Score Verification & Next-Stage Document Checklist",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -215,6 +215,74 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "BSF Recruitment Portal (Answer Key Login)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://rectt.bsf.gov.in/"
+              },
+              {
+                "text": " 2 Dec CBT"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Answer Keys"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/answer-key.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "BSF Constable Tradesman 2026 Key Overview"
     },
     {
@@ -330,64 +398,136 @@
       "text": "How to Download BSF Tradesman Answer Key 2026 (डाउनलोड कैसे करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "BSF के आधिकारिक भर्ती पोर्टल "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "https://rectt.bsf.gov.in/",
-            "bold": true
-          },
-          {
-            "text": " पर जाएँ।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Candidate Login / Download Answer Key for BSF Constable Tradesman 2026",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": " लिंक खोलें।"
+            "runs": [
+              {
+                "text": "BSF के आधिकारिक भर्ती पोर्टल "
+              },
+              {
+                "text": "https://rectt.bsf.gov.in/",
+                "bold": true
+              },
+              {
+                "text": " पर जाएँ।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपना "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Roll Number / User ID",
-            "bold": true
-          },
-          {
-            "text": " तथा "
-          },
-          {
-            "text": "Password / Date of Birth",
-            "bold": true
-          },
-          {
-            "text": " दर्ज करके लॉगिन करें।"
+            "runs": [
+              {
+                "text": "Candidate Login / Download Answer Key for BSF Constable Tradesman 2026",
+                "bold": true
+              },
+              {
+                "text": " लिंक खोलें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "डैशबोर्ड से अपनी "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "Response Sheet व Provisional Answer Key PDF",
-            "bold": true
-          },
-          {
-            "text": " डाउनलोड कर अनुमानित स्कोर की गणना करें।"
+            "runs": [
+              {
+                "text": "अपना "
+              },
+              {
+                "text": "Roll Number / User ID",
+                "bold": true
+              },
+              {
+                "text": " तथा "
+              },
+              {
+                "text": "Password / Date of Birth",
+                "bold": true
+              },
+              {
+                "text": " दर्ज करके लॉगिन करें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "भविष्य में रिजल्ट व कट-ऑफ मिलान के लिए अपनी रिस्पॉन्स शीट की पीडीएफ सुरक्षित रखें।"
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "डैशबोर्ड से अपनी "
+              },
+              {
+                "text": "Response Sheet व Provisional Answer Key PDF",
+                "bold": true
+              },
+              {
+                "text": " डाउनलोड कर अनुमानित स्कोर की गणना करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "भविष्य में रिजल्ट व कट-ऑफ मिलान के लिए अपनी रिस्पॉन्स शीट की पीडीएफ सुरक्षित रखें।"
+              }
+            ]
           }
         ]
       ]
@@ -492,74 +632,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "BSF Recruitment Portal (Answer Key Login)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://rectt.bsf.gov.in/"
-              },
-              {
-                "text": " 2 Dec CBT"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Answer Keys"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/answer-key.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -611,5 +683,5 @@
       ]
     }
   ],
-  "contentHash": "1444c8e7c3880760"
+  "contentHash": "b489c6602743d09e"
 }

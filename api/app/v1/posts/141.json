@@ -35,13 +35,13 @@
     "eshram.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Highlights (मुख्य जानकारी)",
     "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Eligibility & Key Requirements (पात्रता मानदंड)",
     "Selection Process (चयन प्रक्रिया)",
     "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -165,6 +165,74 @@
           "bold": true
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Apply Online / Official Form"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://eshram.gov.in/"
+              },
+              {
+                "text": " Housing & Worker Welfare"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Download Official Notification"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://pmaymis.gov.in/"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -358,17 +426,56 @@
       "text": "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "For e-Shram Card: Visit https://eshram.gov.in/, click 'Register on eShram', authenticate with Aadhaar OTP, fill occupation & bank details, and download your 12-digit UAN Card."
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "For PM Awas Yojana (Urban): Visit https://pmaymis.gov.in/, check PMAY-U 2.0 eligibility, submit online application, and track beneficiary status using your Assessment/Application ID."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "For e-Shram Card: Visit https://eshram.gov.in/, click 'Register on eShram', authenticate with Aadhaar OTP, fill occupation & bank details, and download your 12-digit UAN Card."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "For PM Awas Yojana (Urban): Visit https://pmaymis.gov.in/, check PMAY-U 2.0 eligibility, submit online application, and track beneficiary status using your Assessment/Application ID."
+              }
+            ]
           }
         ]
       ]
@@ -403,74 +510,6 @@
           "text": "Check your official PMAY-U application status directly on https://pmaymis.gov.in/."
         }
       ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Apply Online / Official Form"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://eshram.gov.in/"
-              },
-              {
-                "text": " Housing & Worker Welfare"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Download Official Notification"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://pmaymis.gov.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
     },
     {
       "type": "heading",
@@ -526,5 +565,5 @@
       ]
     }
   ],
-  "contentHash": "0b3aa4f3cbff8a53"
+  "contentHash": "cae760d0d31425f2"
 }

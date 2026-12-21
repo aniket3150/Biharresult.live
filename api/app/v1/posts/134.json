@@ -37,6 +37,7 @@
     "medhasoft.bihar.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Highlights (मुख्य जानकारी)",
     "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Vacancy Details (रिक्तियों का विवरण)",
@@ -44,7 +45,6 @@
     "Selection Process (चयन प्रक्रिया)",
     "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -159,6 +159,56 @@
           "bold": true
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Apply Online / Official Form"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://medhasoft.bihar.gov.in/"
+              },
+              {
+                "text": " ₹10k / ₹25k / ₹50k Incentive"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -450,46 +500,118 @@
       "text": "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "सबसे पहले "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "MedhaSoft",
-            "bold": true
-          },
-          {
-            "text": " के आधिकारिक पोर्टल "
-          },
-          {
-            "text": "https://medhasoft.bihar.gov.in/",
-            "bold": true
-          },
-          {
-            "text": " पर जाएँ।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Select your specific scheme link (Matric, Inter, or Graduation Kanya Utthan)."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "सबसे पहले "
+              },
+              {
+                "text": "MedhaSoft",
+                "bold": true
+              },
+              {
+                "text": " के आधिकारिक पोर्टल "
+              },
+              {
+                "text": "https://medhasoft.bihar.gov.in/",
+                "bold": true
+              },
+              {
+                "text": " पर जाएँ।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "First verify your name in the 'Check Your Name in the List' section using Registration Number."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Select your specific scheme link (Matric, Inter, or Graduation Kanya Utthan)."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Complete Student Registration with Aadhaar, marksheet details, mobile OTP, and bank details."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "First verify your name in the 'Check Your Name in the List' section using Registration Number."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "After departmental verification sends your User ID & Password via SMS, log in and finalize the application."
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Complete Student Registration with Aadhaar, marksheet details, mobile OTP, and bank details."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "After departmental verification sends your User ID & Password via SMS, log in and finalize the application."
+              }
+            ]
           }
         ]
       ]
@@ -537,56 +659,6 @@
           "text": "No, registration on medhasoft.bihar.gov.in is completely free."
         }
       ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Apply Online / Official Form"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://medhasoft.bihar.gov.in/"
-              },
-              {
-                "text": " ₹10k / ₹25k / ₹50k Incentive"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
     },
     {
       "type": "heading",
@@ -642,5 +714,5 @@
       ]
     }
   ],
-  "contentHash": "506dd700f5102a60"
+  "contentHash": "f4050ffd67fa3724"
 }

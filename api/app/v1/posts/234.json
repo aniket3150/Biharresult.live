@@ -35,13 +35,13 @@
     "tmbuniv.ac.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य झलकियाँ)",
     "TMBU Bhagalpur Key Portals & Updates",
     "How to Check TMBU Result & Merit List",
     "All Bihar Universities Direct Links (बिहार के सभी विश्वविद्यालय पोर्टल)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -197,6 +197,59 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "TMBU Official Results Page"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.tmbuniv.ac.in/page/51-result"
+              },
+              {
+                "text": " tmbuniv.ac.in/page/51-result"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "TMBU Main Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.tmbuniv.ac.in/"
+              },
+              {
+                "text": " tmbuniv.ac.in"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Quick Highlights (मुख्य झलकियाँ)"
     },
     {
@@ -314,22 +367,72 @@
       "text": "How to Check TMBU Result & Merit List"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "www.tmbuniv.ac.in या सीधे रिजल्ट पेज www.tmbuniv.ac.in/page/51-result पर जाएं।"
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "अपना सत्र, कॉलेज और परीक्षा का चयन कर Roll Number डालें।"
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "www.tmbuniv.ac.in या सीधे रिजल्ट पेज www.tmbuniv.ac.in/page/51-result पर जाएं।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "प्रोविजनल रिजल्ट या BLIS / M.Ed मेरिट लिस्ट PDF डाउनलोड करें।"
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "अपना सत्र, कॉलेज और परीक्षा का चयन कर Roll Number डालें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "प्रोविजनल रिजल्ट या BLIS / M.Ed मेरिट लिस्ट PDF डाउनलोड करें।"
+              }
+            ]
           }
         ]
       ]
@@ -480,59 +583,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "TMBU Official Results Page"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.tmbuniv.ac.in/page/51-result"
-              },
-              {
-                "text": " tmbuniv.ac.in/page/51-result"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "TMBU Main Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.tmbuniv.ac.in/"
-              },
-              {
-                "text": " tmbuniv.ac.in"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -584,5 +634,5 @@
       ]
     }
   ],
-  "contentHash": "457d22ebf6b885c0"
+  "contentHash": "9271c86d841fea7a"
 }

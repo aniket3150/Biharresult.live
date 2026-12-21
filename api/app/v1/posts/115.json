@@ -381,43 +381,93 @@
       "text": "How to Download Official UPSC Calendar PDF"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official UPSC portal at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "upsc.gov.in",
-            "href": "https://www.upsc.gov.in/"
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Open "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "Examinations → Examination Calendar",
-            "bold": true
-          },
-          {
-            "text": " from the main menu."
+            "runs": [
+              {
+                "text": "Visit the official UPSC portal at "
+              },
+              {
+                "text": "upsc.gov.in",
+                "href": "https://www.upsc.gov.in/"
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Select "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Annual Calendar 2027",
-            "bold": true
+            "runs": [
+              {
+                "text": "Open "
+              },
+              {
+                "text": "Examinations → Examination Calendar",
+                "bold": true
+              },
+              {
+                "text": " from the main menu."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": " to download the official PDF."
+            "runs": [
+              {
+                "text": "Select "
+              },
+              {
+                "text": "Annual Calendar 2027",
+                "bold": true
+              },
+              {
+                "text": " to download the official PDF."
+              }
+            ]
           }
         ]
       ]
@@ -599,5 +649,5 @@
       ]
     }
   ],
-  "contentHash": "3ae238928da8dbd5"
+  "contentHash": "805edb378cd20102"
 }

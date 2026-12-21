@@ -36,12 +36,12 @@
     "PPU Semester 2 Exam Date 2026"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य झलकियाँ)",
     "PPU Official Services & Downloads",
     "How to Download PPU Admit Card (या Form Number खोजें)",
     "All Bihar Universities Direct Links (बिहार के सभी विश्वविद्यालय पोर्टल)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -208,6 +208,59 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "PPU Student Exam & Admit Card Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ppuponline.in/"
+              },
+              {
+                "text": " ppuponline.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "PPU Examination Notice Board"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ppup.ac.in/examination-notice"
+              },
+              {
+                "text": " ppup.ac.in"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Quick Highlights (मुख्य झलकियाँ)"
     },
     {
@@ -342,22 +395,72 @@
       "text": "How to Download PPU Admit Card (या Form Number खोजें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "छात्र सेवा पोर्टल ppuponline.in पर जाएं।"
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "UG Regular Admit Card लिंक (Sem 3/Sem 5/Sem 2) पर क्लिक करें।"
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "छात्र सेवा पोर्टल ppuponline.in पर जाएं।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Exam Form Number और DOB डालकर हॉल टिकट डाउनलोड करें (भूलने पर Find your form number टूल इस्तेमाल करें)।"
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "UG Regular Admit Card लिंक (Sem 3/Sem 5/Sem 2) पर क्लिक करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Exam Form Number और DOB डालकर हॉल टिकट डाउनलोड करें (भूलने पर Find your form number टूल इस्तेमाल करें)।"
+              }
+            ]
           }
         ]
       ]
@@ -461,59 +564,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "PPU Student Exam & Admit Card Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ppuponline.in/"
-              },
-              {
-                "text": " ppuponline.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "PPU Examination Notice Board"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ppup.ac.in/examination-notice"
-              },
-              {
-                "text": " ppup.ac.in"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -565,5 +615,5 @@
       ]
     }
   ],
-  "contentHash": "1b403369d399f9c9"
+  "contentHash": "55798531fe993d4b"
 }

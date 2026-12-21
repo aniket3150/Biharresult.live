@@ -38,6 +38,7 @@
     "bpsc.bihar.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "BPSC TRE 4.0 Latest Status & Vacancy Overview (मुख्य विवरण)",
     "Level-Wise Vacancy Breakdown (कुल 33,320 पदों का विवरण)",
     "BPSC TRE 4.0 Exam Pattern & Syllabus (150 प्रश्न — नो निगेटिव मार्किंग)",
@@ -45,7 +46,6 @@
     "How to Download BPSC TRE 4.0 e-Admit Card (एडमिट कार्ड डाउनलोड प्रक्रिया)",
     "Related Bihar Teacher & Board Guides (महत्वपूर्ण गाइड्स)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -242,6 +242,80 @@
           "text": " भी अवश्य देखें।"
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "BPSC Official Website (Exam Notice & Calendar)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bpsc.bihar.gov.in/"
+              },
+              {
+                "text": " bpsc.bihar.gov.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BPSC Online Candidate Dashboard (Admit Card Login)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://onlinebpsc.bihar.gov.in/"
+              },
+              {
+                "text": " onlinebpsc.bihar.gov.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Bihar STET 2026 Answer Key & Passing Marks"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html"
+              },
+              {
+                "text": " Last Date 12 Dec"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -872,48 +946,109 @@
       "text": "How to Download BPSC TRE 4.0 e-Admit Card (एडमिट कार्ड डाउनलोड प्रक्रिया)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "परीक्षा तिथि घोषित होने के बाद https://onlinebpsc.bihar.gov.in/ पर अपने "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "Username और Password",
-            "bold": true
-          },
-          {
-            "text": " से लॉगिन करें।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "डैशबोर्ड पर "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "25 KB से कम",
-            "bold": true
-          },
-          {
-            "text": " पासपोर्ट साइज फोटो अपलोड करें (BPSC TRE नियम के अनुसार फोटो अपलोड के बाद ही e-Admit Card डाउनलोड होता है)।"
+            "runs": [
+              {
+                "text": "परीक्षा तिथि घोषित होने के बाद https://onlinebpsc.bihar.gov.in/ पर अपने "
+              },
+              {
+                "text": "Username और Password",
+                "bold": true
+              },
+              {
+                "text": " से लॉगिन करें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपना परीक्षा जिला व सेंटर कोड डाउनलोड करें; विस्तृत केंद्र का नाम परीक्षा से 2–3 दिन पहले डैशबोर्ड पर जारी होता है।"
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "डैशबोर्ड पर "
+              },
+              {
+                "text": "25 KB से कम",
+                "bold": true
+              },
+              {
+                "text": " पासपोर्ट साइज फोटो अपलोड करें (BPSC TRE नियम के अनुसार फोटो अपलोड के बाद ही e-Admit Card डाउनलोड होता है)।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "परीक्षा केंद्र पर "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "e-Admit Card की 2 प्रतियाँ",
-            "bold": true
+            "runs": [
+              {
+                "text": "अपना परीक्षा जिला व सेंटर कोड डाउनलोड करें; विस्तृत केंद्र का नाम परीक्षा से 2–3 दिन पहले डैशबोर्ड पर जारी होता है।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": " और मूल आधार कार्ड (Aadhaar / Photo ID) साथ ले जाएँ।"
+            "runs": [
+              {
+                "text": "परीक्षा केंद्र पर "
+              },
+              {
+                "text": "e-Admit Card की 2 प्रतियाँ",
+                "bold": true
+              },
+              {
+                "text": " और मूल आधार कार्ड (Aadhaar / Photo ID) साथ ले जाएँ।"
+              }
+            ]
           }
         ]
       ]
@@ -1025,80 +1160,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "BPSC Official Website (Exam Notice & Calendar)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bpsc.bihar.gov.in/"
-              },
-              {
-                "text": " bpsc.bihar.gov.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "BPSC Online Candidate Dashboard (Admit Card Login)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://onlinebpsc.bihar.gov.in/"
-              },
-              {
-                "text": " onlinebpsc.bihar.gov.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Bihar STET 2026 Answer Key & Passing Marks"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html"
-              },
-              {
-                "text": " Last Date 12 Dec"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -1150,5 +1211,5 @@
       ]
     }
   ],
-  "contentHash": "2f8dc03e8564c511"
+  "contentHash": "e3f7c154d76f6e05"
 }

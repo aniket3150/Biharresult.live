@@ -37,6 +37,7 @@
     "SC ST BC EBC Bihar Scholarship"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Highlights (मुख्य जानकारी)",
     "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Application Fee (आवेदन शुल्क)",
@@ -44,7 +45,6 @@
     "Selection Process (चयन प्रक्रिया)",
     "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -159,6 +159,56 @@
           "bold": true
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Apply Online / Official Form"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://pmsonline.bihar.gov.in/"
+              },
+              {
+                "text": " Bihar SC/ST/BC/EBC"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -433,46 +483,118 @@
       "text": "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "सबसे पहले "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "Bihar PMS",
-            "bold": true
-          },
-          {
-            "text": " के आधिकारिक पोर्टल "
-          },
-          {
-            "text": "https://pmsonline.bihar.gov.in/",
-            "bold": true
-          },
-          {
-            "text": " पर जाएँ।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Choose your respective category link (SC & ST or BC & EBC Student Registration)."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "सबसे पहले "
+              },
+              {
+                "text": "Bihar PMS",
+                "bold": true
+              },
+              {
+                "text": " के आधिकारिक पोर्टल "
+              },
+              {
+                "text": "https://pmsonline.bihar.gov.in/",
+                "bold": true
+              },
+              {
+                "text": " पर जाएँ।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Complete new student registration using Aadhaar, mobile OTP, and email verification."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Choose your respective category link (SC & ST or BC & EBC Student Registration)."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Log in after receiving User ID and Password, enter academic details, and upload Bonafide, Fee Receipt, Caste, Income, and Domicile certificates."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Complete new student registration using Aadhaar, mobile OTP, and email verification."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Review every detail carefully, finalize the scholarship application, and download the confirmation receipt."
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Log in after receiving User ID and Password, enter academic details, and upload Bonafide, Fee Receipt, Caste, Income, and Domicile certificates."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Review every detail carefully, finalize the scholarship application, and download the confirmation receipt."
+              }
+            ]
           }
         ]
       ]
@@ -520,56 +642,6 @@
           "text": "Yes, a signed and stamped Bonafide Student Certificate and Fee Receipt from your current school/college are mandatory for verification."
         }
       ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Apply Online / Official Form"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://pmsonline.bihar.gov.in/"
-              },
-              {
-                "text": " Bihar SC/ST/BC/EBC"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
     },
     {
       "type": "heading",
@@ -625,5 +697,5 @@
       ]
     }
   ],
-  "contentHash": "b8b4f6402edc1651"
+  "contentHash": "1c17858359f6610c"
 }

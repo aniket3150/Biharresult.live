@@ -63,15 +63,15 @@
       "type": "internal"
     },
     {
-      "label": "Bihar Board 10th & 12th Timetable 2027",
-      "url": "https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html",
-      "type": "internal"
-    },
-    {
       "label": "CBSE Official Portal (cbse.gov.in)",
       "url": "https://www.cbse.gov.in/",
       "type": "official",
       "host": "www.cbse.gov.in"
+    },
+    {
+      "label": "Bihar Board 10th & 12th Timetable 2027",
+      "url": "https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html",
+      "type": "internal"
     },
     {
       "label": "CBSE Official Results Portal (results.cbse.nic.in)",
@@ -437,55 +437,116 @@
       "text": "How to Download Subject-Wise CBSE Date Sheet 2027 PDF"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official CBSE website at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "cbse.gov.in",
-            "href": "https://www.cbse.gov.in/"
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Select "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "Main Website",
-            "bold": true
-          },
-          {
-            "text": " and go to the "
-          },
-          {
-            "text": "Latest @ CBSE",
-            "bold": true
-          },
-          {
-            "text": " section."
+            "runs": [
+              {
+                "text": "Visit the official CBSE website at "
+              },
+              {
+                "text": "cbse.gov.in",
+                "href": "https://www.cbse.gov.in/"
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Click on the "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Date Sheet for Class X / XII Board Examinations 2027",
-            "bold": true
-          },
-          {
-            "text": " PDF link and save it for reference."
+            "runs": [
+              {
+                "text": "Select "
+              },
+              {
+                "text": "Main Website",
+                "bold": true
+              },
+              {
+                "text": " and go to the "
+              },
+              {
+                "text": "Latest @ CBSE",
+                "bold": true
+              },
+              {
+                "text": " section."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Cross-check your exact subject codes with your CBSE Registration / List of Candidates (LOC) slip and practice official Sample Question Papers from cbseacademic.nic.in."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Click on the "
+              },
+              {
+                "text": "Date Sheet for Class X / XII Board Examinations 2027",
+                "bold": true
+              },
+              {
+                "text": " PDF link and save it for reference."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Cross-check your exact subject codes with your CBSE Registration / List of Candidates (LOC) slip and practice official Sample Question Papers from cbseacademic.nic.in."
+              }
+            ]
           }
         ]
       ]
@@ -594,5 +655,5 @@
       ]
     }
   ],
-  "contentHash": "f0d895f6a710b063"
+  "contentHash": "63f4d1a99c410546"
 }

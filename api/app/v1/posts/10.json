@@ -38,12 +38,12 @@
     "bsebstet.org"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Bihar STET 2026 Complete Exam, Admit Card, Answer Key & Result Timeline",
     "Category-Wise Qualifying Marks & Normalization (उत्तीर्णांक — 150 अंकों में से)",
     "How to Check Bihar STET 2026 Scorecard (रिजल्ट कैसे चेक करें)",
     "Related High-Demand Bihar & Teaching Exam Guides",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -252,6 +252,101 @@
           "text": ")"
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "BSEB Bihar STET Official Portal (Result / Scorecard)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bsebstet.org/"
+              },
+              {
+                "text": " bsebstet.org"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Bihar STET 2026 Answer Key & Objection Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://stetqrs.cbrt.co.in/"
+              },
+              {
+                "text": " Objection Closed (12 Dec 2026)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CTET December 2026 Answer Key & Result Guide"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
+              },
+              {
+                "text": " Exam Concluded 12–13 Dec"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check BPSC TRE 4.0 Exam Date 2027 & Syllabus"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html"
+              },
+              {
+                "text": " 33,320 Posts"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -576,55 +671,116 @@
       "text": "How to Check Bihar STET 2026 Scorecard (रिजल्ट कैसे चेक करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "रिजल्ट घोषित होने पर आधिकारिक वेबसाइट https://bsebstet.org/ पर जाएँ।"
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "होमपेज पर "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "“Click Here to View / Download Bihar STET 2026 Result / Scorecard”",
-            "bold": true
-          },
-          {
-            "text": " लिंक पर क्लिक करें।"
+            "runs": [
+              {
+                "text": "रिजल्ट घोषित होने पर आधिकारिक वेबसाइट https://bsebstet.org/ पर जाएँ।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपना "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Application Number",
-            "bold": true
-          },
-          {
-            "text": " तथा "
-          },
-          {
-            "text": "Date of Birth (DDMMYYYY)",
-            "bold": true
-          },
-          {
-            "text": " दर्ज कर लॉगिन करें।"
+            "runs": [
+              {
+                "text": "होमपेज पर "
+              },
+              {
+                "text": "“Click Here to View / Download Bihar STET 2026 Result / Scorecard”",
+                "bold": true
+              },
+              {
+                "text": " लिंक पर क्लिक करें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपना स्कोरकार्ड (Raw Score, Normalized Score एवं Qualified Status) डाउनलोड करके प्रिंट सुरक्षित रखें — यही दस्तावेज "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "BPSC TRE 4.0",
-            "bold": true
+            "runs": [
+              {
+                "text": "अपना "
+              },
+              {
+                "text": "Application Number",
+                "bold": true
+              },
+              {
+                "text": " तथा "
+              },
+              {
+                "text": "Date of Birth (DDMMYYYY)",
+                "bold": true
+              },
+              {
+                "text": " दर्ज कर लॉगिन करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": " व आगामी शिक्षक भर्तियों में काम आएगा।"
+            "runs": [
+              {
+                "text": "अपना स्कोरकार्ड (Raw Score, Normalized Score एवं Qualified Status) डाउनलोड करके प्रिंट सुरक्षित रखें — यही दस्तावेज "
+              },
+              {
+                "text": "BPSC TRE 4.0",
+                "bold": true
+              },
+              {
+                "text": " व आगामी शिक्षक भर्तियों में काम आएगा।"
+              }
+            ]
           }
         ]
       ]
@@ -764,101 +920,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "BSEB Bihar STET Official Portal (Result / Scorecard)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bsebstet.org/"
-              },
-              {
-                "text": " bsebstet.org"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Bihar STET 2026 Answer Key & Objection Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://stetqrs.cbrt.co.in/"
-              },
-              {
-                "text": " Objection Closed (12 Dec 2026)"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "CTET December 2026 Answer Key & Result Guide"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
-              },
-              {
-                "text": " Exam Concluded 12–13 Dec"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check BPSC TRE 4.0 Exam Date 2027 & Syllabus"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html"
-              },
-              {
-                "text": " 33,320 Posts"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -910,5 +971,5 @@
       ]
     }
   ],
-  "contentHash": "3c691620aad4c97d"
+  "contentHash": "101936f89e138dd0"
 }

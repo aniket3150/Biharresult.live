@@ -37,11 +37,11 @@
     "Bihar Result"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Bihar Board 2027 Quick Exam Calendar & Pattern (परीक्षा पैटर्न व मुख्य तिथियाँ)",
     "How to Download BSEB 10th & 12th Model Paper 2027 PDF (मॉडल पेपर कैसे डाउनलोड करें)",
     "Bihar Board Dummy Admit Card Correction Kaise Kare? (डमी एडमिट कार्ड सुधार प्रक्रिया)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -266,6 +266,92 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Bihar Board 2027 2nd Dummy Admit Card"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-2nd-dummy-admit-card-2027.html"
+              },
+              {
+                "text": " Check & Verify"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BSEB Official Portal (Model Papers)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharboardonline.bihar.gov.in/"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Bihar Board Dedicated Hub"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/bihar-board.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Bihar Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Bihar Board 2027 Quick Exam Calendar & Pattern (परीक्षा पैटर्न व मुख्य तिथियाँ)"
     },
     {
@@ -469,59 +555,120 @@
       "text": "How to Download BSEB 10th & 12th Model Paper 2027 PDF (मॉडल पेपर कैसे डाउनलोड करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "सबसे पहले बिहार बोर्ड की आधिकारिक वेबसाइट "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "https://biharboardonline.bihar.gov.in/",
-            "bold": true
-          },
-          {
-            "text": " (या मैट्रिक के लिए "
-          },
-          {
-            "text": "secondary.biharboardonline.com",
-            "bold": true
-          },
-          {
-            "text": ") पर जाएँ।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "होमपेज पर "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "Model Papers / Latest Circulars",
-            "bold": true
-          },
-          {
-            "text": " सेक्शन में जाएँ।"
+            "runs": [
+              {
+                "text": "सबसे पहले बिहार बोर्ड की आधिकारिक वेबसाइट "
+              },
+              {
+                "text": "https://biharboardonline.bihar.gov.in/",
+                "bold": true
+              },
+              {
+                "text": " (या मैट्रिक के लिए "
+              },
+              {
+                "text": "secondary.biharboardonline.com",
+                "bold": true
+              },
+              {
+                "text": ") पर जाएँ।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Matric (Class 10) Model Set",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": " या "
-          },
-          {
-            "text": "Inter (Class 12) Model Set",
-            "bold": true
-          },
-          {
-            "text": " (Science, Arts या Commerce) चुनें।"
+            "runs": [
+              {
+                "text": "होमपेज पर "
+              },
+              {
+                "text": "Model Papers / Latest Circulars",
+                "bold": true
+              },
+              {
+                "text": " सेक्शन में जाएँ।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपने विषय (हिन्दी, अंग्रेज़ी, गणित, विज्ञान, भौतिकी, रसायन विज्ञान आदि) पर क्लिक करके आधिकारिक PDF डाउनलोड करें और 3 घंटे 15 मिनट के टाइमर के साथ अभ्यास करें।"
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Matric (Class 10) Model Set",
+                "bold": true
+              },
+              {
+                "text": " या "
+              },
+              {
+                "text": "Inter (Class 12) Model Set",
+                "bold": true
+              },
+              {
+                "text": " (Science, Arts या Commerce) चुनें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "अपने विषय (हिन्दी, अंग्रेज़ी, गणित, विज्ञान, भौतिकी, रसायन विज्ञान आदि) पर क्लिक करके आधिकारिक PDF डाउनलोड करें और 3 घंटे 15 मिनट के टाइमर के साथ अभ्यास करें।"
+              }
+            ]
           }
         ]
       ]
@@ -623,92 +770,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Bihar Board 2027 2nd Dummy Admit Card"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-2nd-dummy-admit-card-2027.html"
-              },
-              {
-                "text": " Check & Verify"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "BSEB Official Portal (Model Papers)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharboardonline.bihar.gov.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Bihar Board Dedicated Hub"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/bihar-board.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Bihar Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -760,5 +821,5 @@
       ]
     }
   ],
-  "contentHash": "3cb07f94a1ce2324"
+  "contentHash": "3f7eabd641ea565b"
 }

@@ -32,6 +32,7 @@
   "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
   "keywords": [],
   "sections": [
+    "Some Useful Important Links",
     "Important Highlights",
     "Important Dates",
     "Application Fee",
@@ -43,7 +44,6 @@
     "Important Instructions",
     "Update History & Lifecycle Timeline",
     "Frequently Asked Questions",
-    "Some Useful Important Links",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -202,6 +202,98 @@
           "bold": true
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download Official Admit Card"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01"
+              },
+              {
+                "text": " Admit Card Out"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Apply Online / Official Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFTqGsyg38PlGNCGSuvSzsiU0N2QIZeKq/cbFBgqeJZQh"
+              },
+              {
+                "text": " Admit Card Out"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Download Official Notification PDF"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/12/20261211530609952.pdf"
+              },
+              {
+                "text": " Official PDF"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -703,27 +795,88 @@
       "text": "How to Apply / Check Official Update"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Open the official NTA portal at https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01 or use the direct verified link in the Important Links table."
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Click on the link for NTA CSIR UGC NET December Admit Card 2026 – Out."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Open the official NTA portal at https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01 or use the direct verified link in the Important Links table."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Enter your Registration Number / Application ID and Date of Birth / Password."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Click on the link for NTA CSIR UGC NET December Admit Card 2026 – Out."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Verify exam date, shift timing, and exam centre details, then print a clear copy of the admit card."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Enter your Registration Number / Application ID and Date of Birth / Password."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Verify exam date, shift timing, and exam centre details, then print a clear copy of the admit card."
+              }
+            ]
           }
         ]
       ]
@@ -823,98 +976,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Download Official Admit Card"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=06&appFormId=XaGK8MGVpU1xzsgqfNiewg%3D%3D&examAttempt=01"
-              },
-              {
-                "text": " Admit Card Out"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Apply Online / Official Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFTqGsyg38PlGNCGSuvSzsiU0N2QIZeKq/cbFBgqeJZQh"
-              },
-              {
-                "text": " Admit Card Out"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Download Official Notification PDF"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://cdnbbsr.s3waas.gov.in/s3efdf562ce2fb0ad460fd8e9d33e57f57/uploads/2026/12/20261211530609952.pdf"
-              },
-              {
-                "text": " Official PDF"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -962,5 +1023,5 @@
       ]
     }
   ],
-  "contentHash": "2122b85ec3cb044c"
+  "contentHash": "27ec4799da130ce1"
 }

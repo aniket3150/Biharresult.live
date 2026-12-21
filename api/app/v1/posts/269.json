@@ -38,11 +38,11 @@
     "joinindiannavy.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Dates, Fee & Branch-Wise Vacancies (Total: 60 Posts)",
     "Eligibility Criteria, DOB Range & Selection Process",
     "How to Apply Online at joinindiannavy.gov.in",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -279,6 +279,74 @@
     {
       "type": "badge",
       "text": "🔥 ZERO FEE • Apply LIVE Today (18 Dec – 11 Jan • 60 Posts)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Apply Online & Official Notification (Zero Fee)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.joinindiannavy.gov.in/"
+              },
+              {
+                "text": " LIVE 18 Dec – 11 Jan"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "UPSC NDA & NA-I 2027 (394 Posts — ⚠️ Last Date 22 Dec)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/jobs/upsc-nda-na-i-2027.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Indian Coast Guard Assistant Commandant (170 Posts)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/jobs/indian-coast-guard-assistant-commandant-01-2028-batch.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -545,56 +613,117 @@
       "text": "How to Apply Online at joinindiannavy.gov.in"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "joinindiannavy.gov.in",
-            "bold": true,
-            "href": "https://www.joinindiannavy.gov.in/"
-          },
-          {
-            "text": " and register/log in to your candidate dashboard."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Open "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "Current Opportunities",
-            "bold": true
-          },
-          {
-            "text": " and click Apply for "
-          },
-          {
-            "text": "10+2 (B.Tech) Cadet Entry Scheme (July 2027 Batch)",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Visit "
+              },
+              {
+                "text": "joinindiannavy.gov.in",
+                "bold": true,
+                "href": "https://www.joinindiannavy.gov.in/"
+              },
+              {
+                "text": " and register/log in to your candidate dashboard."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Enter accurate Class 10, Class 12 PCM marks, and JEE (Main) 2026 CRL rank details, upload scanned marksheets, JEE scorecard, and photo."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Open "
+              },
+              {
+                "text": "Current Opportunities",
+                "bold": true
+              },
+              {
+                "text": " and click Apply for "
+              },
+              {
+                "text": "10+2 (B.Tech) Cadet Entry Scheme (July 2027 Batch)",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Submit before "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "11 January 2027 (5:00 PM)",
-            "bold": true
+            "runs": [
+              {
+                "text": "Enter accurate Class 10, Class 12 PCM marks, and JEE (Main) 2026 CRL rank details, upload scanned marksheets, JEE scorecard, and photo."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": " and print the confirmation PDF."
+            "runs": [
+              {
+                "text": "Submit before "
+              },
+              {
+                "text": "11 January 2027 (5:00 PM)",
+                "bold": true
+              },
+              {
+                "text": " and print the confirmation PDF."
+              }
+            ]
           }
         ]
       ]
@@ -646,74 +775,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Apply Online & Official Notification (Zero Fee)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.joinindiannavy.gov.in/"
-              },
-              {
-                "text": " LIVE 18 Dec – 11 Jan"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "UPSC NDA & NA-I 2027 (394 Posts — ⚠️ Last Date 22 Dec)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/jobs/upsc-nda-na-i-2027.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Indian Coast Guard Assistant Commandant (170 Posts)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/jobs/indian-coast-guard-assistant-commandant-01-2028-batch.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -761,5 +822,5 @@
       ]
     }
   ],
-  "contentHash": "acde944625dce074"
+  "contentHash": "40f272e872573da5"
 }

@@ -36,10 +36,10 @@
     "ibps.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "IBPS RRB Clerk Prelims 2026 — Quick Highlights",
     "How to Download IBPS RRB Clerk Call Letter 2026 (डाउनलोड प्रक्रिया)",
     "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -199,6 +199,74 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "IBPS Official Website (Download Call Letter)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.ibps.in/"
+              },
+              {
+                "text": " ibps.in — CRP RRBs-XV"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check IBPS SO Mains Result & Scorecard 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/ibps-so-mains-result-2026-scorecard.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Banking & Govt Admit Cards"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admit-card.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "IBPS RRB Clerk Prelims 2026 — Quick Highlights"
     },
     {
@@ -315,59 +383,120 @@
       "text": "How to Download IBPS RRB Clerk Call Letter 2026 (डाउनलोड प्रक्रिया)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "आधिकारिक वेबसाइट https://www.ibps.in/ पर जाएँ और "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "CRP-RRBs → Regional Rural Banks XV",
-            "bold": true
-          },
-          {
-            "text": " खोलें।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "“Online Preliminary Exam Call Letter for CRP-RRBs-XV — Office Assistant (Multipurpose)”",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": " लिंक पर क्लिक करें।"
+            "runs": [
+              {
+                "text": "आधिकारिक वेबसाइट https://www.ibps.in/ पर जाएँ और "
+              },
+              {
+                "text": "CRP-RRBs → Regional Rural Banks XV",
+                "bold": true
+              },
+              {
+                "text": " खोलें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपना "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Registration Number",
-            "bold": true
-          },
-          {
-            "text": " और "
-          },
-          {
-            "text": "Password / Date of Birth (DD-MM-YY)",
-            "bold": true
-          },
-          {
-            "text": " व कैप्चा भरकर लॉगिन करें।"
+            "runs": [
+              {
+                "text": "“Online Preliminary Exam Call Letter for CRP-RRBs-XV — Office Assistant (Multipurpose)”",
+                "bold": true
+              },
+              {
+                "text": " लिंक पर क्लिक करें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "एडमिट कार्ड प्रिंट करें और परीक्षा केंद्र पर "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "1 पासपोर्ट फोटो (आवेदन वाला) + मूल Photo ID + ID की 1 फोटोकॉपी",
-            "bold": true
+            "runs": [
+              {
+                "text": "अपना "
+              },
+              {
+                "text": "Registration Number",
+                "bold": true
+              },
+              {
+                "text": " और "
+              },
+              {
+                "text": "Password / Date of Birth (DD-MM-YY)",
+                "bold": true
+              },
+              {
+                "text": " व कैप्चा भरकर लॉगिन करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": " साथ ले जाएँ।"
+            "runs": [
+              {
+                "text": "एडमिट कार्ड प्रिंट करें और परीक्षा केंद्र पर "
+              },
+              {
+                "text": "1 पासपोर्ट फोटो (आवेदन वाला) + मूल Photo ID + ID की 1 फोटोकॉपी",
+                "bold": true
+              },
+              {
+                "text": " साथ ले जाएँ।"
+              }
+            ]
           }
         ]
       ]
@@ -442,74 +571,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "IBPS Official Website (Download Call Letter)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.ibps.in/"
-              },
-              {
-                "text": " ibps.in — CRP RRBs-XV"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check IBPS SO Mains Result & Scorecard 2026"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/results/ibps-so-mains-result-2026-scorecard.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Banking & Govt Admit Cards"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/admit-card.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -561,5 +622,5 @@
       ]
     }
   ],
-  "contentHash": "ec610ea7f4c435e4"
+  "contentHash": "ef56f35382c1de11"
 }

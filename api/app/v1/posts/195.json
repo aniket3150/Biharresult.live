@@ -36,11 +36,11 @@
     "Result"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Highlights (मुख्य जानकारी)",
     "How to Check Union Bank SO Result 2026 PDF (रिजल्ट कैसे चेक करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -194,6 +194,56 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download UBI SO Shortlist PDF (Careers)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.unionbankofindia.bank.in/"
+              },
+              {
+                "text": " Upload Docs by 7 Dec"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Important Highlights (मुख्य जानकारी)"
     },
     {
@@ -297,59 +347,120 @@
       "text": "How to Check Union Bank SO Result 2026 PDF (रिजल्ट कैसे चेक करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "यूनियन बैंक ऑफ इंडिया के आधिकारिक पोर्टल "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "https://www.unionbankofindia.bank.in/",
-            "bold": true
-          },
-          {
-            "text": " पर जाएँ।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "होमपेज पर "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "Careers / Recruitment",
-            "bold": true
-          },
-          {
-            "text": " सेक्शन खोलें।"
+            "runs": [
+              {
+                "text": "यूनियन बैंक ऑफ इंडिया के आधिकारिक पोर्टल "
+              },
+              {
+                "text": "https://www.unionbankofindia.bank.in/",
+                "bold": true
+              },
+              {
+                "text": " पर जाएँ।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "\"List of Provisionally Shortlisted Candidates for Personal Interview for Scale II & Scale III Posts\"",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": " PDF लिंक पर क्लिक करें।"
+            "runs": [
+              {
+                "text": "होमपेज पर "
+              },
+              {
+                "text": "Careers / Recruitment",
+                "bold": true
+              },
+              {
+                "text": " सेक्शन खोलें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "PDF में "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "CTRL + F",
-            "bold": true
+            "runs": [
+              {
+                "text": "\"List of Provisionally Shortlisted Candidates for Personal Interview for Scale II & Scale III Posts\"",
+                "bold": true
+              },
+              {
+                "text": " PDF लिंक पर क्लिक करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": " दबाकर अपना "
-          },
-          {
-            "text": "Roll Number या Registration Number",
-            "bold": true
-          },
-          {
-            "text": " खोजें और शॉर्टलिस्ट होने पर 7 दिसंबर तक दस्तावेज अपलोड करें।"
+            "runs": [
+              {
+                "text": "PDF में "
+              },
+              {
+                "text": "CTRL + F",
+                "bold": true
+              },
+              {
+                "text": " दबाकर अपना "
+              },
+              {
+                "text": "Roll Number या Registration Number",
+                "bold": true
+              },
+              {
+                "text": " खोजें और शॉर्टलिस्ट होने पर 7 दिसंबर तक दस्तावेज अपलोड करें।"
+              }
+            ]
           }
         ]
       ]
@@ -459,56 +570,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Download UBI SO Shortlist PDF (Careers)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.unionbankofindia.bank.in/"
-              },
-              {
-                "text": " Upload Docs by 7 Dec"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -560,5 +621,5 @@
       ]
     }
   ],
-  "contentHash": "03b53906b9332707"
+  "contentHash": "1c517ebb2fb89ab7"
 }

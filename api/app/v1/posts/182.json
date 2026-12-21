@@ -41,6 +41,7 @@
     "CBSE CTET 22nd Edition"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य झलकियाँ)",
     "CTET December 2026 Important Dates & Complete Timeline",
     "CTET December 2026 Shift Timings Reference (12 & 13 Dec Schedule)",
@@ -53,7 +54,6 @@
     "Troubleshooting: Admit Card Not Downloading or Mistake on Hall Ticket?",
     "Update History & Lifecycle Timeline",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -357,6 +357,194 @@
     {
       "type": "badge",
       "text": "✅ Exam Concluded (12–13 Dec 2026) • Answer Key & Result Expected Soon"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "CTET Dec 2026 Answer Key, OMR Sheet & Result Guide"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
+              },
+              {
+                "text": " NEW • Expected Late Dec / Jan"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CTET Dec 2026 Admit Card Portal (Server Link 1)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ctet.nic.in/admit-card-ctet-dec-2026-link1/"
+              },
+              {
+                "text": " Exam Concluded (12–13 Dec)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CTET Dec 2026 Admit Card Portal (Server Link 2)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ctet.nic.in/admit-card-ctet-dec-2026-link2/"
+              },
+              {
+                "text": " Alternate Official Server"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CBSE Official Do's & Don'ts / Public Notices"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ctet.nic.in/documents/"
+              },
+              {
+                "text": " Official CBSE Documents"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CBSE CTET Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ctet.nic.in/"
+              },
+              {
+                "text": " ctet.nic.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CBSE CTET Official Helpline & Contact"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ctet.nic.in/contact-us/"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CTET City Intimation Slip Guide"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admit-card.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Admit Cards 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admit-card.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -872,103 +1060,175 @@
       ]
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Open the official CBSE CTET portal at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "ctet.nic.in",
-            "bold": true,
-            "href": "https://ctet.nic.in/"
-          },
-          {
-            "text": " or click "
-          },
-          {
-            "text": "Direct Admit Card Link 1 / Link 2",
-            "bold": true
-          },
-          {
-            "text": " in the Important Links table below."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Under the "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "\"Candidate Activity\"",
-            "bold": true
-          },
-          {
-            "text": " section on the homepage, select "
-          },
-          {
-            "text": "\"Admit Card: CTET Dec-2026 (link1)\"",
-            "bold": true
-          },
-          {
-            "text": " (use "
-          },
-          {
-            "text": "link2",
-            "bold": true
-          },
-          {
-            "text": " if Link 1 is slow due to heavy traffic)."
+            "runs": [
+              {
+                "text": "Open the official CBSE CTET portal at "
+              },
+              {
+                "text": "ctet.nic.in",
+                "bold": true,
+                "href": "https://ctet.nic.in/"
+              },
+              {
+                "text": " or click "
+              },
+              {
+                "text": "Direct Admit Card Link 1 / Link 2",
+                "bold": true
+              },
+              {
+                "text": " in the Important Links table below."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Enter your "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Application Number",
-            "bold": true
-          },
-          {
-            "text": ", "
-          },
-          {
-            "text": "Date of Birth (DD-MM-YYYY)",
-            "bold": true
-          },
-          {
-            "text": ", and the exact case-sensitive "
-          },
-          {
-            "text": "Security Pin",
-            "bold": true
-          },
-          {
-            "text": " shown on screen."
+            "runs": [
+              {
+                "text": "Under the "
+              },
+              {
+                "text": "\"Candidate Activity\"",
+                "bold": true
+              },
+              {
+                "text": " section on the homepage, select "
+              },
+              {
+                "text": "\"Admit Card: CTET Dec-2026 (link1)\"",
+                "bold": true
+              },
+              {
+                "text": " (use "
+              },
+              {
+                "text": "link2",
+                "bold": true
+              },
+              {
+                "text": " if Link 1 is slow due to heavy traffic)."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Click "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "Submit",
-            "bold": true
-          },
-          {
-            "text": " to view your CTET December 2026 Final Admit Card on screen."
+            "runs": [
+              {
+                "text": "Enter your "
+              },
+              {
+                "text": "Application Number",
+                "bold": true
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "Date of Birth (DD-MM-YYYY)",
+                "bold": true
+              },
+              {
+                "text": ", and the exact case-sensitive "
+              },
+              {
+                "text": "Security Pin",
+                "bold": true
+              },
+              {
+                "text": " shown on screen."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Verify every printed detail carefully, download the PDF, and take "
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": "2 clear printouts",
-            "bold": true
+            "runs": [
+              {
+                "text": "Click "
+              },
+              {
+                "text": "Submit",
+                "bold": true
+              },
+              {
+                "text": " to view your CTET December 2026 Final Admit Card on screen."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
           },
           {
-            "text": " (colour or clean black-and-white) for exam day."
+            "runs": [
+              {
+                "text": "Verify every printed detail carefully, download the PDF, and take "
+              },
+              {
+                "text": "2 clear printouts",
+                "bold": true
+              },
+              {
+                "text": " (colour or clean black-and-white) for exam day."
+              }
+            ]
           }
         ]
       ]
@@ -2113,194 +2373,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "CTET Dec 2026 Answer Key, OMR Sheet & Result Guide"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
-              },
-              {
-                "text": " NEW • Expected Late Dec / Jan"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "CTET Dec 2026 Admit Card Portal (Server Link 1)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ctet.nic.in/admit-card-ctet-dec-2026-link1/"
-              },
-              {
-                "text": " Exam Concluded (12–13 Dec)"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "CTET Dec 2026 Admit Card Portal (Server Link 2)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ctet.nic.in/admit-card-ctet-dec-2026-link2/"
-              },
-              {
-                "text": " Alternate Official Server"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "CBSE Official Do's & Don'ts / Public Notices"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ctet.nic.in/documents/"
-              },
-              {
-                "text": " Official CBSE Documents"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "CBSE CTET Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ctet.nic.in/"
-              },
-              {
-                "text": " ctet.nic.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "CBSE CTET Official Helpline & Contact"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ctet.nic.in/contact-us/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "CTET City Intimation Slip Guide"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/admit-card.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Admit Cards 2026"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/admit-card.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -2352,5 +2424,5 @@
       ]
     }
   ],
-  "contentHash": "2d731e638a82d763"
+  "contentHash": "01413d83860abe0a"
 }

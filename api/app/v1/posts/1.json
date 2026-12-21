@@ -352,43 +352,104 @@
       ]
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Verify Official Domain:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": " Open the verified official portal link listed above and check the exact advertisement number or examination year before entering credentials."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Keep Login Credentials Ready:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": " Keep your Registration Number / Roll Number, Roll Code (for board exams), and Date of Birth exactly as printed on your admit card."
+            "runs": [
+              {
+                "text": "Verify Official Domain:",
+                "bold": true
+              },
+              {
+                "text": " Open the verified official portal link listed above and check the exact advertisement number or examination year before entering credentials."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Cross-Check Printed Details:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": " Immediately verify your Name spelling, Father’s/Mother’s Name, Category, Marks/Qualifying Status, and Photograph on the downloaded scorecard or merit list."
+            "runs": [
+              {
+                "text": "Keep Login Credentials Ready:",
+                "bold": true
+              },
+              {
+                "text": " Keep your Registration Number / Roll Number, Roll Code (for board exams), and Date of Birth exactly as printed on your admit card."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Save Backup & Track Next Stage:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": " Download the PDF on mobile/desktop right away because official result links are frequently archived once the portal window closes."
+            "runs": [
+              {
+                "text": "Cross-Check Printed Details:",
+                "bold": true
+              },
+              {
+                "text": " Immediately verify your Name spelling, Father’s/Mother’s Name, Category, Marks/Qualifying Status, and Photograph on the downloaded scorecard or merit list."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Save Backup & Track Next Stage:",
+                "bold": true
+              },
+              {
+                "text": " Download the PDF on mobile/desktop right away because official result links are frequently archived once the portal window closes."
+              }
+            ]
           }
         ]
       ]
@@ -532,5 +593,5 @@
       ]
     }
   ],
-  "contentHash": "78a0c24179f74cde"
+  "contentHash": "84dfa472e4f10479"
 }

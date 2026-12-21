@@ -35,10 +35,10 @@
     "ssc.gov.in result"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "SSC CHT / JHT 2025 Final Result — Summary Table",
     "How to Download SSC CHT 2025 Final Result PDF",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -214,6 +214,74 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download SSC CHT 2025 Final Result & Cutoff PDF"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ssc.gov.in/"
+              },
+              {
+                "text": " Official SSC Portal"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "SSC CPO Paper-I Answer Key 2026 (⚠️ Closes 18 Dec)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/answer-key/ssc-cpo-si-capf-paper-1-answer-key-2026.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Sarkari Results 2026–27"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "SSC CHT / JHT 2025 Final Result — Summary Table"
     },
     {
@@ -317,63 +385,124 @@
       "text": "How to Download SSC CHT 2025 Final Result PDF"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Open the official SSC portal at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "ssc.gov.in",
-            "bold": true,
-            "href": "https://ssc.gov.in/"
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Click on the "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "Result",
-            "bold": true
-          },
-          {
-            "text": " menu on the homepage and switch to the "
-          },
-          {
-            "text": "CHT",
-            "bold": true
-          },
-          {
-            "text": " tab."
+            "runs": [
+              {
+                "text": "Open the official SSC portal at "
+              },
+              {
+                "text": "ssc.gov.in",
+                "bold": true,
+                "href": "https://ssc.gov.in/"
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Download both the "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Final Result Write-up (Cutoff Details)",
-            "bold": true
-          },
-          {
-            "text": " and the "
-          },
-          {
-            "text": "List of 532 Recommended Candidates PDF",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Click on the "
+              },
+              {
+                "text": "Result",
+                "bold": true
+              },
+              {
+                "text": " menu on the homepage and switch to the "
+              },
+              {
+                "text": "CHT",
+                "bold": true
+              },
+              {
+                "text": " tab."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Search your Roll Number inside the PDF using Ctrl + F and save a copy for departmental joining verification."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Download both the "
+              },
+              {
+                "text": "Final Result Write-up (Cutoff Details)",
+                "bold": true
+              },
+              {
+                "text": " and the "
+              },
+              {
+                "text": "List of 532 Recommended Candidates PDF",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Search your Roll Number inside the PDF using Ctrl + F and save a copy for departmental joining verification."
+              }
+            ]
           }
         ]
       ]
@@ -408,74 +537,6 @@
           "text": "You can download the official write-up and merit list PDF directly from ssc.gov.in under the Results -> CHT tab."
         }
       ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Download SSC CHT 2025 Final Result & Cutoff PDF"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ssc.gov.in/"
-              },
-              {
-                "text": " Official SSC Portal"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "SSC CPO Paper-I Answer Key 2026 (⚠️ Closes 18 Dec)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/answer-key/ssc-cpo-si-capf-paper-1-answer-key-2026.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Sarkari Results 2026–27"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
     },
     {
       "type": "heading",
@@ -527,5 +588,5 @@
       ]
     }
   ],
-  "contentHash": "21af7527486200f1"
+  "contentHash": "874c20a6b9c9ed1a"
 }

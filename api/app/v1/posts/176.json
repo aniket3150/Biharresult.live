@@ -32,11 +32,11 @@
   "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
   "keywords": [],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Highlights (मुख्य जानकारी)",
     "How to Download MP Police Constable GD Admit Card 2026",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -199,6 +199,74 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download MP Police Admit Card (TAC)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://esb.mp.gov.in/"
+              },
+              {
+                "text": " 7,500 Posts"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Admit Cards"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admit-card.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Important Highlights (मुख्य जानकारी)"
     },
     {
@@ -302,62 +370,123 @@
       "text": "How to Download MP Police Constable GD Admit Card 2026"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official MPESB portal at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "https://esb.mp.gov.in/",
-            "bold": true
-          },
-          {
-            "text": " and select Hindi or English."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Click on "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "\"Test Admit Card (TAC) – Police Constable (GD) Selection Test 2026\"",
-            "bold": true
-          },
-          {
-            "text": " on the homepage."
+            "runs": [
+              {
+                "text": "Visit the official MPESB portal at "
+              },
+              {
+                "text": "https://esb.mp.gov.in/",
+                "bold": true
+              },
+              {
+                "text": " and select Hindi or English."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Enter your "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "13-digit Application Number",
-            "bold": true
-          },
-          {
-            "text": ", "
-          },
-          {
-            "text": "Date of Birth (DD/MM/YYYY)",
-            "bold": true
-          },
-          {
-            "text": ", and solve the verification Captcha."
+            "runs": [
+              {
+                "text": "Click on "
+              },
+              {
+                "text": "\"Test Admit Card (TAC) – Police Constable (GD) Selection Test 2026\"",
+                "bold": true
+              },
+              {
+                "text": " on the homepage."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Click "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "Search / Submit",
-            "bold": true
+            "runs": [
+              {
+                "text": "Enter your "
+              },
+              {
+                "text": "13-digit Application Number",
+                "bold": true
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "Date of Birth (DD/MM/YYYY)",
+                "bold": true
+              },
+              {
+                "text": ", and solve the verification Captcha."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": " to display your Test Admit Card, verify all details, and print a clear copy for exam day."
+            "runs": [
+              {
+                "text": "Click "
+              },
+              {
+                "text": "Search / Submit",
+                "bold": true
+              },
+              {
+                "text": " to display your Test Admit Card, verify all details, and print a clear copy for exam day."
+              }
+            ]
           }
         ]
       ]
@@ -511,74 +640,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Download MP Police Admit Card (TAC)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://esb.mp.gov.in/"
-              },
-              {
-                "text": " 7,500 Posts"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Admit Cards"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/admit-card.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -630,5 +691,5 @@
       ]
     }
   ],
-  "contentHash": "931577ff136b095b"
+  "contentHash": "b70ca29a8c59500f"
 }

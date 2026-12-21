@@ -35,10 +35,10 @@
     "energy.rajasthan.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "RVUNL Junior Assistant 2026 — Key Dates & Details",
     "How to Download RVUNL Admit Card 2026",
     "Frequently Asked Questions",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -235,6 +235,74 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "RVUNL Official Portal (Recruitment & Admit Card)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://energy.rajasthan.gov.in/"
+              },
+              {
+                "text": " LIVE • 19–22 Dec CBT"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All State Govt Exams Hub"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/state-exams.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Admit Cards 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admit-card.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "RVUNL Junior Assistant 2026 — Key Dates & Details"
     },
     {
@@ -373,68 +441,140 @@
       "text": "How to Download RVUNL Admit Card 2026"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "energy.rajasthan.gov.in",
-            "bold": true,
-            "href": "https://energy.rajasthan.gov.in/"
-          },
-          {
-            "text": " and navigate to the "
-          },
-          {
-            "text": "RVUNL Recruitment / Career",
-            "bold": true
-          },
-          {
-            "text": " section."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Select the "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "Junior Assistant / Commercial Assistant-II (Phase-I Pre-Exam Call Letter)",
-            "bold": true
-          },
-          {
-            "text": " link (hosted via the IBPS exam portal)."
+            "runs": [
+              {
+                "text": "Visit "
+              },
+              {
+                "text": "energy.rajasthan.gov.in",
+                "bold": true,
+                "href": "https://energy.rajasthan.gov.in/"
+              },
+              {
+                "text": " and navigate to the "
+              },
+              {
+                "text": "RVUNL Recruitment / Career",
+                "bold": true
+              },
+              {
+                "text": " section."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Enter your "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Registration Number / Roll Number",
-            "bold": true
-          },
-          {
-            "text": ", "
-          },
-          {
-            "text": "Password / Date of Birth (DD-MM-YY)",
-            "bold": true
-          },
-          {
-            "text": ", and Captcha code."
+            "runs": [
+              {
+                "text": "Select the "
+              },
+              {
+                "text": "Junior Assistant / Commercial Assistant-II (Phase-I Pre-Exam Call Letter)",
+                "bold": true
+              },
+              {
+                "text": " link (hosted via the IBPS exam portal)."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Download and print your Call Letter; check exam date, reporting time, and centre address carefully."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Enter your "
+              },
+              {
+                "text": "Registration Number / Roll Number",
+                "bold": true
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "Password / Date of Birth (DD-MM-YY)",
+                "bold": true
+              },
+              {
+                "text": ", and Captcha code."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Carry the printed Admit Card with pasted recent photograph plus an original valid government Photo ID & one photocopy to the exam hall."
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Download and print your Call Letter; check exam date, reporting time, and centre address carefully."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Carry the printed Admit Card with pasted recent photograph plus an original valid government Photo ID & one photocopy to the exam hall."
+              }
+            ]
           }
         ]
       ]
@@ -476,74 +616,6 @@
           "text": "Carry your printed RVUNL Call Letter with a recent passport photo affixed, one original valid government photo ID (Aadhaar/PAN/Voter ID/DL/Passport), and a photocopy of the same ID."
         }
       ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "RVUNL Official Portal (Recruitment & Admit Card)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://energy.rajasthan.gov.in/"
-              },
-              {
-                "text": " LIVE • 19–22 Dec CBT"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All State Govt Exams Hub"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/state-exams.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Admit Cards 2026"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/admit-card.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
     },
     {
       "type": "heading",
@@ -599,5 +671,5 @@
       ]
     }
   ],
-  "contentHash": "497263f9a7455022"
+  "contentHash": "fdaa36bdab1041d5"
 }

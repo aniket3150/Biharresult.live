@@ -37,6 +37,7 @@
     "BSCC Apply Online"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Highlights (मुख्य जानकारी)",
     "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Age Limit (आयु सीमा)",
@@ -44,7 +45,6 @@
     "Selection Process (चयन प्रक्रिया)",
     "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -159,6 +159,56 @@
           "bold": true
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Apply Online / Official Form"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.7nishchay-yuvaupmission.bihar.gov.in/"
+              },
+              {
+                "text": " Up to ₹4 Lakh Loan"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -428,32 +478,104 @@
       "text": "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official portal at https://www.7nishchay-yuvaupmission.bihar.gov.in/."
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Click on 'New Applicant Registration' and verify your mobile number and email via OTP."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Visit the official portal at https://www.7nishchay-yuvaupmission.bihar.gov.in/."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Log in, select 'Bihar Student Credit Card (BSCC)', and fill personal, academic, co-applicant, and college fee details."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Click on 'New Applicant Registration' and verify your mobile number and email via OTP."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Submit the application and download the acknowledgement PDF."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Log in, select 'Bihar Student Credit Card (BSCC)', and fill personal, academic, co-applicant, and college fee details."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Visit your assigned DRCC office on the scheduled date with original documents for verification."
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Submit the application and download the acknowledgement PDF."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Visit your assigned DRCC office on the scheduled date with original documents for verification."
+              }
+            ]
           }
         ]
       ]
@@ -501,56 +623,6 @@
           "text": "Yes, physical document verification at your District Registration and Counselling Centre (DRCC) is required to process sanction."
         }
       ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Apply Online / Official Form"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.7nishchay-yuvaupmission.bihar.gov.in/"
-              },
-              {
-                "text": " Up to ₹4 Lakh Loan"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
     },
     {
       "type": "heading",
@@ -606,5 +678,5 @@
       ]
     }
   ],
-  "contentHash": "4c375d5d21a2f2ba"
+  "contentHash": "a1414e75b5407de8"
 }

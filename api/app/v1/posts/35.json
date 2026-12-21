@@ -34,12 +34,12 @@
     "LNMU Exam Form Result"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य झलकियाँ)",
     "LNMU Examination & Result Access Guide",
     "How to Access LNMU Admit Card, Form & Result",
     "All Bihar Universities Direct Links (बिहार के सभी विश्वविद्यालय पोर्टल)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -211,6 +211,77 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "LNMU Main Website & Online Portal (UG)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://lnmu.ac.in/"
+              },
+              {
+                "text": " lnmu.ac.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "LNMU Direct Examination ERP Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://lnmuniversity.com/"
+              },
+              {
+                "text": " lnmuniversity.com"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "LNMU Document Notice Board"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.lnmu.ac.in/document-notice"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Quick Highlights (मुख्य झलकियाँ)"
     },
     {
@@ -345,29 +416,79 @@
       "text": "How to Access LNMU Admit Card, Form & Result"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "lnmu.ac.in खोलें और मुख्य पेज पर "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "\"Online Portal (UG)\"",
-            "bold": true
-          },
-          {
-            "text": " चुनें।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "आवश्यकतानुसार Admit Card (e.g. UG Sem 5 2024–28), Exam Form या Result लिंक क्लिक करें।"
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "lnmu.ac.in खोलें और मुख्य पेज पर "
+              },
+              {
+                "text": "\"Online Portal (UG)\"",
+                "bold": true
+              },
+              {
+                "text": " चुनें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Roll Number व Mobile Number दर्ज कर डॉक्यूमेंट डाउनलोड करें।"
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "आवश्यकतानुसार Admit Card (e.g. UG Sem 5 2024–28), Exam Form या Result लिंक क्लिक करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Roll Number व Mobile Number दर्ज कर डॉक्यूमेंट डाउनलोड करें।"
+              }
+            ]
           }
         ]
       ]
@@ -471,77 +592,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "LNMU Main Website & Online Portal (UG)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://lnmu.ac.in/"
-              },
-              {
-                "text": " lnmu.ac.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "LNMU Direct Examination ERP Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://lnmuniversity.com/"
-              },
-              {
-                "text": " lnmuniversity.com"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "LNMU Document Notice Board"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.lnmu.ac.in/document-notice"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -593,5 +643,5 @@
       ]
     }
   ],
-  "contentHash": "5f4f230f2da19c12"
+  "contentHash": "1e96ec6cadb8f5f5"
 }

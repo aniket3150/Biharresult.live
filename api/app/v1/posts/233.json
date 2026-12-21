@@ -37,12 +37,12 @@
     "btsc.bihar.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य झलकियाँ)",
     "BTSC Active Results & Recruitment Board",
     "How to Check BTSC Result & DV Notices",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -193,6 +193,56 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "BTSC Official Result & Notice Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://btsc.bihar.gov.in/"
+              },
+              {
+                "text": " btsc.bihar.gov.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check All Bihar State Exams"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/state-exams.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Quick Highlights (मुख्य झलकियाँ)"
     },
     {
@@ -335,33 +385,83 @@
       "text": "How to Check BTSC Result & DV Notices"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "आधिकारिक वेबसाइट btsc.bihar.gov.in खोलें।"
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Result",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": " या "
-          },
-          {
-            "text": "Important Notices",
-            "bold": true
-          },
-          {
-            "text": " सेक्शन में अपनी विज्ञापन संख्या (23/2025, 21/2025 आदि) खोजें।"
+            "runs": [
+              {
+                "text": "आधिकारिक वेबसाइट btsc.bihar.gov.in खोलें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "चयन / अनुशंसा PDF डाउनलोड कर Ctrl+F से अपना रोल नंबर या रजिस्ट्रेशन नंबर चेक करें।"
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Result",
+                "bold": true
+              },
+              {
+                "text": " या "
+              },
+              {
+                "text": "Important Notices",
+                "bold": true
+              },
+              {
+                "text": " सेक्शन में अपनी विज्ञापन संख्या (23/2025, 21/2025 आदि) खोजें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "चयन / अनुशंसा PDF डाउनलोड कर Ctrl+F से अपना रोल नंबर या रजिस्ट्रेशन नंबर चेक करें।"
+              }
+            ]
           }
         ]
       ]
@@ -447,56 +547,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "BTSC Official Result & Notice Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://btsc.bihar.gov.in/"
-              },
-              {
-                "text": " btsc.bihar.gov.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check All Bihar State Exams"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/state-exams.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -548,5 +598,5 @@
       ]
     }
   ],
-  "contentHash": "eed185cf2bc4a299"
+  "contentHash": "27b5266b5bfefc80"
 }

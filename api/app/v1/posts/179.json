@@ -36,11 +36,11 @@
     "Bihar Result"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "BPSC AEDO 2026 Selection Process (3 Stages)",
     "BPSC AEDO Mains Exam Pattern",
     "Detailed Topic-Wise Syllabus",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -206,44 +206,180 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "BPSC AEDO 2026 Online Form (935 Posts)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html"
+              },
+              {
+                "text": " Apply Open"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BPSC Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.bpsc.bihar.gov.in/"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Age Eligibility (Calculator)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/age-calculator.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "BPSC AEDO 2026 Selection Process (3 Stages)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Preliminary Examination (Screening):",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": " Objective General Studies paper of "
-          },
-          {
-            "text": "150 marks (2 hours)",
-            "bold": true
-          },
-          {
-            "text": " to shortlist candidates (approx. 10x vacancies). Prelims marks do not count in final merit."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Main Examination (Objective):",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": " 3 objective MCQ papers (100 marks each, 2 hours each). Final merit is prepared strictly from Paper II & Paper III."
+            "runs": [
+              {
+                "text": "Preliminary Examination (Screening):",
+                "bold": true
+              },
+              {
+                "text": " Objective General Studies paper of "
+              },
+              {
+                "text": "150 marks (2 hours)",
+                "bold": true
+              },
+              {
+                "text": " to shortlist candidates (approx. 10x vacancies). Prelims marks do not count in final merit."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Document Verification (DV):",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": " Final verification of graduation, domicile, and category certificates for shortlisted candidates."
+            "runs": [
+              {
+                "text": "Main Examination (Objective):",
+                "bold": true
+              },
+              {
+                "text": " 3 objective MCQ papers (100 marks each, 2 hours each). Final merit is prepared strictly from Paper II & Paper III."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Document Verification (DV):",
+                "bold": true
+              },
+              {
+                "text": " Final verification of graduation, domicile, and category certificates for shortlisted candidates."
+              }
+            ]
           }
         ]
       ]
@@ -578,92 +714,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "BPSC AEDO 2026 Online Form (935 Posts)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html"
-              },
-              {
-                "text": " Apply Open"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "BPSC Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.bpsc.bihar.gov.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Age Eligibility (Calculator)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/age-calculator.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -715,5 +765,5 @@
       ]
     }
   ],
-  "contentHash": "f0d8245eeae41aec"
+  "contentHash": "f191a568b2a10bfa"
 }

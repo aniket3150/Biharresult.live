@@ -37,10 +37,10 @@
     "Answer Key"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "RRB Paramedical CEN 05/2026 — Key Dates & Summary",
     "How to Check Response Sheet & Raise Objection (उत्तर कुंजी कैसे जाँचें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -195,6 +195,77 @@
           "text": " को बंद हो चुकी है। अब RRB द्वारा Final Answer Key और CBT Result जल्द ही rrbcdg.gov.in व क्षेत्रीय RRB वेबसाइटों पर जारी होगा।"
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "RRB Chandigarh Official Portal (CEN 05/2026)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.rrbcdg.gov.in/"
+              },
+              {
+                "text": " rrbcdg.gov.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Regional RRB Websites Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://indianrailways.gov.in/railwayboard/view_section.jsp?lang=0&id=0,7,1281"
+              },
+              {
+                "text": " Indian Railways RRB Directory"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check All Latest Answer Keys"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/answer-key.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -388,57 +459,129 @@
       "text": "How to Check Response Sheet & Raise Objection (उत्तर कुंजी कैसे जाँचें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "अपने क्षेत्रीय RRB की वेबसाइट या https://www.rrbcdg.gov.in/ पर जाएँ।"
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "“CEN-05/2026: Link to view CBT Questions, Responses, Keys and Objection Tracker”",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": " लिंक पर क्लिक करें।"
+            "runs": [
+              {
+                "text": "अपने क्षेत्रीय RRB की वेबसाइट या https://www.rrbcdg.gov.in/ पर जाएँ।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपना "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Registration Number",
-            "bold": true
-          },
-          {
-            "text": " और "
-          },
-          {
-            "text": "Date of Birth / Password",
-            "bold": true
-          },
-          {
-            "text": " डालकर लॉगिन करें।"
+            "runs": [
+              {
+                "text": "“CEN-05/2026: Link to view CBT Questions, Responses, Keys and Objection Tracker”",
+                "bold": true
+              },
+              {
+                "text": " लिंक पर क्लिक करें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपनी Response Sheet PDF डाउनलोड करके सुरक्षित रख लें (14 दिसंबर के बाद लिंक निष्क्रिय हो जाएगा)।"
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "अपना "
+              },
+              {
+                "text": "Registration Number",
+                "bold": true
+              },
+              {
+                "text": " और "
+              },
+              {
+                "text": "Date of Birth / Password",
+                "bold": true
+              },
+              {
+                "text": " डालकर लॉगिन करें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "आपत्ति दर्ज करने के लिए "
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": "Objection Tracker",
-            "bold": true
+            "runs": [
+              {
+                "text": "अपनी Response Sheet PDF डाउनलोड करके सुरक्षित रख लें (14 दिसंबर के बाद लिंक निष्क्रिय हो जाएगा)।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
           },
           {
-            "text": " टैब में प्रश्न ID चुनें, प्रमाण (Reference/Proof) संलग्न करें और ऑनलाइन ₹50/प्रश्न शुल्क का भुगतान करें।"
+            "runs": [
+              {
+                "text": "आपत्ति दर्ज करने के लिए "
+              },
+              {
+                "text": "Objection Tracker",
+                "bold": true
+              },
+              {
+                "text": " टैब में प्रश्न ID चुनें, प्रमाण (Reference/Proof) संलग्न करें और ऑनलाइन ₹50/प्रश्न शुल्क का भुगतान करें।"
+              }
+            ]
           }
         ]
       ]
@@ -511,77 +654,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "RRB Chandigarh Official Portal (CEN 05/2026)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.rrbcdg.gov.in/"
-              },
-              {
-                "text": " rrbcdg.gov.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Regional RRB Websites Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://indianrailways.gov.in/railwayboard/view_section.jsp?lang=0&id=0,7,1281"
-              },
-              {
-                "text": " Indian Railways RRB Directory"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check All Latest Answer Keys"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/answer-key.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -633,5 +705,5 @@
       ]
     }
   ],
-  "contentHash": "29e45122a16cf03d"
+  "contentHash": "7e84c5d38fd7320c"
 }

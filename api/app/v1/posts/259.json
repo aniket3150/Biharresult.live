@@ -36,10 +36,10 @@
     "sssc.uk.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Dates & Application Fee",
     "How to Apply Online at sssc.uk.gov.in",
     "Frequently Asked Questions",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -226,6 +226,77 @@
     {
       "type": "badge",
       "text": "✅ Apply Live • 293 Posts • Last Date 10 Jan 2027"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "UKSSSC Official Portal (Apply Online & Notification)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://sssc.uk.gov.in/"
+              },
+              {
+                "text": " Apply Till 10 Jan 2027"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "UKSSSC Constable / Fireman / Forest Guard (1,694 Posts)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/jobs/uksssc-constable-fireman-forest-guard-recruitment-2026.html"
+              },
+              {
+                "text": " Apply Till 30 Dec"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Government Jobs 2026–27"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-jobs.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -423,49 +494,110 @@
       "text": "How to Apply Online at sssc.uk.gov.in"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official UKSSSC portal at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "sssc.uk.gov.in",
-            "bold": true,
-            "href": "https://sssc.uk.gov.in/"
-          },
-          {
-            "text": " and open the active "
-          },
-          {
-            "text": "Advt. 87/UKSSSC/2026",
-            "bold": true
-          },
-          {
-            "text": " recruitment link."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Read the post-wise eligibility, domicile/educational criteria, and physical standards (for Patwari/Lekhpal) in the official PDF carefully."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Visit the official UKSSSC portal at "
+              },
+              {
+                "text": "sssc.uk.gov.in",
+                "bold": true,
+                "href": "https://sssc.uk.gov.in/"
+              },
+              {
+                "text": " and open the active "
+              },
+              {
+                "text": "Advt. 87/UKSSSC/2026",
+                "bold": true
+              },
+              {
+                "text": " recruitment link."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Complete registration, fill in personal/academic details, upload photograph & signature, and pay the applicable fee before "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "10 January 2027",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Read the post-wise eligibility, domicile/educational criteria, and physical standards (for Patwari/Lekhpal) in the official PDF carefully."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Save the final confirmation receipt for correction window (13–15 Jan 2027) and admit card reference."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Complete registration, fill in personal/academic details, upload photograph & signature, and pay the applicable fee before "
+              },
+              {
+                "text": "10 January 2027",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Save the final confirmation receipt for correction window (13–15 Jan 2027) and admit card reference."
+              }
+            ]
           }
         ]
       ]
@@ -514,77 +646,6 @@
           "text": "."
         }
       ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "UKSSSC Official Portal (Apply Online & Notification)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://sssc.uk.gov.in/"
-              },
-              {
-                "text": " Apply Till 10 Jan 2027"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "UKSSSC Constable / Fireman / Forest Guard (1,694 Posts)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/jobs/uksssc-constable-fireman-forest-guard-recruitment-2026.html"
-              },
-              {
-                "text": " Apply Till 30 Dec"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Government Jobs 2026–27"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-jobs.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
     },
     {
       "type": "heading",
@@ -640,5 +701,5 @@
       ]
     }
   ],
-  "contentHash": "fbc7fb322789efd6"
+  "contentHash": "44cabf21e958e65b"
 }

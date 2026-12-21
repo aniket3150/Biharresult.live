@@ -695,42 +695,103 @@
       "text": "How to Check Exam Date and Official Notices"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "bssc.bihar.gov.in",
-            "href": "https://bssc.bihar.gov.in/"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Click on "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "Notice Board",
-            "bold": true
-          },
-          {
-            "text": " or "
-          },
-          {
-            "text": "Latest Notification",
-            "bold": true
+            "runs": [
+              {
+                "text": "Visit "
+              },
+              {
+                "text": "bssc.bihar.gov.in",
+                "href": "https://bssc.bihar.gov.in/"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Look for Advt. 02/23(A) related exam date notice"
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Click on "
+              },
+              {
+                "text": "Notice Board",
+                "bold": true
+              },
+              {
+                "text": " or "
+              },
+              {
+                "text": "Latest Notification",
+                "bold": true
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Download the PDF and note the prelims schedule"
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Look for Advt. 02/23(A) related exam date notice"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Download the PDF and note the prelims schedule"
+              }
+            ]
           }
         ]
       ]
@@ -894,5 +955,5 @@
       ]
     }
   ],
-  "contentHash": "ea713aabed3665cd"
+  "contentHash": "a5242423596d6ee6"
 }

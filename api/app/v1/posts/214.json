@@ -36,8 +36,8 @@
     "Answer Key"
   ],
   "sections": [
-    "Key Details (मुख्य विवरण)",
     "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Key Details (मुख्य विवरण)",
     "How to Calculate Score & Check Final Answer Key (स्कोर गणना और फाइनल आंसर की)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
@@ -227,6 +227,59 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "UPESSC Official Portal — Final Key & Result Updates"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://upessc.up.gov.in/"
+              },
+              {
+                "text": " Objection Closed (11 Dec)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CTET December 2026 Answer Key & Result Guide"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
+              },
+              {
+                "text": " Exam Concluded 12–13 Dec"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Key Details (मुख्य विवरण)"
     },
     {
@@ -354,59 +407,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "UPESSC Official Portal — Final Key & Result Updates"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://upessc.up.gov.in/"
-              },
-              {
-                "text": " Objection Closed (11 Dec)"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "CTET December 2026 Answer Key & Result Guide"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
-              },
-              {
-                "text": " Exam Concluded 12–13 Dec"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "How to Calculate Score & Check Final Answer Key (स्कोर गणना और फाइनल आंसर की)"
     },
     {
@@ -425,43 +425,104 @@
       ]
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Match Question ID & Response Sheet:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": " Download both the provisional answer key and your recorded response sheet (or OMR carbon copy) for the exact exam date and shift."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Check Marking Scheme:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": " Apply the official positive marks for correct answers and verify whether negative marking applies to the paper before calculating your expected raw score."
+            "runs": [
+              {
+                "text": "Match Question ID & Response Sheet:",
+                "bold": true
+              },
+              {
+                "text": " Download both the provisional answer key and your recorded response sheet (or OMR carbon copy) for the exact exam date and shift."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Prepare Standard Proof for Objections:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": " Before paying any official objection fee, keep a clear PDF/JPG scan from NCERT or standard academic reference textbooks supporting your challenge."
+            "runs": [
+              {
+                "text": "Check Marking Scheme:",
+                "bold": true
+              },
+              {
+                "text": " Apply the official positive marks for correct answers and verify whether negative marking applies to the paper before calculating your expected raw score."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Download Confirmation Receipt:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": " After submitting an objection within the official deadline, save the payment/submission acknowledgement for final answer key verification."
+            "runs": [
+              {
+                "text": "Prepare Standard Proof for Objections:",
+                "bold": true
+              },
+              {
+                "text": " Before paying any official objection fee, keep a clear PDF/JPG scan from NCERT or standard academic reference textbooks supporting your challenge."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Download Confirmation Receipt:",
+                "bold": true
+              },
+              {
+                "text": " After submitting an objection within the official deadline, save the payment/submission acknowledgement for final answer key verification."
+              }
+            ]
           }
         ]
       ]
@@ -581,5 +642,5 @@
       ]
     }
   ],
-  "contentHash": "51cfeae49782a055"
+  "contentHash": "58a0e1c6dd5b432e"
 }

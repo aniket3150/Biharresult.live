@@ -36,10 +36,10 @@
     "Admit Card"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "SSC CHSL Tier-1 2026 — Exam Schedule & Pattern",
     "How to Download SSC CHSL Tier-1 Admit Card 2026",
     "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -213,6 +213,74 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "SSC Official Portal (Candidate Login / Admit Card)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ssc.gov.in/"
+              },
+              {
+                "text": " ssc.gov.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check SSC Exam Calendar 2027 (CGL, CHSL, MTS, GD)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/jobs/ssc-exam-calendar-2027-cgl-chsl-mts-gd-schedule.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Central Govt Admit Cards"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admit-card.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "SSC CHSL Tier-1 2026 — Exam Schedule & Pattern"
     },
     {
@@ -348,55 +416,116 @@
       "text": "How to Download SSC CHSL Tier-1 Admit Card 2026"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "SSC की आधिकारिक वेबसाइट https://ssc.gov.in/ पर जाएँ और "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "Login or Register",
-            "bold": true
-          },
-          {
-            "text": " पर क्लिक करें।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "अपना "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "Registration Number (OTR)",
-            "bold": true
-          },
-          {
-            "text": " और "
-          },
-          {
-            "text": "Password",
-            "bold": true
-          },
-          {
-            "text": " दर्ज करके लॉगिन करें।"
+            "runs": [
+              {
+                "text": "SSC की आधिकारिक वेबसाइट https://ssc.gov.in/ पर जाएँ और "
+              },
+              {
+                "text": "Login or Register",
+                "bold": true
+              },
+              {
+                "text": " पर क्लिक करें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "डैशबोर्ड में "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "“My Applications / Admit Card”",
-            "bold": true
-          },
-          {
-            "text": " सेक्शन के अंतर्गत Combined Higher Secondary (10+2) Level Examination, 2026 चुनें।"
+            "runs": [
+              {
+                "text": "अपना "
+              },
+              {
+                "text": "Registration Number (OTR)",
+                "bold": true
+              },
+              {
+                "text": " और "
+              },
+              {
+                "text": "Password",
+                "bold": true
+              },
+              {
+                "text": " दर्ज करके लॉगिन करें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपनी Exam City Slip व Admission Certificate डाउनलोड करें और परीक्षा केंद्र पर मूल Photo ID (जिस पर जन्मतिथि स्पष्ट अंकित हो) साथ ले जाएँ।"
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "डैशबोर्ड में "
+              },
+              {
+                "text": "“My Applications / Admit Card”",
+                "bold": true
+              },
+              {
+                "text": " सेक्शन के अंतर्गत Combined Higher Secondary (10+2) Level Examination, 2026 चुनें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "अपनी Exam City Slip व Admission Certificate डाउनलोड करें और परीक्षा केंद्र पर मूल Photo ID (जिस पर जन्मतिथि स्पष्ट अंकित हो) साथ ले जाएँ।"
+              }
+            ]
           }
         ]
       ]
@@ -471,74 +600,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "SSC Official Portal (Candidate Login / Admit Card)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ssc.gov.in/"
-              },
-              {
-                "text": " ssc.gov.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check SSC Exam Calendar 2027 (CGL, CHSL, MTS, GD)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/jobs/ssc-exam-calendar-2027-cgl-chsl-mts-gd-schedule.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Central Govt Admit Cards"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/admit-card.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -590,5 +651,5 @@
       ]
     }
   ],
-  "contentHash": "91058c0c066d5707"
+  "contentHash": "5e84f64dd278ca26"
 }

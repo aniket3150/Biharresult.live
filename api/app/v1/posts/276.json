@@ -38,13 +38,13 @@
     "bseidc.bihar.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links",
     "Important Highlights",
     "Important Dates",
     "Application Fee & Age Limit",
     "Vacancy Details, Eligibility & Monthly Salary",
     "How to Apply Online (Step-by-Step)",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Frequently Asked Questions"
   ],
   "quickActions": {
     "applyUrl": "https://bseidc.bihar.gov.in/",
@@ -128,6 +128,74 @@
           "text": " This is a contractual recruitment under BSEIDC Patna requiring Civil Engineering qualification + relevant work experience (5 years for AE, 2 years for JE). Read Advt. No. 04/2026 carefully before paying ₹1,000 fee."
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Apply Online / Official Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bseidc.bihar.gov.in/"
+              },
+              {
+                "text": " LIVE 21–31 Dec 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Bihar Special Hub (All Bihar Jobs)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/bihar-updates.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Government Jobs"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-jobs.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -396,32 +464,104 @@
       "text": "How to Apply Online (Step-by-Step)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official BSEIDC portal at bseidc.bihar.gov.in and open the Recruitment / Advt. No. 04/2026 section."
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Download and read the official notification PDF to confirm experience and category-wise vacancy details."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Visit the official BSEIDC portal at bseidc.bihar.gov.in and open the Recruitment / Advt. No. 04/2026 section."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Register with mobile number & email, fill personal, educational, and work experience details accurately."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Download and read the official notification PDF to confirm experience and category-wise vacancy details."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Upload photo, signature, degree/diploma, DCA (for JE), and experience certificates."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Register with mobile number & email, fill personal, educational, and work experience details accurately."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Pay the ₹1,000 online application fee before 31 December 2026 (5:00 PM) and print the confirmation receipt."
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Upload photo, signature, degree/diploma, DCA (for JE), and experience certificates."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Pay the ₹1,000 online application fee before 31 December 2026 (5:00 PM) and print the confirmation receipt."
+              }
+            ]
           }
         ]
       ]
@@ -471,74 +611,6 @@
       ]
     },
     {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Apply Online / Official Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bseidc.bihar.gov.in/"
-              },
-              {
-                "text": " LIVE 21–31 Dec 2026"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Bihar Special Hub (All Bihar Jobs)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/bihar-updates.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Government Jobs"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-jobs.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
       "type": "disclaimer",
       "runs": [
         {
@@ -547,5 +619,5 @@
       ]
     }
   ],
-  "contentHash": "22545e71d517b62f"
+  "contentHash": "3234699d75121b25"
 }

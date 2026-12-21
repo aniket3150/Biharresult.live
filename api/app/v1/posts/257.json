@@ -37,11 +37,11 @@
     "ibps.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "IBPS RRB XV Mains & Single Exam — Key Schedule",
     "How to Download IBPS RRB PO Mains / Scale II & III Admit Card 2026",
     "Mandatory Exam-Day Documents (20 December 2026)",
     "Frequently Asked Questions",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -51,12 +51,6 @@
     "officialLabel": "IBPS Official Website"
   },
   "links": [
-    {
-      "label": "Scale-I Prelims Result Declared",
-      "action": "View Prelims Result Guide",
-      "url": "https://biharresult.live/posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html",
-      "type": "internal"
-    },
     {
       "label": "Download IBPS RRB Scale-I Mains & Scale-II/III Call Letter",
       "action": "Click Here",
@@ -75,6 +69,12 @@
       "label": "IBPS Clerk (CSA-XVI) Prelims Result 2026 OUT (15 Dec)",
       "action": "Click Here",
       "url": "https://biharresult.live/posts/results/ibps-clerk-16th-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "IBPS RRB PO Prelims Result Status (Till 18 Dec)",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html",
       "type": "internal"
     },
     {
@@ -276,6 +276,98 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download IBPS RRB Scale-I Mains & Scale-II/III Call Letter"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.ibps.in/index.php/rural-bank-xv/"
+              },
+              {
+                "text": " LIVE • 15 Dec 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "IBPS Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.ibps.in/"
+              },
+              {
+                "text": " ibps.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "IBPS Clerk (CSA-XVI) Prelims Result 2026 OUT (15 Dec)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/ibps-clerk-16th-2026.html"
+              },
+              {
+                "text": " Mains on 27 Dec"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "IBPS RRB PO Prelims Result Status (Till 18 Dec)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "IBPS RRB XV Mains & Single Exam — Key Schedule"
     },
     {
@@ -435,89 +527,161 @@
       "text": "How to Download IBPS RRB PO Mains / Scale II & III Admit Card 2026"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official IBPS website at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "www.ibps.in",
-            "bold": true,
-            "href": "https://www.ibps.in/"
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Select the "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "\"CRP-RRBs\"",
-            "bold": true
-          },
-          {
-            "text": " tab on the homepage and click "
-          },
-          {
-            "text": "\"Common Recruitment Process — Regional Rural Banks Phase XV\"",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Visit the official IBPS website at "
+              },
+              {
+                "text": "www.ibps.in",
+                "bold": true,
+                "href": "https://www.ibps.in/"
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Click on "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "\"Online Main Exam Call Letter for CRP-RRBs-XV Officer Scale-I\"",
-            "bold": true
-          },
-          {
-            "text": " or "
-          },
-          {
-            "text": "\"Online Single Exam Call Letter for Officer Scale-II & III\"",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Select the "
+              },
+              {
+                "text": "\"CRP-RRBs\"",
+                "bold": true
+              },
+              {
+                "text": " tab on the homepage and click "
+              },
+              {
+                "text": "\"Common Recruitment Process — Regional Rural Banks Phase XV\"",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Choose English/Hindi language, enter your "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "Registration Number / Roll Number",
-            "bold": true
-          },
-          {
-            "text": ", "
-          },
-          {
-            "text": "Password / Date of Birth (DD-MM-YY)",
-            "bold": true
-          },
-          {
-            "text": ", and Captcha code, then click "
-          },
-          {
-            "text": "Login",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Click on "
+              },
+              {
+                "text": "\"Online Main Exam Call Letter for CRP-RRBs-XV Officer Scale-I\"",
+                "bold": true
+              },
+              {
+                "text": " or "
+              },
+              {
+                "text": "\"Online Single Exam Call Letter for Officer Scale-II & III\"",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Download the Call Letter PDF, take a clear printout, and affix a recent passport-size photograph matching your application form."
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Choose English/Hindi language, enter your "
+              },
+              {
+                "text": "Registration Number / Roll Number",
+                "bold": true
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "Password / Date of Birth (DD-MM-YY)",
+                "bold": true
+              },
+              {
+                "text": ", and Captcha code, then click "
+              },
+              {
+                "text": "Login",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Download the Call Letter PDF, take a clear printout, and affix a recent passport-size photograph matching your application form."
+              }
+            ]
           }
         ]
       ]
@@ -615,98 +779,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Download IBPS RRB Scale-I Mains & Scale-II/III Call Letter"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.ibps.in/index.php/rural-bank-xv/"
-              },
-              {
-                "text": " LIVE • 15 Dec 2026"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "IBPS Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.ibps.in/"
-              },
-              {
-                "text": " ibps.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "IBPS Clerk (CSA-XVI) Prelims Result 2026 OUT (15 Dec)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/results/ibps-clerk-16th-2026.html"
-              },
-              {
-                "text": " Mains on 27 Dec"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "IBPS RRB PO Prelims Result Status (Till 18 Dec)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -758,5 +830,5 @@
       ]
     }
   ],
-  "contentHash": "720ee234adea4706"
+  "contentHash": "22ef9e45147fe9d3"
 }

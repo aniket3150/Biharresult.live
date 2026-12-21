@@ -58,6 +58,12 @@
   },
   "links": [
     {
+      "label": "BPSC Official Website — Notices and Advertisements",
+      "url": "https://bpsc.bihar.gov.in/",
+      "type": "official",
+      "host": "bpsc.bihar.gov.in"
+    },
+    {
       "label": "BPSC TRE 4.0 Exam Date 2027 & Syllabus Guide",
       "url": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html",
       "type": "internal"
@@ -66,12 +72,6 @@
       "label": "Bihar STET 2026 Answer Key (Last Date 12 Dec)",
       "url": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
       "type": "internal"
-    },
-    {
-      "label": "BPSC Official Website — Notices and Advertisements",
-      "url": "https://bpsc.bihar.gov.in/",
-      "type": "official",
-      "host": "bpsc.bihar.gov.in"
     },
     {
       "label": "BPSC 72nd CCE 2026: 1,189 Posts",
@@ -903,46 +903,140 @@
       ]
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "bpsc.bihar.gov.in",
-            "href": "https://bpsc.bihar.gov.in/"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Click on the TRE 4.0 / Advt. 15/2026 application link"
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Visit "
+              },
+              {
+                "text": "bpsc.bihar.gov.in",
+                "href": "https://bpsc.bihar.gov.in/"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Register with a valid email ID and mobile number"
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Click on the TRE 4.0 / Advt. 15/2026 application link"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Fill the online form with academic and personal details"
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Register with a valid email ID and mobile number"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Upload scanned photograph and signature"
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Fill the online form with academic and personal details"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Pay ₹100 fee online"
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Upload scanned photograph and signature"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Submit and download the confirmation"
+            "runs": [
+              {
+                "text": "Step 6"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Pay ₹100 fee online"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 7"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Submit and download the confirmation"
+              }
+            ]
           }
         ]
       ]
@@ -1125,5 +1219,5 @@
       ]
     }
   ],
-  "contentHash": "f338a5c1216d1053"
+  "contentHash": "d233edadc3c97499"
 }

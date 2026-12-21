@@ -282,27 +282,88 @@
       "text": "How to Apply (आवेदन कैसे करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Open the official UPESSC candidate portal and create or sign in to your OTR profile."
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Select UPTET 2026, Advertisement 10/2026, and the paper for which you are applying."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Open the official UPESSC candidate portal and create or sign in to your OTR profile."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Read the detailed notification and confirm your eligibility, fee, and required documents."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Select UPTET 2026, Advertisement 10/2026, and the paper for which you are applying."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Submit each application and payment by 23 December 2026. Save the submitted form and receipt."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Read the detailed notification and confirm your eligibility, fee, and required documents."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Submit each application and payment by 23 December 2026. Save the submitted form and receipt."
+              }
+            ]
           }
         ]
       ]
@@ -553,5 +614,5 @@
       ]
     }
   ],
-  "contentHash": "0def2030ad0657ea"
+  "contentHash": "4fa7f4169af6823e"
 }

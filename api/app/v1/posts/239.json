@@ -35,12 +35,12 @@
     "magadhuniversity.ac.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य झलकियाँ)",
     "Magadh University 2026 Updates Overview",
     "Step-by-Step Result & Admit Card Download Guide",
     "All Bihar Universities Direct Links (बिहार के सभी विश्वविद्यालय पोर्टल)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -238,6 +238,59 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Magadh University Student / Result Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.magadhonline.in/"
+              },
+              {
+                "text": " magadhonline.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Magadh University Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://magadhuniversity.ac.in/"
+              },
+              {
+                "text": " magadhuniversity.ac.in"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Quick Highlights (मुख्य झलकियाँ)"
     },
     {
@@ -372,22 +425,72 @@
       "text": "Step-by-Step Result & Admit Card Download Guide"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "आधिकारिक पोर्टल magadhonline.in या magadhuniversity.ac.in खोलें।"
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Admit Card (Sem III 2025–29) अथवा Result (Sem II 2025–29) विकल्प चुनें।"
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "आधिकारिक पोर्टल magadhonline.in या magadhuniversity.ac.in खोलें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपना कोर्स (BA/BSc/BCom), Registration Number और Roll Number दर्ज कर PDF डाउनलोड करें।"
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Admit Card (Sem III 2025–29) अथवा Result (Sem II 2025–29) विकल्प चुनें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "अपना कोर्स (BA/BSc/BCom), Registration Number और Roll Number दर्ज कर PDF डाउनलोड करें।"
+              }
+            ]
           }
         ]
       ]
@@ -491,59 +594,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Magadh University Student / Result Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.magadhonline.in/"
-              },
-              {
-                "text": " magadhonline.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Magadh University Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://magadhuniversity.ac.in/"
-              },
-              {
-                "text": " magadhuniversity.ac.in"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -595,5 +645,5 @@
       ]
     }
   ],
-  "contentHash": "214380efc60fa8f7"
+  "contentHash": "928ed2f9cec16d27"
 }

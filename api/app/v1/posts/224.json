@@ -36,10 +36,10 @@
     "bssc.bihar.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Notice Summary (आधिकारिक सूचना सारांश)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -50,16 +50,17 @@
   },
   "links": [
     {
-      "label": "BSSC Field Assistant Mains (Advt. 03/25 — 14 Dec CBT)",
-      "url": "https://biharresult.live/posts/admit-card/bssc-field-assistant-mains-admit-card-2026.html",
-      "type": "internal"
-    },
-    {
       "label": "BSSC Official Notice Board (Check Notice PDF)",
       "action": "Click Here",
       "url": "https://bssc.bihar.gov.in/NoticeBoard.htm",
       "type": "notification",
       "host": "bssc.bihar.gov.in"
+    },
+    {
+      "label": "BSSC Field Assistant Mains Admit Card (14 Dec)",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/admit-card/bssc-field-assistant-mains-admit-card-2026.html",
+      "type": "internal"
     },
     {
       "label": "Check All Latest Bihar & India Admit Cards",
@@ -187,6 +188,74 @@
           "text": " 15 दिसंबर 2026 की BSSC Sports Trainer (Advt. 08/25) परीक्षा अब स्थगित हो गई है। नई परीक्षा तिथि और संशोधित एडमिट कार्ड की सूचना bssc.bihar.gov.in के Notice Board पर जल्द प्रकाशित की जाएगी।"
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "BSSC Official Notice Board (Check Notice PDF)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bssc.bihar.gov.in/NoticeBoard.htm"
+              },
+              {
+                "text": " bssc.bihar.gov.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BSSC Field Assistant Mains Admit Card (14 Dec)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/admit-card/bssc-field-assistant-mains-admit-card-2026.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check All Latest Bihar & India Admit Cards"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admit-card.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -422,74 +491,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "BSSC Official Notice Board (Check Notice PDF)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bssc.bihar.gov.in/NoticeBoard.htm"
-              },
-              {
-                "text": " bssc.bihar.gov.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "BSSC Field Assistant Mains Admit Card (14 Dec)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/admit-card/bssc-field-assistant-mains-admit-card-2026.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check All Latest Bihar & India Admit Cards"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/admit-card.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -541,5 +542,5 @@
       ]
     }
   ],
-  "contentHash": "850c1dc7dfba65b5"
+  "contentHash": "971e3a3d512d5702"
 }

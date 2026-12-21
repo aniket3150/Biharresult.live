@@ -378,41 +378,102 @@
       "text": "How to Check Answer Key & Response Sheet"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit your regional RRB website or "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "indianrailways.gov.in",
-            "href": "https://indianrailways.gov.in/"
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Open the link for "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "CEN 03/2026 (Section Controller) Answer Key / Response Sheet",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Visit your regional RRB website or "
+              },
+              {
+                "text": "indianrailways.gov.in",
+                "href": "https://indianrailways.gov.in/"
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Log in using your Registration Number and Date of Birth / Password."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Open the link for "
+              },
+              {
+                "text": "CEN 03/2026 (Section Controller) Answer Key / Response Sheet",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Download your response sheet and compare your marked answers with the provisional key."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Log in using your Registration Number and Date of Birth / Password."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Download your response sheet and compare your marked answers with the provisional key."
+              }
+            ]
           }
         ]
       ]
@@ -605,5 +666,5 @@
       ]
     }
   ],
-  "contentHash": "8e72960ba948dea8"
+  "contentHash": "a94c3e33714aaab3"
 }

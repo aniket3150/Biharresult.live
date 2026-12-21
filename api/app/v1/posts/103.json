@@ -413,22 +413,72 @@
       "text": "How to Apply (आवेदन कैसे करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Download and read the official advertisement and prescribed application form."
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Complete the form and attach readable, self-attested copies of the required education, age, category/residence, experience, computer and typing certificates, plus two extra photographs."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Download and read the official advertisement and prescribed application form."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Send the application by post or deliver it in person so it reaches the corporation by 14 December 2026 at 5:30 PM. Email applications are not accepted."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Complete the form and attach readable, self-attested copies of the required education, age, category/residence, experience, computer and typing certificates, plus two extra photographs."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Send the application by post or deliver it in person so it reaches the corporation by 14 December 2026 at 5:30 PM. Email applications are not accepted."
+              }
+            ]
           }
         ]
       ]
@@ -731,5 +781,5 @@
       ]
     }
   ],
-  "contentHash": "75bbbfd45101e6ec"
+  "contentHash": "593fc661a81d5161"
 }

@@ -36,11 +36,11 @@
     "Result"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Key Dates & Selection Roadmap (महत्वपूर्ण तिथियाँ)",
     "How to Check IBPS SO Mains Result 2026 (रिजल्ट कैसे चेक करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -195,6 +195,56 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Check IBPS SO Mains Result 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.ibps.in/"
+              },
+              {
+                "text": " CRP SPL-XVI"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "IBPS CRP Specialist Officers Section"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.ibps.in/index.php/specialist-officers-xvi/"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Key Dates & Selection Roadmap (महत्वपूर्ण तिथियाँ)"
     },
     {
@@ -309,48 +359,109 @@
       "text": "How to Check IBPS SO Mains Result 2026 (रिजल्ट कैसे चेक करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "IBPS की आधिकारिक वेबसाइट "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "ibps.in",
-            "bold": true
-          },
-          {
-            "text": " पर जाएँ।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "होमपेज पर CRP Specialist Officers (CRP-SPL-XVI) — Mains Result / Scorecard लिंक पर क्लिक करें।"
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "IBPS की आधिकारिक वेबसाइट "
+              },
+              {
+                "text": "ibps.in",
+                "bold": true
+              },
+              {
+                "text": " पर जाएँ।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपना "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Registration Number / Roll Number",
-            "bold": true
-          },
-          {
-            "text": " और "
-          },
-          {
-            "text": "Password / Date of Birth (DD-MM-YYYY)",
-            "bold": true
-          },
-          {
-            "text": " तथा Captcha कोड भरें।"
+            "runs": [
+              {
+                "text": "होमपेज पर CRP Specialist Officers (CRP-SPL-XVI) — Mains Result / Scorecard लिंक पर क्लिक करें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपना क्वालिफिकेशन स्टेटस और स्कोरकार्ड PDF डाउनलोड करके इंटरव्यू चरण के लिए सुरक्षित रखें।"
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "अपना "
+              },
+              {
+                "text": "Registration Number / Roll Number",
+                "bold": true
+              },
+              {
+                "text": " और "
+              },
+              {
+                "text": "Password / Date of Birth (DD-MM-YYYY)",
+                "bold": true
+              },
+              {
+                "text": " तथा Captcha कोड भरें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "अपना क्वालिफिकेशन स्टेटस और स्कोरकार्ड PDF डाउनलोड करके इंटरव्यू चरण के लिए सुरक्षित रखें।"
+              }
+            ]
           }
         ]
       ]
@@ -470,56 +581,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Check IBPS SO Mains Result 2026"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.ibps.in/"
-              },
-              {
-                "text": " CRP SPL-XVI"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "IBPS CRP Specialist Officers Section"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.ibps.in/index.php/specialist-officers-xvi/"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -571,5 +632,5 @@
       ]
     }
   ],
-  "contentHash": "ddd76fd89b3609f9"
+  "contentHash": "6fabde4f9b431dad"
 }

@@ -584,53 +584,125 @@
       "text": "How to Download SSC CGL Admit Card 2026"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official SSC portal at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "ssc.gov.in",
-            "href": "https://ssc.gov.in/"
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Click on the "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "Admit Card",
-            "bold": true
-          },
-          {
-            "text": " tab or log in to your candidate dashboard using your Registration Number and Password."
+            "runs": [
+              {
+                "text": "Visit the official SSC portal at "
+              },
+              {
+                "text": "ssc.gov.in",
+                "href": "https://ssc.gov.in/"
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Select the "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Combined Graduate Level Examination 2026",
-            "bold": true
-          },
-          {
-            "text": " link."
+            "runs": [
+              {
+                "text": "Click on the "
+              },
+              {
+                "text": "Admit Card",
+                "bold": true
+              },
+              {
+                "text": " tab or log in to your candidate dashboard using your Registration Number and Password."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "View your exam city intimation or download the hall ticket PDF."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Select the "
+              },
+              {
+                "text": "Combined Graduate Level Examination 2026",
+                "bold": true
+              },
+              {
+                "text": " link."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Verify your name, roll number, exam centre address, shift timing, and reporting instructions, then print a clear copy."
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "View your exam city intimation or download the hall ticket PDF."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Verify your name, roll number, exam centre address, shift timing, and reporting instructions, then print a clear copy."
+              }
+            ]
           }
         ]
       ]
@@ -772,5 +844,5 @@
       ]
     }
   ],
-  "contentHash": "47b086f6e74e401c"
+  "contentHash": "b305cc35c5269c27"
 }

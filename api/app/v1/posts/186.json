@@ -36,11 +36,11 @@
     "Admit Card"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Highlights (मुख्य जानकारी)",
     "How to Download CRPF PET/PST Admit Card 2026 (एडमिट कार्ड कैसे डाउनलोड करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -214,6 +214,74 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download CRPF PET/PST Admit Card"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://rect.crpf.gov.in/"
+              },
+              {
+                "text": " 9,195 Posts"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Admit Cards"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admit-card.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Important Highlights (मुख्य जानकारी)"
     },
     {
@@ -314,55 +382,116 @@
       "text": "How to Download CRPF PET/PST Admit Card 2026 (एडमिट कार्ड कैसे डाउनलोड करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "सबसे पहले CRPF के आधिकारिक भर्ती पोर्टल "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "https://rect.crpf.gov.in/",
-            "bold": true
-          },
-          {
-            "text": " पर जाएँ।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "होमपेज पर "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "\"Constable (Technical, Tradesmen & Pioneer) PET/PST Admit Card 2026\"",
-            "bold": true
-          },
-          {
-            "text": " लिंक पर क्लिक करें।"
+            "runs": [
+              {
+                "text": "सबसे पहले CRPF के आधिकारिक भर्ती पोर्टल "
+              },
+              {
+                "text": "https://rect.crpf.gov.in/",
+                "bold": true
+              },
+              {
+                "text": " पर जाएँ।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपना "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "User ID / Registration Number",
-            "bold": true
-          },
-          {
-            "text": " और "
-          },
-          {
-            "text": "Password / Date of Birth",
-            "bold": true
-          },
-          {
-            "text": " दर्ज करके लॉगिन करें।"
+            "runs": [
+              {
+                "text": "होमपेज पर "
+              },
+              {
+                "text": "\"Constable (Technical, Tradesmen & Pioneer) PET/PST Admit Card 2026\"",
+                "bold": true
+              },
+              {
+                "text": " लिंक पर क्लिक करें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "स्क्रीन पर आपका e-Admit Card खुल जाएगा — अपने PET/PST केंद्र का पता, तिथि और रिपोर्टिंग समय ध्यान से जाँचें और 2 साफ प्रिंटआउट निकाल लें।"
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "अपना "
+              },
+              {
+                "text": "User ID / Registration Number",
+                "bold": true
+              },
+              {
+                "text": " और "
+              },
+              {
+                "text": "Password / Date of Birth",
+                "bold": true
+              },
+              {
+                "text": " दर्ज करके लॉगिन करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "स्क्रीन पर आपका e-Admit Card खुल जाएगा — अपने PET/PST केंद्र का पता, तिथि और रिपोर्टिंग समय ध्यान से जाँचें और 2 साफ प्रिंटआउट निकाल लें।"
+              }
+            ]
           }
         ]
       ]
@@ -482,74 +611,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Download CRPF PET/PST Admit Card"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://rect.crpf.gov.in/"
-              },
-              {
-                "text": " 9,195 Posts"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Admit Cards"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/admit-card.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -601,5 +662,5 @@
       ]
     }
   ],
-  "contentHash": "ba932a47865afee6"
+  "contentHash": "0a9a4d9a390d41bf"
 }

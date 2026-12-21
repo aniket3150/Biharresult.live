@@ -38,12 +38,12 @@
     "esic.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य झलकियाँ)",
     "Vacancy, Salary & Key Dates (पद, वेतन व अंतिम तिथि)",
     "Eligibility & Selection (पात्रता व चयन प्रक्रिया)",
     "How to Send Speed Post Form (आवेदन कैसे भेजें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -211,6 +211,56 @@
     {
       "type": "badge",
       "text": "🩺 871 Doctor Posts • Pay ₹56,100–₹1,77,500 + NPA"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download ESIC Notification & Form Proforma"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.esic.gov.in/"
+              },
+              {
+                "text": " esic.gov.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check All Central & PSU Vacancies"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/central-jobs.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -489,22 +539,72 @@
       "text": "How to Send Speed Post Form (आवेदन कैसे भेजें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "esic.gov.in से आधिकारिक नोटिफिकेशन PDF और आवेदन प्रोफॉर्मा डाउनलोड करें।"
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "UPSC CMSE-2025 अंक साझा करने की सहमति व सभी दस्तावेजों की स्व-सत्यापित प्रतियां संलग्न करें।"
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "esic.gov.in से आधिकारिक नोटिफिकेशन PDF और आवेदन प्रोफॉर्मा डाउनलोड करें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "लिफाफे पर \"Application for the post of IMO Gr. II in ESIC\" लिखकर Speed Post से 1 फरवरी 2027 तक ESIC HQ, नई दिल्ली भेजें।"
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "UPSC CMSE-2025 अंक साझा करने की सहमति व सभी दस्तावेजों की स्व-सत्यापित प्रतियां संलग्न करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "लिफाफे पर \"Application for the post of IMO Gr. II in ESIC\" लिखकर Speed Post से 1 फरवरी 2027 तक ESIC HQ, नई दिल्ली भेजें।"
+              }
+            ]
           }
         ]
       ]
@@ -539,56 +639,6 @@
           "text": "आवेदन ऑफलाइन Speed Post से भेजना होगा। अंतिम तिथि 1 फरवरी 2027 (उत्तर-पूर्व व दूरस्थ क्षेत्रों के लिए 8 फरवरी 2027) है।"
         }
       ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Download ESIC Notification & Form Proforma"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.esic.gov.in/"
-              },
-              {
-                "text": " esic.gov.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check All Central & PSU Vacancies"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/central-jobs.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
     },
     {
       "type": "heading",
@@ -644,5 +694,5 @@
       ]
     }
   ],
-  "contentHash": "338f91e0db710f4c"
+  "contentHash": "e9c7f3828f9c6900"
 }

@@ -36,10 +36,10 @@
     "ignou.ac.in Samarth"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "IGNOU January 2027 Cycle — Key Dates & Portals",
     "How to Complete IGNOU January 2027 Re-Registration / Fresh Admission",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -224,6 +224,74 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "IGNOU Official Portal (Re-Registration & Fresh Admission)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.ignou.ac.in/"
+              },
+              {
+                "text": " Re-Reg Till 31 Jan"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All University Notices & Portals"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/university.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Admissions & Entrance Exams"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admission.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "IGNOU January 2027 Cycle — Key Dates & Portals"
     },
     {
@@ -341,51 +409,101 @@
       "text": "How to Complete IGNOU January 2027 Re-Registration / Fresh Admission"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Open the official IGNOU portal at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "ignou.ac.in",
-            "bold": true,
-            "href": "https://www.ignou.ac.in/"
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "For existing students, open the "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "Re-Registration (January 2027)",
-            "bold": true
-          },
-          {
-            "text": " Samarth link, log in with Enrolment Number, select next semester/year courses, and pay fee before "
-          },
-          {
-            "text": "31 January 2027",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Open the official IGNOU portal at "
+              },
+              {
+                "text": "ignou.ac.in",
+                "bold": true,
+                "href": "https://www.ignou.ac.in/"
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "For new students, open "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Fresh Admission (ODL / Online)",
-            "bold": true
+            "runs": [
+              {
+                "text": "For existing students, open the "
+              },
+              {
+                "text": "Re-Registration (January 2027)",
+                "bold": true
+              },
+              {
+                "text": " Samarth link, log in with Enrolment Number, select next semester/year courses, and pay fee before "
+              },
+              {
+                "text": "31 January 2027",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": ", create your Samarth account & DEB ID, upload scanned documents, and submit the form."
+            "runs": [
+              {
+                "text": "For new students, open "
+              },
+              {
+                "text": "Fresh Admission (ODL / Online)",
+                "bold": true
+              },
+              {
+                "text": ", create your Samarth account & DEB ID, upload scanned documents, and submit the form."
+              }
+            ]
           }
         ]
       ]
@@ -420,74 +538,6 @@
           "text": "Students can apply online via the official IGNOU Samarth admission links hosted on ignou.ac.in."
         }
       ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "IGNOU Official Portal (Re-Registration & Fresh Admission)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.ignou.ac.in/"
-              },
-              {
-                "text": " Re-Reg Till 31 Jan"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All University Notices & Portals"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/university.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Admissions & Entrance Exams"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/admission.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
     },
     {
       "type": "heading",
@@ -539,5 +589,5 @@
       ]
     }
   ],
-  "contentHash": "be771ec67addf6f0"
+  "contentHash": "481f362e7e515f83"
 }

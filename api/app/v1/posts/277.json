@@ -38,13 +38,13 @@
     "biada1.bihar.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links",
     "Important Highlights",
     "Important Dates",
     "Application Fee & Age Limit",
     "Vacancy Details, Eligibility & Monthly Salary",
     "How to Apply Online (Step-by-Step)",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Frequently Asked Questions"
   ],
   "quickActions": {
     "officialUrl": "https://biada1.bihar.gov.in/Recruitment.aspx",
@@ -126,6 +126,74 @@
           "text": " All 92 BIADA vacancies are contractual with post-qualification experience requirements (typically 3 to 6 years depending on post). Verify exact post-wise criteria in the official BIADA notification before applying."
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "BIADA Official Recruitment Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biada1.bihar.gov.in/Recruitment.aspx"
+              },
+              {
+                "text": " Last Date 31 Dec"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Bihar Special Hub (All Bihar Jobs)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/bihar-updates.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Government Jobs"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-jobs.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -411,27 +479,88 @@
       "text": "How to Apply Online (Step-by-Step)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official BIADA Recruitment page at biada1.bihar.gov.in/Recruitment.aspx."
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Open the detailed advertisement PDF and confirm post-wise qualification and experience requirements."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Visit the official BIADA Recruitment page at biada1.bihar.gov.in/Recruitment.aspx."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Complete online registration, fill the application form, and upload required academic & experience documents."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Open the detailed advertisement PDF and confirm post-wise qualification and experience requirements."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Pay the ₹1,000 application fee online before 31 December 2026 (5:00 PM) and save the final printout."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Complete online registration, fill the application form, and upload required academic & experience documents."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Pay the ₹1,000 application fee online before 31 December 2026 (5:00 PM) and save the final printout."
+              }
+            ]
           }
         ]
       ]
@@ -481,74 +610,6 @@
       ]
     },
     {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "BIADA Official Recruitment Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biada1.bihar.gov.in/Recruitment.aspx"
-              },
-              {
-                "text": " Last Date 31 Dec"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Bihar Special Hub (All Bihar Jobs)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/bihar-updates.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Government Jobs"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-jobs.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
       "type": "disclaimer",
       "runs": [
         {
@@ -557,5 +618,5 @@
       ]
     }
   ],
-  "contentHash": "eccd722353777534"
+  "contentHash": "fc159263c33c2de7"
 }

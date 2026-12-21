@@ -35,10 +35,10 @@
     "upsssc.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "UPSSSC PET 2026 Final Answer Key — Overview",
     "How to Download UPSSSC PET 2026 Master Answer Key PDF",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -219,6 +219,74 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download UPSSSC PET 2026 Final Answer Key PDF (Notice Board)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://upsssc.gov.in/"
+              },
+              {
+                "text": " Released 15 Dec 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Answer Keys 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/answer-key.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All State Exams Hub (UP / Bihar / Rajasthan)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/state-exams.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "UPSSSC PET 2026 Final Answer Key — Overview"
     },
     {
@@ -352,68 +420,140 @@
       "text": "How to Download UPSSSC PET 2026 Master Answer Key PDF"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Open the official UPSSSC website at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "upsssc.gov.in",
-            "bold": true,
-            "href": "https://upsssc.gov.in/"
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Go to the "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "Notice Board / Latest Updates",
-            "bold": true
-          },
-          {
-            "text": " section on the homepage."
+            "runs": [
+              {
+                "text": "Open the official UPSSSC website at "
+              },
+              {
+                "text": "upsssc.gov.in",
+                "bold": true,
+                "href": "https://upsssc.gov.in/"
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Click on the official notice dated "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "15-12-2026",
-            "bold": true
-          },
-          {
-            "text": " for "
-          },
-          {
-            "text": "PET 2026 Master Question Paper & Revised/Final Answer Key",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Go to the "
+              },
+              {
+                "text": "Notice Board / Latest Updates",
+                "bold": true
+              },
+              {
+                "text": " section on the homepage."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Select your exact "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "Exam Date (25 Oct / 30 Oct / 1 Nov) and Shift (Shift 1 or Shift 2)",
-            "bold": true
-          },
-          {
-            "text": " and save the PDF."
+            "runs": [
+              {
+                "text": "Click on the official notice dated "
+              },
+              {
+                "text": "15-12-2026",
+                "bold": true
+              },
+              {
+                "text": " for "
+              },
+              {
+                "text": "PET 2026 Master Question Paper & Revised/Final Answer Key",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Match your responses with the final master set to calculate your exact raw score before the official PET 2026 scorecard release."
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Select your exact "
+              },
+              {
+                "text": "Exam Date (25 Oct / 30 Oct / 1 Nov) and Shift (Shift 1 or Shift 2)",
+                "bold": true
+              },
+              {
+                "text": " and save the PDF."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Match your responses with the final master set to calculate your exact raw score before the official PET 2026 scorecard release."
+              }
+            ]
           }
         ]
       ]
@@ -465,74 +605,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Download UPSSSC PET 2026 Final Answer Key PDF (Notice Board)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://upsssc.gov.in/"
-              },
-              {
-                "text": " Released 15 Dec 2026"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Answer Keys 2026"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/answer-key.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All State Exams Hub (UP / Bihar / Rajasthan)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/state-exams.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -580,5 +652,5 @@
       ]
     }
   ],
-  "contentHash": "039e665bb6f1633e"
+  "contentHash": "9ff71d4665b452d3"
 }

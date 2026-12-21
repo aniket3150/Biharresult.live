@@ -38,6 +38,7 @@
     "Admit Card"
   ],
   "sections": [
+    "Some Useful Important Links",
     "Important Highlights",
     "Important Dates",
     "Application Fee",
@@ -50,7 +51,6 @@
     "Important Instructions",
     "Update History & Lifecycle Timeline",
     "Frequently Asked Questions",
-    "Some Useful Important Links",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -165,6 +165,56 @@
           "bold": true
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download Official Admit Card"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ibpsreg.ibps.in/cwcaug26/"
+              },
+              {
+                "text": " Admit Card Out"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -927,27 +977,88 @@
       "text": "How to Apply / Check Official Update"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Open the official IBPS portal at https://ibpsreg.ibps.in/cwcaug26/ or use the direct verified link in the Important Links table."
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Click on the link for CWC Assistant Manager & Junior Executive Admit Card 2026."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Open the official IBPS portal at https://ibpsreg.ibps.in/cwcaug26/ or use the direct verified link in the Important Links table."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Enter your Registration Number / Application ID and Date of Birth / Password."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Click on the link for CWC Assistant Manager & Junior Executive Admit Card 2026."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Verify exam date, shift timing, and exam centre details, then print a clear copy of the admit card."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Enter your Registration Number / Application ID and Date of Birth / Password."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Verify exam date, shift timing, and exam centre details, then print a clear copy of the admit card."
+              }
+            ]
           }
         ]
       ]
@@ -1060,56 +1171,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Download Official Admit Card"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ibpsreg.ibps.in/cwcaug26/"
-              },
-              {
-                "text": " Admit Card Out"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -1157,5 +1218,5 @@
       ]
     }
   ],
-  "contentHash": "ad98e8e0a482e9e5"
+  "contentHash": "6cafc334fdb89404"
 }

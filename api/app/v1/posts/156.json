@@ -38,6 +38,7 @@
     "All India Exams"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Highlights (मुख्य जानकारी)",
     "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Application Fee (आवेदन शुल्क)",
@@ -46,7 +47,6 @@
     "Selection Process (चयन प्रक्रिया)",
     "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -57,17 +57,17 @@
   },
   "links": [
     {
-      "label": "Mains Exam Date",
-      "action": "Mains Pattern & Admit Card Guide",
-      "url": "https://biharresult.live/posts/admit-card/ibps-clerk-mains-2026-exam-date-pattern-admit-card.html",
-      "type": "internal"
-    },
-    {
       "label": "Check IBPS Clerk (CRP CSA-XVI) Prelims Result",
       "action": "Click Here",
       "url": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
       "type": "download",
       "host": "www.ibps.in"
+    },
+    {
+      "label": "IBPS Clerk Mains 2026 Pattern & Call Letter Guide",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/admit-card/ibps-clerk-mains-2026-exam-date-pattern-admit-card.html",
+      "type": "internal"
     },
     {
       "label": "IBPS Official Website",
@@ -232,6 +232,95 @@
           "text": "."
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Check IBPS Clerk (CRP CSA-XVI) Prelims Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.ibps.in/index.php/clerical-cadre-xvi/"
+              },
+              {
+                "text": " OUT • 15 Dec 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "IBPS Clerk Mains 2026 Pattern & Call Letter Guide"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/admit-card/ibps-clerk-mains-2026-exam-date-pattern-admit-card.html"
+              },
+              {
+                "text": " Mains on 27 Dec"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "IBPS Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.ibps.in/"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -642,48 +731,109 @@
       "text": "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "सबसे पहले "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "IBPS",
-            "bold": true
-          },
-          {
-            "text": " के आधिकारिक पोर्टल "
-          },
-          {
-            "text": "https://www.ibps.in/",
-            "bold": true
-          },
-          {
-            "text": " पर जाएँ।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "होमपेज पर "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "IBPS Clerk (CSA) 16th Pre Result 2026",
-            "bold": true
-          },
-          {
-            "text": " से संबंधित नवीनतम लिंक खोलें।"
+            "runs": [
+              {
+                "text": "सबसे पहले "
+              },
+              {
+                "text": "IBPS",
+                "bold": true
+              },
+              {
+                "text": " के आधिकारिक पोर्टल "
+              },
+              {
+                "text": "https://www.ibps.in/",
+                "bold": true
+              },
+              {
+                "text": " पर जाएँ।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "आधिकारिक नोटिफिकेशन PDF को ध्यान से पढ़ें और पात्रता मानदंड, अंतिम तिथि व शुल्क की पुष्टि करें।"
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "होमपेज पर "
+              },
+              {
+                "text": "IBPS Clerk (CSA) 16th Pre Result 2026",
+                "bold": true
+              },
+              {
+                "text": " से संबंधित नवीनतम लिंक खोलें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपनी सही जानकारी व दस्तावेजों के साथ ऑनलाइन प्रक्रिया पूरी करें और भविष्य के लिए प्रिंटआउट सुरक्षित रखें।"
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "आधिकारिक नोटिफिकेशन PDF को ध्यान से पढ़ें और पात्रता मानदंड, अंतिम तिथि व शुल्क की पुष्टि करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "अपनी सही जानकारी व दस्तावेजों के साथ ऑनलाइन प्रक्रिया पूरी करें और भविष्य के लिए प्रिंटआउट सुरक्षित रखें।"
+              }
+            ]
           }
         ]
       ]
@@ -776,95 +926,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Check IBPS Clerk (CRP CSA-XVI) Prelims Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.ibps.in/index.php/clerical-cadre-xvi/"
-              },
-              {
-                "text": " OUT • 15 Dec 2026"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "IBPS Clerk Mains 2026 Pattern & Call Letter Guide"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/admit-card/ibps-clerk-mains-2026-exam-date-pattern-admit-card.html"
-              },
-              {
-                "text": " Mains on 27 Dec"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "IBPS Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.ibps.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -916,5 +977,5 @@
       ]
     }
   ],
-  "contentHash": "c8a2f980dd1a486b"
+  "contentHash": "976ec3ae7a1ab855"
 }

@@ -36,10 +36,10 @@
     "ibps.in result 2026"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "IBPS Clerk (CRP CSA-XV) 3rd Reserve List — Key Details",
     "How to Check IBPS Clerk XV 3rd Reserve List Status",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -220,6 +220,74 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Check IBPS Clerk XV 3rd Reserve List Status"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.ibps.in/"
+              },
+              {
+                "text": " Active Till 14 Jan 2027"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "IBPS Clerk XVI Prelims Result & Mains 27 Dec"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/ibps-clerk-16th-2026.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Sarkari Results 2026–27"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "IBPS Clerk (CRP CSA-XV) 3rd Reserve List — Key Details"
     },
     {
@@ -354,70 +422,131 @@
       "text": "How to Check IBPS Clerk XV 3rd Reserve List Status"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official IBPS website at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "www.ibps.in",
-            "bold": true,
-            "href": "https://www.ibps.in/"
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Open the "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "CRP Clerical / Customer Service Associates (CSA-XV)",
-            "bold": true
-          },
-          {
-            "text": " section."
+            "runs": [
+              {
+                "text": "Visit the official IBPS website at "
+              },
+              {
+                "text": "www.ibps.in",
+                "bold": true,
+                "href": "https://www.ibps.in/"
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Click on "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "\"Click here to View Your Result of Provisional Allotment under Reserve List (3rd) for CRP-CSA-XV\"",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Open the "
+              },
+              {
+                "text": "CRP Clerical / Customer Service Associates (CSA-XV)",
+                "bold": true
+              },
+              {
+                "text": " section."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Enter your "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "Registration Number / Roll Number",
-            "bold": true
+            "runs": [
+              {
+                "text": "Click on "
+              },
+              {
+                "text": "\"Click here to View Your Result of Provisional Allotment under Reserve List (3rd) for CRP-CSA-XV\"",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": " and "
-          },
-          {
-            "text": "Password / DOB",
-            "bold": true
-          },
-          {
-            "text": " along with Captcha, then download your allotment confirmation before "
-          },
-          {
-            "text": "14 January 2027",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Enter your "
+              },
+              {
+                "text": "Registration Number / Roll Number",
+                "bold": true
+              },
+              {
+                "text": " and "
+              },
+              {
+                "text": "Password / DOB",
+                "bold": true
+              },
+              {
+                "text": " along with Captcha, then download your allotment confirmation before "
+              },
+              {
+                "text": "14 January 2027",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ]
       ]
@@ -452,74 +581,6 @@
           "text": "The allotted participating bank directly emails/contacts provisionally allotted candidates with Document Verification, medical check, and joining instructions."
         }
       ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Check IBPS Clerk XV 3rd Reserve List Status"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.ibps.in/"
-              },
-              {
-                "text": " Active Till 14 Jan 2027"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "IBPS Clerk XVI Prelims Result & Mains 27 Dec"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/results/ibps-clerk-16th-2026.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Sarkari Results 2026–27"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
     },
     {
       "type": "heading",
@@ -571,5 +632,5 @@
       ]
     }
   ],
-  "contentHash": "d1da3edcc0dffa3a"
+  "contentHash": "3269e3871735dcfb"
 }

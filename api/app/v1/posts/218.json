@@ -36,11 +36,11 @@
     "Admit Card"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "BEL Probationary Engineer 2026 — Key Highlights (मुख्य विवरण)",
     "CBT Exam Pattern & Selection Weightage (परीक्षा पैटर्न एवं चयन प्रक्रिया)",
     "How to Download BEL PE Admit Card 2026 (डाउनलोड करने की प्रक्रिया)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -197,6 +197,77 @@
           "text": " से लॉगिन करके तुरंत हॉल टिकट डाउनलोड कर लें।"
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "BEL Careers & Admit Card Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bel-india.in/careers/"
+              },
+              {
+                "text": " Official Careers Section"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BEL Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bel-india.in/"
+              },
+              {
+                "text": " bel-india.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check All Latest Admit Cards"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admit-card.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -501,52 +572,113 @@
       "text": "How to Download BEL PE Admit Card 2026 (डाउनलोड करने की प्रक्रिया)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "BEL की आधिकारिक वेबसाइट https://bel-india.in/ पर जाएँ और "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "Careers → Recruitment / Candidate Login",
-            "bold": true
-          },
-          {
-            "text": " सेक्शन खोलें।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "“Probationary Engineer Recruitment (Advt. 17556/HR/All-India/2026) — Download Admit Card”",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": " लिंक पर क्लिक करें।"
+            "runs": [
+              {
+                "text": "BEL की आधिकारिक वेबसाइट https://bel-india.in/ पर जाएँ और "
+              },
+              {
+                "text": "Careers → Recruitment / Candidate Login",
+                "bold": true
+              },
+              {
+                "text": " सेक्शन खोलें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपना "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "User ID",
-            "bold": true
-          },
-          {
-            "text": ", "
-          },
-          {
-            "text": "Password",
-            "bold": true
-          },
-          {
-            "text": " और कैप्चा कोड दर्ज कर लॉगिन करें।"
+            "runs": [
+              {
+                "text": "“Probationary Engineer Recruitment (Advt. 17556/HR/All-India/2026) — Download Admit Card”",
+                "bold": true
+              },
+              {
+                "text": " लिंक पर क्लिक करें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "एडमिट कार्ड PDF डाउनलोड करें और परीक्षा केंद्र, रिपोर्टिंग समय तथा निर्देशों की जाँच करके स्पष्ट प्रिंटआउट लें।"
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "अपना "
+              },
+              {
+                "text": "User ID",
+                "bold": true
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "Password",
+                "bold": true
+              },
+              {
+                "text": " और कैप्चा कोड दर्ज कर लॉगिन करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "एडमिट कार्ड PDF डाउनलोड करें और परीक्षा केंद्र, रिपोर्टिंग समय तथा निर्देशों की जाँच करके स्पष्ट प्रिंटआउट लें।"
+              }
+            ]
           }
         ]
       ]
@@ -612,77 +744,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "BEL Careers & Admit Card Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bel-india.in/careers/"
-              },
-              {
-                "text": " Official Careers Section"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "BEL Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bel-india.in/"
-              },
-              {
-                "text": " bel-india.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check All Latest Admit Cards"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/admit-card.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -734,5 +795,5 @@
       ]
     }
   ],
-  "contentHash": "35697e54fd8472ed"
+  "contentHash": "909224bdfabcf9fc"
 }

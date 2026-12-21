@@ -37,10 +37,10 @@
     "rrbpatna.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "RRB ALP CEN 01/2025 CBAT Result & Scorecard — Key Highlights",
     "How to Check RRB ALP DV Shortlist PDF & Download CBAT Scorecard",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -238,6 +238,77 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Check RRB ALP CBAT Result & Scorecard (RRB Chandigarh Portal)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.rrbcdg.gov.in/"
+              },
+              {
+                "text": " LIVE 16–17 Dec"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "RRB Patna Official Notice Board (Bihar Zone)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.rrbpatna.gov.in/"
+              },
+              {
+                "text": " Official Zone Portal"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Government Exam Results 2026–27"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "RRB ALP CEN 01/2025 CBAT Result & Scorecard — Key Highlights"
     },
     {
@@ -373,75 +444,147 @@
       "text": "How to Check RRB ALP DV Shortlist PDF & Download CBAT Scorecard"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit your applied regional Railway Recruitment Board website (e.g., "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "rrbcdg.gov.in",
-            "bold": true,
-            "href": "https://www.rrbcdg.gov.in/"
-          },
-          {
-            "text": " or regional RRB portal)."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Under "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "CEN 01/2025 (ALP) — Results / Notice Board",
-            "bold": true
-          },
-          {
-            "text": ", open the "
-          },
-          {
-            "text": "CBAT Result / List of Candidates Shortlisted for Document Verification (DV)",
-            "bold": true
-          },
-          {
-            "text": " PDF."
+            "runs": [
+              {
+                "text": "Visit your applied regional Railway Recruitment Board website (e.g., "
+              },
+              {
+                "text": "rrbcdg.gov.in",
+                "bold": true,
+                "href": "https://www.rrbcdg.gov.in/"
+              },
+              {
+                "text": " or regional RRB portal)."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Press Ctrl + F (or mobile PDF Find) and enter your "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Roll Number",
-            "bold": true
-          },
-          {
-            "text": " to verify shortlisting status."
+            "runs": [
+              {
+                "text": "Under "
+              },
+              {
+                "text": "CEN 01/2025 (ALP) — Results / Notice Board",
+                "bold": true
+              },
+              {
+                "text": ", open the "
+              },
+              {
+                "text": "CBAT Result / List of Candidates Shortlisted for Document Verification (DV)",
+                "bold": true
+              },
+              {
+                "text": " PDF."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "To check individual test-battery T-scores, composite T-score, and weighted marks, click the "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "CBAT Scorecard Login Link",
-            "bold": true
-          },
-          {
-            "text": " and sign in with your "
-          },
-          {
-            "text": "Registration Number & Date of Birth",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Press Ctrl + F (or mobile PDF Find) and enter your "
+              },
+              {
+                "text": "Roll Number",
+                "bold": true
+              },
+              {
+                "text": " to verify shortlisting status."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Download and print your scorecard within the 15-day active window and prepare original certificates for DV."
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "To check individual test-battery T-scores, composite T-score, and weighted marks, click the "
+              },
+              {
+                "text": "CBAT Scorecard Login Link",
+                "bold": true
+              },
+              {
+                "text": " and sign in with your "
+              },
+              {
+                "text": "Registration Number & Date of Birth",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Download and print your scorecard within the 15-day active window and prepare original certificates for DV."
+              }
+            ]
           }
         ]
       ]
@@ -493,77 +636,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Check RRB ALP CBAT Result & Scorecard (RRB Chandigarh Portal)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.rrbcdg.gov.in/"
-              },
-              {
-                "text": " LIVE 16–17 Dec"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "RRB Patna Official Notice Board (Bihar Zone)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.rrbpatna.gov.in/"
-              },
-              {
-                "text": " Official Zone Portal"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Government Exam Results 2026–27"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -611,5 +683,5 @@
       ]
     }
   ],
-  "contentHash": "73b6d28b8aea98e9"
+  "contentHash": "8545ce329ba7e2cc"
 }

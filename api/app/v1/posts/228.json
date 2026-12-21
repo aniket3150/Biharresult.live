@@ -38,11 +38,11 @@
     "Bihar Board Open Schooling"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य झलकियाँ)",
     "BBOSE Class 10 Subject-Wise Datesheet (15–23 December 2026)",
     "How to Download BBOSE Admit Card & Check Center",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -197,6 +197,74 @@
     {
       "type": "badge",
       "text": "📅 BBOSE 10th Theory: 15–23 Dec | Practical: 10–14 Dec"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "BBOSE Official Portal & Admit Card"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bboseonline.com/"
+              },
+              {
+                "text": " bboseonline.com"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "See BSEB Bihar Board 10th & 12th Exam 2027 Timetable"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Bihar Board Hub Updates"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/bihar-board.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -485,22 +553,72 @@
       "text": "How to Download BBOSE Admit Card & Check Center"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "आधिकारिक वेबसाइट bboseonline.com पर जाएं।"
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "December 2026 Secondary Exam Admit Card लिंक पर क्लिक करें।"
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "आधिकारिक वेबसाइट bboseonline.com पर जाएं।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपने Enrollment / Registration विवरण अथवा Study Center के माध्यम से एडमिट कार्ड प्राप्त कर विषय कोड मिलाएं।"
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "December 2026 Secondary Exam Admit Card लिंक पर क्लिक करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "अपने Enrollment / Registration विवरण अथवा Study Center के माध्यम से एडमिट कार्ड प्राप्त कर विषय कोड मिलाएं।"
+              }
+            ]
           }
         ]
       ]
@@ -535,74 +653,6 @@
           "text": "छात्र एवं अध्ययन केंद्र bboseonline.com या bboseonline.bihar.gov.in से अपना एडमिट कार्ड डाउनलोड कर सकते हैं।"
         }
       ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "BBOSE Official Portal & Admit Card"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bboseonline.com/"
-              },
-              {
-                "text": " bboseonline.com"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "See BSEB Bihar Board 10th & 12th Exam 2027 Timetable"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Bihar Board Hub Updates"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/bihar-board.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
     },
     {
       "type": "heading",
@@ -658,5 +708,5 @@
       ]
     }
   ],
-  "contentHash": "e5428431f9bed4d2"
+  "contentHash": "f65883b84c7ebd48"
 }

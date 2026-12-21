@@ -36,8 +36,8 @@
     "Result"
   ],
   "sections": [
-    "Download Steps (स्कोरकार्ड कैसे डाउनलोड करें)",
     "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Download Steps (स्कोरकार्ड कैसे डाउनलोड करें)",
     "Step-by-Step Result & Document Verification Guide (परिणाम एवं डॉक्यूमेंट जाँच गाइड)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
@@ -214,58 +214,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Download Steps (स्कोरकार्ड कैसे डाउनलोड करें)"
-    },
-    {
-      "type": "list",
-      "ordered": true,
-      "items": [
-        [
-          {
-            "text": "आधिकारिक वेबसाइट "
-          },
-          {
-            "text": "cotcorp.org.in",
-            "bold": true
-          },
-          {
-            "text": " के Recruitment / Careers सेक्शन में जाएँ।"
-          }
-        ],
-        [
-          {
-            "text": "Advt. No. DR/CCI/2026 — CBT Scorecard / Marks लिंक पर क्लिक करें।"
-          }
-        ],
-        [
-          {
-            "text": "अपना "
-          },
-          {
-            "text": "Application Number",
-            "bold": true
-          },
-          {
-            "text": " तथा "
-          },
-          {
-            "text": "Password / Date of Birth",
-            "bold": true
-          },
-          {
-            "text": " दर्ज कर लॉगिन करें।"
-          }
-        ],
-        [
-          {
-            "text": "अपना स्कोरकार्ड PDF डाउनलोड करके प्रिंट/सेव कर लें।"
-          }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
@@ -294,6 +242,119 @@
         ]
       ],
       "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Download Steps (स्कोरकार्ड कैसे डाउनलोड करें)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "आधिकारिक वेबसाइट "
+              },
+              {
+                "text": "cotcorp.org.in",
+                "bold": true
+              },
+              {
+                "text": " के Recruitment / Careers सेक्शन में जाएँ।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Advt. No. DR/CCI/2026 — CBT Scorecard / Marks लिंक पर क्लिक करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "अपना "
+              },
+              {
+                "text": "Application Number",
+                "bold": true
+              },
+              {
+                "text": " तथा "
+              },
+              {
+                "text": "Password / Date of Birth",
+                "bold": true
+              },
+              {
+                "text": " दर्ज कर लॉगिन करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "अपना स्कोरकार्ड PDF डाउनलोड करके प्रिंट/सेव कर लें।"
+              }
+            ]
+          }
+        ]
+      ]
     },
     {
       "type": "heading",
@@ -503,5 +564,5 @@
       ]
     }
   ],
-  "contentHash": "113b40c89d784afe"
+  "contentHash": "e593ccadae2c6210"
 }

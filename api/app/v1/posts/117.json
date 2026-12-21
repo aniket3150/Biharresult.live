@@ -316,27 +316,88 @@
       "text": "How to Apply / Check Official Update (आवेदन / डाउनलोड कैसे करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official NTA website at https://cuet.nta.nic.in/."
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Open the latest notices or recruitment/examination section for Common University Entrance Test-UG (CUET-UG)."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Visit the official NTA website at https://cuet.nta.nic.in/."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Download the official PDF notification and carefully verify eligibility, dates, and fee instructions."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Open the latest notices or recruitment/examination section for Common University Entrance Test-UG (CUET-UG)."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Complete the required online step using valid registration credentials and save a copy for future reference."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Download the official PDF notification and carefully verify eligibility, dates, and fee instructions."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Complete the required online step using valid registration credentials and save a copy for future reference."
+              }
+            ]
           }
         ]
       ]
@@ -540,5 +601,5 @@
       ]
     }
   ],
-  "contentHash": "75aeeb2459affab5"
+  "contentHash": "e920126c06d5fb81"
 }

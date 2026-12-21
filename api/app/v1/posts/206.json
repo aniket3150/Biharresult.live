@@ -39,13 +39,13 @@
     "Admit Card"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights & CBT Schedule",
     "UGC NET December 2026 Exam Pattern (3 Hours Continuous — No Break)",
     "How to Download NTA UGC NET December 2026 Admit Card",
     "Exam-Day Mandatory Checklist (CBT Centre Rules)",
     "Update History & Lifecycle Timeline",
     "Frequently Asked Questions",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -243,6 +243,92 @@
     {
       "type": "badge",
       "text": "✅ Admit Card OUT • CBT Exams Start Tomorrow (14 Dec)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download UGC NET Dec 2026 Admit Card (Direct Notice)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ugcnet.nta.nic.in/ugc-net-december-2026-admit-card-released/"
+              },
+              {
+                "text": " Official NTA Link"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "UGC NET Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ugcnet.nta.nic.in/"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "UGC NET Information Bulletin Corrigendum"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admit-card.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Admit Cards 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admit-card.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -506,56 +592,117 @@
       "text": "How to Download NTA UGC NET December 2026 Admit Card"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "ugcnet.nta.nic.in (Direct Admit Card Notice)",
-            "bold": true,
-            "href": "https://ugcnet.nta.nic.in/ugc-net-december-2026-admit-card-released/"
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Click on the active "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "UGC-NET December 2026 Admit Card",
-            "bold": true
-          },
-          {
-            "text": " download link."
+            "runs": [
+              {
+                "text": "Visit "
+              },
+              {
+                "text": "ugcnet.nta.nic.in (Direct Admit Card Notice)",
+                "bold": true,
+                "href": "https://ugcnet.nta.nic.in/ugc-net-december-2026-admit-card-released/"
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Enter your "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Application Number",
-            "bold": true
-          },
-          {
-            "text": ", "
-          },
-          {
-            "text": "Date of Birth / Password",
-            "bold": true
-          },
-          {
-            "text": ", and Security Pin."
+            "runs": [
+              {
+                "text": "Click on the active "
+              },
+              {
+                "text": "UGC-NET December 2026 Admit Card",
+                "bold": true
+              },
+              {
+                "text": " download link."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Download the PDF, verify your shift timing, centre address, and barcode/QR, and take 2 clear printouts."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Enter your "
+              },
+              {
+                "text": "Application Number",
+                "bold": true
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "Date of Birth / Password",
+                "bold": true
+              },
+              {
+                "text": ", and Security Pin."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Download the PDF, verify your shift timing, centre address, and barcode/QR, and take 2 clear printouts."
+              }
+            ]
           }
         ]
       ]
@@ -726,92 +873,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Download UGC NET Dec 2026 Admit Card (Direct Notice)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ugcnet.nta.nic.in/ugc-net-december-2026-admit-card-released/"
-              },
-              {
-                "text": " Official NTA Link"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "UGC NET Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ugcnet.nta.nic.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "UGC NET Information Bulletin Corrigendum"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/admit-card.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Admit Cards 2026"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/admit-card.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -863,5 +924,5 @@
       ]
     }
   ],
-  "contentHash": "14ceaf4a5d9e606a"
+  "contentHash": "6e0ba88c05e3f099"
 }

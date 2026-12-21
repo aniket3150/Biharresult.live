@@ -964,32 +964,104 @@
       "text": "How Candidates Downloaded the 2026 Admit Card"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the Bihar Combined Entrance Competitive Examination Board (BCECEB) official website https://bceceboard.bihar.gov.in"
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "On the home page under Download Section click on the provided link 'Download DCECE 2026 Admit Card'."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Visit the Bihar Combined Entrance Competitive Examination Board (BCECEB) official website https://bceceboard.bihar.gov.in"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "You will be redirected to the admit card download page of Bihar Polytechnic (Engineering and Paramedical) Entrance Exam 2026."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "On the home page under Download Section click on the provided link 'Download DCECE 2026 Admit Card'."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "In the admit card download page under DCECE 2026 section enter your Application Number and DOB (dd-mm-yyyy) correctly in the specified input field."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "You will be redirected to the admit card download page of Bihar Polytechnic (Engineering and Paramedical) Entrance Exam 2026."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Finally click on Submit button to download your admit card from BCECE Board server."
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "In the admit card download page under DCECE 2026 section enter your Application Number and DOB (dd-mm-yyyy) correctly in the specified input field."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Finally click on Submit button to download your admit card from BCECE Board server."
+              }
+            ]
           }
         ]
       ]
@@ -1277,5 +1349,5 @@
       ]
     }
   ],
-  "contentHash": "0c9739742e6786c8"
+  "contentHash": "731046b50632b3ad"
 }

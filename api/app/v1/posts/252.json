@@ -31,6 +31,7 @@
   "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admission-1200x675.png",
   "keywords": [],
   "sections": [
+    "Some Useful Important Links",
     "Important Highlights",
     "Important Dates",
     "Educational Qualification & Eligibility",
@@ -39,7 +40,6 @@
     "Important Instructions",
     "Update History & Lifecycle Timeline",
     "Frequently Asked Questions",
-    "Some Useful Important Links",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -154,6 +154,56 @@
           "bold": true
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Official Update / Apply Online"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bceceboard.bihar.gov.in/"
+              },
+              {
+                "text": " Counselling Update"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -398,27 +448,88 @@
       "text": "How to Apply / Check Official Update"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official BCECEB portal at https://bceceboard.bihar.gov.in/."
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Download and read the official notification PDF for Willingness for ITICAT-2026 Mop-up Round Offline Counselling carefully before applying."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Visit the official BCECEB portal at https://bceceboard.bihar.gov.in/."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Complete online registration using an active mobile number and email address."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Download and read the official notification PDF for Willingness for ITICAT-2026 Mop-up Round Offline Counselling carefully before applying."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Fill in personal and educational details, upload required documents, pay the applicable fee, and save the confirmation printout."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Complete online registration using an active mobile number and email address."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Fill in personal and educational details, upload required documents, pay the applicable fee, and save the confirmation printout."
+              }
+            ]
           }
         ]
       ]
@@ -518,56 +629,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Official Update / Apply Online"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bceceboard.bihar.gov.in/"
-              },
-              {
-                "text": " Counselling Update"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -615,5 +676,5 @@
       ]
     }
   ],
-  "contentHash": "9d4302ead90d5556"
+  "contentHash": "1790eae1db7d42a8"
 }

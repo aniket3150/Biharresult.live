@@ -296,43 +296,104 @@
       ]
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Match Question ID & Response Sheet:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": " Download both the provisional answer key and your recorded response sheet (or OMR carbon copy) for the exact exam date and shift."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Check Marking Scheme:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": " Apply the official positive marks for correct answers and verify whether negative marking applies to the paper before calculating your expected raw score."
+            "runs": [
+              {
+                "text": "Match Question ID & Response Sheet:",
+                "bold": true
+              },
+              {
+                "text": " Download both the provisional answer key and your recorded response sheet (or OMR carbon copy) for the exact exam date and shift."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Prepare Standard Proof for Objections:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": " Before paying any official objection fee, keep a clear PDF/JPG scan from NCERT or standard academic reference textbooks supporting your challenge."
+            "runs": [
+              {
+                "text": "Check Marking Scheme:",
+                "bold": true
+              },
+              {
+                "text": " Apply the official positive marks for correct answers and verify whether negative marking applies to the paper before calculating your expected raw score."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Download Confirmation Receipt:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": " After submitting an objection within the official deadline, save the payment/submission acknowledgement for final answer key verification."
+            "runs": [
+              {
+                "text": "Prepare Standard Proof for Objections:",
+                "bold": true
+              },
+              {
+                "text": " Before paying any official objection fee, keep a clear PDF/JPG scan from NCERT or standard academic reference textbooks supporting your challenge."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Download Confirmation Receipt:",
+                "bold": true
+              },
+              {
+                "text": " After submitting an objection within the official deadline, save the payment/submission acknowledgement for final answer key verification."
+              }
+            ]
           }
         ]
       ]
@@ -445,5 +506,5 @@
       ]
     }
   ],
-  "contentHash": "4fa696843ef387cb"
+  "contentHash": "2228465d6e924166"
 }

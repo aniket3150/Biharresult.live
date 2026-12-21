@@ -36,12 +36,12 @@
     "upsc.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य झलकियाँ)",
     "UPSC IES / ISS 2026 Final Result Summary",
     "How to Check UPSC IES / ISS Merit List PDF",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -202,6 +202,56 @@
     {
       "type": "badge",
       "text": "🏆 Final Result Out (8 Dec 2026) • 48 Recommended"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download UPSC IES / ISS Final Result PDF"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.upsc.gov.in/"
+              },
+              {
+                "text": " upsc.gov.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Results"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -378,30 +428,80 @@
       "text": "How to Check UPSC IES / ISS Merit List PDF"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "आधिकारिक वेबसाइट https://www.upsc.gov.in/ खोलें।"
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Examination → Final Results",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": " सेक्शन पर जाएं।"
+            "runs": [
+              {
+                "text": "आधिकारिक वेबसाइट https://www.upsc.gov.in/ खोलें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "\"Indian Economic Service - Indian Statistical Service Examination, 2026\"",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": " PDF डाउनलोड करें और अपना Roll Number चेक करें।"
+            "runs": [
+              {
+                "text": "Examination → Final Results",
+                "bold": true
+              },
+              {
+                "text": " सेक्शन पर जाएं।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "\"Indian Economic Service - Indian Statistical Service Examination, 2026\"",
+                "bold": true
+              },
+              {
+                "text": " PDF डाउनलोड करें और अपना Roll Number चेक करें।"
+              }
+            ]
           }
         ]
       ]
@@ -500,56 +600,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Download UPSC IES / ISS Final Result PDF"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.upsc.gov.in/"
-              },
-              {
-                "text": " upsc.gov.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Results"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -601,5 +651,5 @@
       ]
     }
   ],
-  "contentHash": "ef03ce9d52711bc2"
+  "contentHash": "20414606c0cf0034"
 }

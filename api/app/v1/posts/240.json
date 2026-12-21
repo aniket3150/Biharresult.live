@@ -36,12 +36,12 @@
     "BRABU Admit Card 2026"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य झलकियाँ)",
     "BRABU Official Portals Directory (आधिकारिक पोर्टल)",
     "Step-by-Step Result Check Guide",
     "All Bihar Universities Direct Links (बिहार के सभी विश्वविद्यालय पोर्टल)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -220,6 +220,80 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "BRABU Dedicated Result Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://result.brabu.ac.in/"
+              },
+              {
+                "text": " result.brabu.ac.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BRABU UMIS Student & Admit Card Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://umis.brabu.ac.in/"
+              },
+              {
+                "text": " umis.brabu.ac.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BRABU Main Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://brabu.ac.in/"
+              },
+              {
+                "text": " brabu.ac.in / brabu.net"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Quick Highlights (मुख्य झलकियाँ)"
     },
     {
@@ -384,33 +458,83 @@
       "text": "Step-by-Step Result Check Guide"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "https://result.brabu.ac.in/ खोलें और "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "Graduation / Post Graduation Result",
-            "bold": true
-          },
-          {
-            "text": " सेक्शन चुनें।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "अपना पाठ्यक्रम (BA/BSc/BCom/PG), सेमेस्टर और सत्र चुनें।"
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "https://result.brabu.ac.in/ खोलें और "
+              },
+              {
+                "text": "Graduation / Post Graduation Result",
+                "bold": true
+              },
+              {
+                "text": " सेक्शन चुनें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Roll Number",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": " तथा कैप्चा दर्ज करके सबमिट करें और मार्कशीट प्रिंट/सेव करें।"
+            "runs": [
+              {
+                "text": "अपना पाठ्यक्रम (BA/BSc/BCom/PG), सेमेस्टर और सत्र चुनें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Roll Number",
+                "bold": true
+              },
+              {
+                "text": " तथा कैप्चा दर्ज करके सबमिट करें और मार्कशीट प्रिंट/सेव करें।"
+              }
+            ]
           }
         ]
       ]
@@ -514,80 +638,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "BRABU Dedicated Result Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://result.brabu.ac.in/"
-              },
-              {
-                "text": " result.brabu.ac.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "BRABU UMIS Student & Admit Card Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://umis.brabu.ac.in/"
-              },
-              {
-                "text": " umis.brabu.ac.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "BRABU Main Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://brabu.ac.in/"
-              },
-              {
-                "text": " brabu.ac.in / brabu.net"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -639,5 +689,5 @@
       ]
     }
   ],
-  "contentHash": "537e93797cd1a151"
+  "contentHash": "675a9a057f43d4b8"
 }

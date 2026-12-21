@@ -38,13 +38,13 @@
     "Result"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights",
     "How to Check IBPS RRB PO Prelims Result 2026",
     "What Happens Next? (Mains & Scorecard)",
     "Update History & Lifecycle Timeline",
     "Frequently Asked Questions",
     "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -244,6 +244,92 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Check IBPS RRB Officer Scale-I Prelims Result 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.ibps.in/index.php/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i/"
+              },
+              {
+                "text": " Official IBPS Result Link"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "IBPS CRP-RRBs-XV Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.ibps.in/index.php/rural-bank-xv/"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "IBPS SO XVI Interview Call Letter 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/admit-card/ibps-so-xvi-interview-call-letter-2026.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Sarkari Results 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Quick Highlights"
     },
     {
@@ -300,56 +386,117 @@
       "text": "How to Check IBPS RRB PO Prelims Result 2026"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "ibps.in Direct Result Status Page",
-            "bold": true,
-            "href": "https://www.ibps.in/index.php/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i/"
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Enter your "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "Registration Number / Roll Number",
-            "bold": true
-          },
-          {
-            "text": " and "
-          },
-          {
-            "text": "Password / Date of Birth (DD-MM-YY)",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Visit "
+              },
+              {
+                "text": "ibps.in Direct Result Status Page",
+                "bold": true,
+                "href": "https://www.ibps.in/index.php/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i/"
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Submit the captcha code to view your Prelims qualifying status."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Enter your "
+              },
+              {
+                "text": "Registration Number / Roll Number",
+                "bold": true
+              },
+              {
+                "text": " and "
+              },
+              {
+                "text": "Password / Date of Birth (DD-MM-YY)",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Save/print the result screen before the window closes on "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "18 December 2026",
-            "bold": true
+            "runs": [
+              {
+                "text": "Submit the captcha code to view your Prelims qualifying status."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": "."
+            "runs": [
+              {
+                "text": "Save/print the result screen before the window closes on "
+              },
+              {
+                "text": "18 December 2026",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ]
       ]
@@ -546,92 +693,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Check IBPS RRB Officer Scale-I Prelims Result 2026"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.ibps.in/index.php/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i/"
-              },
-              {
-                "text": " Official IBPS Result Link"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "IBPS CRP-RRBs-XV Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.ibps.in/index.php/rural-bank-xv/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "IBPS SO XVI Interview Call Letter 2026"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/admit-card/ibps-so-xvi-interview-call-letter-2026.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Sarkari Results 2026"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -683,5 +744,5 @@
       ]
     }
   ],
-  "contentHash": "4fb3026e4755d679"
+  "contentHash": "eccd7c35abf8510b"
 }

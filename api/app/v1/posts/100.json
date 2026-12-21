@@ -944,32 +944,104 @@
       "text": "How to Apply (आवेदन कैसे करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Open the official BPSC online application portal."
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Complete One Time Registration and fill in your profile."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Open the official BPSC online application portal."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Select the relevant Agriculture Department advertisement and pay the applicable fee."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Complete One Time Registration and fill in your profile."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Complete and submit the application form from 15 December 2026 onward."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Select the relevant Agriculture Department advertisement and pay the applicable fee."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Save or print the submitted form and payment receipt."
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Complete and submit the application form from 15 December 2026 onward."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Save or print the submitted form and payment receipt."
+              }
+            ]
           }
         ]
       ]
@@ -1262,5 +1334,5 @@
       ]
     }
   ],
-  "contentHash": "2f9474dd89fe7463"
+  "contentHash": "630faa526ebc7de1"
 }

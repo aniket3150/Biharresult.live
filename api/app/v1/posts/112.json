@@ -298,41 +298,102 @@
       "text": "How to Check City Slip & Admit Card (When Released)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "jeemain.nta.nic.in",
-            "href": "https://jeemain.nta.nic.in/"
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Click on the "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "JEE (Main) 2027 Session 1 City Intimation / Admit Card",
-            "bold": true
-          },
-          {
-            "text": " link under Candidate Activity."
+            "runs": [
+              {
+                "text": "Visit "
+              },
+              {
+                "text": "jeemain.nta.nic.in",
+                "href": "https://jeemain.nta.nic.in/"
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Log in with your Application Number and Date of Birth / Password."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Click on the "
+              },
+              {
+                "text": "JEE (Main) 2027 Session 1 City Intimation / Admit Card",
+                "bold": true
+              },
+              {
+                "text": " link under Candidate Activity."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Download and verify your shift timing, centre address, and exam-day guidelines."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Log in with your Application Number and Date of Birth / Password."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Download and verify your shift timing, centre address, and exam-day guidelines."
+              }
+            ]
           }
         ]
       ]
@@ -501,5 +562,5 @@
       ]
     }
   ],
-  "contentHash": "493a34d3cfa1a6fd"
+  "contentHash": "bdeb723a79826efe"
 }

@@ -37,12 +37,12 @@
     "UP Police New Vacancy 2026"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य झलकियाँ)",
     "Important Dates & Application Fee (महत्वपूर्ण तिथियाँ एवं शुल्क)",
     "Vacancy Breakup & Eligibility (पद एवं पात्रता विवरण)",
     "How to Apply Online (OTR & DigiLocker Steps)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -218,6 +218,74 @@
     {
       "type": "badge",
       "text": "🔥 Apply Starts 11 Dec 2026 • 2,954 Posts"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Apply Online / OTR Portal (Starts 11 Dec)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://uppbpb.gov.in/"
+              },
+              {
+                "text": " uppbpb.gov.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check UP Police SI 1,668 Posts Form"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/jobs/up-police-si-recruitment-2026-online-form.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check All Latest Govt Jobs"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-jobs.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -514,34 +582,95 @@
       "text": "How to Apply Online (OTR & DigiLocker Steps)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "पहले आधिकारिक पोर्टल uppbpb.gov.in पर जाएं और "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "OTR (One Time Registration)",
-            "bold": true
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": " व DigiLocker सत्यापन पूरा करें।"
+            "runs": [
+              {
+                "text": "पहले आधिकारिक पोर्टल uppbpb.gov.in पर जाएं और "
+              },
+              {
+                "text": "OTR (One Time Registration)",
+                "bold": true
+              },
+              {
+                "text": " व DigiLocker सत्यापन पूरा करें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "11 दिसंबर 2026 से सक्रिय लिंक पर जाकर Civil Police / SSF पद के लिए लॉगिन करें।"
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "11 दिसंबर 2026 से सक्रिय लिंक पर जाकर Civil Police / SSF पद के लिए लॉगिन करें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "12वीं की जानकारी, फोटो, हस्ताक्षर व दस्तावेज अपलोड कर ₹500/₹400 शुल्क जमा करें।"
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "12वीं की जानकारी, फोटो, हस्ताक्षर व दस्तावेज अपलोड कर ₹500/₹400 शुल्क जमा करें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अंतिम सबमिशन (10 जनवरी 2027 से पहले) कर फॉर्म का प्रिंटआउट सुरक्षित रखें।"
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "अंतिम सबमिशन (10 जनवरी 2027 से पहले) कर फॉर्म का प्रिंटआउट सुरक्षित रखें।"
+              }
+            ]
           }
         ]
       ]
@@ -589,74 +718,6 @@
           "text": "General/OBC/EWS शुल्क ₹500 और SC/ST शुल्क ₹400 है। आवेदन से पहले uppbpb.gov.in पर OTR व DigiLocker सत्यापन अनिवार्य है।"
         }
       ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Apply Online / OTR Portal (Starts 11 Dec)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://uppbpb.gov.in/"
-              },
-              {
-                "text": " uppbpb.gov.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check UP Police SI 1,668 Posts Form"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/jobs/up-police-si-recruitment-2026-online-form.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check All Latest Govt Jobs"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-jobs.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
     },
     {
       "type": "heading",
@@ -712,5 +773,5 @@
       ]
     }
   ],
-  "contentHash": "883fe1e985d73911"
+  "contentHash": "c059d63bf7a27757"
 }

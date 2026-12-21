@@ -37,12 +37,12 @@
     "Answer Key"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Schedule & Key Facts (महत्वपूर्ण तिथियाँ व मुख्य विवरण)",
     "Category-Wise Qualifying / Passing Marks (श्रेणीवार न्यूनतम उत्तीर्णांक — कुल 150 अंक)",
     "Marking Scheme & BSEB Normalization Formula (अंक गणना व नॉर्मलाइज़ेशन नियम)",
     "How to Download Response Sheet & Raise Objection (आंसर की डाउनलोड और आपत्ति दर्ज करने के चरण)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -277,6 +277,158 @@
           "text": "।"
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Bihar STET 2026 Result Date & Scorecard Tracker"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/bihar-stet-result-2026.html"
+              },
+              {
+                "text": " Final Key & Result Expected Soon"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "STET 2026 Answer Key & Response Sheet Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://stetqrs.cbrt.co.in/"
+              },
+              {
+                "text": " Objection Window Closed (12 Dec)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BSEB STET Candidate Registration / Login Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://stetregistration.cbrt.co.in/"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BSEB STET Official Portal (bsebstet.org)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bsebstet.org/"
+              },
+              {
+                "text": " Check Final Key & Result"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BSEB Secondary Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharboardonline.com/"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BPSC TRE 4.0 Exam Date 2027 & Syllabus (33,320 Posts)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html"
+              },
+              {
+                "text": " Next Step for STET Qualified"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CTET December 2026 Answer Key & Result Guide"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
+              },
+              {
+                "text": " Exam Concluded 12–13 Dec"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -691,109 +843,181 @@
       "text": "How to Download Response Sheet & Raise Objection (आंसर की डाउनलोड और आपत्ति दर्ज करने के चरण)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "आधिकारिक पोर्टल "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "stetqrs.cbrt.co.in",
-            "bold": true
-          },
-          {
-            "text": " या "
-          },
-          {
-            "text": "bsebstet.org",
-            "bold": true
-          },
-          {
-            "text": " पर जाएँ।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "अपना "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "Application Number",
-            "bold": true
-          },
-          {
-            "text": " तथा "
-          },
-          {
-            "text": "Password (जन्म तिथि DDMMYYYY फॉर्मेट में)",
-            "bold": true
-          },
-          {
-            "text": " दर्ज कर लॉगिन करें।"
+            "runs": [
+              {
+                "text": "आधिकारिक पोर्टल "
+              },
+              {
+                "text": "stetqrs.cbrt.co.in",
+                "bold": true
+              },
+              {
+                "text": " या "
+              },
+              {
+                "text": "bsebstet.org",
+                "bold": true
+              },
+              {
+                "text": " पर जाएँ।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "स्क्रीन पर अपनी "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Candidate Response Sheet",
-            "bold": true
-          },
-          {
-            "text": " एवं "
-          },
-          {
-            "text": "Provisional Answer Key PDF",
-            "bold": true
-          },
-          {
-            "text": " डाउनलोड करके अपने सही उत्तरों की गणना करें।"
+            "runs": [
+              {
+                "text": "अपना "
+              },
+              {
+                "text": "Application Number",
+                "bold": true
+              },
+              {
+                "text": " तथा "
+              },
+              {
+                "text": "Password (जन्म तिथि DDMMYYYY फॉर्मेट में)",
+                "bold": true
+              },
+              {
+                "text": " दर्ज कर लॉगिन करें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "यदि किसी प्रश्न के आधिकारिक उत्तर में त्रुटि दिखे, तो "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "Raise Objection",
-            "bold": true
-          },
-          {
-            "text": " टैब पर क्लिक करें, प्रश्न संख्या चुनें, NCERT / मानक पाठ्यपुस्तक का प्रामाणिक साक्ष्य (PDF/Image) अपलोड करें और "
-          },
-          {
-            "text": "₹50 प्रति प्रश्न",
-            "bold": true
-          },
-          {
-            "text": " शुल्क जमा करके "
-          },
-          {
-            "text": "12 दिसंबर 2026",
-            "bold": true
-          },
-          {
-            "text": " से पहले सबमिट करें।"
+            "runs": [
+              {
+                "text": "स्क्रीन पर अपनी "
+              },
+              {
+                "text": "Candidate Response Sheet",
+                "bold": true
+              },
+              {
+                "text": " एवं "
+              },
+              {
+                "text": "Provisional Answer Key PDF",
+                "bold": true
+              },
+              {
+                "text": " डाउनलोड करके अपने सही उत्तरों की गणना करें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "आपत्तियों की समीक्षा के बाद BSEB विषय विशेषज्ञों की समिति "
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": "Final Answer Key",
-            "bold": true
+            "runs": [
+              {
+                "text": "यदि किसी प्रश्न के आधिकारिक उत्तर में त्रुटि दिखे, तो "
+              },
+              {
+                "text": "Raise Objection",
+                "bold": true
+              },
+              {
+                "text": " टैब पर क्लिक करें, प्रश्न संख्या चुनें, NCERT / मानक पाठ्यपुस्तक का प्रामाणिक साक्ष्य (PDF/Image) अपलोड करें और "
+              },
+              {
+                "text": "₹50 प्रति प्रश्न",
+                "bold": true
+              },
+              {
+                "text": " शुल्क जमा करके "
+              },
+              {
+                "text": "12 दिसंबर 2026",
+                "bold": true
+              },
+              {
+                "text": " से पहले सबमिट करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
           },
           {
-            "text": " और उसके आधार पर "
-          },
-          {
-            "text": "Bihar STET 2026 Result / Scorecard",
-            "bold": true
-          },
-          {
-            "text": " जारी करेगी।"
+            "runs": [
+              {
+                "text": "आपत्तियों की समीक्षा के बाद BSEB विषय विशेषज्ञों की समिति "
+              },
+              {
+                "text": "Final Answer Key",
+                "bold": true
+              },
+              {
+                "text": " और उसके आधार पर "
+              },
+              {
+                "text": "Bihar STET 2026 Result / Scorecard",
+                "bold": true
+              },
+              {
+                "text": " जारी करेगी।"
+              }
+            ]
           }
         ]
       ]
@@ -942,158 +1166,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Bihar STET 2026 Result Date & Scorecard Tracker"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/results/bihar-stet-result-2026.html"
-              },
-              {
-                "text": " Final Key & Result Expected Soon"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "STET 2026 Answer Key & Response Sheet Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://stetqrs.cbrt.co.in/"
-              },
-              {
-                "text": " Objection Window Closed (12 Dec)"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "BSEB STET Candidate Registration / Login Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://stetregistration.cbrt.co.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "BSEB STET Official Portal (bsebstet.org)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bsebstet.org/"
-              },
-              {
-                "text": " Check Final Key & Result"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "BSEB Secondary Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharboardonline.com/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "BPSC TRE 4.0 Exam Date 2027 & Syllabus (33,320 Posts)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html"
-              },
-              {
-                "text": " Next Step for STET Qualified"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "CTET December 2026 Answer Key & Result Guide"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
-              },
-              {
-                "text": " Exam Concluded 12–13 Dec"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -1145,5 +1217,5 @@
       ]
     }
   ],
-  "contentHash": "a68894ce0da10b38"
+  "contentHash": "72b5870ec47e7b0f"
 }

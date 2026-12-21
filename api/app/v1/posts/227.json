@@ -36,12 +36,12 @@
     "upsc.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य झलकियाँ)",
     "UPSC APFC Exam Timings & Key Details",
     "Important Exam Day Instructions",
     "How to Download UPSC APFC e-Admit Card",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -203,6 +203,56 @@
     {
       "type": "badge",
       "text": "⏰ Exam 20 Dec 2026 • Entry Gate Closes 11:00 AM"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "UPSC Official Portal / e-Admit Card"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://upsconline.nic.in/"
+              },
+              {
+                "text": " upsconline.nic.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "UPSC Main Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.upsc.gov.in/"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -410,22 +460,72 @@
       "text": "How to Download UPSC APFC e-Admit Card"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "upsconline.nic.in या upsc.gov.in के e-Admit Card सेक्शन पर जाएं।"
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Advt. 52/2026 (APFC) लिंक पर Registration ID / Roll Number व DOB से लॉगिन करें।"
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "upsconline.nic.in या upsc.gov.in के e-Admit Card सेक्शन पर जाएं।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "प्रिंटआउट लें और परीक्षा केंद्र पर 10:00 AM तक मूल फोटो ID व ब्लैक बॉल पेन के साथ पहुंचें।"
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Advt. 52/2026 (APFC) लिंक पर Registration ID / Roll Number व DOB से लॉगिन करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "प्रिंटआउट लें और परीक्षा केंद्र पर 10:00 AM तक मूल फोटो ID व ब्लैक बॉल पेन के साथ पहुंचें।"
+              }
+            ]
           }
         ]
       ]
@@ -460,56 +560,6 @@
           "text": "ई-एडमिट कार्ड परीक्षा से करीब 1 सप्ताह पहले upsc.gov.in और upsconline.nic.in पर डाउनलोड के लिए उपलब्ध होंगे।"
         }
       ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "UPSC Official Portal / e-Admit Card"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://upsconline.nic.in/"
-              },
-              {
-                "text": " upsconline.nic.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "UPSC Main Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.upsc.gov.in/"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
     },
     {
       "type": "heading",
@@ -565,5 +615,5 @@
       ]
     }
   ],
-  "contentHash": "43c1257d96ab1a8b"
+  "contentHash": "46872084e62f5f10"
 }

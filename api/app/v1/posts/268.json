@@ -36,11 +36,11 @@
     "uppbpb.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Dates & Application Fee (महत्वपूर्ण तिथियाँ व शुल्क)",
     "Post-Wise Vacancies, Age Limit & Qualification (Total: 151 Posts)",
     "How to Apply Online at uppbpb.gov.in",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -235,6 +235,74 @@
     {
       "type": "badge",
       "text": "🔥 Apply LIVE Today (18 Dec – 17 Jan • 151 Posts)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Apply Online (OTR) & Official Notification PDF"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://uppbpb.gov.in/"
+              },
+              {
+                "text": " LIVE 18 Dec – 17 Jan"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "UP Police Constable 2,954 Posts (Apply Till 10 Jan)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/jobs/up-police-constable-recruitment-2026-2954-posts.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "UP Police SI 1,668 Posts Online Form"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/jobs/up-police-si-recruitment-2026-online-form.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -475,51 +543,101 @@
       "text": "How to Apply Online at uppbpb.gov.in"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official UPPRPB portal at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "uppbpb.gov.in",
-            "bold": true,
-            "href": "https://uppbpb.gov.in/"
-          },
-          {
-            "text": " and complete your "
-          },
-          {
-            "text": "One Time Registration (OTR)",
-            "bold": true
-          },
-          {
-            "text": " first."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Open the link for "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "UP Police SI Confidential / ASI Clerk & Accounts Recruitment 2026 (151 Posts)",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Visit the official UPPRPB portal at "
+              },
+              {
+                "text": "uppbpb.gov.in",
+                "bold": true,
+                "href": "https://uppbpb.gov.in/"
+              },
+              {
+                "text": " and complete your "
+              },
+              {
+                "text": "One Time Registration (OTR)",
+                "bold": true
+              },
+              {
+                "text": " first."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Enter personal, academic, and NIELIT 'O' Level details carefully, upload photo & signature, pay the online fee, and submit before "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "17 January 2027",
-            "bold": true
+            "runs": [
+              {
+                "text": "Open the link for "
+              },
+              {
+                "text": "UP Police SI Confidential / ASI Clerk & Accounts Recruitment 2026 (151 Posts)",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "."
+            "runs": [
+              {
+                "text": "Enter personal, academic, and NIELIT 'O' Level details carefully, upload photo & signature, pay the online fee, and submit before "
+              },
+              {
+                "text": "17 January 2027",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ]
       ]
@@ -571,74 +689,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Apply Online (OTR) & Official Notification PDF"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://uppbpb.gov.in/"
-              },
-              {
-                "text": " LIVE 18 Dec – 17 Jan"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "UP Police Constable 2,954 Posts (Apply Till 10 Jan)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/jobs/up-police-constable-recruitment-2026-2954-posts.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "UP Police SI 1,668 Posts Online Form"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/jobs/up-police-si-recruitment-2026-online-form.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -686,5 +736,5 @@
       ]
     }
   ],
-  "contentHash": "1b8e968fb1152844"
+  "contentHash": "09465cc629498402"
 }

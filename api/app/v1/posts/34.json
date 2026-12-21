@@ -297,43 +297,104 @@
       ]
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Read Official Notification Carefully:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": " Confirm educational qualification, subject combination, minimum/maximum age limit cut-off date, and category-wise vacancy distribution before registration."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Prepare Scanned Documents in Advance:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": " Keep a recent passport photograph, clear signature, Class 10th certificate (for Date of Birth proof), qualifying marksheets, and valid ID/category certificates scanned in the prescribed size and format."
+            "runs": [
+              {
+                "text": "Read Official Notification Carefully:",
+                "bold": true
+              },
+              {
+                "text": " Confirm educational qualification, subject combination, minimum/maximum age limit cut-off date, and category-wise vacancy distribution before registration."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Preview Before Final Submission:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": " Check spelling of Name, Father’s Name, DOB, Mobile Number, Email ID, and Category twice — most recruitment portals do not allow changes after final fee payment."
+            "runs": [
+              {
+                "text": "Prepare Scanned Documents in Advance:",
+                "bold": true
+              },
+              {
+                "text": " Keep a recent passport photograph, clear signature, Class 10th certificate (for Date of Birth proof), qualifying marksheets, and valid ID/category certificates scanned in the prescribed size and format."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Preserve Application Printout & Fee Receipt:",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": " Download and save the final submitted application PDF and transaction acknowledgement safely until the recruitment process concludes."
+            "runs": [
+              {
+                "text": "Preview Before Final Submission:",
+                "bold": true
+              },
+              {
+                "text": " Check spelling of Name, Father’s Name, DOB, Mobile Number, Email ID, and Category twice — most recruitment portals do not allow changes after final fee payment."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Preserve Application Printout & Fee Receipt:",
+                "bold": true
+              },
+              {
+                "text": " Download and save the final submitted application PDF and transaction acknowledgement safely until the recruitment process concludes."
+              }
+            ]
           }
         ]
       ]
@@ -506,5 +567,5 @@
       ]
     }
   ],
-  "contentHash": "e4e4bdc6bf7f02d3"
+  "contentHash": "3c7f0bc545f67b6c"
 }

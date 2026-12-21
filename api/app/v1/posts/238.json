@@ -36,12 +36,12 @@
     "Veer Kunwar Singh University Ara"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य झलकियाँ)",
     "VKSU Examination & Result Key Details",
     "How to Download VKSU Admit Card & Check Results",
     "All Bihar Universities Direct Links (बिहार के सभी विश्वविद्यालय पोर्टल)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -232,6 +232,59 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "VKSU Exam, Admit Card & Result Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://vksuexams.com/"
+              },
+              {
+                "text": " vksuexams.com"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "VKSU Ara Main Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://vksu.ac.in/"
+              },
+              {
+                "text": " vksu.ac.in"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Quick Highlights (मुख्य झलकियाँ)"
     },
     {
@@ -357,29 +410,79 @@
       "text": "How to Download VKSU Admit Card & Check Results"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "आधिकारिक परीक्षा पोर्टल vksuexams.com पर जाएं।"
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Admit Card / Result टैब पर क्लिक करें और अपना कोर्स व सेमेस्टर चुनें।"
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "आधिकारिक परीक्षा पोर्टल vksuexams.com पर जाएं।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपना "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Registration Number और Date of Birth",
-            "bold": true
+            "runs": [
+              {
+                "text": "Admit Card / Result टैब पर क्लिक करें और अपना कोर्स व सेमेस्टर चुनें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": " भरकर हॉल टिकट या मार्कशीट डाउनलोड करें।"
+            "runs": [
+              {
+                "text": "अपना "
+              },
+              {
+                "text": "Registration Number और Date of Birth",
+                "bold": true
+              },
+              {
+                "text": " भरकर हॉल टिकट या मार्कशीट डाउनलोड करें।"
+              }
+            ]
           }
         ]
       ]
@@ -470,59 +573,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "VKSU Exam, Admit Card & Result Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://vksuexams.com/"
-              },
-              {
-                "text": " vksuexams.com"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "VKSU Ara Main Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://vksu.ac.in/"
-              },
-              {
-                "text": " vksu.ac.in"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -574,5 +624,5 @@
       ]
     }
   ],
-  "contentHash": "3f6ad920497f3190"
+  "contentHash": "e21792d45e3c91d7"
 }

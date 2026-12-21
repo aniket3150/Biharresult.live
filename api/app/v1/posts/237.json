@@ -35,12 +35,12 @@
     "purneau.ac.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य झलकियाँ)",
     "Purnea University December 2026 Notices",
     "How to Download Purnea University Samarth Admit Card",
     "All Bihar Universities Direct Links (बिहार के सभी विश्वविद्यालय पोर्टल)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -210,6 +210,59 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Purnea University Portal (Samarth / Notices)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://purneau.ac.in/"
+              },
+              {
+                "text": " purneau.ac.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Purnea University Main Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://purneauniversity.ac.in/"
+              },
+              {
+                "text": " purneauniversity.ac.in"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Quick Highlights (मुख्य झलकियाँ)"
     },
     {
@@ -344,22 +397,72 @@
       "text": "How to Download Purnea University Samarth Admit Card"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "purneau.ac.in पर जाएं और Samarth / Examination Portal लॉगिन खोलें।"
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "अपना यूजर आईडी व पासवर्ड दर्ज कर रेगुलर/बैकलाग Admit Card डाउनलोड करें।"
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "purneau.ac.in पर जाएं और Samarth / Examination Portal लॉगिन खोलें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "परीक्षा केंद्र, विषय और परीक्षा तिथियों की पुष्टि अवश्य कर लें।"
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "अपना यूजर आईडी व पासवर्ड दर्ज कर रेगुलर/बैकलाग Admit Card डाउनलोड करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "परीक्षा केंद्र, विषय और परीक्षा तिथियों की पुष्टि अवश्य कर लें।"
+              }
+            ]
           }
         ]
       ]
@@ -450,59 +553,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Purnea University Portal (Samarth / Notices)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://purneau.ac.in/"
-              },
-              {
-                "text": " purneau.ac.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Purnea University Main Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://purneauniversity.ac.in/"
-              },
-              {
-                "text": " purneauniversity.ac.in"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -554,5 +604,5 @@
       ]
     }
   ],
-  "contentHash": "cb384833698afef2"
+  "contentHash": "60bef7704a32b9ef"
 }

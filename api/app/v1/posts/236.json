@@ -35,13 +35,13 @@
     "mungeruniversity.ac.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights (मुख्य झलकियाँ)",
     "Munger University Student Portal Summary",
     "How to Log in to Munger University UMIS Portal",
     "All Bihar Universities Direct Links (बिहार के सभी विश्वविद्यालय पोर्टल)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -220,6 +220,38 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Munger University UMIS & Result Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.mungeruniversity.ac.in/"
+              },
+              {
+                "text": " mungeruniversity.ac.in"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Quick Highlights (मुख्य झलकियाँ)"
     },
     {
@@ -354,29 +386,79 @@
       "text": "How to Log in to Munger University UMIS Portal"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "आधिकारिक वेबसाइट mungeruniversity.ac.in पर Student / Examination लॉगिन खोलें।"
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "अपना "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "MU ID व Password",
-            "bold": true
-          },
-          {
-            "text": " दर्ज कर लॉगिन करें।"
+            "runs": [
+              {
+                "text": "आधिकारिक वेबसाइट mungeruniversity.ac.in पर Student / Examination लॉगिन खोलें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "डैशबोर्ड से Exam Form रसीद, Admit Card या Result Scorecard PDF डाउनलोड करें।"
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "अपना "
+              },
+              {
+                "text": "MU ID व Password",
+                "bold": true
+              },
+              {
+                "text": " दर्ज कर लॉगिन करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "डैशबोर्ड से Exam Form रसीद, Admit Card या Result Scorecard PDF डाउनलोड करें।"
+              }
+            ]
           }
         ]
       ]
@@ -527,38 +609,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Munger University UMIS & Result Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.mungeruniversity.ac.in/"
-              },
-              {
-                "text": " mungeruniversity.ac.in"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -610,5 +660,5 @@
       ]
     }
   ],
-  "contentHash": "5d02780f0cf0c4df"
+  "contentHash": "0500a46c80085c1f"
 }

@@ -37,11 +37,11 @@
     "bankofmaharashtra.bank.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Application Fee, Age Limit & Eligibility",
     "How to Apply Online at bankofmaharashtra.bank.in",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -225,6 +225,74 @@
     {
       "type": "badge",
       "text": "🔥 Apply LIVE Today (16 Dec – 31 Dec • 500 Posts)"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Apply Online & Official Notification (Careers Portal)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bankofmaharashtra.bank.in/"
+              },
+              {
+                "text": " Apply LIVE 16–31 Dec"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Latest Central & Banking Jobs 2026–27"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/central-jobs.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Govt Jobs"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-jobs.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -487,56 +555,117 @@
       "text": "How to Apply Online at bankofmaharashtra.bank.in"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Open the official Bank of Maharashtra portal at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "bankofmaharashtra.bank.in",
-            "bold": true,
-            "href": "https://bankofmaharashtra.bank.in/"
-          },
-          {
-            "text": " and open "
-          },
-          {
-            "text": "Careers → Current Openings",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Click on "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "\"Recruitment of Generalist Officers in Scale II - Project 2026-27\"",
-            "bold": true
-          },
-          {
-            "text": " and read the official notification PDF."
+            "runs": [
+              {
+                "text": "Open the official Bank of Maharashtra portal at "
+              },
+              {
+                "text": "bankofmaharashtra.bank.in",
+                "bold": true,
+                "href": "https://bankofmaharashtra.bank.in/"
+              },
+              {
+                "text": " and open "
+              },
+              {
+                "text": "Careers → Current Openings",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Register to generate your Registration Number and Password, fill personal, academic, and banking experience details carefully."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Click on "
+              },
+              {
+                "text": "\"Recruitment of Generalist Officers in Scale II - Project 2026-27\"",
+                "bold": true
+              },
+              {
+                "text": " and read the official notification PDF."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Upload scanned photograph, signature, and required certificates, pay the fee online, and submit before "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "31 December 2026",
-            "bold": true
+            "runs": [
+              {
+                "text": "Register to generate your Registration Number and Password, fill personal, academic, and banking experience details carefully."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": "."
+            "runs": [
+              {
+                "text": "Upload scanned photograph, signature, and required certificates, pay the fee online, and submit before "
+              },
+              {
+                "text": "31 December 2026",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ]
       ]
@@ -588,74 +717,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Apply Online & Official Notification (Careers Portal)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://bankofmaharashtra.bank.in/"
-              },
-              {
-                "text": " Apply LIVE 16–31 Dec"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Latest Central & Banking Jobs 2026–27"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/central-jobs.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Govt Jobs"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-jobs.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -703,5 +764,5 @@
       ]
     }
   ],
-  "contentHash": "d5c243f8149b9735"
+  "contentHash": "4dc263f8eb0d896a"
 }

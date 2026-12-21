@@ -35,10 +35,10 @@
     "bseh.org.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "HTET 2026 Admit Card & Exam Schedule",
     "How to Download HTET 2026 Admit Card",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -221,6 +221,74 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download HTET 2026 Admit Card (PRT / TGT / PGT)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.bseh.org.in/"
+              },
+              {
+                "text": " LIVE • Exam 26–27 Dec"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CTET December 2026 Answer Key & Result Tracker"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Live Admit Cards 2026–27"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admit-card.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "HTET 2026 Admit Card & Exam Schedule"
     },
     {
@@ -346,56 +414,117 @@
       "text": "How to Download HTET 2026 Admit Card"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official BSEH website at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "bseh.org.in",
-            "bold": true,
-            "href": "https://www.bseh.org.in/"
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Click on the "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "\"Download HTET 2026 Admit Card\"",
-            "bold": true
-          },
-          {
-            "text": " link on the homepage."
+            "runs": [
+              {
+                "text": "Visit the official BSEH website at "
+              },
+              {
+                "text": "bseh.org.in",
+                "bold": true,
+                "href": "https://www.bseh.org.in/"
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Log in using your "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Registration Number / Mobile Number and Password",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Click on the "
+              },
+              {
+                "text": "\"Download HTET 2026 Admit Card\"",
+                "bold": true
+              },
+              {
+                "text": " link on the homepage."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Download the PDF, take a "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "coloured printout",
-            "bold": true
+            "runs": [
+              {
+                "text": "Log in using your "
+              },
+              {
+                "text": "Registration Number / Mobile Number and Password",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": ", affix your recent photograph (same as uploaded in the form), self-attest it, and check reporting/biometric verification timings."
+            "runs": [
+              {
+                "text": "Download the PDF, take a "
+              },
+              {
+                "text": "coloured printout",
+                "bold": true
+              },
+              {
+                "text": ", affix your recent photograph (same as uploaded in the form), self-attest it, and check reporting/biometric verification timings."
+              }
+            ]
           }
         ]
       ]
@@ -430,74 +559,6 @@
           "text": "Yes, BSEH instructions require candidates to carry a clear self-attested coloured printout of the admit card with a pasted matching photograph and original valid Photo ID."
         }
       ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Download HTET 2026 Admit Card (PRT / TGT / PGT)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.bseh.org.in/"
-              },
-              {
-                "text": " LIVE • Exam 26–27 Dec"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "CTET December 2026 Answer Key & Result Tracker"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Live Admit Cards 2026–27"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/admit-card.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
     },
     {
       "type": "heading",
@@ -549,5 +610,5 @@
       ]
     }
   ],
-  "contentHash": "3470fa4a44dd3b06"
+  "contentHash": "7b42bedd0f4e0def"
 }

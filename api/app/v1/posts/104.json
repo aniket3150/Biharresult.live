@@ -705,27 +705,88 @@
       "text": "How to Apply (आवेदन कैसे करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Read fresh Advertisement 16/2026 and its online application instructions."
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Register/sign in on the BPSC online portal from 1 December 2026."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Read fresh Advertisement 16/2026 and its online application instructions."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Complete the form and pay the fee by 30 December 2026."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Register/sign in on the BPSC online portal from 1 December 2026."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Submit the application by 31 December 2026 and save the submitted form and receipt."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Complete the form and pay the fee by 30 December 2026."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Submit the application by 31 December 2026 and save the submitted form and receipt."
+              }
+            ]
           }
         ]
       ]
@@ -982,5 +1043,5 @@
       ]
     }
   ],
-  "contentHash": "45a7b717a06b153e"
+  "contentHash": "b8789dd206bce907"
 }

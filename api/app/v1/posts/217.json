@@ -36,11 +36,11 @@
     "Admit Card"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Dates & Recruitment Overview (महत्वपूर्ण तिथियाँ)",
     "Trade-Wise Vacancy Details (ट्रेड-वार रिक्तियों का विवरण — कुल 660 पद)",
     "How to Download BHEL Artisan Admit Card 2026 (एडमिट कार्ड कैसे डाउनलोड करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -206,6 +206,98 @@
           "text": " ko sampann ho chuki hai! Provisional Answer Key aur Result updates ke liye careers.bhel.in check karein."
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download BHEL Artisan Admit Card 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://cdn.digialm.com/EForms/configuredHtml/33192/102813/o0zKIYO3CqWa8uMPmN/login.html"
+              },
+              {
+                "text": " Direct Login Link (Active)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Download Official Notification PDF (Advt. 01/2026)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://careers.bhel.in/ar_2027/Artisan_Detailed%20AD.pdf"
+              },
+              {
+                "text": " Official BHEL PDF"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BHEL Careers Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://careers.bhel.in/index.jsp"
+              },
+              {
+                "text": " careers.bhel.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check All Latest Admit Cards"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admit-card.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -553,62 +645,123 @@
       "text": "How to Download BHEL Artisan Admit Card 2026 (एडमिट कार्ड कैसे डाउनलोड करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "नीचे दिए गए "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "Direct Admit Card Download Link",
-            "bold": true
-          },
-          {
-            "text": " या आधिकारिक पोर्टल careers.bhel.in पर जाएँ।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "अभ्यर्थी लॉगिन पेज पर अपना "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "User ID / Registration Number",
-            "bold": true
-          },
-          {
-            "text": " और "
-          },
-          {
-            "text": "Password",
-            "bold": true
-          },
-          {
-            "text": " दर्ज करें तथा कैप्चा कोड भरें।"
+            "runs": [
+              {
+                "text": "नीचे दिए गए "
+              },
+              {
+                "text": "Direct Admit Card Download Link",
+                "bold": true
+              },
+              {
+                "text": " या आधिकारिक पोर्टल careers.bhel.in पर जाएँ।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "लॉगिन करने के बाद "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "“Admit Card / E-Call Letter”",
-            "bold": true
-          },
-          {
-            "text": " टैब पर क्लिक करें।"
+            "runs": [
+              {
+                "text": "अभ्यर्थी लॉगिन पेज पर अपना "
+              },
+              {
+                "text": "User ID / Registration Number",
+                "bold": true
+              },
+              {
+                "text": " और "
+              },
+              {
+                "text": "Password",
+                "bold": true
+              },
+              {
+                "text": " दर्ज करें तथा कैप्चा कोड भरें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपना नाम, रोल नंबर, ट्रेड, परीक्षा केंद्र का पता और रिपोर्टिंग टाइम ध्यान से जाँचें तथा "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "2 रंगीन/स्पष्ट प्रिंटआउट",
-            "bold": true
+            "runs": [
+              {
+                "text": "लॉगिन करने के बाद "
+              },
+              {
+                "text": "“Admit Card / E-Call Letter”",
+                "bold": true
+              },
+              {
+                "text": " टैब पर क्लिक करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": " निकाल लें।"
+            "runs": [
+              {
+                "text": "अपना नाम, रोल नंबर, ट्रेड, परीक्षा केंद्र का पता और रिपोर्टिंग टाइम ध्यान से जाँचें तथा "
+              },
+              {
+                "text": "2 रंगीन/स्पष्ट प्रिंटआउट",
+                "bold": true
+              },
+              {
+                "text": " निकाल लें।"
+              }
+            ]
           }
         ]
       ]
@@ -674,98 +827,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Download BHEL Artisan Admit Card 2026"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://cdn.digialm.com/EForms/configuredHtml/33192/102813/o0zKIYO3CqWa8uMPmN/login.html"
-              },
-              {
-                "text": " Direct Login Link (Active)"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Download Official Notification PDF (Advt. 01/2026)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://careers.bhel.in/ar_2027/Artisan_Detailed%20AD.pdf"
-              },
-              {
-                "text": " Official BHEL PDF"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "BHEL Careers Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://careers.bhel.in/index.jsp"
-              },
-              {
-                "text": " careers.bhel.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check All Latest Admit Cards"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/admit-card.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -817,5 +878,5 @@
       ]
     }
   ],
-  "contentHash": "a50b3d91d41d0a0b"
+  "contentHash": "dad27829b5869bad"
 }

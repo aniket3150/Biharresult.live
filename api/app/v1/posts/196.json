@@ -31,11 +31,11 @@
   "thumbnailUrl": "https://biharresult.live/assets/banners/discover-answer-key-1200x675.png",
   "keywords": [],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Highlights (मुख्य जानकारी)",
     "How to Download Master Question Paper & Answer Key (डाउनलोड कैसे करें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Candidate Verification & Preparation Checklist (छात्रों के लिए महत्वपूर्ण निर्देश)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -207,6 +207,95 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "RSSB Official Portal (Question Paper & Key)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://rssb.rajasthan.gov.in/"
+              },
+              {
+                "text": " Official RSSB"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Rajasthan SSO Portal (Correction / Objection)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://sso.rajasthan.gov.in/"
+              },
+              {
+                "text": " 5–11 Dec 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Answer Keys"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/answer-key.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check Latest Sarkari Result"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Important Highlights (मुख्य जानकारी)"
     },
     {
@@ -306,54 +395,104 @@
       "text": "How to Download Master Question Paper & Answer Key (डाउनलोड कैसे करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "आधिकारिक वेबसाइट "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "https://rssb.rajasthan.gov.in/",
-            "bold": true
-          },
-          {
-            "text": " पर जाएँ और "
-          },
-          {
-            "text": "Candidate Corner",
-            "bold": true
-          },
-          {
-            "text": " खोलें।"
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Question Papers / Answer Key",
-            "bold": true
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": " सेक्शन में जाएँ और अपनी परीक्षा तिथि व शिफ्ट के अनुसार "
-          },
-          {
-            "text": "CET (Senior Secondary Level) 2026",
-            "bold": true
-          },
-          {
-            "text": " PDF डाउनलोड करें।"
+            "runs": [
+              {
+                "text": "आधिकारिक वेबसाइट "
+              },
+              {
+                "text": "https://rssb.rajasthan.gov.in/",
+                "bold": true
+              },
+              {
+                "text": " पर जाएँ और "
+              },
+              {
+                "text": "Candidate Corner",
+                "bold": true
+              },
+              {
+                "text": " खोलें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपनी OMR कार्बन कॉपी से उत्तरों का मिलान करें और आवश्यकता होने पर "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "sso.rajasthan.gov.in",
-            "bold": true
+            "runs": [
+              {
+                "text": "Question Papers / Answer Key",
+                "bold": true
+              },
+              {
+                "text": " सेक्शन में जाएँ और अपनी परीक्षा तिथि व शिफ्ट के अनुसार "
+              },
+              {
+                "text": "CET (Senior Secondary Level) 2026",
+                "bold": true
+              },
+              {
+                "text": " PDF डाउनलोड करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": " से सुधार / आपत्ति दर्ज करें।"
+            "runs": [
+              {
+                "text": "अपनी OMR कार्बन कॉपी से उत्तरों का मिलान करें और आवश्यकता होने पर "
+              },
+              {
+                "text": "sso.rajasthan.gov.in",
+                "bold": true
+              },
+              {
+                "text": " से सुधार / आपत्ति दर्ज करें।"
+              }
+            ]
           }
         ]
       ]
@@ -466,95 +605,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "RSSB Official Portal (Question Paper & Key)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://rssb.rajasthan.gov.in/"
-              },
-              {
-                "text": " Official RSSB"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Rajasthan SSO Portal (Correction / Objection)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://sso.rajasthan.gov.in/"
-              },
-              {
-                "text": " 5–11 Dec 2026"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Answer Keys"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/answer-key.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check Latest Sarkari Result"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -606,5 +656,5 @@
       ]
     }
   ],
-  "contentHash": "7fdb400e02332e5c"
+  "contentHash": "ca825ba90c7b8b32"
 }

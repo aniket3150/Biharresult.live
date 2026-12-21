@@ -38,13 +38,13 @@
     "ippbonline.bank.in"
   ],
   "sections": [
+    "Some Useful Important Links",
     "Important Highlights",
     "Important Dates",
     "Application Fee & Age Limit",
     "Vacancy Details, Eligibility & Monthly Salary",
     "How to Apply Online (Step-by-Step)",
-    "Frequently Asked Questions",
-    "Some Useful Important Links"
+    "Frequently Asked Questions"
   ],
   "quickActions": {
     "officialUrl": "https://ippbonline.bank.in/",
@@ -126,6 +126,74 @@
           "text": " IMPORTANT ELIGIBILITY CLARIFICATION: This IPPB recruitment is ONLY on Deputation / Foreign Service basis for regular serving employees of Central/State Govt, CPSE/PSU, or Autonomous Bodies — fresh graduates or private-sector candidates are NOT eligible."
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "IPPB Official Portal (Current Openings)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ippbonline.bank.in/"
+              },
+              {
+                "text": " LIVE 21 Dec – 10 Jan"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Central Govt & Banking Jobs"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/central-jobs.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Government Jobs"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-jobs.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -377,27 +445,88 @@
       "text": "How to Apply Online (Step-by-Step)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit ippbonline.bank.in and navigate to Careers -> Current Openings."
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Read Advt. No. IPPB/CO/HR/RECT/2026-27/03 thoroughly to confirm your parent department pay-level eligibility."
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Visit ippbonline.bank.in and navigate to Careers -> Current Openings."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Fill out the online application form, upload required service/NOC and academic documents."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Read Advt. No. IPPB/CO/HR/RECT/2026-27/03 thoroughly to confirm your parent department pay-level eligibility."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Pay the ₹750 fee before 10 January 2027 and keep a printout for forwarding through proper channel if required."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Fill out the online application form, upload required service/NOC and academic documents."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Pay the ₹750 fee before 10 January 2027 and keep a printout for forwarding through proper channel if required."
+              }
+            ]
           }
         ]
       ]
@@ -447,74 +576,6 @@
       ]
     },
     {
-      "type": "heading",
-      "level": 2,
-      "text": "Some Useful Important Links"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "IPPB Official Portal (Current Openings)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ippbonline.bank.in/"
-              },
-              {
-                "text": " LIVE 21 Dec – 10 Jan"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Central Govt & Banking Jobs"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/central-jobs.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Government Jobs"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-jobs.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
       "type": "disclaimer",
       "runs": [
         {
@@ -523,5 +584,5 @@
       ]
     }
   ],
-  "contentHash": "9f08249e6b94e476"
+  "contentHash": "ee492833bbd27cd2"
 }

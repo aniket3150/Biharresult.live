@@ -41,6 +41,7 @@
     "CTET DigiLocker Certificate"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Overview (मुख्य विवरण — CTET December 2026)",
     "CTET December 2026 Complete Schedule & Result Timeline",
     "CTET 2026 Category-Wise Qualifying / Passing Marks (Out of 150)",
@@ -49,7 +50,6 @@
     "Paper I & Paper II Quick Marking Structure (150 Marks Each)",
     "Update History & Live Status Log",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -59,11 +59,6 @@
     "officialLabel": "CTET December 2026 Answer Key & Result Portal"
   },
   "links": [
-    {
-      "label": "View Admit Card Guide",
-      "url": "https://biharresult.live/posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html",
-      "type": "internal"
-    },
     {
       "label": "CTET December 2026 Answer Key & Result Portal",
       "action": "Click Here",
@@ -77,6 +72,12 @@
       "url": "https://www.digilocker.gov.in/",
       "type": "download",
       "host": "www.digilocker.gov.in"
+    },
+    {
+      "label": "CTET December 2026 Admit Card & Shift Pattern Guide",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html",
+      "type": "internal"
     },
     {
       "label": "Bihar STET 2026 Result Date & Final Answer Key Tracker",
@@ -320,6 +321,158 @@
     {
       "type": "badge",
       "text": "✅ Exam Held (12–13 Dec 2026) • Answer Key & Result Expected Soon"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "CTET December 2026 Answer Key & Result Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ctet.nic.in/"
+              },
+              {
+                "text": " ctet.nic.in — Expected Late Dec / Jan"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Download CTET Certificate & Marksheet (DigiLocker)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.digilocker.gov.in/"
+              },
+              {
+                "text": " After Result Declaration"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CTET December 2026 Admit Card & Shift Pattern Guide"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html"
+              },
+              {
+                "text": " Full Exam Pattern & Rules"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Bihar STET 2026 Result Date & Final Answer Key Tracker"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/bihar-stet-result-2026.html"
+              },
+              {
+                "text": " Objection Closed 12 Dec • Result Soon"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BPSC TRE 4.0 Exam Date 2027 & Syllabus (33,320 Posts)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html"
+              },
+              {
+                "text": " Next Step for CTET & STET Qualified"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Official Answer Keys 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/answer-key.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Sarkari Results 2026–27"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/latest-result.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -764,89 +917,161 @@
       "text": "How to Download CTET Dec 2026 Answer Key, OMR Sheet & Raise Objections"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official CBSE CTET website at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "ctet.nic.in",
-            "bold": true,
-            "href": "https://ctet.nic.in/"
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Click on the "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "\"CTET Dec-2026 Provisional Answer Key & Display of Scanned OMR Sheet\"",
-            "bold": true
-          },
-          {
-            "text": " link under Candidate Activity once activated."
+            "runs": [
+              {
+                "text": "Visit the official CBSE CTET website at "
+              },
+              {
+                "text": "ctet.nic.in",
+                "bold": true,
+                "href": "https://ctet.nic.in/"
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Log in using your "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Roll Number / Application Number",
-            "bold": true
-          },
-          {
-            "text": " and "
-          },
-          {
-            "text": "Date of Birth (DD-MM-YYYY)",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Click on the "
+              },
+              {
+                "text": "\"CTET Dec-2026 Provisional Answer Key & Display of Scanned OMR Sheet\"",
+                "bold": true
+              },
+              {
+                "text": " link under Candidate Activity once activated."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Download both your "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "Scanned OMR Response Sheet",
-            "bold": true
-          },
-          {
-            "text": " and the official "
-          },
-          {
-            "text": "Paper I / Paper II Provisional Answer Key PDF",
-            "bold": true
-          },
-          {
-            "text": " matching your exact Test Booklet Code and Language I/II codes."
+            "runs": [
+              {
+                "text": "Log in using your "
+              },
+              {
+                "text": "Roll Number / Application Number",
+                "bold": true
+              },
+              {
+                "text": " and "
+              },
+              {
+                "text": "Date of Birth (DD-MM-YYYY)",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Calculate your expected score (Total Correct Answers × 1). If you find a genuine error supported by NCERT / standard textbooks, click "
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": "Submit Key Challenge",
-            "bold": true
+            "runs": [
+              {
+                "text": "Download both your "
+              },
+              {
+                "text": "Scanned OMR Response Sheet",
+                "bold": true
+              },
+              {
+                "text": " and the official "
+              },
+              {
+                "text": "Paper I / Paper II Provisional Answer Key PDF",
+                "bold": true
+              },
+              {
+                "text": " matching your exact Test Booklet Code and Language I/II codes."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
           },
           {
-            "text": " and pay "
-          },
-          {
-            "text": "₹1,000 per question",
-            "bold": true
-          },
-          {
-            "text": " online. If CBSE subject experts accept your challenge, the fee for that question is refunded automatically."
+            "runs": [
+              {
+                "text": "Calculate your expected score (Total Correct Answers × 1). If you find a genuine error supported by NCERT / standard textbooks, click "
+              },
+              {
+                "text": "Submit Key Challenge",
+                "bold": true
+              },
+              {
+                "text": " and pay "
+              },
+              {
+                "text": "₹1,000 per question",
+                "bold": true
+              },
+              {
+                "text": " online. If CBSE subject experts accept your challenge, the fee for that question is refunded automatically."
+              }
+            ]
           }
         ]
       ]
@@ -857,70 +1082,131 @@
       "text": "How to Check CTET December 2026 Result & Download DigiLocker Certificate"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "After result declaration, open https://ctet.nic.in/ and click "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "\"CTET December 2026 Result\"",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Enter your "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "Roll Number",
-            "bold": true
-          },
-          {
-            "text": " printed on your admit card and click "
-          },
-          {
-            "text": "Submit",
-            "bold": true
-          },
-          {
-            "text": " to view your subject-wise marks and qualifying status."
+            "runs": [
+              {
+                "text": "After result declaration, open https://ctet.nic.in/ and click "
+              },
+              {
+                "text": "\"CTET December 2026 Result\"",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Save and print the Scorecard PDF for immediate reference."
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Enter your "
+              },
+              {
+                "text": "Roll Number",
+                "bold": true
+              },
+              {
+                "text": " printed on your admit card and click "
+              },
+              {
+                "text": "Submit",
+                "bold": true
+              },
+              {
+                "text": " to view your subject-wise marks and qualifying status."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "For the official digitally signed "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "CTET Marksheet & Eligibility Certificate",
-            "bold": true
+            "runs": [
+              {
+                "text": "Save and print the Scorecard PDF for immediate reference."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": ", log in to "
-          },
-          {
-            "text": "digilocker.gov.in",
-            "bold": true,
-            "href": "https://www.digilocker.gov.in/"
-          },
-          {
-            "text": " (or DigiLocker App) using your registered mobile number / Aadhaar, search \"Central Board of Secondary Education — Teacher Eligibility Test Certificate\", enter your Roll Number and Exam Year/Month ("
-          },
-          {
-            "text": "Dec 2026",
-            "bold": true
-          },
-          {
-            "text": "), and download the QR-verified PDF."
+            "runs": [
+              {
+                "text": "For the official digitally signed "
+              },
+              {
+                "text": "CTET Marksheet & Eligibility Certificate",
+                "bold": true
+              },
+              {
+                "text": ", log in to "
+              },
+              {
+                "text": "digilocker.gov.in",
+                "bold": true,
+                "href": "https://www.digilocker.gov.in/"
+              },
+              {
+                "text": " (or DigiLocker App) using your registered mobile number / Aadhaar, search \"Central Board of Secondary Education — Teacher Eligibility Test Certificate\", enter your Roll Number and Exam Year/Month ("
+              },
+              {
+                "text": "Dec 2026",
+                "bold": true
+              },
+              {
+                "text": "), and download the QR-verified PDF."
+              }
+            ]
           }
         ]
       ]
@@ -1198,158 +1484,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "CTET December 2026 Answer Key & Result Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ctet.nic.in/"
-              },
-              {
-                "text": " ctet.nic.in — Expected Late Dec / Jan"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Download CTET Certificate & Marksheet (DigiLocker)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.digilocker.gov.in/"
-              },
-              {
-                "text": " After Result Declaration"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "CTET December 2026 Admit Card & Shift Pattern Guide"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html"
-              },
-              {
-                "text": " Full Exam Pattern & Rules"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Bihar STET 2026 Result Date & Final Answer Key Tracker"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/results/bihar-stet-result-2026.html"
-              },
-              {
-                "text": " Objection Closed 12 Dec • Result Soon"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "BPSC TRE 4.0 Exam Date 2027 & Syllabus (33,320 Posts)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html"
-              },
-              {
-                "text": " Next Step for CTET & STET Qualified"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Official Answer Keys 2026"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/answer-key.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Sarkari Results 2026–27"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -1401,5 +1535,5 @@
       ]
     }
   ],
-  "contentHash": "7e2c1855acf8c241"
+  "contentHash": "c8314b64153c5920"
 }

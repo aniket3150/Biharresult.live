@@ -36,10 +36,10 @@
     "ssc.gov.in"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "SSC CPO 2026 Paper-I Answer Key — Key Schedule",
     "How to Download SSC CPO Response Sheet & Raise Objection",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -234,6 +234,74 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download SSC CPO Paper-I Answer Key & Raise Objection"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://ssc.gov.in/"
+              },
+              {
+                "text": " ⚠️ Last Date 18 Dec (6 PM)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Answer Keys 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/answer-key.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Central Govt Exams Hub (SSC / RRB / UPSC)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/central-jobs.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "SSC CPO 2026 Paper-I Answer Key — Key Schedule"
     },
     {
@@ -369,75 +437,147 @@
       "text": "How to Download SSC CPO Response Sheet & Raise Objection"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Visit the official SSC website at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "ssc.gov.in",
-            "bold": true,
-            "href": "https://ssc.gov.in/"
-          },
-          {
-            "text": " and click on "
-          },
-          {
-            "text": "Login / Register",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Sign in using your "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "SSC OTR Registration Number",
-            "bold": true
-          },
-          {
-            "text": " and "
-          },
-          {
-            "text": "Password",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Visit the official SSC website at "
+              },
+              {
+                "text": "ssc.gov.in",
+                "bold": true,
+                "href": "https://ssc.gov.in/"
+              },
+              {
+                "text": " and click on "
+              },
+              {
+                "text": "Login / Register",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Open the link for "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "\"Sub-Inspector in Delhi Police and CAPFs Examination, 2026 (Paper-I) — Tentative Answer Key & Response Sheet\"",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Sign in using your "
+              },
+              {
+                "text": "SSC OTR Registration Number",
+                "bold": true
+              },
+              {
+                "text": " and "
+              },
+              {
+                "text": "Password",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Save/print your Response Sheet PDF immediately (access closes at "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "6:00 PM on 18 December 2026",
-            "bold": true
-          },
-          {
-            "text": ")."
+            "runs": [
+              {
+                "text": "Open the link for "
+              },
+              {
+                "text": "\"Sub-Inspector in Delhi Police and CAPFs Examination, 2026 (Paper-I) — Tentative Answer Key & Response Sheet\"",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "If you find a discrepancy, submit an online representation with supporting reference and pay ₹50 per question before the deadline."
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Save/print your Response Sheet PDF immediately (access closes at "
+              },
+              {
+                "text": "6:00 PM on 18 December 2026",
+                "bold": true
+              },
+              {
+                "text": ")."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "If you find a discrepancy, submit an online representation with supporting reference and pay ₹50 per question before the deadline."
+              }
+            ]
           }
         ]
       ]
@@ -489,74 +629,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Download SSC CPO Paper-I Answer Key & Raise Objection"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://ssc.gov.in/"
-              },
-              {
-                "text": " ⚠️ Last Date 18 Dec (6 PM)"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "All Latest Answer Keys 2026"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/answer-key.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Central Govt Exams Hub (SSC / RRB / UPSC)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/central-jobs.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -604,5 +676,5 @@
       ]
     }
   ],
-  "contentHash": "a54a24b58ffa2df8"
+  "contentHash": "1381f6a54573e525"
 }

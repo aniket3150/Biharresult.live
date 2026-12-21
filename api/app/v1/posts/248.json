@@ -38,12 +38,12 @@
     "Admit Card"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Quick Highlights",
     "How to Download IBPS SO XVI Interview Call Letter 2026",
     "Mandatory Original Documents for IBPS SO XVI Interview",
     "Update History & Lifecycle Timeline",
     "Frequently Asked Questions",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -232,6 +232,92 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download IBPS SO XVI Interview Call Letter"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.ibps.in/index.php/crp-updates/"
+              },
+              {
+                "text": " Official IBPS CRP Updates"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "IBPS Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.ibps.in/"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "IBPS SO XVI Mains Result & Scorecard"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/ibps-so-mains-result-2026-scorecard.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "IBPS RRB PO (Officer Scale-I) Prelims Result 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Quick Highlights"
     },
     {
@@ -288,56 +374,117 @@
       "text": "How to Download IBPS SO XVI Interview Call Letter 2026"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "Open the official IBPS website at "
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
           },
           {
-            "text": "ibps.in",
-            "bold": true,
-            "href": "https://www.ibps.in/"
-          },
-          {
-            "text": " or click the official CRP Updates link below."
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "Select "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "\"Interview Call Letter for CRP-SPL-XVI\"",
-            "bold": true
-          },
-          {
-            "text": " (posted 12 December 2026)."
+            "runs": [
+              {
+                "text": "Open the official IBPS website at "
+              },
+              {
+                "text": "ibps.in",
+                "bold": true,
+                "href": "https://www.ibps.in/"
+              },
+              {
+                "text": " or click the official CRP Updates link below."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Log in using your "
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
           },
           {
-            "text": "Registration Number / Roll Number",
-            "bold": true
-          },
-          {
-            "text": " and "
-          },
-          {
-            "text": "Password / Date of Birth (DD-MM-YY)",
-            "bold": true
-          },
-          {
-            "text": "."
+            "runs": [
+              {
+                "text": "Select "
+              },
+              {
+                "text": "\"Interview Call Letter for CRP-SPL-XVI\"",
+                "bold": true
+              },
+              {
+                "text": " (posted 12 December 2026)."
+              }
+            ]
           }
         ],
         [
           {
-            "text": "Verify your interview date, reporting time, and venue address, and print 2 clear copies."
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Log in using your "
+              },
+              {
+                "text": "Registration Number / Roll Number",
+                "bold": true
+              },
+              {
+                "text": " and "
+              },
+              {
+                "text": "Password / Date of Birth (DD-MM-YY)",
+                "bold": true
+              },
+              {
+                "text": "."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Verify your interview date, reporting time, and venue address, and print 2 clear copies."
+              }
+            ]
           }
         ]
       ]
@@ -477,92 +624,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Download IBPS SO XVI Interview Call Letter"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.ibps.in/index.php/crp-updates/"
-              },
-              {
-                "text": " Official IBPS CRP Updates"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "IBPS Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://www.ibps.in/"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "IBPS SO XVI Mains Result & Scorecard"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/results/ibps-so-mains-result-2026-scorecard.html"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "IBPS RRB PO (Officer Scale-I) Prelims Result 2026"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -614,5 +675,5 @@
       ]
     }
   ],
-  "contentHash": "40151b4499d7442a"
+  "contentHash": "6129f2f17a204be4"
 }

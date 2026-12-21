@@ -35,11 +35,11 @@
     "PG"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Course-Wise Result Portal Guide (कोर्स-वार रिजल्ट विवरण)",
     "How to Check & Download Patna University Result 2026 (मार्कशीट कैसे डाउनलोड करें)",
     "Pending Result, Absent Mark & Scrutiny Guide (पेंडिंग रिजल्ट व स्क्रूटनी नियम)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
-    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -189,6 +189,77 @@
           "text": " पटना विश्वविद्यालय में प्रत्येक पाठ्यक्रम (Regular / Self-Finance / CBCS Semester) का रिजल्ट लिंक अलग होता है। ऑनलाइन डाउनलोड की गई मार्कशीट प्रोविजनल होती है; मूल अंकपत्र (Original Marksheet) व प्रमाण-पत्र छात्र अपने संबंधित कॉलेज (Patna College, Science College, Magadh Mahila College, BN College, Vanijya Mahavidyalaya आदि) से प्राप्त करेंगे।"
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Patna University Official Website & Results"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://pup.ac.in/"
+              },
+              {
+                "text": " pup.ac.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "PU UG Self-Finance / Entrance Result Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://pup.ac.in/RETAUSF.aspx"
+              },
+              {
+                "text": " Self-Finance & Entrance"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Check All Bihar University Updates (PPU, PU, LNMU, BRABU)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/university.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -352,67 +423,139 @@
       "text": "How to Check & Download Patna University Result 2026 (मार्कशीट कैसे डाउनलोड करें)"
     },
     {
-      "type": "list",
-      "ordered": true,
-      "items": [
+      "type": "table",
+      "rows": [
         [
           {
-            "text": "पटना विश्वविद्यालय के आधिकारिक पोर्टल https://pup.ac.in/ पर जाएँ।"
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
           }
         ],
         [
           {
-            "text": "होमपेज पर "
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
           },
           {
-            "text": "“Examination → Results”",
-            "bold": true
-          },
-          {
-            "text": " या नवीनतम "
-          },
-          {
-            "text": "Notices / Announcements",
-            "bold": true
-          },
-          {
-            "text": " सेक्शन खोलें।"
+            "runs": [
+              {
+                "text": "पटना विश्वविद्यालय के आधिकारिक पोर्टल https://pup.ac.in/ पर जाएँ।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपने कोर्स (BA/BSc/BCom/PG/Vocational), सेमेस्टर और सत्र (Session) के अनुरूप रिजल्ट लिंक चुनें।"
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "होमपेज पर "
+              },
+              {
+                "text": "“Examination → Results”",
+                "bold": true
+              },
+              {
+                "text": " या नवीनतम "
+              },
+              {
+                "text": "Notices / Announcements",
+                "bold": true
+              },
+              {
+                "text": " सेक्शन खोलें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपना "
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
           },
           {
-            "text": "University Roll Number",
-            "bold": true
-          },
-          {
-            "text": " (जैसा एडमिट कार्ड पर अंकित है) दर्ज करें और "
-          },
-          {
-            "text": "Submit / Show Marksheet",
-            "bold": true
-          },
-          {
-            "text": " पर क्लिक करें।"
+            "runs": [
+              {
+                "text": "अपने कोर्स (BA/BSc/BCom/PG/Vocational), सेमेस्टर और सत्र (Session) के अनुरूप रिजल्ट लिंक चुनें।"
+              }
+            ]
           }
         ],
         [
           {
-            "text": "अपनी मार्कशीट पर नाम, रजिस्ट्रेशन नंबर, विषय-वार अंक, SGPA/CGPA और "
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
           },
           {
-            "text": "Pass / Promoted / Fail",
-            "bold": true
+            "runs": [
+              {
+                "text": "अपना "
+              },
+              {
+                "text": "University Roll Number",
+                "bold": true
+              },
+              {
+                "text": " (जैसा एडमिट कार्ड पर अंकित है) दर्ज करें और "
+              },
+              {
+                "text": "Submit / Show Marksheet",
+                "bold": true
+              },
+              {
+                "text": " पर क्लिक करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
           },
           {
-            "text": " स्टेटस जाँचें तथा PDF सेव करके प्रिंटआउट लें।"
+            "runs": [
+              {
+                "text": "अपनी मार्कशीट पर नाम, रजिस्ट्रेशन नंबर, विषय-वार अंक, SGPA/CGPA और "
+              },
+              {
+                "text": "Pass / Promoted / Fail",
+                "bold": true
+              },
+              {
+                "text": " स्टेटस जाँचें तथा PDF सेव करके प्रिंटआउट लें।"
+              }
+            ]
           }
         ]
       ]
@@ -509,77 +652,6 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Patna University Official Website & Results"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://pup.ac.in/"
-              },
-              {
-                "text": " pup.ac.in"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "PU UG Self-Finance / Entrance Result Portal"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://pup.ac.in/RETAUSF.aspx"
-              },
-              {
-                "text": " Self-Finance & Entrance"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Check All Bihar University Updates (PPU, PU, LNMU, BRABU)"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Click Here",
-                "href": "https://biharresult.live/university.html"
-              }
-            ]
-          }
-        ]
-      ],
-      "links": true
-    },
-    {
-      "type": "heading",
-      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -631,5 +703,5 @@
       ]
     }
   ],
-  "contentHash": "dd40361429a69733"
+  "contentHash": "effcc7dc74a2e9ce"
 }
