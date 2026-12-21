@@ -127,6 +127,17 @@ export async function runMonitoringCycle(options = {}) {
   report.multiSourceCollapsed = collapsedCount;
   report.discoveredCount = uniqueCandidates.length;
 
+  // Load 301-redirected paths from .htaccess so automation NEVER recreates a pruned/redirected post
+  const redirectedPaths = new Set();
+  const htPath = path.join(repoRoot, ".htaccess");
+  if (fs.existsSync(htPath)) {
+    const ht = fs.readFileSync(htPath, "utf8");
+    for (const m of ht.matchAll(/RewriteRule\s+\^([^\s]+)\s+([^\s]+)\s+\[[^\]]*R=301/g)) {
+      const src = m[1].replace(/\\\./g, ".").replace(/\$$/, "");
+      if (src) redirectedPaths.add(src);
+    }
+  }
+
   // 3. Process each unique candidate through dedupe -> verify -> generate -> validate -> publish/update
   for (const candidate of uniqueCandidates) {
     if (report.published.length + report.comingSoonPublished.length + report.updated.length >= maxPosts) break;
@@ -141,6 +152,18 @@ export async function runMonitoringCycle(options = {}) {
     if (classification.action === "SKIP_DUPLICATE") {
       report.duplicatesSkipped.push({ title: candidate.title, reason: classification.reason });
       continue;
+    }
+
+    if (classification.action !== "UPDATE_EXISTING") {
+      const targetRelUrl = `posts/${candidate.folder}/${candidate.slug}.html`;
+      if (redirectedPaths.has(targetRelUrl) || fs.existsSync(path.join(repoRoot, targetRelUrl))) {
+        const skipReason = redirectedPaths.has(targetRelUrl) ? "redirected-in-htaccess" : "file-already-exists";
+        report.duplicatesSkipped.push({ title: candidate.title, reason: skipReason });
+        if (!dryRun && !state.processedSlugs.includes(candidate.slug)) {
+          state.processedSlugs.push(candidate.slug);
+        }
+        continue;
+      }
     }
 
     const verification = await verifyCandidate(candidate, config, db);

@@ -4,7 +4,15 @@ import { getRepoRoot, escapeHtml, todayIso, nowIso } from "./utils.mjs";
 import { LIFECYCLE_STAGES, inferSectionAndCategories } from "./lifecycle.mjs";
 import { buildCanonicalExamKey } from "./dedupe.mjs";
 
-const VERSION = "20261215b";
+function getLiveAssetVersion() {
+  try {
+    const idx = fs.readFileSync(path.join(getRepoRoot(), "index.html"), "utf8");
+    const m = idx.match(/css\/style\.css\?v=([A-Za-z0-9._-]+)/);
+    if (m) return m[1];
+  } catch {}
+  return "20261221a";
+}
+const VERSION = getLiveAssetVersion();
 
 function buildAutoHindiSummary(article, candidate, verification) {
   if (article.hindiSummary) return article.hindiSummary;

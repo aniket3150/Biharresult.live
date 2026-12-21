@@ -59,15 +59,17 @@ jobs:
           MAX_POSTS: ${{ github.event_name == 'workflow_dispatch' && inputs.max_posts || '5' }}
         run: node automation/run-daily.mjs
 
-      - name: Run standalone sitewide QA validation (abort & rollback if failed)
-        run: node automation/lib/qa.mjs
+      - name: Sync hubs, sitemaps & run standalone sitewide QA validation
+        run: |
+          node scripts/publish-post.mjs --sync-only
+          node automation/lib/qa.mjs
 
       - name: Commit and push verified updates & database state
         if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
         run: |
           git config user.name "biharresult-automation[bot]"
           git config user.email "support@biharresult.live"
-          git add posts/ js/posts-data.js sitemap.xml automation/db/ automation/state/ automation/reports/ automation/review-queue/
+          git add posts/ js/posts-data.js sitemap.xml sitemap-index.xml sitemap-pages.xml sitemap-posts.xml news-sitemap.xml rss.xml index.html latest-jobs.html latest-result.html admit-card.html answer-key.html bihar-board.html central-jobs.html state-exams.html admission.html university.html entrance-exams.html scholarships.html syllabus.html all-updates.html bihar-updates.html automation/db/ automation/state/ automation/reports/ automation/review-queue/
           if git diff --cached --quiet; then
             echo "No new verified updates or state changes to commit."
             echo "PUSHED=false" >> "$GITHUB_ENV"
