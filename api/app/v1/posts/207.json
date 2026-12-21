@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "id": "207",
   "slug": "ibps-so-mains-result-2026-scorecard",
-  "title": "IBPS SO Mains Result 2026 (CRP SPL-XVI) Declared: Download Scorecard & Interview Schedule",
-  "articleTitle": "IBPS SO Mains Result 2026 (CRP SPL-XVI) Declared: Download Scorecard & Interview Schedule",
+  "title": "IBPS SO Mains Result 2026 & Scorecard OUT",
+  "articleTitle": "IBPS SO Mains Result 2026 & Scorecard OUT",
   "summary": "IBPS Specialist Officer (SO) Mains Result 2026 (CRP SPL-XVI) declared on 7 December 2026 for the 1 Nov Mains exam.",
   "primaryCategory": "latest-results",
   "categories": [
@@ -15,7 +15,7 @@
     "IBPS"
   ],
   "status": "Result Out",
-  "lifecycleStatus": "UPCOMING",
+  "lifecycleStatus": "RESULT_DECLARED",
   "badge": "CRP SPL-XVI Result Out",
   "priority": true,
   "publishedDate": "2026-12-07",
@@ -571,5 +571,5 @@
       ]
     }
   ],
-  "contentHash": "9e4936b2728a730b"
+  "contentHash": "ddd76fd89b3609f9"
 }

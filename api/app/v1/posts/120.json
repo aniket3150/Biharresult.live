@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "id": "120",
   "slug": "upessc-prt-assistant-teacher-2026",
-  "title": "UPESSC UP PRT Primary Teacher (Super TET) 2026 — Exam Held (3–4 Dec), Answer Key & Result Update",
-  "articleTitle": "UPESSC UP PRT Primary Teacher (Super TET, 12,405 Posts) — Exam Held (3–4 Dec) & Answer Key",
+  "title": "UPESSC UP PRT Super TET — Exam Held 3–4 Dec, Result Soon",
+  "articleTitle": "UPESSC UP PRT Super TET — Exam Held 3–4 Dec, Result Soon",
   "summary": "Check UPESSC UP Primary Teacher (PRT) 2026 exam updates, provisional answer key, and upcoming result status directly at upessc.up.gov.in.",
   "primaryCategory": "admit-cards",
   "categories": [
@@ -14,7 +14,7 @@
     "SSC"
   ],
   "status": "Exam Held (3–4 Dec) • Result Awaited",
-  "lifecycleStatus": "ADMIT_CARD_RELEASED",
+  "lifecycleStatus": "ADMIT_CARD_EXPECTED",
   "badge": "SSC Official Update",
   "priority": false,
   "publishedDate": "2026-12-02",
@@ -1005,5 +1005,5 @@
       ]
     }
   ],
-  "contentHash": "232883eec3967a16"
+  "contentHash": "ace4e9e043624652"
 }

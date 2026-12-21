@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "id": "14",
   "slug": "bpssc-bihar-asi-technical-vacancy-2026-online-form-22-posts",
-  "title": "BPSSC ASI Technical Recruitment 2026: Application Closed, Exam Notice",
-  "articleTitle": "BPSSC ASI Technical Recruitment 2026: Application Closed, Exam Notice",
+  "title": "BPSSC ASI Technical Recruitment 2026",
+  "articleTitle": "BPSSC ASI Technical Recruitment 2026",
   "summary": "BPSSC ASI Technical Advertisement 07/2026 offered 22 posts. Applications are closed; check the commission for the latest exam schedule.",
   "primaryCategory": "latest-jobs",
   "categories": [
@@ -14,9 +14,9 @@
     "BPSC"
   ],
   "status": "Exam Postponed",
-  "lifecycleStatus": "ARCHIVED",
+  "lifecycleStatus": "ACTIVE",
   "badge": "Revised schedule awaited",
-  "priority": false,
+  "priority": true,
   "publishedDate": "2026-05-16",
   "updatedDate": "2026-11-30",
   "organization": "Bihar Police Subordinate Services Commission",
@@ -515,5 +515,5 @@
       ]
     }
   ],
-  "contentHash": "b76a286bc2b4fb7e"
+  "contentHash": "bfa90299a8a3a9e2"
 }

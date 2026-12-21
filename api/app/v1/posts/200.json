@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "id": "200",
   "slug": "iocl-panipat-refinery-apprentice-recruitment-2026",
-  "title": "IOCL Panipat Refinery Apprentice Recruitment 2026 (324 Posts, Zero Fee) — ⚠️ LAST DATE TODAY (20 Dec)!",
-  "articleTitle": "IOCL Panipat Refinery Apprentice Recruitment 2026: 324 Posts, Zero Fee (Last Date 20 Dec)",
+  "title": "IOCL Panipat Apprentice (324 Posts) — Closed (20 Dec)",
+  "articleTitle": "IOCL Panipat Apprentice (324 Posts) — Closed (20 Dec)",
   "summary": "Indian Oil Corporation (IOCL) Panipat Refinery Apprentice Recruitment 2026 (324 posts): Apply online 4 Dec – 20 Dec 2026 with ₹0 fee.",
   "primaryCategory": "latest-jobs",
   "categories": [
@@ -14,12 +14,12 @@
     "All India Jobs",
     "IOCL"
   ],
-  "status": "⚠️ LAST DATE TODAY (20 Dec)",
-  "lifecycleStatus": "ACTIVE",
-  "badge": "⚠️ CLOSES TODAY • ₹0 Fee",
-  "priority": true,
+  "status": "Closed (20 Dec)",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Application Closed",
+  "priority": false,
   "publishedDate": "2026-12-06",
-  "updatedDate": "2026-12-20",
+  "updatedDate": "2026-12-21",
   "organization": "Indian Oil Corporation Limited (IOCL)",
   "shortName": "IOCL",
   "state": "All India",
@@ -751,5 +751,5 @@
       ]
     }
   ],
-  "contentHash": "5d4da1bbaa12dbf5"
+  "contentHash": "f3a46dff9f4ba0a8"
 }
