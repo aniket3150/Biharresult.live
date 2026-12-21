@@ -393,15 +393,16 @@ function renderCategoryLists() {
           const linkAttrs = isUrgent ? ' class="urgent-last-date-link" style="color:#dc2626;font-weight:700;"' : "";
           const badgeClass = isUrgent ? "status-badge status-urgent-last-date" : `status-badge ${statusClass(post.status)}`;
           const badgeStyle = isUrgent ? ' style="background:#dc2626;color:#ffffff;border:1px solid #b91c1c;font-weight:700;"' : "";
-          const status = post.status ? `<span class="${badgeClass}"${badgeStyle}>${escapeHtml(post.status)}</span>` : "";
+          const rawBadge = String(post.badge || post.status || "").replace(/^[🔴⚠️🔥\s]+/, "").trim();
+          const shortBadge = rawBadge.length > 26 ? rawBadge.split(/[•—|]/)[0].trim().slice(0, 26) : rawBadge;
+          const status = shortBadge ? `<span class="${badgeClass}"${badgeStyle}>${escapeHtml(shortBadge)}</span>` : "";
           const stateTag = post.state ? `<span class="state-pill">${escapeHtml(post.state)}</span>` : "";
           const hotPrefix = !isUrgent && Number(post.trendingRank || 0) >= 95 && !isClosedStatus(post.status) ? "🔥 " : "";
           return `
             <li${liClass}>
               <a href="${href}"${linkAttrs}>${hotPrefix}${escapeHtml(post.title)}</a>
-              <div class="meta-row">
+              <div class="meta-row meta-row-compact">
                 ${stateTag}
-                <span>${escapeHtml(formatDate(post.lastUpdated || post.date))}</span>
                 ${status}
               </div>
             </li>
@@ -698,20 +699,55 @@ function setupArticleEnhancements() {
     layout.appendChild(sidebar);
   }
 
-  // Build Table of Contents for articles with 3+ headings
+  // Build Table of Contents + Mobile Horizontal Quick-Jump Pill Bar for easy phone navigation
   const headings = Array.from(article.querySelectorAll("h2"));
-  if (headings.length >= 3 && sidebar && !sidebar.querySelector(".toc-card")) {
-    const tocItems = headings.map((h, idx) => {
+  if (headings.length >= 2) {
+    headings.forEach((h, idx) => {
       if (!h.id) {
         h.id = slugify(h.textContent) || `section-${idx + 1}`;
       }
-      return `<li><a href="#${escapeHtml(h.id)}">${escapeHtml(h.textContent.trim())}</a></li>`;
     });
 
-    const tocCard = document.createElement("section");
-    tocCard.className = "sidebar-card toc-card";
-    tocCard.innerHTML = `<h2>On This Page</h2><ul class="toc-list">${tocItems.join("")}</ul>`;
-    sidebar.appendChild(tocCard);
+    if (!article.querySelector(".post-quick-nav")) {
+      const shortPillLabel = (txt) => {
+        const s = txt.trim();
+        if (/important links|useful/i.test(s)) return "⚡ Direct Links";
+        if (/highlight|overview|summary/i.test(s)) return "📌 Overview";
+        if (/important dates|schedule|timetable/i.test(s)) return "📅 Dates";
+        if (/fee|age/i.test(s)) return "💰 Fee & Age";
+        if (/vacancy|eligibility|salary|post/i.test(s)) return "📋 Vacancy";
+        if (/selection|pattern|syllabus/i.test(s)) return "📚 Pattern";
+        if (/how to|apply|download|check/i.test(s)) return "📝 Steps";
+        if (/faq|question/i.test(s)) return "❓ FAQs";
+        return s.length > 18 ? s.slice(0, 17).trim() + "…" : s;
+      };
+      const pillHtml = headings
+        .slice(0, 8)
+        .map((h) => {
+          const isLinks = /important links|useful/i.test(h.textContent);
+          return `<a class="qnav-pill${isLinks ? " qnav-pill-primary" : ""}" href="#${escapeHtml(h.id)}">${escapeHtml(shortPillLabel(h.textContent))}</a>`;
+        })
+        .join("");
+      const qnav = document.createElement("nav");
+      qnav.className = "post-quick-nav";
+      qnav.setAttribute("aria-label", "Quick jump to post sections");
+      qnav.innerHTML = pillHtml;
+      const metaP = article.querySelector("p:first-of-type");
+      if (metaP && metaP.nextSibling) {
+        article.insertBefore(qnav, metaP.nextSibling);
+      } else {
+        const h1Node = article.querySelector("h1");
+        if (h1Node && h1Node.nextSibling) article.insertBefore(qnav, h1Node.nextSibling);
+      }
+    }
+
+    if (headings.length >= 3 && sidebar && !sidebar.querySelector(".toc-card")) {
+      const tocItems = headings.map((h) => `<li><a href="#${escapeHtml(h.id)}">${escapeHtml(h.textContent.trim())}</a></li>`);
+      const tocCard = document.createElement("section");
+      tocCard.className = "sidebar-card toc-card";
+      tocCard.innerHTML = `<h2>On This Page</h2><ul class="toc-list">${tocItems.join("")}</ul>`;
+      sidebar.appendChild(tocCard);
+    }
   }
 
   // Populate Related / Latest Updates in Sidebar + Prev/Next links
@@ -841,11 +877,16 @@ function setupArticleEnhancements() {
       </div>
     `;
 
-    const disclaimer = article.querySelector(".disclaimer-box");
-    if (disclaimer) {
-      article.insertBefore(section, disclaimer);
+    const anchorBefore =
+      article.querySelector(".notice-box") ||
+      article.querySelector(".hindi-summary-box") ||
+      article.querySelector(".discover-hero");
+    if (anchorBefore && anchorBefore.nextSibling) {
+      article.insertBefore(section, anchorBefore.nextSibling);
     } else {
-      article.appendChild(section);
+      const disclaimer = article.querySelector(".disclaimer-box");
+      if (disclaimer) article.insertBefore(section, disclaimer);
+      else article.appendChild(section);
     }
   }
 

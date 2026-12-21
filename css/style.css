@@ -3484,3 +3484,338 @@ a.urgent-last-date-link:hover {
     line-height: 1.46;
   }
 }
+
+/* ===== Polished Post Page UX, Top Important Links Card, Steps Table & Compact Cards (v20261221d) ===== */
+html {
+  scroll-behavior: smooth;
+}
+
+.post-header h2,
+.important-links-section {
+  scroll-margin-top: 68px;
+}
+
+/* Compact 1-Line Meta Row on Homepage Category Panels */
+.category-panel-list li {
+  padding: 0.42rem 0.52rem !important;
+}
+
+.category-panel-list a {
+  font-size: 0.88rem;
+  line-height: 1.36;
+}
+
+.category-panel-list .meta-row-compact {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-top: 0.24rem;
+}
+
+.category-panel-list .meta-row-compact .state-pill {
+  font-size: 0.68rem;
+  padding: 0.06rem 0.4rem;
+}
+
+.category-panel-list .meta-row-compact .status-badge {
+  font-size: 0.69rem;
+  padding: 0.07rem 0.46rem;
+}
+
+/* Horizontal Scrollable Quick-Jump Pill Bar on Post Pages */
+.post-quick-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.42rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding: 0.35rem 0.1rem 0.45rem;
+  margin: 0.2rem 0 0.75rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.post-quick-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.qnav-pill {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22rem;
+  padding: 0.36rem 0.78rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.qnav-pill:hover {
+  background: #dbeafe;
+  color: #0b2a52;
+  text-decoration: none;
+}
+
+.qnav-pill-primary {
+  background: linear-gradient(135deg, #0b2a52 0%, #1d4ed8 100%);
+  color: #ffffff !important;
+  border-color: #1d4ed8;
+  box-shadow: 0 2px 6px rgba(29, 78, 216, 0.22);
+}
+
+.qnav-pill-primary:hover {
+  background: linear-gradient(135deg, #071b36 0%, #1e40af 100%);
+  color: #ffffff !important;
+}
+
+/* Top-Placed Premium Important Links Action Card */
+.important-links-section {
+  margin: 1rem 0 1.25rem;
+  padding: 0.85rem 0.9rem 0.9rem;
+  background: linear-gradient(180deg, #fffbeb 0%, #fefce8 100%);
+  border: 2px solid #f59e0b;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(245, 158, 11, 0.12);
+}
+
+.important-links-section h2 {
+  margin: 0 0 0.65rem !important;
+  padding: 0.5rem 0.8rem !important;
+  border-left: 0 !important;
+  border-bottom: 0 !important;
+  border-radius: 8px;
+  background: linear-gradient(125deg, #0b2a52 0%, #1d4ed8 100%);
+  color: #ffffff !important;
+  font-size: 1.02rem !important;
+  letter-spacing: 0.01em;
+}
+
+.important-links-table {
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 9px;
+  overflow: hidden;
+  margin-top: 0 !important;
+}
+
+.important-links-table,
+.important-links-table tr,
+.important-links-table th,
+.important-links-table td {
+  background: #ffffff !important;
+  color: #0f172a;
+}
+
+.important-links-table tbody tr:nth-child(even) th,
+.important-links-table tbody tr:nth-child(even) td {
+  background: #fefce8 !important;
+}
+
+.important-links-table tr {
+  border-bottom: 1px solid #e5e7eb !important;
+}
+
+.important-links-table th,
+.important-links-table td {
+  border-right: 1px solid #e5e7eb !important;
+  padding: 0.68rem 0.78rem !important;
+}
+
+.important-links-table th {
+  width: 56%;
+  text-align: left !important;
+  font-size: 0.94rem !important;
+  color: #0f172a;
+}
+
+.important-links-table td {
+  width: 44%;
+  text-align: center !important;
+}
+
+.important-links-table a.imp-click-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 0.34rem 0.95rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
+  color: #ffffff !important;
+  font-size: 0.88rem !important;
+  font-weight: 700;
+  text-decoration: none !important;
+  box-shadow: 0 2px 5px rgba(29, 78, 216, 0.22);
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.important-links-table a.imp-click-link:hover {
+  background: linear-gradient(135deg, #1e40af 0%, #0b2a52 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(29, 78, 216, 0.28);
+}
+
+.important-links-table .imp-link-note {
+  margin-top: 0.28rem !important;
+  font-size: 0.78rem !important;
+  font-weight: 700;
+  color: #dc2626;
+}
+
+/* How to Apply Online — Clean 2-Column Step Table */
+.steps-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0.5rem 0 1.1rem;
+  background: #ffffff;
+}
+
+.steps-table thead th {
+  background: linear-gradient(125deg, #0b2a52 0%, #1e3a8a 100%) !important;
+  color: #ffffff !important;
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-align: left;
+  padding: 0.56rem 0.78rem;
+  border-bottom: 1px solid #1e3a8a;
+}
+
+.steps-table thead th:first-child {
+  width: 94px;
+  text-align: center;
+}
+
+.steps-table tbody td {
+  padding: 0.62rem 0.78rem;
+  border-bottom: 1px solid #e2e8f0;
+  color: #1e293b;
+  font-size: 0.92rem;
+  line-height: 1.56;
+  vertical-align: top;
+}
+
+.steps-table tbody tr:nth-child(even) td {
+  background: #f8fafc;
+}
+
+.steps-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.steps-table tbody td:first-child {
+  text-align: center;
+  vertical-align: middle;
+  width: 94px;
+  border-right: 1px solid #e2e8f0;
+}
+
+.step-badge {
+  display: inline-block;
+  padding: 0.2rem 0.58rem;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  font-size: 0.76rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+/* Mobile Post Description Polish (Easy Phone Navigation) */
+@media (max-width: 767px) {
+  .post-header {
+    padding: 0.82rem 0.76rem !important;
+    border-radius: 10px;
+  }
+
+  .post-header h1 {
+    font-size: 1.18rem !important;
+    line-height: 1.32 !important;
+    margin-bottom: 0.45rem;
+  }
+
+  .post-header h2 {
+    font-size: 1.02rem !important;
+    margin-top: 1.1rem !important;
+  }
+
+  .post-header > p {
+    font-size: 0.92rem;
+    line-height: 1.62;
+  }
+
+  .discover-hero {
+    margin: 0.5rem 0 0.75rem !important;
+  }
+
+  .post-quick-nav {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(6px);
+    padding: 0.42rem 0.25rem;
+    margin: 0.25rem -0.76rem 0.7rem;
+    padding-left: 0.76rem;
+    padding-right: 0.76rem;
+    border-top: 1px solid #f1f5f9;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  .qnav-pill {
+    padding: 0.34rem 0.68rem;
+    font-size: 0.76rem;
+  }
+
+  .important-links-section {
+    padding: 0.65rem 0.6rem 0.7rem;
+    margin: 0.8rem 0 1rem;
+  }
+
+  .important-links-section h2 {
+    font-size: 0.94rem !important;
+    padding: 0.44rem 0.65rem !important;
+  }
+
+  .important-links-table th {
+    width: 58%;
+    font-size: 0.85rem !important;
+    padding: 0.56rem 0.5rem !important;
+  }
+
+  .important-links-table td {
+    width: 42%;
+    padding: 0.56rem 0.45rem !important;
+  }
+
+  .important-links-table a.imp-click-link {
+    padding: 0.3rem 0.72rem;
+    font-size: 0.8rem !important;
+    min-height: 32px;
+  }
+
+  .steps-table thead th:first-child,
+  .steps-table tbody td:first-child {
+    width: 72px;
+    padding: 0.5rem 0.35rem;
+  }
+
+  .steps-table tbody td {
+    font-size: 0.86rem;
+    padding: 0.52rem 0.56rem;
+  }
+
+  .step-badge {
+    font-size: 0.7rem;
+    padding: 0.16rem 0.44rem;
+  }
+}

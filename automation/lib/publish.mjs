@@ -198,9 +198,12 @@ function renderBodySections(article) {
   }
 
   if (Array.isArray(article.steps) && article.steps.length) {
+    const stepRows = article.steps
+      .map((s, idx) => `<tr><td><span class="step-badge">Step ${idx + 1}</span></td><td>${escapeHtml(s)}</td></tr>`)
+      .join("");
     sections.push(`<!-- AUTO:STEPS:START -->
     <h2>How to Apply / Check Official Update</h2>
-    <ol>${article.steps.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ol>
+    <div class="table-wrap"><table class="steps-table"><thead><tr><th>Step</th><th>Action / Instructions</th></tr></thead><tbody>${stepRows}</tbody></table></div>
     <!-- AUTO:STEPS:END -->`);
   }
 
@@ -445,6 +448,16 @@ export function renderPostHtml(article, candidate, verification) {
     <!-- AUTO:INTRO:END -->
     <div class="hindi-summary-box" lang="hi"><span class="hindi-summary-title">📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):</span><p>${escapeHtml(buildAutoHindiSummary(article, candidate, verification))}</p></div>
     <div class="notice-box" data-primary-notice="true"><strong>${escapeHtml(article.noticeBox || "Verify all final dates and official instructions directly on the issuing authority portal.")}</strong></div>
+    <section class="important-links-section" id="important-links" aria-label="Important Official Links">
+      <h2>Some Useful Important Links</h2>
+      <div class="table-wrap">
+        <table class="important-links-table">
+          <tbody>
+${renderImportantLinksRowsHtml(importantLinksRows)}
+          </tbody>
+        </table>
+      </div>
+    </section>
     <!-- AUTO:SECTIONS:START -->
     ${renderBodySections(article)}
     <!-- AUTO:SECTIONS:END -->
@@ -456,16 +469,6 @@ ${initialHistoryItem}
     </section>
     <h2>Frequently Asked Questions</h2>
     ${faqsHtml}
-    <section class="important-links-section" aria-label="Important Official Links">
-      <h2>Some Useful Important Links</h2>
-      <div class="table-wrap">
-        <table class="important-links-table">
-          <tbody>
-${renderImportantLinksRowsHtml(importantLinksRows)}
-          </tbody>
-        </table>
-      </div>
-    </section>
     <div class="disclaimer-box">BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources.</div>
   </article>
   <section class="section-card related-updates" data-related-updates="true" aria-label="Related Verified Updates">
