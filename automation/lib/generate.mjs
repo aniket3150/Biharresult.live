@@ -110,11 +110,11 @@ function cleanArticleTitle(rawTitle, isComingSoon) {
     clean = `${clean} — Coming Soon`;
   }
 
-  if (clean.length > 95) {
+  if (clean.length > 64) {
     clean = clean
-      .slice(0, 95)
+      .slice(0, 64)
       .replace(/\s+\S*$/, "")
-      .replace(/\s+(?:to|of|for|in|on|by|and|the|a|an)$/i, "")
+      .replace(/\s+(?:to|of|for|in|on|by|and|the|a|an|[-—–:;,(]+)$/i, "")
       .trim();
   }
   return clean;
@@ -311,9 +311,19 @@ export function buildDeterministicArticle(candidate, verification, existingConte
     }
   ];
 
-  const metaDescription = isComingSoon
-    ? `${cleanTitle}: Expected ${shortName} (${state}) update. Check expected status, official portal (${officialPortal}), and automatic notification updates on BiharResult.Live.`.slice(0, 158)
-    : `${cleanTitle} — Verified ${shortName} (${state}) ${stageMeta.label} update with important dates, eligibility, selection process, and official links on BiharResult.Live.`.slice(0, 158);
+  const rawMeta = isComingSoon
+    ? `${cleanTitle}: Expected ${shortName} (${state}) update. Check expected status, official portal (${officialPortal}) and alerts on BiharResult.Live.`
+    : `${cleanTitle} — Verified ${shortName} (${state}) ${stageMeta.label} update with dates, eligibility and official links on BiharResult.Live.`;
+  let metaDescription = rawMeta.replace(/\s+/g, " ").trim();
+  if (metaDescription.length > 148) {
+    metaDescription =
+      metaDescription
+        .slice(0, 146)
+        .replace(/\s+\S*$/, "")
+        .replace(/[\s,(\-—–:;]+$/, "")
+        .replace(/\s+(?:and|at|or|of|in|to|for|with|from|on|by|the|a|an)$/i, "")
+        .trim() + ".";
+  }
 
   const keywords = [
     ...new Set([

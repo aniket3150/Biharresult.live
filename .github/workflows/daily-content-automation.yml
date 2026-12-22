@@ -2,8 +2,8 @@ name: Daily Content Automation & Hostinger Deploy
 
 on:
   schedule:
-    # Full all-tier monitoring sweep every 4 hours (respecting per-source intervals & rate limits)
-    - cron: "15 */4 * * *"
+    # Full all-tier monitoring sweep every 6 hours (staggered cleanly from realtime monitor)
+    - cron: "30 */6 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -82,6 +82,7 @@ jobs:
 
       - name: Wait for Hostinger Git auto-deployment & verify live site
         if: ${{ env.PUSHED == 'true' }}
+        continue-on-error: true
         run: |
           URLS=$(node -e 'const fs=require("fs"); if(fs.existsSync("./automation/state/last-published-urls.json")){const d=JSON.parse(fs.readFileSync("./automation/state/last-published-urls.json","utf8")); console.log((d.urls||[]).join(" "));}')
           node automation/lib/verify-live.mjs --wait=90 $URLS

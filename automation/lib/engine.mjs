@@ -253,6 +253,13 @@ export async function runMonitoringCycle(options = {}) {
           dryRunSimulated: true
         });
       } else {
+        const postsDataFile = path.join(repoRoot, "js", "posts-data.js");
+        const sitemapFile = path.join(repoRoot, "sitemap.xml");
+        const targetHtmlFile = path.join(repoRoot, String(existing.url || "").replace(/^\/+/, ""));
+        const snapPostsData = fs.readFileSync(postsDataFile, "utf8");
+        const snapSitemap = fs.readFileSync(sitemapFile, "utf8");
+        const snapHtml = fs.existsSync(targetHtmlFile) ? fs.readFileSync(targetHtmlFile, "utf8") : null;
+        const snapExisting = { ...existing };
         try {
           const upd = updateExistingPost(existing, gen.article, candidate, verification, {
             repoRoot,
@@ -262,13 +269,35 @@ export async function runMonitoringCycle(options = {}) {
             existingExam: classification.existingExam,
             transitionType: classification.transitionType
           });
-          report.updated.push({ title: existing.title, ...upd, reason: classification.reason, provider: gen.provider });
+          const postQa = runSiteQa(repoRoot);
+          if (!postQa.ok) {
+            // Atomic rollback for this single bad candidate + quarantine so it never fails in a loop!
+            fs.writeFileSync(postsDataFile, snapPostsData, "utf8");
+            fs.writeFileSync(sitemapFile, snapSitemap, "utf8");
+            if (snapHtml !== null) fs.writeFileSync(targetHtmlFile, snapHtml, "utf8");
+            Object.assign(existing, snapExisting);
+            report.needsReview.push({
+              title: existing.title,
+              reasons: [`Auto-quarantined update after QA check failed: ${postQa.errors.join("; ")}`]
+            });
+            if (!state.processedUrls.includes(normalizeUrl(candidate.sourceUrl))) {
+              state.processedUrls.push(normalizeUrl(candidate.sourceUrl));
+            }
+          } else {
+            report.updated.push({ title: existing.title, ...upd, reason: classification.reason, provider: gen.provider });
+            if (!state.processedUrls.includes(normalizeUrl(candidate.sourceUrl))) {
+              state.processedUrls.push(normalizeUrl(candidate.sourceUrl));
+            }
+          }
+        } catch (err) {
+          fs.writeFileSync(postsDataFile, snapPostsData, "utf8");
+          fs.writeFileSync(sitemapFile, snapSitemap, "utf8");
+          if (snapHtml !== null) fs.writeFileSync(targetHtmlFile, snapHtml, "utf8");
+          Object.assign(existing, snapExisting);
+          report.needsReview.push({ title: existing.title, reasons: [`Update quarantined: ${err.message}`] });
           if (!state.processedUrls.includes(normalizeUrl(candidate.sourceUrl))) {
             state.processedUrls.push(normalizeUrl(candidate.sourceUrl));
           }
-        } catch (err) {
-          report.errors.push(`Update error (${existing.url}): ${err.message}`);
-          db.enqueueFailedJob("UPDATE", { key: `upd:${existing.url}`, url: existing.url, candidate, verification }, err.message);
         }
       }
       continue;
@@ -289,28 +318,62 @@ export async function runMonitoringCycle(options = {}) {
       if (sim.isComingSoon) report.comingSoonPublished.push(sim);
       else report.published.push(sim);
     } else {
+      const postsDataFile = path.join(repoRoot, "js", "posts-data.js");
+      const sitemapFile = path.join(repoRoot, "sitemap.xml");
+      const targetHtmlFile = path.join(repoRoot, "posts", candidate.folder, `${candidate.slug}.html`);
+      const snapPostsData = fs.readFileSync(postsDataFile, "utf8");
+      const snapSitemap = fs.readFileSync(sitemapFile, "utf8");
+      const snapLen = existingPosts.length;
       try {
         const pub = publishPost(gen.article, candidate, verification, existingPosts, {
           repoRoot,
           db,
           provider: gen.provider
         });
-        const rec = { title: gen.article.title, ...pub, provider: gen.provider };
-        if (pub.isComingSoon) report.comingSoonPublished.push(rec);
-        else report.published.push(rec);
+        const postQa = runSiteQa(repoRoot);
+        if (!postQa.ok) {
+          // Atomic rollback for this single bad candidate + quarantine so automation NEVER enters a failure loop!
+          fs.writeFileSync(postsDataFile, snapPostsData, "utf8");
+          fs.writeFileSync(sitemapFile, snapSitemap, "utf8");
+          if (fs.existsSync(targetHtmlFile)) fs.unlinkSync(targetHtmlFile);
+          while (existingPosts.length > snapLen) existingPosts.shift();
+          report.needsReview.push({
+            title: gen.article.title,
+            reasons: [`Auto-quarantined new post after QA check failed: ${postQa.errors.join("; ")}`]
+          });
+          if (!state.processedUrls.includes(normalizeUrl(candidate.sourceUrl))) {
+            state.processedUrls.push(normalizeUrl(candidate.sourceUrl));
+          }
+          if (!state.processedSlugs.includes(candidate.slug)) {
+            state.processedSlugs.push(candidate.slug);
+          }
+        } else {
+          const rec = { title: gen.article.title, ...pub, provider: gen.provider };
+          if (pub.isComingSoon) report.comingSoonPublished.push(rec);
+          else report.published.push(rec);
 
+          if (!state.processedUrls.includes(normalizeUrl(candidate.sourceUrl))) {
+            state.processedUrls.push(normalizeUrl(candidate.sourceUrl));
+          }
+          if (!state.processedSlugs.includes(candidate.slug)) {
+            state.processedSlugs.push(candidate.slug);
+          }
+          if (candidate.advtNo && !state.processedAdvtNos.includes(candidate.advtNo)) {
+            state.processedAdvtNos.push(candidate.advtNo);
+          }
+        }
+      } catch (err) {
+        fs.writeFileSync(postsDataFile, snapPostsData, "utf8");
+        fs.writeFileSync(sitemapFile, snapSitemap, "utf8");
+        if (fs.existsSync(targetHtmlFile)) fs.unlinkSync(targetHtmlFile);
+        while (existingPosts.length > snapLen) existingPosts.shift();
+        report.needsReview.push({ title: candidate.title, reasons: [`Publish quarantined: ${err.message}`] });
         if (!state.processedUrls.includes(normalizeUrl(candidate.sourceUrl))) {
           state.processedUrls.push(normalizeUrl(candidate.sourceUrl));
         }
         if (!state.processedSlugs.includes(candidate.slug)) {
           state.processedSlugs.push(candidate.slug);
         }
-        if (candidate.advtNo && !state.processedAdvtNos.includes(candidate.advtNo)) {
-          state.processedAdvtNos.push(candidate.advtNo);
-        }
-      } catch (err) {
-        report.errors.push(`Publish error (${candidate.slug}): ${err.message}`);
-        db.enqueueFailedJob("PUBLISH", { key: `pub:${candidate.slug}`, slug: candidate.slug, candidate, verification }, err.message);
       }
     }
   }
