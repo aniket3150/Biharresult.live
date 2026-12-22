@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T14:38:27.896Z",
+  "updatedAt": "2026-12-22T20:20:15.339Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -2205,6 +2205,107 @@
       "conflicts": [],
       "reasons": [
         "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_mxz5byyp_74133c41",
+      "verifiedAt": "2026-12-22T20:18:19.969Z",
+      "candidateTitle": "UPSSSC Pharmacist Result 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsssc-pharmacist-2026/",
+      "officialUrl": null,
+      "authorityKey": "UPSSSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ]
+    },
+    {
+      "verificationId": "ver_mxz5clhz_434f073b",
+      "verifiedAt": "2026-12-22T20:18:49.175Z",
+      "candidateTitle": "CRPF Paramedical Staff Online Form 2027",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (fetch failed)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxz5cmil_37d4cffe",
+      "verifiedAt": "2026-12-22T20:18:50.493Z",
+      "candidateTitle": "Canara Bank Apprentice Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/canara-bank-apprentice-2026/",
+      "officialUrl": "https://ibpsreg.ibps.in/cabgasep26/",
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Result claim from secondary source lacks verified official result URL or official PDF",
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxz5dj92_22a8a6e6",
+      "verifiedAt": "2026-12-22T20:19:32.918Z",
+      "candidateTitle": "RRB NTPC Graduate Level Final Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-2026/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ]
+    },
+    {
+      "verificationId": "ver_mxz5dj9b_fd8e7581",
+      "verifiedAt": "2026-12-22T20:19:32.927Z",
+      "candidateTitle": "Delhi High Court JJA Mains Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/delhi-high-court-jja-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ]
+    },
+    {
+      "verificationId": "ver_mxz5efzf_aba7a21c",
+      "verifiedAt": "2026-12-22T20:20:15.339Z",
+      "candidateTitle": "MPPSC SFSE Mains Result 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/mppsc-pre-2026/",
+      "officialUrl": null,
+      "authorityKey": "MPESB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
       ]
     }
   ]

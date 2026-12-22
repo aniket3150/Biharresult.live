@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-22T14:31:20.105Z",
+  "detectedAt": "2026-12-22T20:15:40.328Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/upsssc-pharmacist-2026/",
     "officialUrlHint": "https://upsssc.gov.in/ViewPdf.aspx?/3sHgvd3RA8299SeuofZvErTlP9KtbMWmIq/GIcsoOo=",
@@ -229,7 +229,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-22T14:31:20.105Z",
+    "detectedAt": "2026-12-22T20:15:40.328Z",
     "examYear": "2026",
     "lifecycleStage": "RESULT_DECLARED",
     "isComingSoon": false,
@@ -272,7 +272,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-22T14:34:11.644Z",
+    "verifiedAt": "2026-12-22T20:18:19.968Z",
     "reasons": [
       "Official portal unreachable (This operation was aborted)",
       "Result claim from secondary source lacks verified official result URL or official PDF"

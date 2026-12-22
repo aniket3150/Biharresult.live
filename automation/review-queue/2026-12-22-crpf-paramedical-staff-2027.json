@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-22T14:31:20.105Z",
+  "detectedAt": "2026-12-22T20:15:40.328Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
     "officialUrlHint": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf",
@@ -171,7 +171,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-22T14:31:20.105Z",
+    "detectedAt": "2026-12-22T20:15:40.328Z",
     "examYear": "2027",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -221,7 +221,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-22T14:34:37.568Z",
+    "verifiedAt": "2026-12-22T20:18:49.175Z",
     "reasons": [
       "Official portal unreachable (fetch failed)"
     ]
