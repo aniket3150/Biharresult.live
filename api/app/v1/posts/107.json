@@ -16,12 +16,12 @@
     "Bihar Jobs",
     "BSSC"
   ],
-  "status": "Upcoming • 26,426 Revised Posts",
+  "status": "26,426 Revised Posts • Official Date Awaited",
   "lifecycleStatus": "CLOSED",
-  "badge": "Upcoming Exam • 26,426 Posts",
+  "badge": "BSSC Inter • 26,426 Posts",
   "priority": false,
   "publishedDate": "2026-02-16",
-  "updatedDate": "2026-12-17",
+  "updatedDate": "2026-12-22",
   "applicationDeadline": "2026-02-16",
   "organization": "Bihar Staff Selection Commission",
   "shortName": "BSSC",
@@ -114,6 +114,32 @@
   ],
   "blocks": [
     {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "Latest Official Update (22 Dec 2026 / ताज़ा अपडेट):",
+          "bold": true
+        },
+        {
+          "text": " BSSC 2nd Inter Level (Advt. 02/23) total vacancies stand revised at "
+        },
+        {
+          "text": "26,426 posts",
+          "bold": true
+        },
+        {
+          "text": ". As of 22 December 2026, BSSC has "
+        },
+        {
+          "text": "NOT yet announced",
+          "bold": true
+        },
+        {
+          "text": " the official Prelims exam date — ignore viral social media forwards and track bssc.bihar.gov.in. (BSSC इंटर लेवल 26,426 पदों की आधिकारिक परीक्षा तिथि अभी घोषित नहीं हुई है।)"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "runs": [
         {
@@ -128,7 +154,7 @@
           "bold": true
         },
         {
-          "text": " 17 December 2026"
+          "text": " 22 Dec 2026"
         }
       ]
     },
@@ -955,5 +981,5 @@
       ]
     }
   ],
-  "contentHash": "a5242423596d6ee6"
+  "contentHash": "09d6fbcc81c2ad95"
 }

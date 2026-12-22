@@ -16,12 +16,12 @@
     "Bihar Jobs",
     "BPSC"
   ],
-  "status": "1,187 Posts • Prelims 17 Jan 2027",
+  "status": "Tentative Prelims 17 Jan 2027 • Admit 1st Wk Jan",
   "lifecycleStatus": "ACTIVE",
-  "badge": "1,187 Posts • Exam 17 Jan",
+  "badge": "72nd Prelims 17 Jan",
   "priority": true,
   "publishedDate": "2026-05-07",
-  "updatedDate": "2026-12-18",
+  "updatedDate": "2026-12-22",
   "organization": "Bihar Public Service Commission (BPSC)",
   "shortName": "BPSC",
   "state": "Bihar",
@@ -125,6 +125,39 @@
       "type": "notice",
       "runs": [
         {
+          "text": "Latest Official Update (22 Dec 2026 / ताज़ा अपडेट):",
+          "bold": true
+        },
+        {
+          "text": " As per the revised BPSC Exam Calendar, "
+        },
+        {
+          "text": "BPSC 72nd CCE Prelims",
+          "bold": true
+        },
+        {
+          "text": " is tentatively scheduled for "
+        },
+        {
+          "text": "17 January 2027 (Sunday)",
+          "bold": true
+        },
+        {
+          "text": ", with e-Admit Cards expected in the "
+        },
+        {
+          "text": "1st week of January 2027",
+          "bold": true
+        },
+        {
+          "text": " on bpsconline.bihar.gov.in. (BPSC 72वीं प्रारंभिक परीक्षा 17 जनवरी 2027 को संभावित है; एडमिट कार्ड जनवरी के पहले सप्ताह में जारी होंगे।)"
+        }
+      ]
+    },
+    {
+      "type": "notice",
+      "runs": [
+        {
           "text": "🔔 BPSC 72ND CCE CORRIGENDUM & EXAM UPDATE (18 Dec 2026):",
           "bold": true
         },
@@ -199,7 +232,7 @@
           "bold": true
         },
         {
-          "text": " 18 December 2026"
+          "text": " 22 Dec 2026"
         }
       ]
     },
@@ -604,5 +637,5 @@
       ]
     }
   ],
-  "contentHash": "47dfd8abc7c25d94"
+  "contentHash": "95b177ee797aa2c9"
 }
