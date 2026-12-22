@@ -14,12 +14,12 @@
     "UPESSC",
     "State Exams"
   ],
-  "status": "Admit Card OUT (Exam 23–24 Dec)",
+  "status": "Admit Card Released",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "🔴 Admit Card OUT (20 Dec)",
+  "badge": "Admit Card Out",
   "priority": true,
   "publishedDate": "2026-12-14",
-  "updatedDate": "2026-12-20",
+  "updatedDate": "2026-12-22",
   "applicationDeadline": "2026-11-28",
   "organization": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
   "shortName": "UPESSC",
@@ -156,7 +156,7 @@
           "bold": true
         },
         {
-          "text": " 20 December 2026"
+          "text": " 2026-12-22"
         }
       ]
     },
@@ -164,25 +164,11 @@
       "type": "notice",
       "runs": [
         {
-          "text": "🔴 ADMIT CARD LIVE (20 Dec 2026):",
+          "text": "Admit Card Released (2026-12-22):",
           "bold": true
         },
         {
-          "text": " UPESSC has released the "
-        },
-        {
-          "text": "UP TGT 2026 Admit Card (17,735 Posts)",
-          "bold": true
-        },
-        {
-          "text": " at upessc.up.gov.in! Written exams are scheduled on "
-        },
-        {
-          "text": "23 & 24 December 2026",
-          "bold": true
-        },
-        {
-          "text": " in two shifts daily."
+          "text": " Official Source Verified (https://apply.upessc.org/login): Current stage is Admit Card Released. Always confirm final deadlines, eligibility rules, and instructions directly on the official UPESSC portal."
         }
       ]
     },
@@ -999,6 +985,22 @@
       "items": [
         [
           {
+            "text": "2026-12-22 — Admit Card Released:",
+            "bold": true
+          },
+          {
+            "text": " Admit Card Released verified (UPESSC UP TGT Admit Card 2026). ("
+          },
+          {
+            "text": "Official Source",
+            "href": "https://apply.upessc.org/login"
+          },
+          {
+            "text": ")"
+          }
+        ],
+        [
+          {
             "text": "2026-12-14 — Exam City Intimation:",
             "bold": true
           },
@@ -1122,5 +1124,5 @@
       ]
     }
   ],
-  "contentHash": "586e0b6b64cec258"
+  "contentHash": "df4de33d037697ab"
 }
