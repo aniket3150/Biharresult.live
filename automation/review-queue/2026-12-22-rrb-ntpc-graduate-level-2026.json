@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-22T13:32:37.869Z",
+  "detectedAt": "2026-12-22T14:31:20.105Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-2026/",
     "officialUrlHint": null,
@@ -18,7 +18,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-22T13:32:37.869Z",
+    "detectedAt": "2026-12-22T14:31:20.105Z",
     "examYear": "2026",
     "lifecycleStage": "FINAL_MERIT_LIST",
     "isComingSoon": false,
@@ -68,7 +68,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-22T13:34:45.934Z",
+    "verifiedAt": "2026-12-22T14:35:21.474Z",
     "reasons": [
       "Official portal unreachable (This operation was aborted)",
       "Result claim from secondary source lacks verified official result URL or official PDF"

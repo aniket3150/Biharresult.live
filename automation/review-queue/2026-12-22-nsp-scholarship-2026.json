@@ -1,0 +1,72 @@
+{
+  "detectedAt": "2026-12-22T14:31:30.947Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/nsp-scholarship-2026/",
+    "officialUrlHint": null,
+    "title": "NSP Scholarship 2026-27 (Last Date Extended): Online Apply, Eligibility, Amount, OTR & Full Details",
+    "slug": "nsp-scholarship-2026",
+    "publishedDate": "2026-12-20",
+    "modifiedDate": "2026-12-20",
+    "excerpt": "NSP Scholarship 2026-27: भारत सरकार के National Scholarship Portal (NSP) पर शैक्षणिक सत्र 2026-27 के लिए Fresh और Renewal आवेदन प्रक्रिया 01 जून 2026 से चल रही है। प्रमुख योजनाओं जैसे PM-USP CSSS, AICTE Pragati, NMMS, ST Higher Education Scholarship और UGC PG Scholarship के लिए छात्र आवेदन की अंतिम तिथि 31 दिसम्बर 2026 है [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-22T14:31:30.947Z",
+    "examYear": "2026",
+    "lifecycleStage": "NOTIFICATION_RELEASED",
+    "isComingSoon": false,
+    "isCorrection": true,
+    "folder": "scholarships",
+    "category": "Scholarships",
+    "breadcrumbName": "Scholarships",
+    "breadcrumbUrl": "scholarships.html",
+    "categoryString": "Scholarships",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/nsp-scholarship-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 404,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "NSP",
+      "name": "National Scholarship Portal (NSP)",
+      "state": "All India",
+      "url": "https://scholarships.gov.in/",
+      "keywords": [
+        "nsp scholarship",
+        "national scholarship",
+        "post matric scholarship"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-22T14:38:26.183Z",
+    "reasons": [
+      "Official portal returned HTTP 404"
+    ]
+  },
+  "classification": "UPDATE_EXISTING",
+  "existingPostUrl": "posts/scholarships/national-scholarship-portal-nsp-2026-27-otr-registration.html",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 404"
+  ]
+}

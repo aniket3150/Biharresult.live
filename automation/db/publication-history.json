@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T13:34:03.469Z",
+  "updatedAt": "2026-12-22T14:31:40.737Z",
   "items": [
     {
       "pubId": "pub_mxiscpmn_9621650e",
@@ -297,6 +297,39 @@
       "examId": "exam_mxmw8gsf_b76c3b9b",
       "previousStage": "EXAM_CITY_INTIMATION",
       "newStage": "ADMIT_CARD_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxysy4l9_81b6c31c",
+      "timestamp": "2026-12-22T14:31:38.685Z",
+      "action": "CREATED",
+      "postUrl": "posts/admit-card/online-exam-call-letter-for-direct-recruitment-of-server-administrator-assistant.html",
+      "postId": 286,
+      "examId": "exam_mxysy4l5_dccef48e",
+      "previousStage": null,
+      "newStage": "ADMIT_CARD_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxysy5el_89301c20",
+      "timestamp": "2026-12-22T14:31:39.741Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026.html",
+      "postId": 287,
+      "examId": "exam_mxysy5ei_4b62819e",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxysy669_a49f7220",
+      "timestamp": "2026-12-22T14:31:40.737Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/rbi-recruitment-for-the-post-of-officers-registration-from-04-dec-2026.html",
+      "postId": 288,
+      "examId": "exam_mxysy666_693ba089",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
       "provider": "deterministic-template"
     }
   ]

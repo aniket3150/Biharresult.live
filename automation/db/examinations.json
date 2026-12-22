@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T13:34:03.466Z",
+  "updatedAt": "2026-12-22T14:31:40.734Z",
   "items": {
     "exam_mxiscpmm_8e3771fc": {
       "authorityKey": "NTA",
@@ -810,6 +810,114 @@
       ],
       "lastCheckedAt": "2026-12-22T13:33:19.715Z",
       "lastUpdatedAt": "2026-12-22T13:33:19.715Z"
+    },
+    "exam_mxysy4l5_dccef48e": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "Online Exam Call Letter for Direct Recruitment of Server",
+      "normalizedKey": "ibps::call::letter::of::server",
+      "year": null,
+      "advtNo": null,
+      "category": "Admit Card,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "ADMIT_CARD_RELEASED",
+      "status": "Admit Card Released",
+      "isComingSoon": false,
+      "postUrl": "posts/admit-card/online-exam-call-letter-for-direct-recruitment-of-server-administrator-assistant.html",
+      "postId": 286,
+      "slug": "online-exam-call-letter-for-direct-recruitment-of-server-administrator-assistant",
+      "officialUrls": [
+        "https://www.ibps.in/index.php/careers/"
+      ],
+      "firstDetectedAt": "2026-12-22T14:29:22.072Z",
+      "officialReleaseAt": "2026-12-22",
+      "lastSourceUrl": "https://www.ibps.in/index.php/careers/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxysy4l5_dccef48e",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "ADMIT_CARD_RELEASED",
+          "statusLabel": "Admit Card Released",
+          "timestamp": "2026-12-22T14:31:38.681Z",
+          "sourceUrl": "https://www.ibps.in/index.php/careers/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-22T14:31:38.681Z",
+      "lastUpdatedAt": "2026-12-22T14:31:38.681Z"
+    },
+    "exam_mxysy5ei_4b62819e": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+      "normalizedKey": "ibps::aee::atm::dpa::of::registration::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Latest Jobs,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Notification Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026.html",
+      "postId": 287,
+      "slug": "dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026",
+      "officialUrls": [
+        "https://www.ibps.in/"
+      ],
+      "firstDetectedAt": "2026-12-22T14:29:22.072Z",
+      "officialReleaseAt": "2026-12-22",
+      "lastSourceUrl": "https://ibpsreg.ibps.in/dpaaaesep26/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxysy5ei_4b62819e",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Notification Released",
+          "timestamp": "2026-12-22T14:31:39.738Z",
+          "sourceUrl": "https://ibpsreg.ibps.in/dpaaaesep26/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-22T14:31:39.738Z",
+      "lastUpdatedAt": "2026-12-22T14:31:39.738Z"
+    },
+    "exam_mxysy666_693ba089": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "RBI Recruitment for the Post of Officers Registration From",
+      "normalizedKey": "ibps::of::officers::rbi::registration::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Latest Jobs,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Notification Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/rbi-recruitment-for-the-post-of-officers-registration-from-04-dec-2026.html",
+      "postId": 288,
+      "slug": "rbi-recruitment-for-the-post-of-officers-registration-from-04-dec-2026",
+      "officialUrls": [
+        "https://www.ibps.in/"
+      ],
+      "firstDetectedAt": "2026-12-22T14:29:22.072Z",
+      "officialReleaseAt": "2026-12-22",
+      "lastSourceUrl": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxysy666_693ba089",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Notification Released",
+          "timestamp": "2026-12-22T14:31:40.734Z",
+          "sourceUrl": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-22T14:31:40.734Z",
+      "lastUpdatedAt": "2026-12-22T14:31:40.734Z"
     }
   }
 }

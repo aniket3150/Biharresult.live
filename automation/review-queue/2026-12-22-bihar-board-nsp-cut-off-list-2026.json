@@ -1,0 +1,81 @@
+{
+  "detectedAt": "2026-12-22T14:31:30.947Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/bihar-board-nsp-cut-off-list-2026/",
+    "officialUrlHint": null,
+    "title": "Bihar Board NSP Cut Off List 2026 (Merit List Out, NSP Apply Open): Download Inter (12th) Pass BSEB NSP CSS Merit List PDF & Check Expected Cut Off",
+    "slug": "bihar-board-nsp-cut-off-list-2026",
+    "publishedDate": "2026-12-20",
+    "modifiedDate": "2026-12-20",
+    "excerpt": "Bihar Board NSP Cut Off List 2026: अगर आपने भी बिहार बोर्ड से इंटरमीडिएट (12वीं) की परीक्षा 2026 में अच्छे अंकों से पास की है और अब NSP CSS स्कॉलरशिप के लिए अप्लाई करना चाहते हैं, तो आपके लिए एक जरूरी अपडेट आ गई है। आपको बता दें कि बिहार विद्यालय परीक्षा समिति (BSEB), पटना [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-22T14:31:30.947Z",
+    "examYear": "2026",
+    "lifecycleStage": "CUTOFF_MARKS",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "results",
+    "category": "Result",
+    "breadcrumbName": "Latest Result",
+    "breadcrumbUrl": "latest-result.html",
+    "categoryString": "Result,Bihar,Cut-off Marks",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/bihar-board-nsp-cut-off-list-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "BSEB",
+      "name": "Bihar School Examination Board (BSEB)",
+      "state": "Bihar",
+      "url": "https://biharboardonline.bihar.gov.in/",
+      "keywords": [
+        "bseb",
+        "bihar board",
+        "sakshamta",
+        "sav bihar",
+        "simultala",
+        "bihar deled",
+        "deled",
+        "bihar stet",
+        "stet",
+        "ofss",
+        "bihar matric",
+        "bihar inter"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-22T14:38:23.828Z",
+    "reasons": [
+      "Official portal unreachable (fetch failed)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (fetch failed)"
+  ]
+}
