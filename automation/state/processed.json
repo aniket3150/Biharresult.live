@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-21T06:01:15.453Z",
+  "lastRunAt": "2026-12-22T13:36:10.824Z",
   "processedUrls": [
     "https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/kaagaz_20260502_160639877178_bpsc-20260502-zjmn51.pdf",
     "https://cuet.nta.nic.in",
@@ -78,7 +78,9 @@
     "http://ibpsreg.ibps.in/csaxvijul26/opresta_decr26/login.php",
     "https://ibpsreg.ibps.in/crnssbloct26",
     "https://ibpsreg.ibps.in/nseclnove26",
-    "https://ibpsreg.ibps.in/ippbcsenov26"
+    "https://ibpsreg.ibps.in/ippbcsenov26",
+    "https://sarkariresult.com.cm/supreme-court-junior-court-attendant-2026",
+    "https://sarkariresult.com.cm/bpsc-72nd-pre-2026"
   ],
   "processedSlugs": [
     "important-notice-regarding-introduction-of-5th-answer-option-e-in-mcq-based-exam",
@@ -151,7 +153,11 @@
     "result-status-of-online-preliminary-examination-for-crp-csa-xvi",
     "crnssbl-recruitment-of-junior-officers-clerical-grade-registration-from-12-dec-2",
     "nsel-direct-recruitment-of-various-posts-registration-from-09-dec-2026",
-    "ippb-recruitment-of-cyber-security-experts-registration-from-05-dec-2026"
+    "ippb-recruitment-of-cyber-security-experts-registration-from-05-dec-2026",
+    "important-notice-for-the-post-of-exploration-excavation-officer-assistant-direct",
+    "supreme-court-junior-court-attendant-2026",
+    "bpsc-72nd-pre-2026",
+    "rrb-je-2026"
   ],
   "processedAdvtNos": [
     "05/2026",
@@ -171,50 +177,50 @@
       "lastError": null
     },
     "bpsc-notices": {
-      "lastChecked": "2026-12-21T05:30:30.495Z",
-      "lastSuccess": "2026-12-21T05:30:30.495Z",
+      "lastChecked": "2026-12-22T13:30:06.682Z",
+      "lastSuccess": "2026-12-22T13:30:06.682Z",
       "errorCount": 0,
       "lastError": null
     },
     "ssc-official": {
-      "lastChecked": "2026-12-21T06:00:02.207Z",
+      "lastChecked": "2026-12-22T13:31:19.023Z",
       "lastSuccess": "2026-12-14T10:34:11.877Z",
-      "errorCount": 2,
+      "errorCount": 3,
       "lastError": "fetch failed"
     },
     "upsc-official": {
-      "lastChecked": "2026-12-21T05:32:32.003Z",
+      "lastChecked": "2026-12-22T13:31:55.611Z",
       "lastSuccess": null,
-      "errorCount": 17,
+      "errorCount": 18,
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "nta-official": {
-      "lastChecked": "2026-12-21T05:33:10.644Z",
-      "lastSuccess": "2026-12-21T05:33:10.644Z",
+      "lastChecked": "2026-12-22T13:32:34.092Z",
+      "lastSuccess": "2026-12-22T13:32:34.092Z",
       "errorCount": 0,
       "lastError": null
     },
     "bssc-notices": {
-      "lastChecked": "2026-12-21T05:59:10.336Z",
+      "lastChecked": "2026-12-22T13:30:16.705Z",
       "lastSuccess": null,
-      "errorCount": 21,
+      "errorCount": 22,
       "lastError": "fetch failed"
     },
     "bpssc-notices": {
-      "lastChecked": "2026-12-21T05:59:54.322Z",
+      "lastChecked": "2026-12-22T13:31:04.436Z",
       "lastSuccess": "2026-12-13T23:00:01.964Z",
-      "errorCount": 4,
+      "errorCount": 5,
       "lastError": "fetch failed"
     },
     "csbc-notices": {
-      "lastChecked": "2026-12-21T05:31:43.117Z",
-      "lastSuccess": "2026-12-21T05:31:43.117Z",
+      "lastChecked": "2026-12-22T13:31:12.327Z",
+      "lastSuccess": "2026-12-22T13:31:12.327Z",
       "errorCount": 0,
       "lastError": null
     },
     "bceceb-notices": {
-      "lastChecked": "2026-12-21T05:31:49.852Z",
-      "lastSuccess": "2026-12-21T05:31:49.852Z",
+      "lastChecked": "2026-12-22T13:31:15.240Z",
+      "lastSuccess": "2026-12-22T13:31:15.240Z",
       "errorCount": 0,
       "lastError": null
     },
@@ -225,27 +231,27 @@
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "sarkariresult-wp-api": {
-      "lastChecked": "2026-12-21T05:35:17.750Z",
-      "lastSuccess": "2026-12-21T05:35:17.750Z",
+      "lastChecked": "2026-12-22T13:32:37.869Z",
+      "lastSuccess": "2026-12-22T13:32:37.869Z",
       "errorCount": 1,
       "lastError": null
     },
     "btsc-notices": {
-      "lastChecked": "2026-12-21T05:30:52.441Z",
-      "lastSuccess": "2026-12-21T05:30:52.441Z",
+      "lastChecked": "2026-12-22T13:30:24.410Z",
+      "lastSuccess": "2026-12-22T13:30:24.410Z",
       "errorCount": 0,
       "lastError": null
     },
     "bseb-official": {
-      "lastChecked": "2026-12-21T05:59:17.733Z",
+      "lastChecked": "2026-12-22T13:30:27.844Z",
       "lastSuccess": null,
-      "errorCount": 12,
+      "errorCount": 13,
       "lastError": "fetch failed"
     },
     "rrb-cdg-official": {
-      "lastChecked": "2026-12-21T06:00:38.794Z",
+      "lastChecked": "2026-12-22T13:31:57.506Z",
       "lastSuccess": null,
-      "errorCount": 12,
+      "errorCount": 13,
       "lastError": "fetch failed"
     },
     "bseb-sakshamta": {

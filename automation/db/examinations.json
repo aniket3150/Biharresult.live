@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T05:35:41.265Z",
+  "updatedAt": "2026-12-22T13:34:03.466Z",
   "items": {
     "exam_mxiscpmm_8e3771fc": {
       "authorityKey": "NTA",
@@ -441,14 +441,14 @@
     "exam_mxmw8gsf_b76c3b9b": {
       "authorityKey": "UPESSC",
       "department": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
-      "examName": "UPESSC UP TGT Exam City Details 2026",
+      "examName": "UPESSC UP TGT Admit Card OUT (17,735) — Exam 23–24 Dec",
       "normalizedKey": "upessc::details::tgt::up::upessc::advt-07-2026::2026",
       "year": "2026",
       "advtNo": "07/2026",
       "category": "Admit Card,UPESSC,State Exams",
       "state": "Uttar Pradesh",
-      "lifecycleStage": "EXAM_CITY_INTIMATION",
-      "status": "Exam City Slip Released",
+      "lifecycleStage": "ADMIT_CARD_RELEASED",
+      "status": "Admit Card Released",
       "isComingSoon": false,
       "postUrl": "posts/admit-card/upessc-up-tgt-2026.html",
       "postId": 250,
@@ -460,7 +460,7 @@
       "firstDetectedAt": "2026-12-14T06:28:51.589Z",
       "officialReleaseAt": "2026-12-14",
       "lastSourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
-      "stageNote": "Published verified official post",
+      "stageNote": "Admit Card Released verified (UPESSC UP TGT Admit Card 2026).",
       "examId": "exam_mxmw8gsf_b76c3b9b",
       "stageHistory": [
         {
@@ -470,10 +470,18 @@
           "timestamp": "2026-12-14T06:30:25.791Z",
           "sourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
           "note": "Published verified official post"
+        },
+        {
+          "fromStage": "EXAM_CITY_INTIMATION",
+          "toStage": "ADMIT_CARD_RELEASED",
+          "statusLabel": "Admit Card Released",
+          "timestamp": "2026-12-22T13:34:03.466Z",
+          "sourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+          "note": "Admit Card Released verified (UPESSC UP TGT Admit Card 2026)."
         }
       ],
-      "lastCheckedAt": "2026-12-14T06:30:25.791Z",
-      "lastUpdatedAt": "2026-12-14T06:30:25.791Z"
+      "lastCheckedAt": "2026-12-22T13:34:03.466Z",
+      "lastUpdatedAt": "2026-12-22T13:34:03.466Z"
     },
     "exam_mxmw9hwt_a578df9c": {
       "authorityKey": "CBSE",
@@ -728,6 +736,80 @@
       ],
       "lastCheckedAt": "2026-12-21T05:35:41.265Z",
       "lastUpdatedAt": "2026-12-21T05:35:41.265Z"
+    },
+    "exam_mxyqv14x_ec09b8e6": {
+      "authorityKey": "SCI",
+      "department": "Supreme Court of India (SCI)",
+      "examName": "Supreme Court Junior Court Attendant Admit Card 2026 – Out",
+      "normalizedKey": "sci::attendant::court::junior::supreme::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Admit Card,SCI,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "ADMIT_CARD_RELEASED",
+      "status": "Admit Card Released",
+      "isComingSoon": false,
+      "postUrl": "posts/admit-card/supreme-court-junior-court-attendant-2026.html",
+      "postId": 284,
+      "slug": "supreme-court-junior-court-attendant-2026",
+      "officialUrls": [
+        "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf"
+      ],
+      "firstDetectedAt": "2026-12-22T13:32:37.869Z",
+      "officialReleaseAt": "2026-12-22",
+      "lastSourceUrl": "https://sarkariresult.com.cm/supreme-court-junior-court-attendant-2026/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxyqv14x_ec09b8e6",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "ADMIT_CARD_RELEASED",
+          "statusLabel": "Admit Card Released",
+          "timestamp": "2026-12-22T13:33:15.009Z",
+          "sourceUrl": "https://sarkariresult.com.cm/supreme-court-junior-court-attendant-2026/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-22T13:33:15.009Z",
+      "lastUpdatedAt": "2026-12-22T13:33:15.009Z"
+    },
+    "exam_mxyqv4rn_165df09b": {
+      "authorityKey": "BPSC",
+      "department": "Bihar Public Service Commission (BPSC)",
+      "examName": "Bihar BPSC 72 Pre New Exam Date 2026",
+      "normalizedKey": "bpsc::bihar::bpsc::pre::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Admit Card,BPSC,Bihar,Exam Date",
+      "state": "Bihar",
+      "lifecycleStage": "EXAM_DATE_ANNOUNCED",
+      "status": "Exam Date Released",
+      "isComingSoon": false,
+      "postUrl": "posts/admit-card/bpsc-72nd-pre-2026.html",
+      "postId": 285,
+      "slug": "bpsc-72nd-pre-2026",
+      "officialUrls": [
+        "https://bpsconline.bihar.gov.in/candidate/login",
+        "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Integrated-72nd-CCE-Pre-Postponed_BPSC-20261012-cbw85x.pdf",
+        "https://bpsc.bihar.gov.in/"
+      ],
+      "firstDetectedAt": "2026-12-22T13:32:37.869Z",
+      "officialReleaseAt": "2026-12-22",
+      "lastSourceUrl": "https://sarkariresult.com.cm/bpsc-72nd-pre-2026/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxyqv4rn_165df09b",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "EXAM_DATE_ANNOUNCED",
+          "statusLabel": "Exam Date Released",
+          "timestamp": "2026-12-22T13:33:19.715Z",
+          "sourceUrl": "https://sarkariresult.com.cm/bpsc-72nd-pre-2026/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-22T13:33:19.715Z",
+      "lastUpdatedAt": "2026-12-22T13:33:19.715Z"
     }
   }
 }

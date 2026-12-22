@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T05:35:41.262Z",
+  "updatedAt": "2026-12-22T13:36:10.764Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -1760,6 +1760,149 @@
       "httpStatus": 200,
       "conflicts": [],
       "reasons": []
+    },
+    {
+      "verificationId": "ver_mxyqv0e7_45f92afc",
+      "verifiedAt": "2026-12-22T13:33:14.047Z",
+      "candidateTitle": "CRPF Paramedical Staff Online Form 2027",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (fetch failed)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxyqv14r_e8fc1c71",
+      "verifiedAt": "2026-12-22T13:33:15.003Z",
+      "candidateTitle": "Supreme Court Junior Court Attendant Admit Card 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/supreme-court-junior-court-attendant-2026/",
+      "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf",
+      "authorityKey": "SCI",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxyqv29g_61cbb5cc",
+      "verifiedAt": "2026-12-22T13:33:16.468Z",
+      "candidateTitle": "Canara Bank Apprentice Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/canara-bank-apprentice-2026/",
+      "officialUrl": "https://ibpsreg.ibps.in/cabgasep26/",
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Result claim from secondary source lacks verified official result URL or official PDF",
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxyqv4rj_c9e2f187",
+      "verifiedAt": "2026-12-22T13:33:19.711Z",
+      "candidateTitle": "Bihar BPSC 72 Pre New Exam Date 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/bpsc-72nd-pre-2026/",
+      "officialUrl": "https://bpsconline.bihar.gov.in/candidate/login",
+      "authorityKey": "BPSC",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxyqw2is_c3cad5b2",
+      "verifiedAt": "2026-12-22T13:34:03.460Z",
+      "candidateTitle": "UPESSC UP TGT Admit Card 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+      "officialUrl": "https://apply.upessc.org/login",
+      "authorityKey": "UPESSC",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxyqwzam_963293bf",
+      "verifiedAt": "2026-12-22T13:34:45.934Z",
+      "candidateTitle": "RRB NTPC Graduate Level Final Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-2026/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ]
+    },
+    {
+      "verificationId": "ver_mxyqwzav_b4aeb68a",
+      "verifiedAt": "2026-12-22T13:34:45.943Z",
+      "candidateTitle": "Delhi High Court JJA Mains Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/delhi-high-court-jja-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ]
+    },
+    {
+      "verificationId": "ver_mxyqxw0x_a7e8a5c5",
+      "verifiedAt": "2026-12-22T13:35:28.353Z",
+      "candidateTitle": "MPPSC SFSE Mains Result 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/mppsc-pre-2026/",
+      "officialUrl": null,
+      "authorityKey": "MPESB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ]
+    },
+    {
+      "verificationId": "ver_mxyqysr0_8c08a49d",
+      "verifiedAt": "2026-12-22T13:36:10.764Z",
+      "candidateTitle": "MPPSC ADPO Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/mppsc-adpo-2026/",
+      "officialUrl": null,
+      "authorityKey": "MPESB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ]
     }
   ]
 }

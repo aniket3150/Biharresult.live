@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-21T05:35:41.267Z",
+  "updatedAt": "2026-12-22T13:36:10.765Z",
   "items": [
     {
       "eventId": "evt_mxiscexb_26d390af",
@@ -3530,6 +3530,288 @@
           "officialWebsiteUrl": "https://www.ibps.in/"
         },
         "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxyqv0e8_e9927a92",
+      "firstDetectedAt": "2026-12-22T13:32:37.869Z",
+      "lastCheckedAt": "2026-12-22T13:33:14.048Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "CRPF Paramedical Staff Online Form 2027",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxyqv150_6a562990",
+      "firstDetectedAt": "2026-12-22T13:32:37.869Z",
+      "lastCheckedAt": "2026-12-22T13:33:15.012Z",
+      "officialReleaseAt": "2026-12-22",
+      "examId": "exam_mxyqv14x_ec09b8e6",
+      "postUrl": "posts/admit-card/supreme-court-junior-court-attendant-2026.html",
+      "title": "Supreme Court Junior Court Attendant Admit Card 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/supreme-court-junior-court-attendant-2026/",
+      "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf",
+      "previousStatus": null,
+      "newStatus": "Admit Card Released",
+      "previousStage": null,
+      "newStage": "ADMIT_CARD_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "notificationPdfUrl": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf"
+        },
+        "sourcePriority": 4
+      }
+    },
+    {
+      "eventId": "evt_mxyqv29h_cb9393bf",
+      "firstDetectedAt": "2026-12-22T13:32:37.869Z",
+      "lastCheckedAt": "2026-12-22T13:33:16.469Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Canara Bank Apprentice Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/canara-bank-apprentice-2026/",
+      "officialUrl": "https://ibpsreg.ibps.in/cabgasep26/",
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Result claim from secondary source lacks verified official result URL or official PDF",
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/canara-bank-apprentice-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxyqv4rq_21f08cba",
+      "firstDetectedAt": "2026-12-22T13:32:37.869Z",
+      "lastCheckedAt": "2026-12-22T13:33:19.718Z",
+      "officialReleaseAt": "2026-12-22",
+      "examId": "exam_mxyqv4rn_165df09b",
+      "postUrl": "posts/admit-card/bpsc-72nd-pre-2026.html",
+      "title": "Bihar BPSC 72 Pre New Exam Date 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/bpsc-72nd-pre-2026/",
+      "officialUrl": "https://bpsconline.bihar.gov.in/candidate/login",
+      "previousStatus": null,
+      "newStatus": "Exam Date Released",
+      "previousStage": null,
+      "newStage": "EXAM_DATE_ANNOUNCED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "applyUrl": "https://bpsconline.bihar.gov.in/candidate/login",
+          "notificationPdfUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Integrated-72nd-CCE-Pre-Postponed_BPSC-20261012-cbw85x.pdf",
+          "officialWebsiteUrl": "https://bpsc.bihar.gov.in/"
+        },
+        "sourcePriority": 4
+      }
+    },
+    {
+      "eventId": "evt_mxyqw2j0_d3eabded",
+      "firstDetectedAt": "2026-12-22T13:32:37.869Z",
+      "lastCheckedAt": "2026-12-22T13:34:03.468Z",
+      "officialReleaseAt": "2026-12-22",
+      "examId": "exam_mxmw8gsf_b76c3b9b",
+      "postUrl": "posts/admit-card/upessc-up-tgt-2026.html",
+      "title": "UPESSC UP TGT Admit Card OUT (17,735) — Exam 23–24 Dec",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+      "officialUrl": "https://apply.upessc.org/login",
+      "previousStatus": "Admit Card OUT (Exam 23–24 Dec)",
+      "newStatus": "Admit Card Released",
+      "previousStage": "EXAM_CITY_INTIMATION",
+      "newStage": "ADMIT_CARD_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "UPDATED",
+      "changes": [
+        "Updated status banner to Admit Card Released (2026-12-22)",
+        "Recorded lifecycle history event (EXAM_CITY_INTIMATION -> ADMIT_CARD_RELEASED)"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "admitCardUrl": "https://apply.upessc.org/login",
+          "applyUrl": "https://apply.upessc.org/"
+        },
+        "sourcePriority": 4
+      }
+    },
+    {
+      "eventId": "evt_mxyqwzan_1b1887c7",
+      "firstDetectedAt": "2026-12-22T13:32:37.869Z",
+      "lastCheckedAt": "2026-12-22T13:34:45.935Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "RRB NTPC Graduate Level Final Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-2026/",
+      "officialUrl": null,
+      "previousStatus": "Admit Card OUT (CBT 23–31 Dec)",
+      "newStatus": null,
+      "previousStage": "ADMIT_CARD_RELEASED",
+      "newStage": "FINAL_MERIT_LIST",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxyqwzaw_3a87fe2f",
+      "firstDetectedAt": "2026-12-22T13:32:37.869Z",
+      "lastCheckedAt": "2026-12-22T13:34:45.944Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Delhi High Court JJA Mains Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/delhi-high-court-jja-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/delhi-high-court-jja-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxyqxw0y_f418fe1d",
+      "firstDetectedAt": "2026-12-22T13:32:37.869Z",
+      "lastCheckedAt": "2026-12-22T13:35:28.354Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "MPPSC SFSE Mains Result 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/mppsc-pre-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/mppsc-pre-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxyqysr1_5f96082d",
+      "firstDetectedAt": "2026-12-22T13:32:37.869Z",
+      "lastCheckedAt": "2026-12-22T13:36:10.765Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "MPPSC ADPO Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/mppsc-adpo-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/mppsc-adpo-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
       }
     }
   ]
