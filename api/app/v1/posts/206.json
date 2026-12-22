@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "id": "206",
   "slug": "nta-ugc-net-december-2026-admit-card",
-  "title": "NTA UGC NET Dec 2026 Admit Card — Final Exam Today (21 Dec)",
-  "articleTitle": "NTA UGC NET Dec 2026 Admit Card — Final Exam Today (21 Dec)",
+  "title": "NTA UGC NET Dec 2026 — Exam Concluded (21 Dec), Key Soon",
+  "articleTitle": "NTA UGC NET Dec 2026 — Exam Concluded (21 Dec), Key Soon",
   "summary": "Download NTA UGC NET December 2026 Admit Card at ugcnet.nta.nic.in for CBT exams running 14–18 & 21 December 2026 with reporting time and exam instructions.",
   "primaryCategory": "admit-cards",
   "categories": [
@@ -15,12 +15,12 @@
     "UGC NET",
     "Central Jobs"
   ],
-  "status": "Final Exam Day Today (21 Dec)",
-  "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Final Exam Day (21 Dec)",
-  "priority": true,
+  "status": "Exam Concluded (21 Dec) • Key Soon",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Exam Concluded",
+  "priority": false,
   "publishedDate": "2026-12-13",
-  "updatedDate": "2026-12-21",
+  "updatedDate": "2026-12-22",
   "organization": "National Testing Agency (NTA)",
   "shortName": "NTA",
   "state": "All India",
@@ -924,5 +924,5 @@
       ]
     }
   ],
-  "contentHash": "6e0ba88c05e3f099"
+  "contentHash": "e8b7365521a35a0d"
 }

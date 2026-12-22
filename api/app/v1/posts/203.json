@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "id": "203",
   "slug": "bssc-field-assistant-mains-admit-card-2026",
-  "title": "BSSC Field Assistant Mains — CBT Held 14 Dec, Key Soon",
-  "articleTitle": "BSSC Field Assistant Mains — CBT Held 14 Dec, Key Soon",
+  "title": "BSSC Field Assistant Mains (03/25) — Exam Postponed Notice",
+  "articleTitle": "BSSC Field Assistant Mains (03/25) — Exam Postponed Notice",
   "summary": "BSSC Field Assistant Mains (Advt. 03/25) Computer-Based Exam is being conducted today (14 December 2026) in two shifts in Patna.",
   "primaryCategory": "admit-cards",
   "categories": [
@@ -14,12 +14,12 @@
     "BSSC",
     "Bihar"
   ],
-  "status": "CBT Concluded (14 Dec)",
-  "lifecycleStatus": "ARCHIVED",
-  "badge": "Exam Held • Key Soon",
-  "priority": false,
+  "status": "Exam Postponed • Fresh Date Awaited",
+  "lifecycleStatus": "ADMIT_CARD_RELEASED",
+  "badge": "Exam Postponed",
+  "priority": true,
   "publishedDate": "2026-12-14",
-  "updatedDate": "2026-12-15",
+  "updatedDate": "2026-12-22",
   "organization": "Bihar Staff Selection Commission (BSSC)",
   "shortName": "BSSC",
   "state": "Bihar",
@@ -669,5 +669,5 @@
       ]
     }
   ],
-  "contentHash": "8ac071b167db6ced"
+  "contentHash": "96ed42fb04744d79"
 }

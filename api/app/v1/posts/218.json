@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "id": "218",
   "slug": "bel-probationary-engineer-admit-card-2026",
-  "title": "BEL Probationary Engineer Admit Card (350) — Exam 22 Dec",
-  "articleTitle": "BEL Probationary Engineer Admit Card (350) — Exam 22 Dec",
+  "title": "BEL Probationary Engineer (350 Posts) — CBT Exam Today (22 Dec)",
+  "articleTitle": "BEL Probationary Engineer (350 Posts) — CBT Exam Today (22 Dec)",
   "summary": "Bharat Electronics Limited (BEL) Probationary Engineer Admit Card 2026 (Advt. 17556/HR/All-India/2026, 350 Posts) released on 8 December 2026 for CBT exam.",
   "primaryCategory": "admit-cards",
   "categories": [
@@ -14,12 +14,12 @@
     "PSU",
     "BEL"
   ],
-  "status": "Admit Card OUT (CBT 22 Dec)",
+  "status": "Exam LIVE Today (22 Dec)",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Exam 22 Dec • 350 Posts",
+  "badge": "CBT Exam Today",
   "priority": true,
   "publishedDate": "2026-12-08",
-  "updatedDate": "2026-12-14",
+  "updatedDate": "2026-12-22",
   "organization": "Bharat Electronics Limited (BEL)",
   "shortName": "BEL",
   "state": "All India",
@@ -795,5 +795,5 @@
       ]
     }
   ],
-  "contentHash": "909224bdfabcf9fc"
+  "contentHash": "688475f457194b45"
 }
