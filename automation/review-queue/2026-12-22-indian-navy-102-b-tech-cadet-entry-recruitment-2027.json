@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-22T14:31:30.947Z",
+  "detectedAt": "2026-12-22T23:27:35.515Z",
   "candidate": {
     "sourceUrl": "https://biharhelp.in/indian-navy-102-b-tech-cadet-entry-recruitment-2027/",
     "officialUrlHint": null,
@@ -17,7 +17,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-22T14:31:30.947Z",
+    "detectedAt": "2026-12-22T23:27:35.515Z",
     "examYear": "2027",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -68,7 +68,7 @@
       "officialWebsiteUrl": "https://nta.ac.in/"
     },
     "conflicts": [],
-    "verifiedAt": "2026-12-22T14:38:27.882Z",
+    "verifiedAt": "2026-12-22T23:34:21.502Z",
     "reasons": [
       "Secondary discovery item lacks verified official notification/portal deep link"
     ]

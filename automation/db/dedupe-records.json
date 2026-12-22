@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T20:18:50.513Z",
+  "updatedAt": "2026-12-22T23:34:20.417Z",
   "items": [
     {
       "recordId": "dup_mxisccgz_ce1a2095",
@@ -2590,6 +2590,268 @@
       ],
       "similarityScore": 0.863,
       "resolution": "MERGED_UPDATE"
+    },
+    {
+      "recordId": "dup_mxzc3eyw_51bb81c6",
+      "detectedAt": "2026-12-22T23:27:38.120Z",
+      "incomingTitle": "online Counselling Portal of DCECE[PMM]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc4oAjPo6RjLXOzIXlOYKjmacB5MxI6Qc8v3OUE2cfIDZ",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxzc3eyy_af733eb0",
+      "detectedAt": "2026-12-22T23:27:38.122Z",
+      "incomingTitle": "online Counselling Portal of BCECE[PCM/PCB/PCMB]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc5wulgtLg9pWGm9omP884uPShiS0dtQRvyXb/8/Nx4DK",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxzc3eyz_530ee5a1",
+      "detectedAt": "2026-12-22T23:27:38.123Z",
+      "incomingTitle": "online Counselling Portal of BCECE[CBA/MBA/MCA/PCA]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdcxyUH/pwQgFfmwZZGPHvTo7ncObmEq4fTE92BPm3sEfF",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxzc3eyz_381b4828",
+      "detectedAt": "2026-12-22T23:27:38.123Z",
+      "incomingTitle": "online Counselling Portal of ITICAT-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/bihar/applicant/root/home.aspx?enc=89xw0ctRCXfaXHy3CACizBv3STpzp0gmriwwA/xEJOmSIpKXQbSm7LyRPbvqtm5DBPGZoDwrNAaetcdFgBivKg==",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxzc3ezr_df93a99a",
+      "detectedAt": "2026-12-22T23:27:38.151Z",
+      "incomingTitle": "online Counselling Portal of DCECE[PM]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc1sjrjFrL0cu3InLn6qCXCuLcNFeQJcZJxvqVjBrkjcw",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/admission/online-counselling-portal-of-dcece-pm-2026.html",
+      "matchSignals": [
+        "exact-slug:online-counselling-portal-of-dcece-pm-2026"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxzc3ezw_d6044589",
+      "detectedAt": "2026-12-22T23:27:38.156Z",
+      "incomingTitle": "Willingness for ITICAT-2026 Mop-up Round Offline Counselling",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://bceceboard.bihar.gov.in/Willingness/ITICAT_OPTION/ITICAT_option",
+      "matchedExamId": "exam_mxjt8px8_4caecbdd",
+      "matchedPostUrl": "posts/admission/willingness-for-iticat-2026-mop-up-round-offline-counselling.html",
+      "matchSignals": [
+        "exact-slug:willingness-for-iticat-2026-mop-up-round-offline-counselling",
+        "combined-title-similarity:0.67/0.71"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxzc3f0a_916070b9",
+      "detectedAt": "2026-12-22T23:27:38.170Z",
+      "incomingTitle": "Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis",
+      "incomingSourceId": "ibps-official",
+      "incomingSourceUrl": "https://www.ibps.in/index.php/careers/",
+      "matchedExamId": "exam_mxysy4l5_dccef48e",
+      "matchedPostUrl": "posts/admit-card/online-exam-call-letter-for-direct-recruitment-of-server-administrator-assistant.html",
+      "matchSignals": [
+        "exact-slug:online-exam-call-letter-for-direct-recruitment-of-server-administrator-assistant",
+        "official-url:https://www.ibps.in/index.php/careers",
+        "combined-title-similarity:0.67/1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxzc3f4k_7819f237",
+      "detectedAt": "2026-12-22T23:27:38.324Z",
+      "incomingTitle": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+      "incomingSourceId": "ibps-official",
+      "incomingSourceUrl": "https://ibpsreg.ibps.in/dpaaaesep26/",
+      "matchedExamId": "exam_mxysy5ei_4b62819e",
+      "matchedPostUrl": "posts/jobs/dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026.html",
+      "matchSignals": [
+        "exact-slug:dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxzc3f4p_9425c84c",
+      "detectedAt": "2026-12-22T23:27:38.329Z",
+      "incomingTitle": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
+      "incomingSourceId": "ibps-official",
+      "incomingSourceUrl": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+      "matchedExamId": "exam_mxysy666_693ba089",
+      "matchedPostUrl": "posts/jobs/rbi-recruitment-for-the-post-of-officers-registration-from-04-dec-2026.html",
+      "matchSignals": [
+        "exact-slug:rbi-recruitment-for-the-post-of-officers-registration-from-04-dec-2026",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxzc7a1h_69b3bee1",
+      "detectedAt": "2026-12-22T23:30:38.357Z",
+      "incomingTitle": "Supreme Court Junior Court Attendant Admit Card 2026 – Out",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/supreme-court-junior-court-attendant-2026/",
+      "matchedExamId": "exam_mxyqv14x_ec09b8e6",
+      "matchedPostUrl": "posts/admit-card/supreme-court-junior-court-attendant-2026.html",
+      "matchSignals": [
+        "exact-slug:supreme-court-junior-court-attendant-2026",
+        "official-url:https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxzc7bcq_f223d191",
+      "detectedAt": "2026-12-22T23:30:40.058Z",
+      "incomingTitle": "Bihar BPSC 72 Pre New Exam Date 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/bpsc-72nd-pre-2026/",
+      "matchedExamId": "exam_mxyqv4rn_165df09b",
+      "matchedPostUrl": "posts/admit-card/bpsc-72nd-pre-2026.html",
+      "matchSignals": [
+        "exact-slug:bpsc-72nd-pre-2026",
+        "official-url:https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/important-notice-integrated-72nd-cce-pre-postponed_bpsc-20261012-cbw85x.pdf",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxzc7bcu_c1d09483",
+      "detectedAt": "2026-12-22T23:30:40.062Z",
+      "incomingTitle": "UPESSC UP TGT Admit Card 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+      "matchedExamId": "exam_mxmw8gsf_b76c3b9b",
+      "matchedPostUrl": "posts/admit-card/upessc-up-tgt-2026.html",
+      "matchSignals": [
+        "exact-slug:upessc-up-tgt-2026",
+        "core-exam-similarity:0.86"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxzc7bcy_c83ded32",
+      "detectedAt": "2026-12-22T23:30:40.066Z",
+      "incomingTitle": "IBPS Clerk (CSA) 16th Mains Admit Card 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/ibps-clerk-16th-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/results/ibps-clerk-16th-2026.html",
+      "matchSignals": [
+        "exact-slug:ibps-clerk-16th-2026"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxzc7bd1_f85ad393",
+      "detectedAt": "2026-12-22T23:30:40.069Z",
+      "incomingTitle": "SSC CHSL 10+2 Tier-I Admit Card 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/ssc-chsl-sep-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/admit-card/ssc-chsl-tier-1-admit-card-2026.html",
+      "matchSignals": [
+        "core-exam-similarity:0.86"
+      ],
+      "similarityScore": 0.863,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxzc7bd5_e85ccabb",
+      "detectedAt": "2026-12-22T23:30:40.073Z",
+      "incomingTitle": "RRB NTPC Graduate Level Final Result 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
+      "matchSignals": [
+        "core-exam-similarity:0.86"
+      ],
+      "similarityScore": 0.863,
+      "resolution": "MERGED_UPDATE"
+    },
+    {
+      "recordId": "dup_mxzc94u8_41af5a17",
+      "detectedAt": "2026-12-22T23:32:04.928Z",
+      "incomingTitle": "RRB Station Master Admit Card 2027: Tentative CBT Exam Date Announced for 1265 Vacancies, Check Exam City Intimation Slip, Admit Card Release Date, Exam Pattern & Download Link",
+      "incomingSourceId": "biharhelp-wp-api",
+      "incomingSourceUrl": "https://biharhelp.in/rrb-station-master-admit-card-2027/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/jobs/railway-rrb-station-master-2026.html",
+      "matchSignals": [
+        "core-exam-similarity:0.76"
+      ],
+      "similarityScore": 0.756,
+      "resolution": "MERGED_UPDATE"
+    },
+    {
+      "recordId": "dup_mxzcbzy2_315dfdf4",
+      "detectedAt": "2026-12-22T23:34:18.554Z",
+      "incomingTitle": "NSP Scholarship 2026-27 (Last Date Extended): Online Apply, Eligibility, Amount, OTR & Full Details",
+      "incomingSourceId": "biharhelp-wp-api",
+      "incomingSourceUrl": "https://biharhelp.in/nsp-scholarship-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/scholarships/national-scholarship-portal-nsp-2026-27-otr-registration.html",
+      "matchSignals": [
+        "combined-title-similarity:0.69/0.86"
+      ],
+      "similarityScore": 0.771,
+      "resolution": "MERGED_UPDATE"
+    },
+    {
+      "recordId": "dup_mxzcc1dt_11e2495d",
+      "detectedAt": "2026-12-22T23:34:20.417Z",
+      "incomingTitle": "RRB NTPC Graduate Admit Card 2026 (Out): Admit Card, Check CBT-1 Exam Date, Application Status for 3548 Vacancies (CEN 06/2026) & Official Notice",
+      "incomingSourceId": "biharhelp-wp-api",
+      "incomingSourceUrl": "https://biharhelp.in/rrb-ntpc-graduate-application-status-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
+      "matchSignals": [
+        "combined-title-similarity:0.69/0.89"
+      ],
+      "similarityScore": 0.787,
+      "resolution": "SKIPPED_DUPLICATE"
     }
   ]
 }
