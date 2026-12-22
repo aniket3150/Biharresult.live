@@ -70,7 +70,17 @@ function sanitizeOfficialUrl(raw) {
   if (!raw) return null;
   try {
     const u = new URL(raw);
-    if (/openid-connect\/auth|saml|oauth2\/authorize/i.test(u.pathname) || u.searchParams.has("state")) {
+    const hasSecretOrPresigned =
+      u.searchParams.has("AWSAccessKeyId") ||
+      u.searchParams.has("X-Amz-Credential") ||
+      u.searchParams.has("X-Amz-Signature") ||
+      u.searchParams.has("Signature") ||
+      /(AIza[0-9A-Za-z\-_]{35}|sk-[A-Za-z0-9]{32,}|ghp_[A-Za-z0-9]{36}|AKIA[0-9A-Z]{16})/.test(raw);
+    if (
+      hasSecretOrPresigned ||
+      /openid-connect\/auth|saml|oauth2\/authorize/i.test(u.pathname) ||
+      u.searchParams.has("state")
+    ) {
       return `${u.origin}/`;
     }
     return raw;

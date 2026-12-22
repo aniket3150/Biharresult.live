@@ -51,10 +51,18 @@ function buildImportantLinksList(article, candidate, verification) {
 
   const pushRow = (label, href, note, internal = false) => {
     if (!href) return;
-    const norm = href.trim().replace(/\/+$/, "");
+    let safeHref = href.trim();
+    if (!internal && /(AWSAccessKeyId|X-Amz-Credential|X-Amz-Signature|AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z\-_]{35}|sk-[A-Za-z0-9]{32,}|ghp_[A-Za-z0-9]{36})/.test(safeHref)) {
+      try {
+        safeHref = `${new URL(safeHref).origin}/`;
+      } catch {
+        return;
+      }
+    }
+    const norm = safeHref.replace(/\/+$/, "");
     if (!internal && usedUrls.has(norm)) return;
     if (!internal) usedUrls.add(norm);
-    rows.push({ label, href, note, internal });
+    rows.push({ label, href: safeHref, note, internal });
   };
 
   const stage = article.lifecycleStage || candidate.lifecycleStage;
