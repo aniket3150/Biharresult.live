@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-23T17:03:47.937Z",
+  "detectedAt": "2026-12-23T22:37:02.707Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/up-ballia-ecce-educator-2026/",
     "officialUrlHint": null,
@@ -19,7 +19,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-23T17:03:47.937Z",
+    "detectedAt": "2026-12-23T22:37:02.707Z",
     "examYear": "2026",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -62,7 +62,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-23T17:05:02.713Z",
+    "verifiedAt": "2026-12-23T22:38:58.768Z",
     "reasons": [
       "No official Indian examination authority matched"
     ]

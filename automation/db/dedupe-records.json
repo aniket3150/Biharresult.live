@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T17:05:02.729Z",
+  "updatedAt": "2026-12-23T22:38:16.343Z",
   "items": [
     {
       "recordId": "dup_mxisccgz_ce1a2095",
@@ -3883,6 +3883,175 @@
       "matchSignals": [
         "exact-slug:cisf-asi-paramedical-staff-2026",
         "core-exam-similarity:0.86"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my0pqf5t_dfdb3bba",
+      "detectedAt": "2026-12-23T22:37:12.641Z",
+      "incomingTitle": "online Counselling Portal of DCECE[PMM]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc4oAjPo6RjLXOzIXlOYKjmacB5MxI6Qc8v3OUE2cfIDZ",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my0pqf5v_7dac3fde",
+      "detectedAt": "2026-12-23T22:37:12.643Z",
+      "incomingTitle": "online Counselling Portal of BCECE[PCM/PCB/PCMB]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc5wulgtLg9pWGm9omP884uPShiS0dtQRvyXb/8/Nx4DK",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my0pqf5x_139b984f",
+      "detectedAt": "2026-12-23T22:37:12.645Z",
+      "incomingTitle": "online Counselling Portal of BCECE[CBA/MBA/MCA/PCA]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdcxyUH/pwQgFfmwZZGPHvTo7ncObmEq4fTE92BPm3sEfF",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my0pqf5y_4cfbf72c",
+      "detectedAt": "2026-12-23T22:37:12.646Z",
+      "incomingTitle": "online Counselling Portal of ITICAT-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/bihar/applicant/root/home.aspx?enc=89xw0ctRCXfaXHy3CACizBv3STpzp0gmriwwA/xEJOmSIpKXQbSm7LyRPbvqtm5DBPGZoDwrNAaetcdFgBivKg==",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my0pqf61_3205e234",
+      "detectedAt": "2026-12-23T22:37:12.649Z",
+      "incomingTitle": "UPSSSC Auditor / Assistant Accountant Answer Key 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/upsssc-auditor-assistant-accountant-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://upsssc.gov.in/viewpdf.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my0pqf64_55076c7b",
+      "detectedAt": "2026-12-23T22:37:12.652Z",
+      "incomingTitle": "UPSSSC Veterinary Pharmacist Answer Key 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/upsssc-veterinary-pharmacist-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://upsssc.gov.in/viewpdf.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my0pqf65_207e7b52",
+      "detectedAt": "2026-12-23T22:37:12.653Z",
+      "incomingTitle": "UPSSSC Livestock Extension Officer Answer Key 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/upsssc-leo-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://upsssc.gov.in/viewpdf.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my0pqf68_d29b54ff",
+      "detectedAt": "2026-12-23T22:37:12.656Z",
+      "incomingTitle": "UP Balrampur ECCE Educator Online Form 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/up-balrampur-ecce-educator-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "combined-title-similarity:0.67/0.83"
+      ],
+      "similarityScore": 0.75,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my0pqf69_3f216958",
+      "detectedAt": "2026-12-23T22:37:12.657Z",
+      "incomingTitle": "UP Saharanpur ECCE Educator Online Form 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/up-saharanpur-ecce-educator-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "combined-title-similarity:0.67/0.83"
+      ],
+      "similarityScore": 0.75,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my0pqf6s_08f90d0b",
+      "detectedAt": "2026-12-23T22:37:12.676Z",
+      "incomingTitle": "online Counselling Portal of DCECE[PM]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc1sjrjFrL0cu3InLn6qCXCuLcNFeQJcZJxvqVjBrkjcw",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/admission/online-counselling-portal-of-dcece-pm-2026.html",
+      "matchSignals": [
+        "exact-slug:online-counselling-portal-of-dcece-pm-2026"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my0pqf70_59828db6",
+      "detectedAt": "2026-12-23T22:37:12.684Z",
+      "incomingTitle": "Willingness for ITICAT-2026 Mop-up Round Offline Counselling",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://bceceboard.bihar.gov.in/Willingness/ITICAT_OPTION/ITICAT_option",
+      "matchedExamId": "exam_mxjt8px8_4caecbdd",
+      "matchedPostUrl": "posts/admission/willingness-for-iticat-2026-mop-up-round-offline-counselling.html",
+      "matchSignals": [
+        "exact-slug:willingness-for-iticat-2026-mop-up-round-offline-counselling",
+        "combined-title-similarity:0.67/0.71"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my0prsbb_2fe1f96e",
+      "detectedAt": "2026-12-23T22:38:16.343Z",
+      "incomingTitle": "RRB Section Controller CBAT Exam Date 2026 – Out",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/rrb-section-controller-03-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/results/rrb-section-controller-cen-03-2026-result-scorecard.html",
+      "matchSignals": [
+        "core-exam-similarity:1.00"
       ],
       "similarityScore": 1,
       "resolution": "SKIPPED_DUPLICATE"

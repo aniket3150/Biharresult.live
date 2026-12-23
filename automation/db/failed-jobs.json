@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T17:03:42.962Z",
+  "updatedAt": "2026-12-23T22:36:57.450Z",
   "items": [
     {
       "jobId": "job_mxis9dyd_47e055e5",
@@ -424,12 +424,12 @@
         "url": "https://bssc.bihar.gov.in/NoticeBoard.htm"
       },
       "error": "fetch failed",
-      "attempts": 3,
+      "attempts": 4,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-23T08:31:04.647Z",
-      "lastAttemptAt": "2026-12-23T17:01:46.740Z",
-      "nextRetryAt": "2026-12-23T17:21:46.740Z"
+      "lastAttemptAt": "2026-12-23T22:35:31.449Z",
+      "nextRetryAt": "2026-12-23T23:15:31.449Z"
     },
     {
       "jobId": "job_mxzviq86_186ccac1",
@@ -441,12 +441,12 @@
         "url": "https://biharboardonline.bihar.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 3,
+      "attempts": 4,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-23T08:31:25.254Z",
-      "lastAttemptAt": "2026-12-23T17:02:24.876Z",
-      "nextRetryAt": "2026-12-23T17:22:24.876Z"
+      "lastAttemptAt": "2026-12-23T22:36:09.253Z",
+      "nextRetryAt": "2026-12-23T23:16:09.253Z"
     },
     {
       "jobId": "job_mxzvkk4n_7660a02c",
@@ -458,12 +458,29 @@
         "url": "https://www.rrbcdg.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 3,
+      "attempts": 4,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-23T08:32:50.663Z",
-      "lastAttemptAt": "2026-12-23T17:03:42.962Z",
-      "nextRetryAt": "2026-12-23T17:23:42.962Z"
+      "lastAttemptAt": "2026-12-23T22:36:57.450Z",
+      "nextRetryAt": "2026-12-23T23:16:57.450Z"
+    },
+    {
+      "jobId": "job_my0pp7va_287f4c81",
+      "key": "source:bpssc-notices",
+      "type": "SOURCE_FETCH",
+      "payload": {
+        "key": "source:bpssc-notices",
+        "sourceId": "bpssc-notices",
+        "url": "https://bpssc.bihar.gov.in/"
+      },
+      "error": "fetch failed",
+      "attempts": 1,
+      "maxAttempts": 5,
+      "status": "PENDING",
+      "createdAt": "2026-12-23T22:36:16.534Z",
+      "lastAttemptAt": "2026-12-23T22:36:16.534Z",
+      "nextRetryAt": "2026-12-23T22:41:16.534Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-23T17:03:47.937Z",
+  "detectedAt": "2026-12-23T22:37:02.707Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/ssc-stenographer-2026/",
     "officialUrlHint": null,
@@ -18,7 +18,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-23T17:03:47.937Z",
+    "detectedAt": "2026-12-23T22:37:02.707Z",
     "examYear": "2026",
     "lifecycleStage": "RESULT_DECLARED",
     "isComingSoon": false,
@@ -65,7 +65,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-23T17:05:02.698Z",
+    "verifiedAt": "2026-12-23T22:38:58.753Z",
     "reasons": [
       "Official portal unreachable (This operation was aborted)",
       "Result claim from secondary source lacks verified official result URL or official PDF"
