@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T02:02:40.006Z",
+  "updatedAt": "2026-12-23T06:26:14.710Z",
   "items": [
     {
       "eventId": "evt_mxiscexb_26d390af",
@@ -5321,6 +5321,208 @@
           }
         ],
         "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxzr0zty_eba8841e",
+      "firstDetectedAt": "2026-12-23T06:23:26.066Z",
+      "lastCheckedAt": "2026-12-23T06:25:39.430Z",
+      "officialReleaseAt": "2026-12-23",
+      "examId": "exam_mxzr0ztv_e49995c0",
+      "postUrl": "posts/jobs/rcf-recruitment-of-operator-chemical-trainee-registration-from-23-dec-26.html",
+      "title": "RCF Recruitment of Operator (Chemical) Trainee Registration",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/rcflocedec26/",
+      "officialUrl": "https://ibpsreg.ibps.in/rcflocedec26/",
+      "previousStatus": null,
+      "newStatus": "Notification Released",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "officialWebsiteUrl": "https://ibpsreg.ibps.in/rcflocedec26/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxzr10ey_928368c1",
+      "firstDetectedAt": "2026-12-23T06:23:26.066Z",
+      "lastCheckedAt": "2026-12-23T06:25:40.186Z",
+      "officialReleaseAt": "2026-12-23",
+      "examId": "exam_mxzr10ew_4f98e98c",
+      "postUrl": "posts/jobs/nabard-recruitment-to-the-post-of-assistant-manager-registration-from-23-dec-26.html",
+      "title": "NABARD Recruitment to the post of Assistant Manager",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/nabrdamdec26/",
+      "officialUrl": "https://www.ibps.in/",
+      "previousStatus": null,
+      "newStatus": "Notification Released",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "officialWebsiteUrl": "https://www.ibps.in/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxzr1152_92da6cf1",
+      "firstDetectedAt": "2026-12-23T06:23:26.066Z",
+      "lastCheckedAt": "2026-12-23T06:25:41.126Z",
+      "officialReleaseAt": "2026-12-23",
+      "examId": "exam_mxzr1150_d7fe74b1",
+      "postUrl": "posts/jobs/ippbl-recruitment-of-junior-associate-no-scale-and-assistant-manager-scale-i-reg.html",
+      "title": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/ippblmay26/",
+      "officialUrl": "https://www.ibps.in/",
+      "previousStatus": null,
+      "newStatus": "Notification Released",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "officialWebsiteUrl": "https://www.ibps.in/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxzr13o2_79cd6f90",
+      "firstDetectedAt": "2026-12-23T06:23:26.066Z",
+      "lastCheckedAt": "2026-12-23T06:25:44.402Z",
+      "officialReleaseAt": "2026-12-23",
+      "examId": "exam_mxzr13o0_fa1bef17",
+      "postUrl": "posts/jobs/bom-recruitment-of-generalist-officers-in-scale-ii-registration-from-16-dec-26.html",
+      "title": "BOM Recruitment of Generalist Officers in Scale II Registration",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/bomgeooct26/",
+      "officialUrl": "https://www.ibps.in/",
+      "previousStatus": null,
+      "newStatus": "Notification Released",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "officialWebsiteUrl": "https://www.ibps.in/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_mxzr15lc_3cbaee11",
+      "firstDetectedAt": "2026-12-23T06:25:08.039Z",
+      "lastCheckedAt": "2026-12-23T06:25:46.896Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order).",
+      "sourceId": "uppsc-official",
+      "sourceUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal returned HTTP 404"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "uppsc-official",
+            "sourceName": "UPPSC Official Portal",
+            "sourceUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+            "sourcePriority": 1
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxzr1p1u_c5b5d911",
+      "firstDetectedAt": "2026-12-23T06:25:20.759Z",
+      "lastCheckedAt": "2026-12-23T06:26:12.114Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "CRPF Paramedical Staff Online Form 2027",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxzr1r1y_eb3ff41a",
+      "firstDetectedAt": "2026-12-23T06:25:20.759Z",
+      "lastCheckedAt": "2026-12-23T06:26:14.710Z",
+      "officialReleaseAt": "2026-12-23",
+      "examId": "exam_mxzr1r1w_a2757a9c",
+      "postUrl": "posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
+      "title": "UP Police Constable (2,954 Posts) — Apply 11 Dec–10 Jan",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "officialUrl": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+      "previousStatus": "Apply Live (11 Dec)",
+      "newStatus": "Applications Open",
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "VERIFIED",
+      "action": "UPDATED",
+      "changes": [
+        "Updated status banner to Application Started (2026-12-23)",
+        "Added 1 verified official link(s) to Important Links table",
+        "Recorded lifecycle history event (NOTIFICATION_RELEASED -> APPLICATION_STARTED)"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "notificationPdfUrl": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+          "officialWebsiteUrl": "https://uppbpb.gov.in/Home/Index"
+        },
+        "sourcePriority": 4
       }
     }
   ]

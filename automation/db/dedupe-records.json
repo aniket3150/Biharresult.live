@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T02:01:15.177Z",
+  "updatedAt": "2026-12-23T06:26:12.122Z",
   "items": [
     {
       "recordId": "dup_mxisccgz_ce1a2095",
@@ -3025,6 +3025,150 @@
         "core-exam-similarity:0.86"
       ],
       "similarityScore": 0.863,
+      "resolution": "MERGED_UPDATE"
+    },
+    {
+      "recordId": "dup_mxzr0wn1_8bb3c7fc",
+      "detectedAt": "2026-12-23T06:25:35.293Z",
+      "incomingTitle": "online Counselling Portal of DCECE[PMM]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc4oAjPo6RjLXOzIXlOYKjmacB5MxI6Qc8v3OUE2cfIDZ",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxzr0wn3_53a9fa20",
+      "detectedAt": "2026-12-23T06:25:35.295Z",
+      "incomingTitle": "online Counselling Portal of BCECE[PCM/PCB/PCMB]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc5wulgtLg9pWGm9omP884uPShiS0dtQRvyXb/8/Nx4DK",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxzr0wn4_1ffb8446",
+      "detectedAt": "2026-12-23T06:25:35.297Z",
+      "incomingTitle": "online Counselling Portal of BCECE[CBA/MBA/MCA/PCA]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdcxyUH/pwQgFfmwZZGPHvTo7ncObmEq4fTE92BPm3sEfF",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxzr0wn6_31dcc7e6",
+      "detectedAt": "2026-12-23T06:25:35.298Z",
+      "incomingTitle": "online Counselling Portal of ITICAT-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/bihar/applicant/root/home.aspx?enc=89xw0ctRCXfaXHy3CACizBv3STpzp0gmriwwA/xEJOmSIpKXQbSm7LyRPbvqtm5DBPGZoDwrNAaetcdFgBivKg==",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxzr0wna_e1653e70",
+      "detectedAt": "2026-12-23T06:25:35.302Z",
+      "incomingTitle": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
+      "incomingSourceId": "ibps-official",
+      "incomingSourceUrl": "https://ibpsreg.ibps.in/rcflvapdec26/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "core-exam-similarity:0.73"
+      ],
+      "similarityScore": 0.725,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_mxzr0wo9_7f5efecb",
+      "detectedAt": "2026-12-23T06:25:35.337Z",
+      "incomingTitle": "Results : Prosecution Officer (Preliminary) Competitive Examination. (Advt. No. 13/2026)",
+      "incomingSourceId": "bpsc-notices",
+      "incomingSourceUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/results/results-prosecution-officer-preliminary-competitive-examination-advt-no-13-2026.html",
+      "matchSignals": [
+        "exact-slug:results-prosecution-officer-preliminary-competitive-examination-advt-no-13-2026",
+        "official-url:https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/results-132026-prosecution-officer-preliminary-examination_bpsc-20261119-d637of.pdf"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxzr0woi_42f92a47",
+      "detectedAt": "2026-12-23T06:25:35.346Z",
+      "incomingTitle": "online Counselling Portal of DCECE[PM]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc1sjrjFrL0cu3InLn6qCXCuLcNFeQJcZJxvqVjBrkjcw",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/admission/online-counselling-portal-of-dcece-pm-2026.html",
+      "matchSignals": [
+        "exact-slug:online-counselling-portal-of-dcece-pm-2026"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxzr0won_96d43ece",
+      "detectedAt": "2026-12-23T06:25:35.351Z",
+      "incomingTitle": "Willingness for ITICAT-2026 Mop-up Round Offline Counselling",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://bceceboard.bihar.gov.in/Willingness/ITICAT_OPTION/ITICAT_option",
+      "matchedExamId": "exam_mxjt8px8_4caecbdd",
+      "matchedPostUrl": "posts/admission/willingness-for-iticat-2026-mop-up-round-offline-counselling.html",
+      "matchSignals": [
+        "exact-slug:willingness-for-iticat-2026-mop-up-round-offline-counselling",
+        "combined-title-similarity:0.67/0.71"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxzr0wp0_cf0674df",
+      "detectedAt": "2026-12-23T06:25:35.364Z",
+      "incomingTitle": "Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis",
+      "incomingSourceId": "ibps-official",
+      "incomingSourceUrl": "https://www.ibps.in/index.php/careers/",
+      "matchedExamId": "exam_mxysy4l5_dccef48e",
+      "matchedPostUrl": "posts/admit-card/online-exam-call-letter-for-direct-recruitment-of-server-administrator-assistant.html",
+      "matchSignals": [
+        "exact-slug:online-exam-call-letter-for-direct-recruitment-of-server-administrator-assistant",
+        "official-url:https://www.ibps.in/index.php/careers",
+        "combined-title-similarity:0.67/1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_mxzr1p22_eaecdc38",
+      "detectedAt": "2026-12-23T06:26:12.122Z",
+      "incomingTitle": "UP Police Constable Online Form 2026 (2954 Posts)",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
+      "matchSignals": [
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
       "resolution": "MERGED_UPDATE"
     }
   ]

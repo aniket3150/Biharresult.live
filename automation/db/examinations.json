@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T14:31:40.734Z",
+  "updatedAt": "2026-12-23T06:26:14.708Z",
   "items": {
     "exam_mxiscpmm_8e3771fc": {
       "authorityKey": "NTA",
@@ -918,6 +918,186 @@
       ],
       "lastCheckedAt": "2026-12-22T14:31:40.734Z",
       "lastUpdatedAt": "2026-12-22T14:31:40.734Z"
+    },
+    "exam_mxzr0ztv_e49995c0": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "RCF Recruitment of Operator (Chemical) Trainee Registration",
+      "normalizedKey": "ibps::chemical::of::operator::rcf::registration::trainee",
+      "year": null,
+      "advtNo": null,
+      "category": "Latest Jobs,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Notification Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/rcf-recruitment-of-operator-chemical-trainee-registration-from-23-dec-26.html",
+      "postId": 289,
+      "slug": "rcf-recruitment-of-operator-chemical-trainee-registration-from-23-dec-26",
+      "officialUrls": [
+        "https://ibpsreg.ibps.in/rcflocedec26/"
+      ],
+      "firstDetectedAt": "2026-12-23T06:23:26.066Z",
+      "officialReleaseAt": "2026-12-23",
+      "lastSourceUrl": "https://ibpsreg.ibps.in/rcflocedec26/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxzr0ztv_e49995c0",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Notification Released",
+          "timestamp": "2026-12-23T06:25:39.427Z",
+          "sourceUrl": "https://ibpsreg.ibps.in/rcflocedec26/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-23T06:25:39.427Z",
+      "lastUpdatedAt": "2026-12-23T06:25:39.427Z"
+    },
+    "exam_mxzr10ew_4f98e98c": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "NABARD Recruitment to the post of Assistant Manager",
+      "normalizedKey": "ibps::assistant::manager::nabard::of::to",
+      "year": null,
+      "advtNo": null,
+      "category": "Latest Jobs,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Notification Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/nabard-recruitment-to-the-post-of-assistant-manager-registration-from-23-dec-26.html",
+      "postId": 290,
+      "slug": "nabard-recruitment-to-the-post-of-assistant-manager-registration-from-23-dec-26",
+      "officialUrls": [
+        "https://www.ibps.in/"
+      ],
+      "firstDetectedAt": "2026-12-23T06:23:26.066Z",
+      "officialReleaseAt": "2026-12-23",
+      "lastSourceUrl": "https://ibpsreg.ibps.in/nabrdamdec26/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxzr10ew_4f98e98c",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Notification Released",
+          "timestamp": "2026-12-23T06:25:40.184Z",
+          "sourceUrl": "https://ibpsreg.ibps.in/nabrdamdec26/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-23T06:25:40.184Z",
+      "lastUpdatedAt": "2026-12-23T06:25:40.184Z"
+    },
+    "exam_mxzr1150_d7fe74b1": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant",
+      "normalizedKey": "ibps::assistant::associate::ippbl::junior::no::of",
+      "year": null,
+      "advtNo": null,
+      "category": "Latest Jobs,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Notification Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/ippbl-recruitment-of-junior-associate-no-scale-and-assistant-manager-scale-i-reg.html",
+      "postId": 291,
+      "slug": "ippbl-recruitment-of-junior-associate-no-scale-and-assistant-manager-scale-i-reg",
+      "officialUrls": [
+        "https://www.ibps.in/"
+      ],
+      "firstDetectedAt": "2026-12-23T06:23:26.066Z",
+      "officialReleaseAt": "2026-12-23",
+      "lastSourceUrl": "https://ibpsreg.ibps.in/ippblmay26/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxzr1150_d7fe74b1",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Notification Released",
+          "timestamp": "2026-12-23T06:25:41.124Z",
+          "sourceUrl": "https://ibpsreg.ibps.in/ippblmay26/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-23T06:25:41.124Z",
+      "lastUpdatedAt": "2026-12-23T06:25:41.124Z"
+    },
+    "exam_mxzr13o0_fa1bef17": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "BOM Recruitment of Generalist Officers in Scale II Registration",
+      "normalizedKey": "ibps::bom::generalist::ii::in::of::officers",
+      "year": null,
+      "advtNo": null,
+      "category": "Latest Jobs,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Notification Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/bom-recruitment-of-generalist-officers-in-scale-ii-registration-from-16-dec-26.html",
+      "postId": 292,
+      "slug": "bom-recruitment-of-generalist-officers-in-scale-ii-registration-from-16-dec-26",
+      "officialUrls": [
+        "https://www.ibps.in/"
+      ],
+      "firstDetectedAt": "2026-12-23T06:23:26.066Z",
+      "officialReleaseAt": "2026-12-23",
+      "lastSourceUrl": "https://ibpsreg.ibps.in/bomgeooct26/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_mxzr13o0_fa1bef17",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Notification Released",
+          "timestamp": "2026-12-23T06:25:44.400Z",
+          "sourceUrl": "https://ibpsreg.ibps.in/bomgeooct26/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-23T06:25:44.400Z",
+      "lastUpdatedAt": "2026-12-23T06:25:44.400Z"
+    },
+    "exam_mxzr1r1w_a2757a9c": {
+      "authorityKey": "UPPBPB",
+      "department": "Uttar Pradesh Police Recruitment & Promotion Board (UPPBPB)",
+      "examName": "UP Police Constable (2,954 Posts) — Apply 11 Dec–10 Jan",
+      "advtNo": null,
+      "year": "2026",
+      "category": "Jobs,Latest Jobs,Police,State Exams",
+      "state": "Uttar Pradesh",
+      "lifecycleStage": "APPLICATION_STARTED",
+      "status": "Applications Open",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
+      "postId": 232,
+      "slug": "up-police-constable-recruitment-2026-2954-posts",
+      "officialUrls": [
+        "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+        "https://uppbpb.gov.in/Home/Index"
+      ],
+      "officialReleaseAt": "2026-12-10",
+      "lastSourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "stageNote": "Application Started verified (UP Police Constable Online Form 2026 (2954 Posts)).",
+      "examId": "exam_mxzr1r1w_a2757a9c",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "APPLICATION_STARTED",
+          "statusLabel": "Applications Open",
+          "timestamp": "2026-12-23T06:26:14.708Z",
+          "sourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+          "note": "Application Started verified (UP Police Constable Online Form 2026 (2954 Posts))."
+        }
+      ],
+      "firstDetectedAt": "2026-12-23T06:26:14.708Z",
+      "lastCheckedAt": "2026-12-23T06:26:14.708Z",
+      "lastUpdatedAt": "2026-12-23T06:26:14.708Z"
     }
   }
 }

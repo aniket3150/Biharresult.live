@@ -1,12 +1,12 @@
 {
-  "detectedAt": "2026-12-23T01:58:05.065Z",
+  "detectedAt": "2026-12-23T06:25:20.759Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
     "officialUrlHint": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf",
     "title": "CRPF Paramedical Staff Online Form 2027",
     "slug": "crpf-paramedical-staff-2027",
-    "publishedDate": "2026-12-22",
-    "modifiedDate": "2026-12-22",
+    "publishedDate": "2026-12-23",
+    "modifiedDate": "2026-12-23",
     "excerpt": "CRPF Paramedical Staff Online Form 2027 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
     "advtNo": null,
     "wpCategories": [
@@ -171,7 +171,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-23T01:58:05.065Z",
+    "detectedAt": "2026-12-23T06:25:20.759Z",
     "examYear": "2027",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -221,7 +221,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-23T02:01:14.058Z",
+    "verifiedAt": "2026-12-23T06:26:12.113Z",
     "reasons": [
       "Official portal unreachable (fetch failed)"
     ]

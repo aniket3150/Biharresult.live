@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T14:31:40.737Z",
+  "updatedAt": "2026-12-23T06:26:14.712Z",
   "items": [
     {
       "pubId": "pub_mxiscpmn_9621650e",
@@ -330,6 +330,61 @@
       "examId": "exam_mxysy666_693ba089",
       "previousStage": null,
       "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxzr0ztz_952e3fd1",
+      "timestamp": "2026-12-23T06:25:39.431Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/rcf-recruitment-of-operator-chemical-trainee-registration-from-23-dec-26.html",
+      "postId": 289,
+      "examId": "exam_mxzr0ztv_e49995c0",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxzr10ez_356e910b",
+      "timestamp": "2026-12-23T06:25:40.187Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/nabard-recruitment-to-the-post-of-assistant-manager-registration-from-23-dec-26.html",
+      "postId": 290,
+      "examId": "exam_mxzr10ew_4f98e98c",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxzr1154_85c9863e",
+      "timestamp": "2026-12-23T06:25:41.128Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/ippbl-recruitment-of-junior-associate-no-scale-and-assistant-manager-scale-i-reg.html",
+      "postId": 291,
+      "examId": "exam_mxzr1150_d7fe74b1",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxzr13o3_5c259034",
+      "timestamp": "2026-12-23T06:25:44.403Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/bom-recruitment-of-generalist-officers-in-scale-ii-registration-from-16-dec-26.html",
+      "postId": 292,
+      "examId": "exam_mxzr13o0_fa1bef17",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_mxzr1r20_6d5e6db2",
+      "timestamp": "2026-12-23T06:26:14.712Z",
+      "action": "UPDATED",
+      "postUrl": "posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
+      "postId": 232,
+      "examId": "exam_mxzr1r1w_a2757a9c",
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "APPLICATION_STARTED",
       "provider": "deterministic-template"
     }
   ]

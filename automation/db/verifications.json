@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T02:02:40.005Z",
+  "updatedAt": "2026-12-23T06:26:14.702Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -2669,6 +2669,108 @@
         "Official portal unreachable (This operation was aborted)",
         "Result claim from secondary source lacks verified official result URL or official PDF"
       ]
+    },
+    {
+      "verificationId": "ver_mxzr0ztp_f8ab182c",
+      "verifiedAt": "2026-12-23T06:25:39.421Z",
+      "candidateTitle": "RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/rcflocedec26/",
+      "officialUrl": "https://ibpsreg.ibps.in/rcflocedec26/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxzr10es_c2cbd8aa",
+      "verifiedAt": "2026-12-23T06:25:40.180Z",
+      "candidateTitle": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/nabrdamdec26/",
+      "officialUrl": "https://www.ibps.in/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxzr114x_0fc767ad",
+      "verifiedAt": "2026-12-23T06:25:41.121Z",
+      "candidateTitle": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/ippblmay26/",
+      "officialUrl": "https://www.ibps.in/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxzr13nw_8e78ca87",
+      "verifiedAt": "2026-12-23T06:25:44.396Z",
+      "candidateTitle": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://ibpsreg.ibps.in/bomgeooct26/",
+      "officialUrl": "https://www.ibps.in/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_mxzr15la_d1a29367",
+      "verifiedAt": "2026-12-23T06:25:46.894Z",
+      "candidateTitle": "Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order).",
+      "sourceId": "uppsc-official",
+      "sourceUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+      "officialUrl": null,
+      "authorityKey": "UPPSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 404,
+      "conflicts": [],
+      "reasons": [
+        "Official portal returned HTTP 404"
+      ]
+    },
+    {
+      "verificationId": "ver_mxzr1p1t_da742f31",
+      "verifiedAt": "2026-12-23T06:26:12.113Z",
+      "candidateTitle": "CRPF Paramedical Staff Online Form 2027",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (fetch failed)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxzr1r1q_23aad94c",
+      "verifiedAt": "2026-12-23T06:26:14.702Z",
+      "candidateTitle": "UP Police Constable Online Form 2026 (2954 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "officialUrl": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+      "authorityKey": "UPPBPB",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
     }
   ]
 }
