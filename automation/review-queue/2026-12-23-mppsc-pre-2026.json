@@ -1,0 +1,77 @@
+{
+  "detectedAt": "2026-12-23T01:58:05.065Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/mppsc-pre-2026/",
+    "officialUrlHint": null,
+    "title": "MPPSC SFSE Mains Result 2026 – Out",
+    "slug": "mppsc-pre-2026",
+    "publishedDate": "2026-12-22",
+    "modifiedDate": "2026-12-22",
+    "excerpt": "MPPSC SFSE Mains Result 2026 – Out — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      6
+    ],
+    "extractedFacts": null,
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-23T01:58:05.065Z",
+    "examYear": "2026",
+    "lifecycleStage": "RESULT_DECLARED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "results",
+    "category": "Result",
+    "breadcrumbName": "Latest Result",
+    "breadcrumbUrl": "latest-result.html",
+    "categoryString": "Result",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/mppsc-pre-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "MPESB",
+      "name": "Madhya Pradesh Employees Selection Board / MPPSC",
+      "state": "Madhya Pradesh",
+      "url": "https://esb.mp.gov.in/",
+      "keywords": [
+        "mpesb",
+        "mppsc",
+        "madhya pradesh",
+        "mp police",
+        "mp tet"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-23T02:02:40.005Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)",
+      "Result claim from secondary source lacks verified official result URL or official PDF"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)",
+    "Result claim from secondary source lacks verified official result URL or official PDF"
+  ]
+}

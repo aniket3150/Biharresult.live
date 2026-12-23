@@ -1,0 +1,235 @@
+{
+  "detectedAt": "2026-12-23T01:58:05.065Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
+    "officialUrlHint": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf",
+    "title": "CRPF Paramedical Staff Online Form 2027",
+    "slug": "crpf-paramedical-staff-2027",
+    "publishedDate": "2026-12-22",
+    "modifiedDate": "2026-12-22",
+    "excerpt": "CRPF Paramedical Staff Online Form 2027 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      5,
+      7
+    ],
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "01 January 2027"
+        ],
+        [
+          "Online Apply Last Date",
+          "30 January 2027"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "30 January 2027"
+        ],
+        [
+          "Exam Date",
+          "Notify Later"
+        ],
+        [
+          "Admit Card",
+          "Before Exam"
+        ],
+        [
+          "Result Declared Date",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For UR/ EWS/ OBC",
+          "₹ 200/- Group-B"
+        ],
+        [
+          "For UR/ EWS/ OBC",
+          "₹ 100/- Group-C"
+        ],
+        [
+          "For SC / ST / Female",
+          "₹ 00/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "18 – 20 Years (Post Wise)"
+        ],
+        [
+          "Maximum Age",
+          "23 – 30 Years (Post Wise)"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "01 January 2027",
+      "totalVacancies": "502 Posts",
+      "vacancyDetails": [
+        [
+          "Inspector (Dietician)",
+          "02"
+        ],
+        [
+          "Sub-Inspector (Staff Nurse)",
+          "118"
+        ],
+        [
+          "Sub-Inspector (Radiographer)",
+          "10"
+        ],
+        [
+          "ASI (Physiotherapist)",
+          "01"
+        ],
+        [
+          "ASI (Operation Theatre Technician)",
+          "03"
+        ],
+        [
+          "ASI (Dental Technician)",
+          "08"
+        ],
+        [
+          "ASI (Laboratory Technician)",
+          "39"
+        ],
+        [
+          "Head Constable (X-Ray Assistant)",
+          "68"
+        ],
+        [
+          "Head Constable (Radiographer) (Vet)",
+          "01"
+        ],
+        [
+          "Head Constable (Veterinary)",
+          "14"
+        ],
+        [
+          "Head Constable (Laboratory Assistant)",
+          "13"
+        ],
+        [
+          "Head Constable (Electrician)",
+          "02"
+        ],
+        [
+          "Head Constable (Steward)",
+          "03"
+        ],
+        [
+          "Head Constable (Physiotherapy Assistant)",
+          "79"
+        ],
+        [
+          "Constable (Safai Karamchari)",
+          "71"
+        ]
+      ],
+      "eligibility": [],
+      "selectionProcess": [
+        "Written Exam / CBT Physical Standard Test (PST) Physical Efficiency Test (PET) Document Verification Merit List"
+      ],
+      "officialLinks": {
+        "applyUrl": null,
+        "notificationPdfUrl": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf",
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://rect.crpf.gov.in/",
+        "allCandidates": [
+          {
+            "label": "Download Official Notification",
+            "url": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "CRPF Official Website",
+            "url": "https://rect.crpf.gov.in/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-23T01:58:05.065Z",
+    "examYear": "2027",
+    "lifecycleStage": "APPLICATION_STARTED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "RRB",
+      "name": "Railway Recruitment Boards / Cells (RRB / RRC)",
+      "state": "All India",
+      "url": "https://www.rrbcdg.gov.in/",
+      "keywords": [
+        "rrb",
+        "rrc",
+        "railway",
+        "ntpc",
+        "alp",
+        "rpf",
+        "group d",
+        "paramedical",
+        "station master",
+        "railway apprentice",
+        "technician",
+        "cen"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-23T02:01:14.058Z",
+    "reasons": [
+      "Official portal unreachable (fetch failed)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (fetch failed)"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "detectedAt": "2026-12-23T01:58:05.065Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/canara-bank-apprentice-2026/",
+    "officialUrlHint": "https://www.canarabank.bank.in/documents/d/guest/apprenticeship-advertisement-2026-27",
+    "title": "Canara Bank Apprentice Result 2026",
+    "slug": "canara-bank-apprentice-2026",
+    "publishedDate": "2026-12-22",
+    "modifiedDate": "2026-12-22",
+    "excerpt": "Canara Bank Apprentice Result 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      6
+    ],
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "01 October 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "17 October 2026"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "17 October 2026"
+        ],
+        [
+          "Result Date",
+          "22 December 2026 Available Now"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General, OBC, EWS",
+          "₹ 500/-"
+        ],
+        [
+          "For SC, ST, PH",
+          "₹ 00/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "20 Years"
+        ],
+        [
+          "Maximum Age",
+          "28 Years"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "01 September 2026",
+      "totalVacancies": "3500 Posts",
+      "vacancyDetails": [],
+      "eligibility": [],
+      "selectionProcess": [
+        "Merit List Basis on Marks DV & Local Language Test Medical Examination"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://ibpsreg.ibps.in/cabgasep26/",
+        "notificationPdfUrl": "https://www.canarabank.bank.in/documents/d/guest/apprenticeship-advertisement-2026-27",
+        "admitCardUrl": null,
+        "resultUrl": "https://www.canarabank.bank.in/documents/d/guest/web-publication_b8_18925",
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://canarabank.bank.in/pages/Engagement-of-Graduate-Apprentice-in-Canara-Bank-under-Apprenticeship",
+        "allCandidates": [
+          {
+            "label": "Download Result",
+            "url": "https://www.canarabank.bank.in/documents/d/guest/web-publication_b8_18925",
+            "isPdf": false
+          },
+          {
+            "label": "Apply Online",
+            "url": "https://ibpsreg.ibps.in/cabgasep26/",
+            "isPdf": false
+          },
+          {
+            "label": "Check Official Notification",
+            "url": "https://www.canarabank.bank.in/documents/d/guest/apprenticeship-advertisement-2026-27",
+            "isPdf": false
+          },
+          {
+            "label": "Canara Bank Official Website",
+            "url": "https://canarabank.bank.in/pages/Engagement-of-Graduate-Apprentice-in-Canara-Bank-under-Apprenticeship",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-23T01:58:05.065Z",
+    "examYear": "2026",
+    "lifecycleStage": "RESULT_DECLARED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "results",
+    "category": "Result",
+    "breadcrumbName": "Latest Result",
+    "breadcrumbUrl": "latest-result.html",
+    "categoryString": "Result",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/canara-bank-apprentice-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 200,
+    "officialPortalReachable": true,
+    "authority": null,
+    "officialUrl": "https://ibpsreg.ibps.in/cabgasep26/",
+    "verifiedLinks": {
+      "applyUrl": "https://ibpsreg.ibps.in/cabgasep26/"
+    },
+    "conflicts": [],
+    "verifiedAt": "2026-12-23T02:01:15.154Z",
+    "reasons": [
+      "Result claim from secondary source lacks verified official result URL or official PDF",
+      "Discovered via secondary source without recognized authority directory match (routed for human review)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Result claim from secondary source lacks verified official result URL or official PDF",
+    "Discovered via secondary source without recognized authority directory match (routed for human review)"
+  ]
+}
