@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T22:37:03.434Z",
+  "updatedAt": "2026-12-23T23:25:27.527Z",
   "items": {
     "bpsconline.bihar.gov.in": {
       "domain": "bpsconline.bihar.gov.in",
@@ -338,8 +338,8 @@
       ],
       "discoveredFrom": "uppsc-official",
       "firstSeenAt": "2026-12-12T05:54:48.005Z",
-      "lastSeenAt": "2026-12-23T14:14:40.113Z",
-      "occurrences": 9,
+      "lastSeenAt": "2026-12-23T23:25:13.100Z",
+      "occurrences": 10,
       "status": "CANDIDATE"
     },
     "up.gov.in": {
@@ -350,8 +350,8 @@
       ],
       "discoveredFrom": "uppsc-official",
       "firstSeenAt": "2026-12-12T05:54:48.005Z",
-      "lastSeenAt": "2026-12-23T14:14:43.607Z",
-      "occurrences": 18,
+      "lastSeenAt": "2026-12-23T23:25:16.425Z",
+      "occurrences": 20,
       "status": "CANDIDATE"
     },
     "www.nic.in": {
@@ -361,8 +361,8 @@
       ],
       "discoveredFrom": "uppsc-official",
       "firstSeenAt": "2026-12-12T05:54:48.006Z",
-      "lastSeenAt": "2026-12-23T14:14:40.114Z",
-      "occurrences": 9,
+      "lastSeenAt": "2026-12-23T23:25:13.101Z",
+      "occurrences": 10,
       "status": "CANDIDATE"
     },
     "otr.pariksha.nic.in": {
@@ -372,8 +372,8 @@
       ],
       "discoveredFrom": "uppsc-official",
       "firstSeenAt": "2026-12-12T05:54:48.006Z",
-      "lastSeenAt": "2026-12-23T14:14:40.114Z",
-      "occurrences": 9,
+      "lastSeenAt": "2026-12-23T23:25:13.101Z",
+      "occurrences": 10,
       "status": "CANDIDATE"
     },
     "pariksha.up.nic.in": {
@@ -383,8 +383,8 @@
       ],
       "discoveredFrom": "uppsc-official",
       "firstSeenAt": "2026-12-12T05:54:48.006Z",
-      "lastSeenAt": "2026-12-23T14:14:40.114Z",
-      "occurrences": 9,
+      "lastSeenAt": "2026-12-23T23:25:13.101Z",
+      "occurrences": 10,
       "status": "CANDIDATE"
     },
     "pariksha.nic.in": {
@@ -394,8 +394,8 @@
       ],
       "discoveredFrom": "uppsc-official",
       "firstSeenAt": "2026-12-12T05:54:48.007Z",
-      "lastSeenAt": "2026-12-23T14:14:40.115Z",
-      "occurrences": 9,
+      "lastSeenAt": "2026-12-23T23:25:13.102Z",
+      "occurrences": 10,
       "status": "CANDIDATE"
     },
     "services.ecourts.gov.in": {
@@ -405,8 +405,8 @@
       ],
       "discoveredFrom": "uppsc-official",
       "firstSeenAt": "2026-12-12T05:54:48.007Z",
-      "lastSeenAt": "2026-12-23T14:14:40.115Z",
-      "occurrences": 9,
+      "lastSeenAt": "2026-12-23T23:25:13.102Z",
+      "occurrences": 10,
       "status": "CANDIDATE"
     },
     "rtionline.gov.in": {
@@ -416,8 +416,8 @@
       ],
       "discoveredFrom": "uppsc-official",
       "firstSeenAt": "2026-12-12T05:54:48.007Z",
-      "lastSeenAt": "2026-12-23T14:14:40.115Z",
-      "occurrences": 9,
+      "lastSeenAt": "2026-12-23T23:25:13.102Z",
+      "occurrences": 10,
       "status": "CANDIDATE"
     },
     "information.up.gov.in": {
@@ -427,8 +427,8 @@
       ],
       "discoveredFrom": "uppbpb-official",
       "firstSeenAt": "2026-12-12T05:54:51.664Z",
-      "lastSeenAt": "2026-12-23T14:14:43.607Z",
-      "occurrences": 9,
+      "lastSeenAt": "2026-12-23T23:25:16.425Z",
+      "occurrences": 10,
       "status": "CANDIDATE"
     },
     "uppolice.gov.in": {
@@ -438,8 +438,8 @@
       ],
       "discoveredFrom": "uppbpb-official",
       "firstSeenAt": "2026-12-12T05:54:51.664Z",
-      "lastSeenAt": "2026-12-23T14:14:43.608Z",
-      "occurrences": 9,
+      "lastSeenAt": "2026-12-23T23:25:16.426Z",
+      "occurrences": 10,
       "status": "CANDIDATE"
     },
     "upessc.up.gov.in": {
@@ -449,8 +449,8 @@
       ],
       "discoveredFrom": "sarkariresult-wp-api",
       "firstSeenAt": "2026-12-12T05:55:05.531Z",
-      "lastSeenAt": "2026-12-23T22:37:03.434Z",
-      "occurrences": 15,
+      "lastSeenAt": "2026-12-23T23:25:27.527Z",
+      "occurrences": 16,
       "status": "CANDIDATE"
     },
     "www.upessc.up.gov.in": {
@@ -462,8 +462,8 @@
       ],
       "discoveredFrom": "sarkariresult-wp-api",
       "firstSeenAt": "2026-12-12T05:55:05.532Z",
-      "lastSeenAt": "2026-12-23T22:37:03.433Z",
-      "occurrences": 15,
+      "lastSeenAt": "2026-12-23T23:25:27.527Z",
+      "occurrences": 16,
       "status": "CANDIDATE"
     },
     "www.assamrifles.gov.in": {

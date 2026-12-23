@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-23T14:15:03.497Z",
+  "detectedAt": "2026-12-23T23:25:36.744Z",
   "candidate": {
     "sourceUrl": "https://biharhelp.in/cuet-pg-admission-2027/",
     "officialUrlHint": null,
@@ -17,7 +17,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-23T14:15:03.497Z",
+    "detectedAt": "2026-12-23T23:25:36.744Z",
     "examYear": "2027",
     "lifecycleStage": "EXAM_DATE_ANNOUNCED",
     "isComingSoon": false,
@@ -68,7 +68,7 @@
       "officialWebsiteUrl": "https://nta.ac.in/"
     },
     "conflicts": [],
-    "verifiedAt": "2026-12-23T14:18:50.020Z",
+    "verifiedAt": "2026-12-23T23:28:11.908Z",
     "reasons": [
       "Secondary discovery item lacks verified official notification/portal deep link"
     ]

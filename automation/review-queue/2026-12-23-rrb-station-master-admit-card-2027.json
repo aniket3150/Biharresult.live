@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-23T14:15:03.497Z",
+  "detectedAt": "2026-12-23T23:25:36.744Z",
   "candidate": {
     "sourceUrl": "https://biharhelp.in/rrb-station-master-admit-card-2027/",
     "officialUrlHint": null,
@@ -17,7 +17,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-23T14:15:03.497Z",
+    "detectedAt": "2026-12-23T23:25:36.744Z",
     "examYear": "2027",
     "lifecycleStage": "ADMIT_CARD_RELEASED",
     "isComingSoon": false,
@@ -67,7 +67,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-23T14:19:32.471Z",
+    "verifiedAt": "2026-12-23T23:29:36.764Z",
     "reasons": [
       "Official portal unreachable (This operation was aborted)"
     ]

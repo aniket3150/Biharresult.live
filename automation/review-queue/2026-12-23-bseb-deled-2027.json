@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-23T22:37:02.707Z",
+  "detectedAt": "2026-12-23T23:25:25.698Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/bseb-deled-2027/",
     "officialUrlHint": "https://deledregistration.cbrt.co.in/register",
@@ -124,7 +124,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-23T22:37:02.707Z",
+    "detectedAt": "2026-12-23T23:25:25.698Z",
     "examYear": "2027",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -174,7 +174,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-23T22:37:33.912Z",
+    "verifiedAt": "2026-12-23T23:26:03.015Z",
     "reasons": [
       "Official URL domain not on allowlist: https://deledregistration.cbrt.co.in/register"
     ]

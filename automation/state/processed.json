@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-23T22:38:58.859Z",
+  "lastRunAt": "2026-12-23T23:31:01.664Z",
   "processedUrls": [
     "https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/kaagaz_20260502_160639877178_bpsc-20260502-zjmn51.pdf",
     "https://cuet.nta.nic.in",
@@ -189,14 +189,14 @@
   ],
   "sourceStats": {
     "biharhelp-wp-api": {
-      "lastChecked": "2026-12-23T14:15:03.497Z",
-      "lastSuccess": "2026-12-23T14:15:03.497Z",
+      "lastChecked": "2026-12-23T23:25:36.744Z",
+      "lastSuccess": "2026-12-23T23:25:36.744Z",
       "errorCount": 12,
       "lastError": null
     },
     "bpsc-notices": {
-      "lastChecked": "2026-12-23T22:35:24.598Z",
-      "lastSuccess": "2026-12-23T22:35:24.598Z",
+      "lastChecked": "2026-12-23T23:21:57.990Z",
+      "lastSuccess": "2026-12-23T23:21:57.990Z",
       "errorCount": 0,
       "lastError": null
     },
@@ -219,15 +219,15 @@
       "lastError": null
     },
     "bssc-notices": {
-      "lastChecked": "2026-12-23T22:35:25.679Z",
+      "lastChecked": "2026-12-23T23:21:59.108Z",
       "lastSuccess": null,
-      "errorCount": 28,
+      "errorCount": 29,
       "lastError": "fetch failed"
     },
     "bpssc-notices": {
-      "lastChecked": "2026-12-23T22:36:10.756Z",
+      "lastChecked": "2026-12-23T23:22:27.923Z",
       "lastSuccess": "2026-12-13T23:00:01.964Z",
-      "errorCount": 11,
+      "errorCount": 12,
       "lastError": "fetch failed"
     },
     "csbc-notices": {
@@ -249,8 +249,8 @@
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "sarkariresult-wp-api": {
-      "lastChecked": "2026-12-23T22:37:02.707Z",
-      "lastSuccess": "2026-12-23T22:37:02.707Z",
+      "lastChecked": "2026-12-23T23:25:25.698Z",
+      "lastSuccess": "2026-12-23T23:25:25.698Z",
       "errorCount": 1,
       "lastError": null
     },
@@ -261,80 +261,80 @@
       "lastError": null
     },
     "bseb-official": {
-      "lastChecked": "2026-12-23T22:35:34.169Z",
+      "lastChecked": "2026-12-23T23:22:06.551Z",
       "lastSuccess": null,
-      "errorCount": 19,
+      "errorCount": 20,
       "lastError": "fetch failed"
     },
     "rrb-cdg-official": {
-      "lastChecked": "2026-12-23T22:36:22.365Z",
+      "lastChecked": "2026-12-23T23:22:37.353Z",
       "lastSuccess": null,
-      "errorCount": 19,
+      "errorCount": 20,
       "lastError": "fetch failed"
     },
     "bseb-sakshamta": {
-      "lastChecked": "2026-12-23T14:11:10.662Z",
-      "lastSuccess": "2026-12-23T14:11:10.662Z",
+      "lastChecked": "2026-12-23T23:22:26.513Z",
+      "lastSuccess": "2026-12-23T23:22:26.513Z",
       "errorCount": 0,
       "lastError": null
     },
     "biharpolice-official": {
-      "lastChecked": "2026-12-23T14:11:13.225Z",
-      "lastSuccess": "2026-12-23T14:11:13.225Z",
+      "lastChecked": "2026-12-23T23:22:36.113Z",
+      "lastSuccess": "2026-12-23T23:22:36.113Z",
       "errorCount": 0,
       "lastError": null
     },
     "ibps-official": {
-      "lastChecked": "2026-12-23T14:12:35.055Z",
-      "lastSuccess": "2026-12-23T14:12:35.055Z",
+      "lastChecked": "2026-12-23T23:23:13.936Z",
+      "lastSuccess": "2026-12-23T23:23:13.936Z",
       "errorCount": 3,
       "lastError": null
     },
     "sbi-careers": {
-      "lastChecked": "2026-12-23T14:12:43.508Z",
+      "lastChecked": "2026-12-23T23:23:16.025Z",
       "lastSuccess": "2026-12-14T06:26:52.064Z",
-      "errorCount": 5,
+      "errorCount": 6,
       "lastError": "HTTP 404"
     },
     "indian-army-official": {
-      "lastChecked": "2026-12-23T14:12:48.209Z",
+      "lastChecked": "2026-12-23T23:23:21.161Z",
       "lastSuccess": null,
-      "errorCount": 9,
+      "errorCount": 10,
       "lastError": "fetch failed"
     },
     "indian-navy-official": {
-      "lastChecked": "2026-12-23T14:13:24.796Z",
+      "lastChecked": "2026-12-23T23:23:57.746Z",
       "lastSuccess": null,
-      "errorCount": 9,
+      "errorCount": 10,
       "lastError": "fetch failed"
     },
     "upsssc-official": {
-      "lastChecked": "2026-12-23T14:14:01.384Z",
+      "lastChecked": "2026-12-23T23:24:34.333Z",
       "lastSuccess": null,
-      "errorCount": 9,
+      "errorCount": 10,
       "lastError": "fetch failed"
     },
     "uppsc-official": {
-      "lastChecked": "2026-12-23T14:14:37.971Z",
-      "lastSuccess": "2026-12-23T14:14:37.971Z",
+      "lastChecked": "2026-12-23T23:25:10.917Z",
+      "lastSuccess": "2026-12-23T23:25:10.917Z",
       "errorCount": 0,
       "lastError": null
     },
     "uppbpb-official": {
-      "lastChecked": "2026-12-23T14:14:41.617Z",
-      "lastSuccess": "2026-12-23T14:14:41.617Z",
+      "lastChecked": "2026-12-23T23:25:14.610Z",
+      "lastSuccess": "2026-12-23T23:25:14.610Z",
       "errorCount": 0,
       "lastError": null
     },
     "rpsc-official": {
-      "lastChecked": "2026-12-23T14:14:43.608Z",
+      "lastChecked": "2026-12-23T23:25:16.426Z",
       "lastSuccess": null,
-      "errorCount": 9,
+      "errorCount": 10,
       "lastError": "fetch failed"
     },
     "aiims-exams": {
-      "lastChecked": "2026-12-23T14:14:51.550Z",
-      "lastSuccess": "2026-12-23T14:14:51.550Z",
+      "lastChecked": "2026-12-23T23:25:24.903Z",
+      "lastSuccess": "2026-12-23T23:25:24.903Z",
       "errorCount": 0,
       "lastError": null
     }

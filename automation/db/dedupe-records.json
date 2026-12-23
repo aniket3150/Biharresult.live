@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T22:38:16.343Z",
+  "updatedAt": "2026-12-23T23:28:54.361Z",
   "items": [
     {
       "recordId": "dup_mxisccgz_ce1a2095",
@@ -4055,6 +4055,104 @@
       ],
       "similarityScore": 1,
       "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my0rgpz4_19444c3f",
+      "detectedAt": "2026-12-23T23:25:39.328Z",
+      "incomingTitle": "UPSSSC Auditor / Assistant Accountant Answer Key 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/upsssc-auditor-assistant-accountant-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://upsssc.gov.in/viewpdf.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my0rgpz6_21e987a9",
+      "detectedAt": "2026-12-23T23:25:39.330Z",
+      "incomingTitle": "UPSSSC Veterinary Pharmacist Answer Key 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/upsssc-veterinary-pharmacist-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://upsssc.gov.in/viewpdf.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my0rgpz7_08ee5255",
+      "detectedAt": "2026-12-23T23:25:39.331Z",
+      "incomingTitle": "UPSSSC Livestock Extension Officer Answer Key 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/upsssc-leo-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://upsssc.gov.in/viewpdf.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my0rgpz9_9b37e593",
+      "detectedAt": "2026-12-23T23:25:39.333Z",
+      "incomingTitle": "UP Balrampur ECCE Educator Online Form 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/up-balrampur-ecce-educator-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "combined-title-similarity:0.67/0.83"
+      ],
+      "similarityScore": 0.75,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my0rgpza_4fedb5ce",
+      "detectedAt": "2026-12-23T23:25:39.334Z",
+      "incomingTitle": "UP Saharanpur ECCE Educator Online Form 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/up-saharanpur-ecce-educator-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "combined-title-similarity:0.67/0.83"
+      ],
+      "similarityScore": 0.75,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my0ri4zm_069d7b9a",
+      "detectedAt": "2026-12-23T23:26:45.442Z",
+      "incomingTitle": "RRB Section Controller CBAT Exam Date 2026 – Out",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/rrb-section-controller-03-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/results/rrb-section-controller-cen-03-2026-result-scorecard.html",
+      "matchSignals": [
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my0rkwgp_80ef085f",
+      "detectedAt": "2026-12-23T23:28:54.361Z",
+      "incomingTitle": "RRB Station Master Admit Card 2027: Tentative CBT Exam Date Announced for 1265 Vacancies, Check Exam City Intimation Slip, Admit Card Release Date, Exam Pattern & Download Link",
+      "incomingSourceId": "biharhelp-wp-api",
+      "incomingSourceUrl": "https://biharhelp.in/rrb-station-master-admit-card-2027/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/jobs/railway-rrb-station-master-2026.html",
+      "matchSignals": [
+        "core-exam-similarity:0.76"
+      ],
+      "similarityScore": 0.756,
+      "resolution": "MERGED_UPDATE"
     }
   ]
 }
