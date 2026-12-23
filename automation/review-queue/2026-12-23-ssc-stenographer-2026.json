@@ -1,8 +1,8 @@
 {
-  "detectedAt": "2026-12-23T14:14:52.318Z",
+  "detectedAt": "2026-12-23T17:03:47.937Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/ssc-stenographer-2026/",
-    "officialUrlHint": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list1_23122026.pdf",
+    "officialUrlHint": null,
     "title": "SSC Stenographer Result 2026 – Out",
     "slug": "ssc-stenographer-2026",
     "publishedDate": "2026-12-23",
@@ -12,182 +12,13 @@
     "wpCategories": [
       6
     ],
-    "extractedFacts": {
-      "importantDates": [
-        [
-          "Online Apply Start Date",
-          "24 April 2026"
-        ],
-        [
-          "Online Apply Last Date",
-          "15 May 2026"
-        ],
-        [
-          "Last Date For Fee Payment",
-          "16 May 2026"
-        ],
-        [
-          "Correction Date",
-          "20 – 21 May 2026"
-        ],
-        [
-          "Exam Date",
-          "09 – 15 September 2026"
-        ],
-        [
-          "Exam City Details",
-          "31 August 2026"
-        ],
-        [
-          "Admit Card",
-          "06 September 2026"
-        ],
-        [
-          "Answer Key",
-          "23 September 2026"
-        ],
-        [
-          "Result Date",
-          "23 December 2026 Available Now"
-        ]
-      ],
-      "applicationFee": [
-        [
-          "For General/ OBC/ EWS",
-          "₹ 100/-"
-        ],
-        [
-          "For SC/ ST/ Female",
-          "₹ 0/-"
-        ],
-        [
-          "For PH Candidates",
-          "₹ 0/-"
-        ],
-        [
-          "Payment Mode",
-          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
-        ]
-      ],
-      "ageLimit": [
-        [
-          "Minimum Age",
-          "18 Years"
-        ],
-        [
-          "Maximum Age",
-          "27 Years. (Grade-D)"
-        ],
-        [
-          "Maximum Age",
-          "30 Years (Grade-C)"
-        ],
-        [
-          "Age Relaxation",
-          "As per official recruitment rules"
-        ]
-      ],
-      "ageAsOn": "01 August 2026",
-      "totalVacancies": "1275 Posts",
-      "vacancyDetails": [
-        [
-          "Stenographer Grade C , D",
-          "1170"
-        ],
-        [
-          "Stenographer Grade C",
-          "Candidates must have passed the 10+2 (Intermediate) examination from a recognized board in India and should possess transcription skills, with a transcription time of 40 minutes for English and 55 minutes for Hindi."
-        ],
-        [
-          "Stenographer Grade D",
-          "Candidates must have passed the 10+2 (Intermediate) examination from a recognized board in India and should possess transcription skills, with a transcription time of 50 minutes for English and 65 minutes for Hindi."
-        ]
-      ],
-      "eligibility": [
-        "Stenographer Grade C: Candidates must have passed the 10+2 (Intermediate) examination from a recognized board in India and should possess transcription skills, with a transcription time of 40 minutes for English and 55 minutes for Hindi.",
-        "Stenographer Grade D: Candidates must have passed the 10+2 (Intermediate) examination from a recognized board in India and should possess transcription skills, with a transcription time of 50 minutes for English and 65 minutes for Hindi."
-      ],
-      "selectionProcess": [
-        "CBT Descriptive Skill Test"
-      ],
-      "officialLinks": {
-        "applyUrl": null,
-        "notificationPdfUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list1_23122026.pdf",
-        "admitCardUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_31082026.pdf",
-        "resultUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list2_23122026.pdf",
-        "answerKeyUrl": "https://ssc.gov.in/login",
-        "officialWebsiteUrl": "https://ssc.gov.in/",
-        "allCandidates": [
-          {
-            "label": "Download Result",
-            "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list1_23122026.pdf",
-            "isPdf": true
-          },
-          {
-            "label": "Download Result",
-            "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list2_23122026.pdf",
-            "isPdf": true
-          },
-          {
-            "label": "Download Result",
-            "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list3_23122026.pdf",
-            "isPdf": true
-          },
-          {
-            "label": "Check Cutoff Notice",
-            "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_steno_2026_23122026.pdf",
-            "isPdf": true
-          },
-          {
-            "label": "Download Answer Key",
-            "url": "https://ssc.gov.in/login",
-            "isPdf": false
-          },
-          {
-            "label": "Download Answer Key Notice",
-            "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Approved_WriteUp_23092026.pdf",
-            "isPdf": true
-          },
-          {
-            "label": "Check Revised Exam Date Notice",
-            "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Steno_2026_Dates_31082026.pdf",
-            "isPdf": true
-          },
-          {
-            "label": "Check Exam City Notice",
-            "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_31082026.pdf",
-            "isPdf": true
-          },
-          {
-            "label": "Check Exam Date Notice",
-            "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_12082026.pdf",
-            "isPdf": true
-          },
-          {
-            "label": "Check Tentative Vacancy Details",
-            "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/tentative_vacancy_04062026.pdf",
-            "isPdf": true
-          },
-          {
-            "label": "Download Official Notification",
-            "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_steno_2026.pdf",
-            "isPdf": true
-          },
-          {
-            "label": "SSC Official Website",
-            "url": "https://ssc.gov.in/",
-            "isPdf": false
-          }
-        ]
-      },
-      "advtNo": null
-    },
+    "extractedFacts": null,
     "sourceId": "sarkariresult-wp-api",
     "sourceName": "SarkariResult.com.cm Public WP Discovery API",
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-23T14:14:52.318Z",
+    "detectedAt": "2026-12-23T17:03:47.937Z",
     "examYear": "2026",
     "lifecycleStage": "RESULT_DECLARED",
     "isComingSoon": false,
@@ -234,7 +65,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-23T14:17:20.388Z",
+    "verifiedAt": "2026-12-23T17:05:02.698Z",
     "reasons": [
       "Official portal unreachable (This operation was aborted)",
       "Result claim from secondary source lacks verified official result URL or official PDF"

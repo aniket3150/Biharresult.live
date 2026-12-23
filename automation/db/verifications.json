@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T14:21:03.538Z",
+  "updatedAt": "2026-12-23T17:05:02.735Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -3201,6 +3201,88 @@
       "conflicts": [],
       "reasons": [
         "Official portal unreachable (fetch failed)"
+      ]
+    },
+    {
+      "verificationId": "ver_my0ducdv_f1c3f8b5",
+      "verifiedAt": "2026-12-23T17:04:20.275Z",
+      "candidateTitle": "Bihar BSEB DElEd 2027 Online Form – Date Extend",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/bseb-deled-2027/",
+      "officialUrl": null,
+      "authorityKey": "BSEB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official URL domain not on allowlist: https://deledregistration.cbrt.co.in/register"
+      ]
+    },
+    {
+      "verificationId": "ver_my0dv94a_077096d1",
+      "verifiedAt": "2026-12-23T17:05:02.698Z",
+      "candidateTitle": "SSC Stenographer Result 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/ssc-stenographer-2026/",
+      "officialUrl": null,
+      "authorityKey": "SSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ]
+    },
+    {
+      "verificationId": "ver_my0dv94p_c2907dbe",
+      "verifiedAt": "2026-12-23T17:05:02.713Z",
+      "candidateTitle": "UP Ballia ECCE Educator Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-ballia-ecce-educator-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my0dv94y_5dac7433",
+      "verifiedAt": "2026-12-23T17:05:02.722Z",
+      "candidateTitle": "NABARD Assistant Manager Grade-A Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/nabard-assistant-manager-2027/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my0dv95b_b1c5f361",
+      "verifiedAt": "2026-12-23T17:05:02.735Z",
+      "candidateTitle": "IIM CAT 2026 Result – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/iim-cat-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
       ]
     }
   ]

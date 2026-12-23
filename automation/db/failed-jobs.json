@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T14:14:48.193Z",
+  "updatedAt": "2026-12-23T17:03:42.962Z",
   "items": [
     {
       "jobId": "job_mxis9dyd_47e055e5",
@@ -407,12 +407,12 @@
         "url": "https://ssc.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 4,
+      "attempts": 5,
       "maxAttempts": 5,
-      "status": "PENDING",
+      "status": "EXHAUSTED",
       "createdAt": "2026-12-23T01:57:59.761Z",
-      "lastAttemptAt": "2026-12-23T14:11:53.164Z",
-      "nextRetryAt": "2026-12-23T14:51:53.164Z"
+      "lastAttemptAt": "2026-12-23T17:03:06.376Z",
+      "nextRetryAt": null
     },
     {
       "jobId": "job_mxzviabr_0751ae46",
@@ -424,12 +424,12 @@
         "url": "https://bssc.bihar.gov.in/NoticeBoard.htm"
       },
       "error": "fetch failed",
-      "attempts": 2,
+      "attempts": 3,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-23T08:31:04.647Z",
-      "lastAttemptAt": "2026-12-23T14:10:41.062Z",
-      "nextRetryAt": "2026-12-23T14:20:41.063Z"
+      "lastAttemptAt": "2026-12-23T17:01:46.740Z",
+      "nextRetryAt": "2026-12-23T17:21:46.740Z"
     },
     {
       "jobId": "job_mxzviq86_186ccac1",
@@ -441,12 +441,12 @@
         "url": "https://biharboardonline.bihar.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 2,
+      "attempts": 3,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-23T08:31:25.254Z",
-      "lastAttemptAt": "2026-12-23T14:11:09.159Z",
-      "nextRetryAt": "2026-12-23T14:21:09.159Z"
+      "lastAttemptAt": "2026-12-23T17:02:24.876Z",
+      "nextRetryAt": "2026-12-23T17:22:24.876Z"
     },
     {
       "jobId": "job_mxzvkk4n_7660a02c",
@@ -458,12 +458,12 @@
         "url": "https://www.rrbcdg.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 2,
+      "attempts": 3,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-23T08:32:50.663Z",
-      "lastAttemptAt": "2026-12-23T14:12:31.812Z",
-      "nextRetryAt": "2026-12-23T14:22:31.812Z"
+      "lastAttemptAt": "2026-12-23T17:03:42.962Z",
+      "nextRetryAt": "2026-12-23T17:23:42.962Z"
     }
   ]
 }
