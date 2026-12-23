@@ -1,0 +1,81 @@
+{
+  "detectedAt": "2026-12-23T14:15:03.497Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/rrb-group-d-recruitment-2027/",
+    "officialUrlHint": null,
+    "title": "RRB Group D Recruitment 2027: Approves 35,600 Level-1 Vacancies, Check Post & Zone-Wise Vacancy Details, Notification Date, Eligibility, Age Limit, Selection Process & Salary",
+    "slug": "rrb-group-d-recruitment-2027",
+    "publishedDate": "2026-12-20",
+    "modifiedDate": "2026-12-20",
+    "excerpt": "RRB Group D Recruitment 2027: अगर आप भी सरकारी नौकरीयों की तैयारी कर रहे हैं और भारतीय रेलवे में Group D के पदों पर नौकरी पाना चाहते हैं, तो आपके लिए एक बहुत अच्छी खबर आ गई है। आपको बता दें कि Railway Board (रेलवे मंत्रालय) ने 18 दिसंबर 2026 को Level-1 categories के तहत [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-23T14:15:03.497Z",
+    "examYear": "2027",
+    "lifecycleStage": "NOTIFICATION_RELEASED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs,Central Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/rrb-group-d-recruitment-2027/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "RRB",
+      "name": "Railway Recruitment Boards / Cells (RRB / RRC)",
+      "state": "All India",
+      "url": "https://www.rrbcdg.gov.in/",
+      "keywords": [
+        "rrb",
+        "rrc",
+        "railway",
+        "ntpc",
+        "alp",
+        "rpf",
+        "group d",
+        "paramedical",
+        "station master",
+        "railway apprentice",
+        "technician",
+        "cen"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-23T14:20:36.777Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)"
+  ]
+}

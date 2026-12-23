@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T08:34:59.222Z",
+  "updatedAt": "2026-12-23T14:18:50.067Z",
   "items": [
     {
       "recordId": "dup_mxisccgz_ce1a2095",
@@ -3367,6 +3367,311 @@
         "exact-slug:upsc-cds-i-2027"
       ],
       "similarityScore": 1,
+      "resolution": "MERGED_UPDATE"
+    },
+    {
+      "recordId": "dup_my07sphk_e301c92b",
+      "detectedAt": "2026-12-23T14:15:06.248Z",
+      "incomingTitle": "Important Notice (Updated) regarding Advt No-20/2025 (Dentist) (Letter No. 3885,3887)",
+      "incomingSourceId": "btsc-notices",
+      "incomingSourceUrl": "https://btsc.bihar.gov.in/node/1245",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "advt-no:20/2025"
+      ],
+      "similarityScore": 0.95,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my07sphm_909800de",
+      "detectedAt": "2026-12-23T14:15:06.250Z",
+      "incomingTitle": "online Counselling Portal of DCECE[PMM]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc4oAjPo6RjLXOzIXlOYKjmacB5MxI6Qc8v3OUE2cfIDZ",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my07spho_e6ad28de",
+      "detectedAt": "2026-12-23T14:15:06.252Z",
+      "incomingTitle": "online Counselling Portal of BCECE[PCM/PCB/PCMB]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc5wulgtLg9pWGm9omP884uPShiS0dtQRvyXb/8/Nx4DK",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my07sphq_b81fec6d",
+      "detectedAt": "2026-12-23T14:15:06.254Z",
+      "incomingTitle": "online Counselling Portal of BCECE[CBA/MBA/MCA/PCA]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdcxyUH/pwQgFfmwZZGPHvTo7ncObmEq4fTE92BPm3sEfF",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my07sphr_c9dc9f74",
+      "detectedAt": "2026-12-23T14:15:06.255Z",
+      "incomingTitle": "online Counselling Portal of ITICAT-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/bihar/applicant/root/home.aspx?enc=89xw0ctRCXfaXHy3CACizBv3STpzp0gmriwwA/xEJOmSIpKXQbSm7LyRPbvqtm5DBPGZoDwrNAaetcdFgBivKg==",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my07sphv_f886659d",
+      "detectedAt": "2026-12-23T14:15:06.259Z",
+      "incomingTitle": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
+      "incomingSourceId": "ibps-official",
+      "incomingSourceUrl": "https://ibpsreg.ibps.in/rcflvapdec26/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "core-exam-similarity:0.73"
+      ],
+      "similarityScore": 0.725,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my07spi1_dbc2cf5c",
+      "detectedAt": "2026-12-23T14:15:06.265Z",
+      "incomingTitle": "UP Balrampur ECCE Educator Online Form 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/up-balrampur-ecce-educator-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://sewayojan.up.nic.in/iep/login.aspx",
+        "combined-title-similarity:0.67/0.83"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my07spi3_b1bcd2ff",
+      "detectedAt": "2026-12-23T14:15:06.267Z",
+      "incomingTitle": "UP Saharanpur ECCE Educator Online Form 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/up-saharanpur-ecce-educator-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://sewayojan.up.nic.in/iep/login.aspx",
+        "combined-title-similarity:0.67/0.83"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my07spib_16695d3a",
+      "detectedAt": "2026-12-23T14:15:06.275Z",
+      "incomingTitle": "CRPF Paramedical Staff Recruitment 2027: Notification Out for 502 Group B & C Vacancies, Apply Online, Check Eligibility, Physical Standards & Selection Process",
+      "incomingSourceId": "biharhelp-wp-api",
+      "incomingSourceUrl": "https://biharhelp.in/crpf-paramedical-staff-recruitment-2027/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "combined-title-similarity:0.61/0.83"
+      ],
+      "similarityScore": 0.724,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my07st3s_be4ff06d",
+      "detectedAt": "2026-12-23T14:15:10.936Z",
+      "incomingTitle": "online Counselling Portal of DCECE[PM]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc1sjrjFrL0cu3InLn6qCXCuLcNFeQJcZJxvqVjBrkjcw",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/admission/online-counselling-portal-of-dcece-pm-2026.html",
+      "matchSignals": [
+        "exact-slug:online-counselling-portal-of-dcece-pm-2026"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my07st3y_5c8b7dfd",
+      "detectedAt": "2026-12-23T14:15:10.942Z",
+      "incomingTitle": "Willingness for ITICAT-2026 Mop-up Round Offline Counselling",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://bceceboard.bihar.gov.in/Willingness/ITICAT_OPTION/ITICAT_option",
+      "matchedExamId": "exam_mxjt8px8_4caecbdd",
+      "matchedPostUrl": "posts/admission/willingness-for-iticat-2026-mop-up-round-offline-counselling.html",
+      "matchSignals": [
+        "exact-slug:willingness-for-iticat-2026-mop-up-round-offline-counselling",
+        "combined-title-similarity:0.67/0.71"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my07st4i_ed79bfd7",
+      "detectedAt": "2026-12-23T14:15:10.962Z",
+      "incomingTitle": "Online Exam Call Letter for Direct Recruitment of Server Administrator, Assistant & Programming Assistant on Regular Basis",
+      "incomingSourceId": "ibps-official",
+      "incomingSourceUrl": "https://www.ibps.in/index.php/careers/",
+      "matchedExamId": "exam_mxysy4l5_dccef48e",
+      "matchedPostUrl": "posts/admit-card/online-exam-call-letter-for-direct-recruitment-of-server-administrator-assistant.html",
+      "matchSignals": [
+        "exact-slug:online-exam-call-letter-for-direct-recruitment-of-server-administrator-assistant",
+        "official-url:https://www.ibps.in/index.php/careers",
+        "combined-title-similarity:0.67/1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my07st4o_e5373797",
+      "detectedAt": "2026-12-23T14:15:10.968Z",
+      "incomingTitle": "RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26",
+      "incomingSourceId": "ibps-official",
+      "incomingSourceUrl": "https://ibpsreg.ibps.in/rcflocedec26/",
+      "matchedExamId": "exam_mxzr0ztv_e49995c0",
+      "matchedPostUrl": "posts/jobs/rcf-recruitment-of-operator-chemical-trainee-registration-from-23-dec-26.html",
+      "matchSignals": [
+        "exact-slug:rcf-recruitment-of-operator-chemical-trainee-registration-from-23-dec-26",
+        "official-url:https://ibpsreg.ibps.in/rcflocedec26",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my07st4v_537b7421",
+      "detectedAt": "2026-12-23T14:15:10.975Z",
+      "incomingTitle": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
+      "incomingSourceId": "ibps-official",
+      "incomingSourceUrl": "https://ibpsreg.ibps.in/nabrdamdec26/",
+      "matchedExamId": "exam_mxzr10ew_4f98e98c",
+      "matchedPostUrl": "posts/jobs/nabard-recruitment-to-the-post-of-assistant-manager-registration-from-23-dec-26.html",
+      "matchSignals": [
+        "exact-slug:nabard-recruitment-to-the-post-of-assistant-manager-registration-from-23-dec-26",
+        "core-exam-similarity:0.91"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my07st52_5aae06e3",
+      "detectedAt": "2026-12-23T14:15:10.982Z",
+      "incomingTitle": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
+      "incomingSourceId": "ibps-official",
+      "incomingSourceUrl": "https://ibpsreg.ibps.in/ippblmay26/",
+      "matchedExamId": "exam_mxzr1150_d7fe74b1",
+      "matchedPostUrl": "posts/jobs/ippbl-recruitment-of-junior-associate-no-scale-and-assistant-manager-scale-i-reg.html",
+      "matchSignals": [
+        "exact-slug:ippbl-recruitment-of-junior-associate-no-scale-and-assistant-manager-scale-i-reg",
+        "core-exam-similarity:0.88"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my07st59_bdb88b14",
+      "detectedAt": "2026-12-23T14:15:10.989Z",
+      "incomingTitle": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
+      "incomingSourceId": "ibps-official",
+      "incomingSourceUrl": "https://ibpsreg.ibps.in/bomgeooct26/",
+      "matchedExamId": "exam_mxzr13o0_fa1bef17",
+      "matchedPostUrl": "posts/jobs/bom-recruitment-of-generalist-officers-in-scale-ii-registration-from-16-dec-26.html",
+      "matchSignals": [
+        "exact-slug:bom-recruitment-of-generalist-officers-in-scale-ii-registration-from-16-dec-26",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my07suty_618ceeb3",
+      "detectedAt": "2026-12-23T14:15:13.174Z",
+      "incomingTitle": "RRB Section Controller CBAT Exam Date 2026 – Out",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/rrb-section-controller-03-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/results/rrb-section-controller-cen-03-2026-result-scorecard.html",
+      "matchSignals": [
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my07vnie_cdb5b060",
+      "detectedAt": "2026-12-23T14:17:23.654Z",
+      "incomingTitle": "CISF ASI Paramedical Staff Admit Card 2026 – Out",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/cisf-asi-paramedical-staff-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/admit-card/cisf-asi-paramedical-staff-2026.html",
+      "matchSignals": [
+        "exact-slug:cisf-asi-paramedical-staff-2026",
+        "core-exam-similarity:0.86"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my07vniq_cc930dfe",
+      "detectedAt": "2026-12-23T14:17:23.666Z",
+      "incomingTitle": "IBPS Clerk (CSA) 16th Mains Admit Card 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/ibps-clerk-16th-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/results/ibps-clerk-16th-2026.html",
+      "matchSignals": [
+        "exact-slug:ibps-clerk-16th-2026"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my07xgz5_7b418e8d",
+      "detectedAt": "2026-12-23T14:18:48.497Z",
+      "incomingTitle": "UP Police Constable Online Form 2026 (2954 Posts)",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "matchedExamId": "exam_mxzr1r1w_a2757a9c",
+      "matchedPostUrl": "posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
+      "matchSignals": [
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my07xi6r_f1d8c7a7",
+      "detectedAt": "2026-12-23T14:18:50.067Z",
+      "incomingTitle": "RRB Station Master Admit Card 2027: Tentative CBT Exam Date Announced for 1265 Vacancies, Check Exam City Intimation Slip, Admit Card Release Date, Exam Pattern & Download Link",
+      "incomingSourceId": "biharhelp-wp-api",
+      "incomingSourceUrl": "https://biharhelp.in/rrb-station-master-admit-card-2027/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/jobs/railway-rrb-station-master-2026.html",
+      "matchSignals": [
+        "core-exam-similarity:0.76"
+      ],
+      "similarityScore": 0.756,
       "resolution": "MERGED_UPDATE"
     }
   ]

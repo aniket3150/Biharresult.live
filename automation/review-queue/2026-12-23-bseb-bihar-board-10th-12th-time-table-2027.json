@@ -1,0 +1,81 @@
+{
+  "detectedAt": "2026-12-23T14:15:03.497Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/bseb-bihar-board-10th-12th-time-table-2027/",
+    "officialUrlHint": null,
+    "title": "BSEB Bihar Board 10th & 12th Time Table 2027 Released: Download Matric & Intermediate Date Sheet PDF, Subject-Wise Exam Dates, Practical Exam Schedule, Shift Timings and Important Guidelines",
+    "slug": "bseb-bihar-board-10th-12th-time-table-2027",
+    "publishedDate": "2026-12-20",
+    "modifiedDate": "2026-12-20",
+    "excerpt": "BSEB Bihar Board 10th & 12th Time Table 2027: अगर आप भी बिहार बोर्ड के 10वीं या 12वीं कक्षा के छात्र हैं और 2027 बोर्ड परीक्षा की Date-Sheet का इंतजार कर रहे हैं, तो आपके लिए एक बहुत अच्छी खबर आ गई है। आपको बता दें कि बिहार विद्यालय परीक्षा समिति (BSEB) ने 2027 के [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-23T14:15:03.497Z",
+    "examYear": "2027",
+    "lifecycleStage": "EXAM_DATE_ANNOUNCED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs,Bihar,Exam Date",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/bseb-bihar-board-10th-12th-time-table-2027/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "BSEB",
+      "name": "Bihar School Examination Board (BSEB)",
+      "state": "Bihar",
+      "url": "https://biharboardonline.bihar.gov.in/",
+      "keywords": [
+        "bseb",
+        "bihar board",
+        "sakshamta",
+        "sav bihar",
+        "simultala",
+        "bihar deled",
+        "deled",
+        "bihar stet",
+        "stet",
+        "ofss",
+        "bihar matric",
+        "bihar inter"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-23T14:19:54.366Z",
+    "reasons": [
+      "Official portal unreachable (fetch failed)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (fetch failed)"
+  ]
+}

@@ -1,8 +1,8 @@
 {
-  "detectedAt": "2026-12-23T08:32:53.979Z",
+  "detectedAt": "2026-12-23T14:14:52.318Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/nabard-assistant-manager-2027/",
-    "officialUrlHint": null,
+    "officialUrlHint": "https://www.nabard.org/auth/writereaddata/CareerNotices/2144954755Final%20Advertisement%20Grade%20A%20-%202026.pdf?csrt=2040544073243033902",
     "title": "NABARD Assistant Manager Grade-A Online Form 2026",
     "slug": "nabard-assistant-manager-2027",
     "publishedDate": "2026-12-23",
@@ -13,13 +13,122 @@
       5,
       7
     ],
-    "extractedFacts": null,
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "23 December 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "11 January 2027"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "11 January 2027"
+        ],
+        [
+          "Exam Date",
+          "Notify Later"
+        ],
+        [
+          "Admit Card",
+          "Before Exam"
+        ],
+        [
+          "Result Date",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General / OBC / EWS",
+          "Rs. 850/-"
+        ],
+        [
+          "For SC / ST/ PH",
+          "Rs. 150/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "21 Years"
+        ],
+        [
+          "Maximum Age",
+          "30 Years"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "01 December 2026",
+      "totalVacancies": "158 Posts",
+      "vacancyDetails": [
+        [
+          "Assistant Manager: Grade-A (RDBS)",
+          "150 Post",
+          "Candidates must have a Bachelor’s Degree in any stream from a recognized university with a minimum of 60% marks. For complete information and specific eligibility conditions, candidates should refer to the official notification."
+        ],
+        [
+          "Assistant Manager: Grade-A (Rajbhasha)",
+          "04 Post"
+        ],
+        [
+          "Assistant Manager: Grade-A (Protocol & Security Services)",
+          "04 Post"
+        ]
+      ],
+      "eligibility": [
+        "Assistant Manager: Grade-A (RDBS): Candidates must have a Bachelor’s Degree in any stream from a recognized university with a minimum of 60% marks. For complete information and specific eligibility conditions, candidates should refer to the official notification."
+      ],
+      "selectionProcess": [
+        "Pre Exam Mains Exam Personal Interview"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://ibpsreg.ibps.in/nabrdamdec26/",
+        "notificationPdfUrl": "https://www.nabard.org/auth/writereaddata/CareerNotices/2144954755Final%20Advertisement%20Grade%20A%20-%202026.pdf?csrt=2040544073243033902",
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://www.nabard.org/careers-notices1.aspx?cid=693&id=26",
+        "allCandidates": [
+          {
+            "label": "Apply Online",
+            "url": "https://ibpsreg.ibps.in/nabrdamdec26/",
+            "isPdf": false
+          },
+          {
+            "label": "Check Official Notification",
+            "url": "https://www.nabard.org/auth/writereaddata/CareerNotices/2144954755Final%20Advertisement%20Grade%20A%20-%202026.pdf?csrt=2040544073243033902",
+            "isPdf": true
+          },
+          {
+            "label": "Check Syllabus & Exam Pattern",
+            "url": "https://www.nabard.org/auth/writereaddata/CareerNotices/1994612817Syllabus%20for%20Assistant%20Manager%20(Protocol%20&%20Security)%20-%20Grade%20A%20-%202026%20-%20Online%20Examination.pdf?csrt=2040544073243033902",
+            "isPdf": true
+          },
+          {
+            "label": "NABARD Official Website",
+            "url": "https://www.nabard.org/careers-notices1.aspx?cid=693&id=26",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
     "sourceId": "sarkariresult-wp-api",
     "sourceName": "SarkariResult.com.cm Public WP Discovery API",
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-23T08:32:53.979Z",
+    "detectedAt": "2026-12-23T14:14:52.318Z",
     "examYear": "2026",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -44,21 +153,23 @@
     "isComingSoon": false,
     "verificationStatus": "UNVERIFIED",
     "sourcePriority": 4,
-    "httpStatus": 0,
-    "officialPortalReachable": false,
+    "httpStatus": 200,
+    "officialPortalReachable": true,
     "authority": null,
-    "officialUrl": null,
-    "verifiedLinks": {},
+    "officialUrl": "https://ibpsreg.ibps.in/nabrdamdec26/",
+    "verifiedLinks": {
+      "applyUrl": "https://ibpsreg.ibps.in/nabrdamdec26/"
+    },
     "conflicts": [],
-    "verifiedAt": "2026-12-23T08:34:58.791Z",
+    "verifiedAt": "2026-12-23T14:17:23.647Z",
     "reasons": [
-      "No official Indian examination authority matched"
+      "Discovered via secondary source without recognized authority directory match (routed for human review)"
     ]
   },
   "classification": "NEW",
   "existingPostUrl": null,
   "decision": "NEEDS_REVIEW",
   "reasons": [
-    "No official Indian examination authority matched"
+    "Discovered via secondary source without recognized authority directory match (routed for human review)"
   ]
 }

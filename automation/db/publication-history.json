@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T06:26:14.712Z",
+  "updatedAt": "2026-12-23T14:15:10.839Z",
   "items": [
     {
       "pubId": "pub_mxiscpmn_9621650e",
@@ -385,6 +385,28 @@
       "examId": "exam_mxzr1r1w_a2757a9c",
       "previousStage": "NOTIFICATION_RELEASED",
       "newStage": "APPLICATION_STARTED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_my07sr7d_a32df06b",
+      "timestamp": "2026-12-23T14:15:08.473Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/corrigendum-dated-23-12-2026-in-connection-with-crp-csa-xvi.html",
+      "postId": 293,
+      "examId": "exam_my07sr78_8926a9bf",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_my07st13_5f0ef20f",
+      "timestamp": "2026-12-23T14:15:10.839Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/updated-vacancies-as-on-23-12-2026-for-common-recruitment-process-for-crp-csa-xv.html",
+      "postId": 294,
+      "examId": "exam_my07st0z_a3459430",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
       "provider": "deterministic-template"
     }
   ]

@@ -1,0 +1,167 @@
+{
+  "detectedAt": "2026-12-23T14:14:52.318Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/up-ballia-ecce-educator-2026/",
+    "officialUrlHint": "https://sewayojan.up.nic.in/IEP/login.aspx?jobidvar=sYbxaTcrKMvegv3sF9iFDg==",
+    "title": "UP Ballia ECCE Educator Online Form 2026",
+    "slug": "up-ballia-ecce-educator-2026",
+    "publishedDate": "2026-12-23",
+    "modifiedDate": "2026-12-23",
+    "excerpt": "UP Ballia ECCE Educator Online Form 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      174,
+      7
+    ],
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "15 December 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "31 December 2026"
+        ]
+      ],
+      "applicationFee": [],
+      "ageLimit": [
+        [
+          "For Minimum Age",
+          "21 years"
+        ],
+        [
+          "For Maximum Age",
+          "40 years"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": null,
+      "totalVacancies": "180 Posts",
+      "vacancyDetails": [],
+      "eligibility": [],
+      "selectionProcess": [
+        "As Per UP Rojgar Sangam (Sewayojan) Portal."
+      ],
+      "officialLinks": {
+        "applyUrl": "https://sewayojan.up.nic.in/IEP/login.aspx?jobidvar=sYbxaTcrKMvegv3sF9iFDg==",
+        "notificationPdfUrl": null,
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://sewayojan.up.nic.in/",
+        "allCandidates": [
+          {
+            "label": "Apply Online",
+            "url": "https://sewayojan.up.nic.in/IEP/login.aspx?jobidvar=sYbxaTcrKMvegv3sF9iFDg==",
+            "isPdf": false
+          },
+          {
+            "label": "Sewayojan Official Website",
+            "url": "https://sewayojan.up.nic.in/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-23T14:14:52.318Z",
+    "examYear": "2026",
+    "lifecycleStage": "APPLICATION_STARTED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/up-ballia-ecce-educator-2026/",
+        "sourcePriority": 4
+      },
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/up-balrampur-ecce-educator-2026/",
+        "sourcePriority": 4
+      },
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/up-saharanpur-ecce-educator-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": [
+      {
+        "field": "totalVacancies",
+        "primarySource": "sarkariresult-wp-api",
+        "primaryValue": "180 Posts",
+        "conflictingSource": "sarkariresult-wp-api",
+        "conflictingValue": "120 Posts",
+        "resolution": "Prioritized higher-priority/official source"
+      },
+      {
+        "field": "totalVacancies",
+        "primarySource": "sarkariresult-wp-api",
+        "primaryValue": "180 Posts",
+        "conflictingSource": "sarkariresult-wp-api",
+        "conflictingValue": "120 Posts",
+        "resolution": "Prioritized higher-priority/official source"
+      }
+    ]
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "CONFLICT_REVIEW",
+    "sourcePriority": 4,
+    "httpStatus": 200,
+    "officialPortalReachable": true,
+    "authority": null,
+    "officialUrl": "https://sewayojan.up.nic.in/IEP/login.aspx?jobidvar=sYbxaTcrKMvegv3sF9iFDg==",
+    "verifiedLinks": {
+      "applyUrl": "https://sewayojan.up.nic.in/IEP/login.aspx?jobidvar=sYbxaTcrKMvegv3sF9iFDg==",
+      "officialWebsiteUrl": "https://sewayojan.up.nic.in/"
+    },
+    "conflicts": [
+      {
+        "field": "totalVacancies",
+        "primarySource": "sarkariresult-wp-api",
+        "primaryValue": "180 Posts",
+        "conflictingSource": "sarkariresult-wp-api",
+        "conflictingValue": "120 Posts",
+        "resolution": "Prioritized higher-priority/official source"
+      },
+      {
+        "field": "totalVacancies",
+        "primarySource": "sarkariresult-wp-api",
+        "primaryValue": "180 Posts",
+        "conflictingSource": "sarkariresult-wp-api",
+        "conflictingValue": "120 Posts",
+        "resolution": "Prioritized higher-priority/official source"
+      }
+    ],
+    "verifiedAt": "2026-12-23T14:17:22.302Z",
+    "reasons": [
+      "Discovered via secondary source without recognized authority directory match (routed for human review)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Discovered via secondary source without recognized authority directory match (routed for human review)"
+  ]
+}

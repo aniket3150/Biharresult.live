@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T06:26:14.708Z",
+  "updatedAt": "2026-12-23T14:15:10.835Z",
   "items": {
     "exam_mxiscpmm_8e3771fc": {
       "authorityKey": "NTA",
@@ -1098,6 +1098,80 @@
       "firstDetectedAt": "2026-12-23T06:26:14.708Z",
       "lastCheckedAt": "2026-12-23T06:26:14.708Z",
       "lastUpdatedAt": "2026-12-23T06:26:14.708Z"
+    },
+    "exam_my07sr78_8926a9bf": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
+      "normalizedKey": "ibps::connection::crp::csa::dated::in::xvi::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Latest Jobs,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Updated / Corrigendum (Notification Released)",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/corrigendum-dated-23-12-2026-in-connection-with-crp-csa-xvi.html",
+      "postId": 293,
+      "slug": "corrigendum-dated-23-12-2026-in-connection-with-crp-csa-xvi",
+      "officialUrls": [
+        "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+        "https://www.ibps.in/"
+      ],
+      "firstDetectedAt": "2026-12-23T14:12:35.055Z",
+      "officialReleaseAt": "2026-12-23",
+      "lastSourceUrl": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+      "stageNote": "Published verified official post",
+      "examId": "exam_my07sr78_8926a9bf",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Updated / Corrigendum (Notification Released)",
+          "timestamp": "2026-12-23T14:15:08.468Z",
+          "sourceUrl": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-23T14:15:08.468Z",
+      "lastUpdatedAt": "2026-12-23T14:15:08.468Z"
+    },
+    "exam_my07st0z_a3459430": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "Updated Vacancies as on 23.12.2026 for Common Recruitment",
+      "normalizedKey": "ibps::as::common::on::updated::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Latest Jobs,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Notification Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/updated-vacancies-as-on-23-12-2026-for-common-recruitment-process-for-crp-csa-xv.html",
+      "postId": 294,
+      "slug": "updated-vacancies-as-on-23-12-2026-for-common-recruitment-process-for-crp-csa-xv",
+      "officialUrls": [
+        "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+        "https://www.ibps.in/"
+      ],
+      "firstDetectedAt": "2026-12-23T14:12:35.055Z",
+      "officialReleaseAt": "2026-12-23",
+      "lastSourceUrl": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+      "stageNote": "Published verified official post",
+      "examId": "exam_my07st0z_a3459430",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Notification Released",
+          "timestamp": "2026-12-23T14:15:10.835Z",
+          "sourceUrl": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-23T14:15:10.835Z",
+      "lastUpdatedAt": "2026-12-23T14:15:10.835Z"
     }
   }
 }

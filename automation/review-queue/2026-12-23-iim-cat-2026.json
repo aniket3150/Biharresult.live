@@ -1,0 +1,65 @@
+{
+  "detectedAt": "2026-12-23T14:14:52.318Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/iim-cat-2026/",
+    "officialUrlHint": null,
+    "title": "IIM CAT 2026 Result – Out",
+    "slug": "iim-cat-2026",
+    "publishedDate": "2026-12-23",
+    "modifiedDate": "2026-12-23",
+    "excerpt": "IIM CAT 2026 Result – Out — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      6
+    ],
+    "extractedFacts": null,
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-23T14:14:52.318Z",
+    "examYear": "2026",
+    "lifecycleStage": "RESULT_DECLARED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "results",
+    "category": "Result",
+    "breadcrumbName": "Latest Result",
+    "breadcrumbUrl": "latest-result.html",
+    "categoryString": "Result",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/iim-cat-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": null,
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-23T14:17:23.660Z",
+    "reasons": [
+      "No official Indian examination authority matched",
+      "Result claim from secondary source lacks verified official result URL or official PDF"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "No official Indian examination authority matched",
+    "Result claim from secondary source lacks verified official result URL or official PDF"
+  ]
+}

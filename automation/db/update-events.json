@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T08:34:59.301Z",
+  "updatedAt": "2026-12-23T14:21:03.539Z",
   "items": [
     {
       "eventId": "evt_mxiscexb_26d390af",
@@ -5775,6 +5775,611 @@
             "sourceId": "sarkariresult-wp-api",
             "sourceName": "SarkariResult.com.cm Public WP Discovery API",
             "sourceUrl": "https://sarkariresult.com.cm/upsc-cds-i-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my07sr7c_e711eb42",
+      "firstDetectedAt": "2026-12-23T14:12:35.055Z",
+      "lastCheckedAt": "2026-12-23T14:15:08.471Z",
+      "officialReleaseAt": "2026-12-23",
+      "examId": "exam_my07sr78_8926a9bf",
+      "postUrl": "posts/jobs/corrigendum-dated-23-12-2026-in-connection-with-crp-csa-xvi.html",
+      "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+      "officialUrl": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+      "previousStatus": null,
+      "newStatus": "Updated / Corrigendum (Notification Released)",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "notificationPdfUrl": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+          "officialWebsiteUrl": "https://www.ibps.in/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_my07st12_8414e788",
+      "firstDetectedAt": "2026-12-23T14:12:35.055Z",
+      "lastCheckedAt": "2026-12-23T14:15:10.838Z",
+      "officialReleaseAt": "2026-12-23",
+      "examId": "exam_my07st0z_a3459430",
+      "postUrl": "posts/jobs/updated-vacancies-as-on-23-12-2026-for-common-recruitment-process-for-crp-csa-xv.html",
+      "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment",
+      "sourceId": "ibps-official",
+      "sourceUrl": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+      "officialUrl": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+      "previousStatus": null,
+      "newStatus": "Notification Released",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "CREATED",
+      "changes": [
+        "Created new post"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "notificationPdfUrl": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+          "officialWebsiteUrl": "https://www.ibps.in/"
+        },
+        "sourcePriority": 1
+      }
+    },
+    {
+      "eventId": "evt_my07sutr_8ea5b27b",
+      "firstDetectedAt": "2026-12-23T14:14:37.971Z",
+      "lastCheckedAt": "2026-12-23T14:15:13.167Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order).",
+      "sourceId": "uppsc-official",
+      "sourceUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal returned HTTP 404"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "uppsc-official",
+            "sourceName": "UPPSC Official Portal",
+            "sourceUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+            "sourcePriority": 1
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my07vkzq_cc24dd63",
+      "firstDetectedAt": "2026-12-23T14:14:52.318Z",
+      "lastCheckedAt": "2026-12-23T14:17:20.390Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "SSC Stenographer Result 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/ssc-stenographer-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/ssc-stenographer-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my07vmgw_257a25ff",
+      "firstDetectedAt": "2026-12-23T14:14:52.318Z",
+      "lastCheckedAt": "2026-12-23T14:17:22.304Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UP Ballia ECCE Educator Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-ballia-ecce-educator-2026/",
+      "officialUrl": "https://sewayojan.up.nic.in/IEP/login.aspx?jobidvar=sYbxaTcrKMvegv3sF9iFDg==",
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "CONFLICT_REVIEW",
+      "action": "CONFLICT_FLAGGED",
+      "changes": [
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/up-ballia-ecce-educator-2026/",
+            "sourcePriority": 4
+          },
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/up-balrampur-ecce-educator-2026/",
+            "sourcePriority": 4
+          },
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/up-saharanpur-ecce-educator-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": [
+          {
+            "field": "totalVacancies",
+            "primarySource": "sarkariresult-wp-api",
+            "primaryValue": "180 Posts",
+            "conflictingSource": "sarkariresult-wp-api",
+            "conflictingValue": "120 Posts",
+            "resolution": "Prioritized higher-priority/official source"
+          },
+          {
+            "field": "totalVacancies",
+            "primarySource": "sarkariresult-wp-api",
+            "primaryValue": "180 Posts",
+            "conflictingSource": "sarkariresult-wp-api",
+            "conflictingValue": "120 Posts",
+            "resolution": "Prioritized higher-priority/official source"
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "evt_my07vni8_2f147e91",
+      "firstDetectedAt": "2026-12-23T14:14:52.318Z",
+      "lastCheckedAt": "2026-12-23T14:17:23.648Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "NABARD Assistant Manager Grade-A Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/nabard-assistant-manager-2027/",
+      "officialUrl": "https://ibpsreg.ibps.in/nabrdamdec26/",
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/nabard-assistant-manager-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my07vnil_e5fd47d3",
+      "firstDetectedAt": "2026-12-23T14:14:52.318Z",
+      "lastCheckedAt": "2026-12-23T14:17:23.661Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "IIM CAT 2026 Result – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/iim-cat-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/iim-cat-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my07wk8w_2d22e8c8",
+      "firstDetectedAt": "2026-12-23T14:14:52.318Z",
+      "lastCheckedAt": "2026-12-23T14:18:06.080Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Railway RRB Group D Online Form 2027 (35,600 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rrb-group-d-2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/rrb-group-d-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my07xgyw_74ea526a",
+      "firstDetectedAt": "2026-12-23T14:14:52.318Z",
+      "lastCheckedAt": "2026-12-23T14:18:48.488Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "CRPF Paramedical Staff Online Form 2027",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
+            "sourcePriority": 4
+          },
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/crpf-paramedical-staff-recruitment-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my07xi5h_02da8221",
+      "firstDetectedAt": "2026-12-23T14:15:03.497Z",
+      "lastCheckedAt": "2026-12-23T14:18:50.021Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "CUET PG Admission 2027: Online Registration Started, Check Eligibility, Application Fee, Exam Date, Exam Pattern, Last Date & Apply Online",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/cuet-pg-admission-2027/",
+      "officialUrl": "https://nta.ac.in/",
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "EXAM_DATE_ANNOUNCED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/cuet-pg-admission-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my07xi5r_7282fc88",
+      "firstDetectedAt": "2026-12-23T14:15:03.497Z",
+      "lastCheckedAt": "2026-12-23T14:18:50.031Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Bihar Jila Level Recruitment 2026: Apply for Vikas Mitra & Shakti Sadan Vacancies, District Wise Details, Eligibility, Salary, Age Limit & Application Form",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/bihar-jila-level-recruitment-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/bihar-jila-level-recruitment-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my07xi62_260fddb7",
+      "firstDetectedAt": "2026-12-23T14:15:03.497Z",
+      "lastCheckedAt": "2026-12-23T14:18:50.042Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Air Force School Bani Camp Recruitment 2026: Apply for Headmaster, TGT, PRT, NTT and Helper Posts, Check Eligibility, Age Limit, Salary, Selection Process, Last Date & Application Form",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/air-force-school-bani-camp-recruitment-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/air-force-school-bani-camp-recruitment-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my07xi6a_1df4fc44",
+      "firstDetectedAt": "2026-12-23T14:15:03.497Z",
+      "lastCheckedAt": "2026-12-23T14:18:50.050Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "IOCL Apprentice Recruitment 2026-27: Apply For 75 Vacancies at Haldia Refinery, Check Eligibility, Stipend, Selection Process, Last Date & Notification PDF",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/iocl-apprentice-recruitment-2026-27/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/iocl-apprentice-recruitment-2026-27/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my07xi6l_3830ac51",
+      "firstDetectedAt": "2026-12-23T14:15:03.497Z",
+      "lastCheckedAt": "2026-12-23T14:18:50.061Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Maha Metro Pune Recruitment 2026: Apply for 41 Manager and Section Engineer Vacancies, Check Eligibility, Experience, Age Limit, Salary, Selection Process & Application Form",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/maha-metro-pune-recruitment-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/maha-metro-pune-recruitment-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my07yewo_86721c13",
+      "firstDetectedAt": "2026-12-23T14:15:03.497Z",
+      "lastCheckedAt": "2026-12-23T14:19:32.472Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "RRB Station Master Admit Card 2027: Tentative CBT Exam Date Announced for 1265 Vacancies, Check Exam City Intimation Slip, Admit Card Release Date, Exam Pattern & Download Link",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/rrb-station-master-admit-card-2027/",
+      "officialUrl": null,
+      "previousStatus": "Upcoming • CBT 1st Week Feb 2027",
+      "newStatus": null,
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "ADMIT_CARD_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/rrb-station-master-admit-card-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my07yvsv_b224d3c8",
+      "firstDetectedAt": "2026-12-23T14:15:03.497Z",
+      "lastCheckedAt": "2026-12-23T14:19:54.367Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "BSEB Bihar Board 10th & 12th Time Table 2027 Released: Download Matric & Intermediate Date Sheet PDF, Subject-Wise Exam Dates, Practical Exam Schedule, Shift Timings and Important Guidelines",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/bseb-bihar-board-10th-12th-time-table-2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "EXAM_DATE_ANNOUNCED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/bseb-bihar-board-10th-12th-time-table-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my07zsiy_3ef302de",
+      "firstDetectedAt": "2026-12-23T14:15:03.497Z",
+      "lastCheckedAt": "2026-12-23T14:20:36.778Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "RRB Group D Recruitment 2027: Approves 35,600 Level-1 Vacancies, Check Post & Zone-Wise Vacancy Details, Notification Date, Eligibility, Age Limit, Selection Process & Salary",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/rrb-group-d-recruitment-2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/rrb-group-d-recruitment-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my080d6b_3030e59f",
+      "firstDetectedAt": "2026-12-23T14:15:03.497Z",
+      "lastCheckedAt": "2026-12-23T14:21:03.539Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Bihar Board NSP Cut Off List 2026 (Merit List Out, NSP Apply Open): Download Inter (12th) Pass BSEB NSP CSS Merit List PDF & Check Expected Cut Off",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/bihar-board-nsp-cut-off-list-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "CUTOFF_MARKS",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/bihar-board-nsp-cut-off-list-2026/",
             "sourcePriority": 4
           }
         ],

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T06:22:25.617Z",
+  "updatedAt": "2026-12-23T14:12:42.005Z",
   "items": {
     "https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/important-notice-272026-exploration-excavation-officer-art-culture-dept_bpsc-20261207-k1n7fl.pdf": {
       "docId": "doc_mxis93zx_73e57fc6",
@@ -431,6 +431,60 @@
           "lastModified": "Tue, 13 Oct 2026 10:25:23 GMT",
           "contentLength": 139441,
           "sha256": "d0df992ba29fb9f94b1c98065d658c8bb898c1355ee244976743c36c96a0ae60"
+        }
+      ]
+    },
+    "https://www.ibps.in/wp-content/uploads/corrigendum-crp-csa_xvi_23.12.2026.pdf": {
+      "docId": "doc_my07pjf6_004e407d",
+      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+      "normalizedUrl": "https://www.ibps.in/wp-content/uploads/corrigendum-crp-csa_xvi_23.12.2026.pdf",
+      "examId": null,
+      "sourceId": "ibps-official",
+      "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
+      "contentType": "application/pdf",
+      "etag": "\"6b2bc70a-39550\"",
+      "lastModified": "Wed, 23 Dec 2026 13:05:14 GMT",
+      "contentLength": 234832,
+      "sha256": "a69692a3b8b6f13f7b62dd613c4bd57531c9c7303aa1900206ab53f3a92d742d",
+      "firstSeenAt": "2026-12-23T14:12:38.418Z",
+      "lastCheckedAt": "2026-12-23T14:12:38.418Z",
+      "lastChangedAt": "2026-12-23T14:12:38.418Z",
+      "versionCount": 1,
+      "versions": [
+        {
+          "version": 1,
+          "seenAt": "2026-12-23T14:12:38.418Z",
+          "etag": "\"6b2bc70a-39550\"",
+          "lastModified": "Wed, 23 Dec 2026 13:05:14 GMT",
+          "contentLength": 234832,
+          "sha256": "a69692a3b8b6f13f7b62dd613c4bd57531c9c7303aa1900206ab53f3a92d742d"
+        }
+      ]
+    },
+    "https://www.ibps.in/wp-content/uploads/annexure_corrigendum_23.12.2026.pdf": {
+      "docId": "doc_my07pm6t_e80490e9",
+      "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+      "normalizedUrl": "https://www.ibps.in/wp-content/uploads/annexure_corrigendum_23.12.2026.pdf",
+      "examId": null,
+      "sourceId": "ibps-official",
+      "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+      "contentType": "application/pdf",
+      "etag": "\"6b2bc706-152b45\"",
+      "lastModified": "Wed, 23 Dec 2026 13:05:10 GMT",
+      "contentLength": 1387333,
+      "sha256": "b07e05cb20c191bba160ebdfe29fb6d6135748aee969340594b64a6ae47c95b7",
+      "firstSeenAt": "2026-12-23T14:12:42.005Z",
+      "lastCheckedAt": "2026-12-23T14:12:42.005Z",
+      "lastChangedAt": "2026-12-23T14:12:42.005Z",
+      "versionCount": 1,
+      "versions": [
+        {
+          "version": 1,
+          "seenAt": "2026-12-23T14:12:42.005Z",
+          "etag": "\"6b2bc706-152b45\"",
+          "lastModified": "Wed, 23 Dec 2026 13:05:10 GMT",
+          "contentLength": 1387333,
+          "sha256": "b07e05cb20c191bba160ebdfe29fb6d6135748aee969340594b64a6ae47c95b7"
         }
       ]
     }
