@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T06:26:14.702Z",
+  "updatedAt": "2026-12-23T08:34:59.300Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -2771,6 +2771,134 @@
       "httpStatus": 200,
       "conflicts": [],
       "reasons": []
+    },
+    {
+      "verificationId": "ver_mxzvlg4y_9f830c47",
+      "verifiedAt": "2026-12-23T08:33:32.146Z",
+      "candidateTitle": "CRPF Paramedical Staff Online Form 2027",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (fetch failed)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxzvmcvf_efe858c3",
+      "verifiedAt": "2026-12-23T08:34:14.571Z",
+      "candidateTitle": "UP Police SI Confidential ASI Clerk, Accounts Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-police-si-confidential-asi-clerk-asi-accounts-dec-2026/",
+      "officialUrl": null,
+      "authorityKey": "UPPBPB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxzvn9lg_71839710",
+      "verifiedAt": "2026-12-23T08:34:56.980Z",
+      "candidateTitle": "RRC ER Apprentice Online Form 2026 (3304 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rrc-er-apprentice-2026/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_mxzvnaee_7b82cdb0",
+      "verifiedAt": "2026-12-23T08:34:58.022Z",
+      "candidateTitle": "BPSC District Arts & Culture Officer Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/bpsc-district-arts-culture-officer-2026/",
+      "officialUrl": "https://bpsc.bihar.gov.in/",
+      "authorityKey": "BPSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ]
+    },
+    {
+      "verificationId": "ver_mxzvnazi_0eabf641",
+      "verifiedAt": "2026-12-23T08:34:58.782Z",
+      "candidateTitle": "BPSC Exploration & Excavation Officer/Assistant Director Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/bpsc-exploration-excavation-officer-assistant-director-2026/",
+      "officialUrl": "https://bpsc.bihar.gov.in/",
+      "authorityKey": "BPSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ]
+    },
+    {
+      "verificationId": "ver_mxzvnazr_a09d9e38",
+      "verifiedAt": "2026-12-23T08:34:58.791Z",
+      "candidateTitle": "NABARD Assistant Manager Grade-A Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/nabard-assistant-manager-2027/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_mxzvnbbk_b2e30432",
+      "verifiedAt": "2026-12-23T08:34:59.216Z",
+      "candidateTitle": "UPSC NDA / NA-I Online Form 2027 – Date Extend",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsc-nda-na-i-2027/",
+      "officialUrl": null,
+      "authorityKey": "UPSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 403,
+      "conflicts": [],
+      "reasons": [
+        "Official portal returned HTTP 403"
+      ]
+    },
+    {
+      "verificationId": "ver_mxzvnbdw_8477a68a",
+      "verifiedAt": "2026-12-23T08:34:59.300Z",
+      "candidateTitle": "UPSC CDS-I Online Form 2027 – Date Extend",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsc-cds-i-2027/",
+      "officialUrl": null,
+      "authorityKey": "UPSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 403,
+      "conflicts": [],
+      "reasons": [
+        "Official portal returned HTTP 403"
+      ]
     }
   ]
 }

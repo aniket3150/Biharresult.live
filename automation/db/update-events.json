@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T06:26:14.710Z",
+  "updatedAt": "2026-12-23T08:34:59.301Z",
   "items": [
     {
       "eventId": "evt_mxiscexb_26d390af",
@@ -5523,6 +5523,262 @@
           "officialWebsiteUrl": "https://uppbpb.gov.in/Home/Index"
         },
         "sourcePriority": 4
+      }
+    },
+    {
+      "eventId": "evt_mxzvlg4z_2aaca2fd",
+      "firstDetectedAt": "2026-12-23T08:32:53.979Z",
+      "lastCheckedAt": "2026-12-23T08:33:32.147Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "CRPF Paramedical Staff Online Form 2027",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxzvmcvg_65b02085",
+      "firstDetectedAt": "2026-12-23T08:32:53.979Z",
+      "lastCheckedAt": "2026-12-23T08:34:14.572Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UP Police SI Confidential ASI Clerk, Accounts Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-police-si-confidential-asi-clerk-asi-accounts-dec-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/up-police-si-confidential-asi-clerk-asi-accounts-dec-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxzvn9lh_129fb5ca",
+      "firstDetectedAt": "2026-12-23T08:32:53.979Z",
+      "lastCheckedAt": "2026-12-23T08:34:56.981Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "RRC ER Apprentice Online Form 2026 (3304 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rrc-er-apprentice-2026/",
+      "officialUrl": null,
+      "previousStatus": "Apply LIVE Today (22 Dec–21 Jan)",
+      "newStatus": null,
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/rrc-er-apprentice-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxzvnaef_b258416c",
+      "firstDetectedAt": "2026-12-23T08:32:53.979Z",
+      "lastCheckedAt": "2026-12-23T08:34:58.023Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "BPSC District Arts & Culture Officer Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/bpsc-district-arts-culture-officer-2026/",
+      "officialUrl": "https://bpsc.bihar.gov.in/",
+      "previousStatus": "Apply 23 Dec–22 Jan",
+      "newStatus": null,
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/bpsc-district-arts-culture-officer-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxzvnazi_0768000e",
+      "firstDetectedAt": "2026-12-23T08:32:53.979Z",
+      "lastCheckedAt": "2026-12-23T08:34:58.782Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "BPSC Exploration & Excavation Officer/Assistant Director Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/bpsc-exploration-excavation-officer-assistant-director-2026/",
+      "officialUrl": "https://bpsc.bihar.gov.in/",
+      "previousStatus": "Apply 23 Dec–22 Jan",
+      "newStatus": null,
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/bpsc-exploration-excavation-officer-assistant-director-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxzvnazs_798f6da6",
+      "firstDetectedAt": "2026-12-23T08:32:53.979Z",
+      "lastCheckedAt": "2026-12-23T08:34:58.792Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "NABARD Assistant Manager Grade-A Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/nabard-assistant-manager-2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/nabard-assistant-manager-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxzvnbbl_abedc928",
+      "firstDetectedAt": "2026-12-23T08:32:53.979Z",
+      "lastCheckedAt": "2026-12-23T08:34:59.217Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UPSC NDA / NA-I Online Form 2027 – Date Extend",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsc-nda-na-i-2027/",
+      "officialUrl": null,
+      "previousStatus": "⚠️ LAST DATE TODAY (22 Dec 6 PM)",
+      "newStatus": null,
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal returned HTTP 403"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/upsc-nda-na-i-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_mxzvnbdx_c6902696",
+      "firstDetectedAt": "2026-12-23T08:32:53.979Z",
+      "lastCheckedAt": "2026-12-23T08:34:59.301Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UPSC CDS-I Online Form 2027 – Date Extend",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsc-cds-i-2027/",
+      "officialUrl": null,
+      "previousStatus": "⚠️ LAST DATE TODAY (22 Dec 6 PM)",
+      "newStatus": null,
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal returned HTTP 403"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/upsc-cds-i-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
       }
     }
   ]
