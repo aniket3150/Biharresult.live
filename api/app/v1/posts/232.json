@@ -15,12 +15,12 @@
     "Police",
     "State Exams"
   ],
-  "status": "Apply Live (11 Dec)",
+  "status": "Applications Open",
   "lifecycleStatus": "ACTIVE",
-  "badge": "2,954 Posts • Apply Live",
+  "badge": "Apply Online",
   "priority": true,
   "publishedDate": "2026-12-10",
-  "updatedDate": "2026-12-11",
+  "updatedDate": "2026-12-23",
   "organization": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
   "shortName": "UP Police",
   "state": "Uttar Pradesh",
@@ -48,10 +48,19 @@
   "quickActions": {
     "applyUrl": "https://uppbpb.gov.in/",
     "applyLabel": "Apply Online / OTR Portal (Starts 11 Dec)",
-    "officialUrl": "https://uppbpb.gov.in/",
-    "officialLabel": "Apply Online / OTR Portal (Starts 11 Dec)"
+    "notificationUrl": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+    "notificationLabel": "Download Official Notification PDF",
+    "officialUrl": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+    "officialLabel": "Download Official Notification PDF"
   },
   "links": [
+    {
+      "label": "Download Official Notification PDF",
+      "action": "Click Here",
+      "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+      "type": "notification",
+      "host": "uppbpb.gov.in"
+    },
     {
       "label": "Apply Online / OTR Portal (Starts 11 Dec)",
       "action": "Click Here",
@@ -94,6 +103,18 @@
   ],
   "blocks": [
     {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "Application Started (2026-12-23):",
+          "bold": true
+        },
+        {
+          "text": " Official Source Verified (https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf): Current stage is Application Started. Always confirm final deadlines, eligibility rules, and instructions directly on the official UPPBPB portal."
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "runs": [
         {
@@ -108,7 +129,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-10"
+          "text": " 2026-12-23"
         }
       ]
     },
@@ -227,6 +248,27 @@
     {
       "type": "table",
       "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download Official Notification PDF"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf"
+              },
+              {
+                "text": " Official PDF"
+              }
+            ]
+          }
+        ],
         [
           {
             "runs": [
@@ -773,5 +815,5 @@
       ]
     }
   ],
-  "contentHash": "c059d63bf7a27757"
+  "contentHash": "4925f5dbe790ae32"
 }
