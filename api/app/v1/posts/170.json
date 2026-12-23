@@ -14,9 +14,9 @@
     "UPSC"
   ],
   "status": "⚠️ LAST DATE TODAY (22 Dec 6 PM)",
-  "lifecycleStatus": "CLOSING_SOON",
+  "lifecycleStatus": "CLOSED",
   "badge": "Last Date Today (22 Dec)",
-  "priority": true,
+  "priority": false,
   "publishedDate": "2026-12-02",
   "updatedDate": "2026-12-22",
   "applicationDeadline": "2026-12-22",
@@ -933,5 +933,5 @@
       ]
     }
   ],
-  "contentHash": "de607a84a4db230f"
+  "contentHash": "f1932da96b8019da"
 }
