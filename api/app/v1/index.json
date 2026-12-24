@@ -1,8 +1,73 @@
 {
   "schemaVersion": 2,
   "siteUrl": "https://biharresult.live",
-  "postCount": 180,
+  "postCount": 182,
   "posts": [
+    {
+      "id": "303",
+      "slug": "kvs-class-1-2027",
+      "title": "KVS Class 1 Online Form 2027",
+      "summary": "KVS Class 1 Online Form 2027 — Verified KVS (All India) Application Started update with dates, eligibility and official links on BiharResult.Live.",
+      "primaryCategory": "admissions",
+      "categories": [
+        "admissions"
+      ],
+      "status": "Applications Open",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "Apply Online",
+      "priority": true,
+      "publishedDate": "2026-12-24",
+      "updatedDate": "2026-12-24",
+      "applicationDeadline": "2027-01-23",
+      "organization": "Kendriya Vidyalaya Sangathan / NVS",
+      "shortName": "KVS",
+      "state": "All India",
+      "sector": "Central Govt",
+      "qualification": "Check Official Notice",
+      "canonicalUrl": "https://biharresult.live/posts/admission/kvs-class-1-2027.html",
+      "relativeUrl": "posts/admission/kvs-class-1-2027.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admission-1200x675.png",
+      "keywords": [
+        "KVS Class 1 Online Form 2027",
+        "KVS 2027",
+        "Admission",
+        "All India Govt Exams",
+        "Application Started"
+      ],
+      "contentHash": "4312cfb47c03a918"
+    },
+    {
+      "id": "302",
+      "slug": "rcf-recruitment-for-the-post-of-officer-finance-e1-grade-registration-from-24-de",
+      "title": "RCF Recruitment for the post of Officer (Finance) E1 Grade",
+      "summary": "RCF Recruitment for the post of Officer (Finance) E1 Grade — Verified IBPS (All India) Notification Released update with dates, eligibility.",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Notification Released",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "Notification Released",
+      "priority": true,
+      "publishedDate": "2026-12-24",
+      "updatedDate": "2026-12-24",
+      "organization": "Institute of Banking Personnel Selection (IBPS)",
+      "shortName": "IBPS",
+      "state": "All India",
+      "sector": "Banking",
+      "qualification": "Check Official Notice",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/rcf-recruitment-for-the-post-of-officer-finance-e1-grade-registration-from-24-de.html",
+      "relativeUrl": "posts/jobs/rcf-recruitment-for-the-post-of-officer-finance-e1-grade-registration-from-24-de.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
+      "keywords": [
+        "RCF Recruitment for the post of Officer (Finance) E1 Grade",
+        "IBPS 2026",
+        "Latest Jobs",
+        "All India Govt Exams",
+        "Notification Released"
+      ],
+      "contentHash": "d9adb22b337a90c7"
+    },
     {
       "id": "301",
       "slug": "supreme-court-assistant-2026",
@@ -268,9 +333,9 @@
       "categories": [
         "latest-jobs"
       ],
-      "status": "Corrigendum Notice OUT (23 Dec)",
+      "status": "Revised / Notification Released",
       "lifecycleStatus": "ACTIVE",
-      "badge": "Corrigendum (23 Dec)",
+      "badge": "Revised Notice",
       "priority": true,
       "publishedDate": "2026-12-23",
       "updatedDate": "2026-12-24",
@@ -289,7 +354,7 @@
         "All India Govt Exams",
         "Notification Released"
       ],
-      "contentHash": "d908479842f76f36"
+      "contentHash": "5af3cf2b9333dab4"
     },
     {
       "id": "290",

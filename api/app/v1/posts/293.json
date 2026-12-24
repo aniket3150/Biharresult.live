@@ -14,9 +14,9 @@
     "IBPS",
     "Central Jobs"
   ],
-  "status": "Corrigendum Notice OUT (23 Dec)",
+  "status": "Revised / Notification Released",
   "lifecycleStatus": "ACTIVE",
-  "badge": "Corrigendum (23 Dec)",
+  "badge": "Revised Notice",
   "priority": true,
   "publishedDate": "2026-12-23",
   "updatedDate": "2026-12-24",
@@ -77,6 +77,18 @@
   ],
   "blocks": [
     {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "Official Corrigendum / Revised Update (2026-12-24):",
+          "bold": true
+        },
+        {
+          "text": " Official Corrigendum / Revised Update: Verified updated official notice at https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf. Previous historical timeline is preserved below for reference."
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "runs": [
         {
@@ -91,7 +103,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-23"
+          "text": " 2026-12-24"
         }
       ]
     },
@@ -318,7 +330,7 @@
           {
             "runs": [
               {
-                "text": "2026-12-23"
+                "text": "2026-12-24"
               }
             ]
           }
@@ -362,7 +374,7 @@
           {
             "runs": [
               {
-                "text": "2026-12-23"
+                "text": "2026-12-24"
               }
             ]
           }
@@ -557,6 +569,22 @@
       "items": [
         [
           {
+            "text": "2026-12-24 — Notification Released:",
+            "bold": true
+          },
+          {
+            "text": " Official corrigendum / revised information verified (Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI). Earlier history preserved. ("
+          },
+          {
+            "text": "Official Source",
+            "href": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf"
+          },
+          {
+            "text": ")"
+          }
+        ],
+        [
+          {
             "text": "2026-12-23 — Notification Released:",
             "bold": true
           },
@@ -626,5 +654,5 @@
       ]
     }
   ],
-  "contentHash": "d908479842f76f36"
+  "contentHash": "5af3cf2b9333dab4"
 }
