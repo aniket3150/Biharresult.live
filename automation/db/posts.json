@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T23:21:57.986Z",
+  "updatedAt": "2026-12-24T04:55:24.979Z",
   "items": {
     "posts/university/brabu-result-admit-card-umis-portal-2026.html": {
       "id": 240,
@@ -29,7 +29,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/university/magadh-university-result-admit-card-2026.html": {
       "id": 239,
@@ -57,18 +57,18 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/university/vksu-ara-admit-card-exam-form-result-2026.html": {
       "id": 238,
       "url": "posts/university/vksu-ara-admit-card-exam-form-result-2026.html",
       "slug": "vksu-ara-admit-card-exam-form-result-2026",
-      "title": "VKSU Ara UG Sem 7 Admit Card OUT — Exam 21–24 Dec",
+      "title": "VKSU Ara UG Sem 7 Admit Card — Final Exam Day Today 24 Dec",
       "category": "University,Bihar",
-      "status": "Exam Starts Today (21–24 Dec)",
-      "badge": "🔴 Exam Today (21–24 Dec)",
+      "status": "Exam Final Day (21–24 Dec)",
+      "badge": "Final Day Today",
       "date": "2026-12-10",
-      "lastUpdated": "2026-12-21",
+      "lastUpdated": "2026-12-24",
       "organization": "Veer Kunwar Singh University (VKSU), Ara",
       "shortName": "VKSU Ara",
       "state": "Bihar",
@@ -86,7 +86,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/university/purnea-university-exam-admit-card-result-2026.html": {
       "id": 237,
@@ -114,7 +114,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/university/munger-university-exam-form-result-2026.html": {
       "id": 236,
@@ -142,7 +142,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/university/bnmu-madhepura-exam-form-admit-card-2026.html": {
       "id": 235,
@@ -171,7 +171,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/university/tmbu-bhagalpur-merit-list-result-2026.html": {
       "id": 234,
@@ -199,7 +199,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/btsc-bihar-staff-nurse-dresser-result-notices-2026.html": {
       "id": 233,
@@ -227,7 +227,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/up-police-constable-recruitment-2026-2954-posts.html": {
       "id": 232,
@@ -255,18 +255,18 @@
       "isComingSoon": false,
       "updateCount": 1,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bpsc-exploration-excavation-officer-recruitment-2026.html": {
       "id": 231,
       "url": "posts/jobs/bpsc-exploration-excavation-officer-recruitment-2026.html",
       "slug": "bpsc-exploration-excavation-officer-recruitment-2026",
-      "title": "BPSC Exploration & Excavation Officer — Apply 23 Dec–22 Jan",
+      "title": "BPSC Exploration & Excavation Officer — Apply LIVE (23 Dec–22 Jan)",
       "category": "Jobs,Latest Jobs,BPSC,State Exams",
-      "status": "Apply 23 Dec–22 Jan",
-      "badge": "Advt. 27/2026 • ₹100 Fee",
+      "status": "Apply LIVE (23 Dec–22 Jan • Bihar)",
+      "badge": "Bihar • Apply LIVE",
       "date": "2026-12-10",
-      "lastUpdated": "2026-12-10",
+      "lastUpdated": "2026-12-24",
       "organization": "Bihar Public Service Commission (BPSC)",
       "shortName": "BPSC",
       "state": "Bihar",
@@ -283,7 +283,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/esic-imo-grade-2-recruitment-2026-871-posts.html": {
       "id": 230,
@@ -311,7 +311,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/upsc-ies-iss-final-result-2026.html": {
       "id": 229,
@@ -339,18 +339,18 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/bbose-class-10-december-2026-exam-timetable.html": {
       "id": 228,
       "url": "posts/admit-card/bbose-class-10-december-2026-exam-timetable.html",
       "slug": "bbose-class-10-december-2026-exam-timetable",
-      "title": "BBOSE Class 10 Admit Card 2026 — Exam 15–23 Dec",
+      "title": "BBOSE Class 10 Exam Concluded (23 Dec) — Result Soon",
       "category": "Bihar Board,BSEB,Admit Card,Bihar",
-      "status": "Exam Ongoing (15–23 Dec)",
-      "badge": "Exam Ongoing (15–23 Dec)",
+      "status": "Exam Concluded (23 Dec) • Result Soon",
+      "badge": "Exam Held (23 Dec)",
       "date": "2026-12-14",
-      "lastUpdated": "2026-12-16",
+      "lastUpdated": "2026-12-24",
       "organization": "Bihar Board of Open Schooling and Examination (BBOSE)",
       "shortName": "BBOSE",
       "state": "Bihar",
@@ -367,18 +367,18 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/upsc-epfo-apfc-2026-exam-schedule-admit-card.html": {
       "id": 227,
       "url": "posts/admit-card/upsc-epfo-apfc-2026-exam-schedule-admit-card.html",
       "slug": "upsc-epfo-apfc-2026-exam-schedule-admit-card",
-      "title": "UPSC EPFO APFC / EO-AO Exam Held (20 Dec) — Result Soon",
+      "title": "UPSC EPFO APFC Exam Held — Provisional Answer Key OUT",
       "category": "Admit Card,UPSC,Central Exams",
-      "status": "Exam Concluded (20 Dec) • Result Soon",
-      "badge": "Exam Held (20 Dec)",
+      "status": "Answer Key OUT (23 Dec) • Objection 27 Dec",
+      "badge": "Answer Key OUT",
       "date": "2026-12-14",
-      "lastUpdated": "2026-12-21",
+      "lastUpdated": "2026-12-24",
       "organization": "Union Public Service Commission (UPSC)",
       "shortName": "UPSC EPFO",
       "state": "All India",
@@ -395,7 +395,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/ssc-chsl-tier-1-admit-card-2026.html": {
       "id": 226,
@@ -423,7 +423,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/ibps-rrb-clerk-office-assistant-admit-card-2026.html": {
       "id": 225,
@@ -451,7 +451,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/bssc-sports-trainer-exam-postponed-notice-2026.html": {
       "id": 224,
@@ -478,18 +478,18 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bpsc-district-arts-culture-officer-recruitment-2026.html": {
       "id": 223,
       "url": "posts/jobs/bpsc-district-arts-culture-officer-recruitment-2026.html",
       "slug": "bpsc-district-arts-culture-officer-recruitment-2026",
-      "title": "BPSC District Arts & Culture Officer — Apply 23 Dec–22 Jan",
+      "title": "BPSC District Arts & Culture Officer — Apply LIVE (23 Dec–22 Jan)",
       "category": "Latest Jobs,BPSC,Bihar Jobs",
-      "status": "Apply 23 Dec–22 Jan",
-      "badge": "Level-6 • Fee ₹100",
+      "status": "Apply LIVE (23 Dec–22 Jan • Bihar)",
+      "badge": "Bihar • Apply LIVE",
       "date": "2026-12-09",
-      "lastUpdated": "2026-12-09",
+      "lastUpdated": "2026-12-24",
       "organization": "Bihar Public Service Commission (BPSC)",
       "shortName": "BPSC",
       "state": "Bihar",
@@ -506,7 +506,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/ibps-so-xvi-2026.html": {
       "id": 222,
@@ -563,18 +563,18 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/indian-coast-guard-assistant-commandant-01-2028-batch.html": {
       "id": 220,
       "url": "posts/jobs/indian-coast-guard-assistant-commandant-01-2028-batch.html",
       "slug": "indian-coast-guard-assistant-commandant-01-2028-batch",
-      "title": "Indian Coast Guard AC (170 Posts) — Apply 14–27 Dec",
+      "title": "Indian Coast Guard AC (170 Posts) — Last Date 27 Dec",
       "category": "Latest Jobs,All India Jobs,Defence",
-      "status": "Apply LIVE (14–27 Dec)",
-      "badge": "Apply LIVE • 170 Posts",
+      "status": "⚠️ Last Date 27 Dec (3 Days Left)",
+      "badge": "⚠️ Last Date 27 Dec",
       "date": "2026-12-08",
-      "lastUpdated": "2026-12-16",
+      "lastUpdated": "2026-12-24",
       "organization": "Indian Coast Guard (Ministry of Defence)",
       "shortName": "ICG",
       "state": "All India",
@@ -591,7 +591,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/answer-key/rrb-paramedical-cen-05-2026-answer-key.html": {
       "id": 219,
@@ -619,18 +619,18 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/bel-probationary-engineer-admit-card-2026.html": {
       "id": 218,
       "url": "posts/admit-card/bel-probationary-engineer-admit-card-2026.html",
       "slug": "bel-probationary-engineer-admit-card-2026",
-      "title": "BEL Probationary Engineer (350 Posts) — CBT Exam Today (22 Dec)",
+      "title": "BEL Probationary Engineer (350 Posts) — Exam Held 22 Dec",
       "category": "Admit Card,PSU,BEL",
-      "status": "Exam LIVE Today (22 Dec)",
-      "badge": "CBT Exam Today",
+      "status": "Exam Concluded (22 Dec) • Result Soon",
+      "badge": "Exam Held (22 Dec)",
       "date": "2026-12-08",
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-24",
       "organization": "Bharat Electronics Limited (BEL)",
       "shortName": "BEL",
       "state": "All India",
@@ -647,7 +647,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/bhel-artisan-grade-4-admit-card-2026.html": {
       "id": 217,
@@ -675,7 +675,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/answer-key/bihar-stet-2026.html": {
       "id": 216,
@@ -731,7 +731,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/answer-key/up-super-tet-2026-answer-key-objection.html": {
       "id": 214,
@@ -759,7 +759,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/upessc-up-pgt-2026-exam-city-admit-card.html": {
       "id": 213,
@@ -789,7 +789,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/uksssc-constable-fireman-forest-guard-recruitment-2026.html": {
       "id": 212,
@@ -812,18 +812,18 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/nhpc-trainee-engineer-gate-recruitment-2026.html": {
       "id": 211,
       "url": "posts/jobs/nhpc-trainee-engineer-gate-recruitment-2026.html",
       "slug": "nhpc-trainee-engineer-gate-recruitment-2026",
-      "title": "NHPC Trainee Engineer (GATE) — Last Date 26 Dec",
+      "title": "NHPC Trainee Engineer (GATE) — Last Date 26 Dec (2 Days)",
       "category": "Latest Jobs,All India Jobs,PSU",
-      "status": "Apply Till 26 Dec",
-      "badge": "GATE • ₹16–17 LPA",
+      "status": "⚠️ Last Date 26 Dec (2 Days Left)",
+      "badge": "⚠️ Last Date 26 Dec",
       "date": "2026-12-08",
-      "lastUpdated": "2026-12-08",
+      "lastUpdated": "2026-12-24",
       "organization": "NHPC Limited (Navratna PSU)",
       "shortName": "NHPC",
       "state": "All India",
@@ -840,7 +840,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/iiit-lucknow-teaching-non-teaching-recruitment-2026.html": {
       "id": 210,
@@ -896,7 +896,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/csir-nml-technician-group-2-recruitment-2026.html": {
       "id": 208,
@@ -924,7 +924,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/ibps-so-mains-result-2026-scorecard.html": {
       "id": 207,
@@ -952,7 +952,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/nta-ugc-net-december-2026-admit-card.html": {
       "id": 206,
@@ -982,7 +982,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/answer-key/rpsc-ras-2026.html": {
       "id": 205,
@@ -1038,7 +1038,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/bssc-field-assistant-mains-admit-card-2026.html": {
       "id": 203,
@@ -1066,7 +1066,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/answer-key/bihar-stet-2026-answer-key-objection-window.html": {
       "id": 202,
@@ -1094,7 +1094,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/answer-key/bsf-constable-tradesman-answer-key-2026.html": {
       "id": 201,
@@ -1122,7 +1122,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/iocl-panipat-refinery-apprentice-recruitment-2026.html": {
       "id": 200,
@@ -1150,18 +1150,18 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/ccl-central-coalfields-apprentice-recruitment-2026.html": {
       "id": 199,
       "url": "posts/jobs/ccl-central-coalfields-apprentice-recruitment-2026.html",
       "slug": "ccl-central-coalfields-apprentice-recruitment-2026",
-      "title": "CCL Apprentice (1,181 Posts, ₹0 Fee) — Last Date Today (22 Dec)",
+      "title": "CCL Apprentice (1,181 Posts) — Closed 22 Dec, Merit Soon",
       "category": "Latest Jobs,All India Jobs,CCL",
-      "status": "⚠️ LAST DATE TODAY (22 Dec)",
-      "badge": "Last Date Today (22 Dec)",
+      "status": "Application Closed (22 Dec) • Merit Soon",
+      "badge": "Closed • Merit Soon",
       "date": "2026-12-06",
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-24",
       "organization": "Central Coalfields Limited (CCL)",
       "shortName": "CCL",
       "state": "Jharkhand",
@@ -1178,7 +1178,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admission/online-counselling-portal-of-dcece-pm-2026.html": {
       "id": 198,
@@ -1206,7 +1206,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/kvs-nvs-teaching-non-teaching-2026.html": {
       "id": 197,
@@ -1234,7 +1234,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/answer-key/rssb-rajasthan-cet-10-2-question-paper-answer-key-2026.html": {
       "id": 196,
@@ -1257,7 +1257,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/union-bank-so-result-2026-shortlist-pdf.html": {
       "id": 195,
@@ -1285,7 +1285,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/ibps-clerk-mains-2026-exam-date-pattern-admit-card.html": {
       "id": 194,
@@ -1314,7 +1314,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/upsssc-excise-constable-pet-admit-card-2026.html": {
       "id": 193,
@@ -1370,7 +1370,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/nsc-various-posts-recruitment-2026-online-form.html": {
       "id": 191,
@@ -1398,7 +1398,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/ssc-exam-calendar-2027-cgl-chsl-mts-gd-schedule.html": {
       "id": 190,
@@ -1428,7 +1428,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admission/neet-ug-2027-application-form-eligibility-syllabus-exam-pattern.html": {
       "id": 189,
@@ -1457,7 +1457,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html": {
       "id": 188,
@@ -1486,18 +1486,18 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/rbi-officers-grade-a-recruitment-2026-online-form.html": {
       "id": 187,
       "url": "posts/jobs/rbi-officers-grade-a-recruitment-2026-online-form.html",
       "slug": "rbi-officers-grade-a-recruitment-2026-online-form",
-      "title": "RBI Officers Grade 'A' (40 Posts) — Last Date 24 Dec",
+      "title": "RBI Officers Grade 'A' (40 Posts) — Last Date Today 24 Dec",
       "category": "Latest Jobs,Banking",
-      "status": "Apply Online",
-      "badge": "Last Date: 24 Dec",
+      "status": "⚠️ LAST DATE TODAY (24 Dec • 40 Posts)",
+      "badge": "⚠️ LAST DATE TODAY",
       "date": "2026-12-05",
-      "lastUpdated": "2026-12-05",
+      "lastUpdated": "2026-12-24",
       "organization": "Reserve Bank of India (RBI)",
       "shortName": "RBI",
       "state": "All India",
@@ -1515,7 +1515,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/crpf-tradesman-pioneer-pet-pst-admit-card-2026.html": {
       "id": 186,
@@ -1544,7 +1544,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/up-police-si-recruitment-2026-online-form.html": {
       "id": 185,
@@ -1573,35 +1573,35 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/cisf-asi-paramedical-staff-2026.html": {
       "id": 184,
       "url": "posts/admit-card/cisf-asi-paramedical-staff-2026.html",
       "slug": "cisf-asi-paramedical-staff-2026",
-      "title": "CISF ASI Paramedical Exam Date & Admit Card — Exam 26 Dec",
-      "category": "Admit Card,CISF",
-      "status": "CBE Exam 26 Dec • Admit Card Soon",
-      "badge": "CISF Official Update",
-      "date": "2026-12-14",
-      "lastUpdated": "2026-12-14",
+      "title": "CISF ASI Paramedical Admit Card OUT (23 Dec) — Exam 26 Dec",
+      "category": "Admit Card,CISF,Defence,Central Jobs",
+      "status": "Admit Card OUT (23 Dec) • CBE Exam 26 Dec",
+      "badge": "🔴 Admit Card OUT • 26 Dec",
+      "date": "2026-12-04",
+      "lastUpdated": "2026-12-24",
       "organization": "Central Industrial Security Force (CISF)",
       "shortName": "CISF",
       "state": "All India",
-      "officialWebsite": "https://www.cisf.gov.in/assets/pdfs/2026/08/rectt_imp_not_pmsr_hindi.pdf",
+      "officialWebsite": "https://cisfrectt.cisf.gov.in/",
       "keywords": [
-        "CISF ASI Paramedical Staff Exam Date 2026",
-        "CISF 2026",
-        "Admit Card",
-        "All India Exams"
+        "CISF ASI Paramedical Admit Card 2026",
+        "CISF Paramedical Staff CBE 26 Dec",
+        "CISF ASI Pharmacist Lab X-Ray Admit Card",
+        "cisfrectt.cisf.gov.in"
       ],
-      "description": "CISF scheduled ASI Paramedical Staff (Pharmacist, Lab & X-Ray Technician) Computer-Based Exam on 26 December 2026. Check admit card download steps at cisfrectt.cisf.gov.in.",
+      "description": "CISF ASI Paramedical Staff (Pharmacist, Lab & X-Ray Tech — 24 Posts) Admit Card OUT on 23 Dec for 26 Dec 2026 CBE at cisfrectt.cisf.gov.in.",
       "examId": null,
       "lifecycleStage": null,
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/upsc-nda-1-2027-syllabus-exam-pattern-eligibility-age-limit.html": {
       "id": 183,
@@ -1630,7 +1630,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html": {
       "id": 182,
@@ -1662,7 +1662,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/up-tet-2026-syllabus-exam-pattern-qualifying-marks.html": {
       "id": 181,
@@ -1691,7 +1691,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html": {
       "id": 180,
@@ -1720,7 +1720,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bpsc-aedo-2026-syllabus-exam-pattern-selection-process.html": {
       "id": 179,
@@ -1749,7 +1749,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admission/bihar-deled-2027-syllabus-exam-pattern-documents-guide.html": {
       "id": 178,
@@ -1778,7 +1778,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/public-notice-corrigendum-to-the-information-bulletin-of-ugc-net-december-2026-e.html": {
       "id": 177,
@@ -1830,7 +1830,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/rpsc-ras-pre-admit-card-2026.html": {
       "id": 175,
@@ -1888,7 +1888,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admission/bihar-deled-joint-entrance-exam-2027-29-online-form.html": {
       "id": 173,
@@ -1917,7 +1917,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/sarkari-yojana/up-free-tablet-smartphone-digishakti-ekyc-portal-2026.html": {
       "id": 172,
@@ -1976,18 +1976,18 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/upsc-nda-na-i-2027.html": {
       "id": 170,
       "url": "posts/jobs/upsc-nda-na-i-2027.html",
       "slug": "upsc-nda-na-i-2027",
-      "title": "UPSC NDA & NA-I 2027 (394 Posts) — Last Date Today (22 Dec)",
+      "title": "UPSC NDA & NA-I 2027 (394 Posts) — Closed, Exam 11 Apr",
       "category": "Latest Jobs,UPSC",
-      "status": "⚠️ LAST DATE TODAY (22 Dec 6 PM)",
-      "badge": "Last Date Today (22 Dec)",
+      "status": "Application Closed (22 Dec) • Exam 11 Apr",
+      "badge": "Closed • Exam Apr 2027",
       "date": "2026-12-02",
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-24",
       "organization": "Union Public Service Commission (UPSC)",
       "shortName": "UPSC",
       "state": "All India",
@@ -2004,18 +2004,18 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/upsc-cds-i-2027.html": {
       "id": 169,
       "url": "posts/jobs/upsc-cds-i-2027.html",
       "slug": "upsc-cds-i-2027",
-      "title": "UPSC CDS-I 2027 (451 Posts) — Last Date Today (22 Dec)",
+      "title": "UPSC CDS-I 2027 (451 Posts) — Closed, Exam 11 Apr",
       "category": "Latest Jobs,UPSC",
-      "status": "⚠️ LAST DATE TODAY (22 Dec 6 PM)",
-      "badge": "Last Date Today (22 Dec)",
+      "status": "Application Closed (22 Dec) • Exam 11 Apr",
+      "badge": "Closed • Exam Apr 2027",
       "date": "2026-12-02",
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-24",
       "organization": "Union Public Service Commission (UPSC)",
       "shortName": "UPSC",
       "state": "All India",
@@ -2032,7 +2032,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/nta-swayam-2026-2.html": {
       "id": 168,
@@ -2312,7 +2312,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/cci-various-post-2026.html": {
       "id": 158,
@@ -2396,7 +2396,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/results-prosecution-officer-preliminary-competitive-examination-advt-no-13-2026.html": {
       "id": "154",
@@ -2424,7 +2424,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/final-results-district-statistical-officer-assistant-director-competitive-examin.html": {
       "id": "155",
@@ -2452,7 +2452,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/uksssc-draughtsman-other-post-2026.html": {
       "id": 152,
@@ -2508,7 +2508,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/answer-key/mpesb-subedar-steno-asi-2026.html": {
       "id": 150,
@@ -2564,7 +2564,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/indian-army-agniveer-cee-2026.html": {
       "id": 148,
@@ -2592,7 +2592,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/up-special-tet-2026.html": {
       "id": 147,
@@ -2788,7 +2788,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/sarkari-yojana/pm-vishwakarma-yojana-2026-18-trades-toolkit-loan-apply.html": {
       "id": 140,
@@ -2816,7 +2816,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/sarkari-yojana/ayushman-bharat-pmjay-card-2026-5-lakh-health-cover-apply.html": {
       "id": 139,
@@ -2844,7 +2844,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/sarkari-yojana/pm-kisan-samman-nidhi-yojana-2026-ekyc-beneficiary-status.html": {
       "id": 138,
@@ -2872,7 +2872,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/sarkari-yojana/mukhyamantri-udyami-yojana-bihar-2026-10-lakh-subsidy-loan.html": {
       "id": 137,
@@ -2900,7 +2900,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/sarkari-yojana/bihar-student-credit-card-yojana-2026-online-apply-4-lakh-loan.html": {
       "id": 136,
@@ -2928,7 +2928,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/scholarships/up-scholarship-2026-27-pre-post-matric-online-form.html": {
       "id": 135,
@@ -2956,7 +2956,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/scholarships/bihar-mukhyamantri-kanya-utthan-medhasoft-scholarship-2026.html": {
       "id": 134,
@@ -2984,7 +2984,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/scholarships/bihar-post-matric-scholarship-pms-2026-27-online-apply.html": {
       "id": 133,
@@ -3012,7 +3012,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/scholarships/national-scholarship-portal-nsp-2026-27-otr-registration.html": {
       "id": 132,
@@ -3040,7 +3040,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/upsssc-leo-2026.html": {
       "id": 131,
@@ -3180,18 +3180,18 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/rrb-ntpc-graduate-level-06-2026.html": {
       "id": 126,
       "url": "posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
       "slug": "rrb-ntpc-graduate-level-06-2026",
-      "title": "RRB NTPC Graduate Admit Card 2026 OUT — Exam 23–31 Dec",
+      "title": "RRB NTPC Graduate Admit Card OUT — CBT-1 LIVE (23–31 Dec)",
       "category": "Admit Card,RRB",
-      "status": "Admit Card OUT (CBT 23–31 Dec)",
-      "badge": "🔴 Admit Card OUT (19 Dec)",
+      "status": "CBT-1 Exam LIVE (23–31 Dec)",
+      "badge": "🔴 Exam LIVE Now",
       "date": "2026-12-14",
-      "lastUpdated": "2026-12-20",
+      "lastUpdated": "2026-12-24",
       "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
       "shortName": "RRB",
       "state": "All India",
@@ -3208,7 +3208,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bpsc-ageqd-2026.html": {
       "id": 125,
@@ -3236,7 +3236,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/syllabus/rrb-isolated-categories-2026.html": {
       "id": 124,
@@ -3348,7 +3348,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/upessc-prt-assistant-teacher-2026.html": {
       "id": 120,
@@ -3376,7 +3376,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/ssc-chsl-sep-2026.html": {
       "id": 119,
@@ -3460,7 +3460,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/important-notice-regarding-introduction-of-5th-answer-option-e-in-mcq-based-exam.html": {
       "id": 116,
@@ -3517,7 +3517,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/ctet-december-2026-exam-city-admit-card.html": {
       "id": 114,
@@ -3575,7 +3575,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admission/jee-main-2027-session-1-exam-dates.html": {
       "id": 112,
@@ -3603,7 +3603,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/cbse-class-10-12-date-sheet-2027.html": {
       "id": 111,
@@ -3631,7 +3631,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/answer-key/rrb-section-controller-03-2026-answer-key.html": {
       "id": 110,
@@ -3659,7 +3659,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/ssc-cgl-admit-card-2026.html": {
       "id": 109,
@@ -3687,7 +3687,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bpsc-tre-4-recruitment-2026-notification.html": {
       "id": 108,
@@ -3715,7 +3715,7 @@
       "isComingSoon": true,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bssc-2nd-inter-level-combined-exam-2026.html": {
       "id": 107,
@@ -3744,7 +3744,7 @@
       "isComingSoon": true,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admission/bihar-deled-admission-2026.html": {
       "id": 106,
@@ -3772,7 +3772,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/curaj-ldc-recruitment-2026.html": {
       "id": 105,
@@ -3829,7 +3829,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bpbcc-lower-division-clerk-recruitment-2026.html": {
       "id": 103,
@@ -3858,7 +3858,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bihar-ecr-teacher-recruitment-2026.html": {
       "id": 102,
@@ -3886,7 +3886,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bihar-vidhan-sabha-recruitment-2026.html": {
       "id": 101,
@@ -3914,7 +3914,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bpsc-agriculture-department-recruitment-2026.html": {
       "id": 100,
@@ -3943,7 +3943,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/bihar-board-12th-result-2026.html": {
       "id": 1,
@@ -3972,7 +3972,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/bihar-board-10th-result-2026.html": {
       "id": 2,
@@ -4000,7 +4000,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bpsc-tre-4-vacancy-2026.html": {
       "id": 3,
@@ -4057,7 +4057,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/bssc-office-attendant-main-admit-card-2026.html": {
       "id": 5,
@@ -4085,7 +4085,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/bihar-paramedical-admit-card-2026.html": {
       "id": 6,
@@ -4113,7 +4113,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/bpssc-si-mains-admit-card-2026.html": {
       "id": 7,
@@ -4141,7 +4141,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admission/bihar-graduation-admission-2026.html": {
       "id": 8,
@@ -4169,7 +4169,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/university/patna-university-result-2026.html": {
       "id": 9,
@@ -4197,7 +4197,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/bihar-stet-result-2026.html": {
       "id": 10,
@@ -4226,7 +4226,7 @@
       "isComingSoon": true,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bpsc-72nd-pre-recruitment-2026.html": {
       "id": 11,
@@ -4255,7 +4255,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bpsc-33rd-judicial-service-civil-judge-recruitment-2026.html": {
       "id": 12,
@@ -4284,7 +4284,7 @@
       "isComingSoon": true,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bpsc-physics-chemistry-professor-vacancy-2026.html": {
       "id": 13,
@@ -4342,7 +4342,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/answer-key/bihar-board-class-10th-12th-compartmental-result-2026.html": {
       "id": 15,
@@ -4371,7 +4371,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/dcece-bihar-polytechnic-admit-card-2026-download-out.html": {
       "id": 16,
@@ -4399,7 +4399,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bpssc-bihar-havildar-instructor-vacancy-2026-online-form.html": {
       "id": 17,
@@ -4428,7 +4428,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/bpssc-asi-operation-rejection-list-2026-download-pdf.html": {
       "id": 18,
@@ -4486,7 +4486,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/bpssc-si-prohibition-rejection-list-2026-download-pdf.html": {
       "id": 20,
@@ -4602,7 +4602,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/bcece-senior-resident-tutor-provisional-list-2026.html": {
       "id": 24,
@@ -4660,7 +4660,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/indian-army-agniveer-admit-card-2026-download-out.html": {
       "id": 26,
@@ -4689,7 +4689,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/up-tet-2026-online-application-form.html": {
       "id": 27,
@@ -4718,7 +4718,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/bihar-deled-admit-card-2026-download-link-date.html": {
       "id": 28,
@@ -4747,7 +4747,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "bihar-board-scrutiny-result-2026-class-10th-12th-download.html": {
       "id": 29,
@@ -4777,7 +4777,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "ignou-hall-ticket-june-2026-download-admit-card-link.html": {
       "id": 30,
@@ -4837,7 +4837,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/bihar-board-matric-admit-card-2026.html": {
       "id": 32,
@@ -4864,7 +4864,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/answer-key/bihar-deled-answer-key-2026.html": {
       "id": 33,
@@ -4891,7 +4891,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/syllabus/bpsc-67th-syllabus-2026.html": {
       "id": 34,
@@ -4918,7 +4918,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/university/lalit-narayan-mithila-university-notice-2026.html": {
       "id": 35,
@@ -4945,7 +4945,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/raise-objection-for-advt-no-20-2025-dentist-letter-no-3885-3887.html": {
       "id": 242,
@@ -4998,7 +4998,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": true,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/rank-card-of-ugmac-ayush-2026-stray-vacancy-round-ii.html": {
       "id": 253,
@@ -5021,7 +5021,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": true,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/nta-csir-ugc-net-december-2026.html": {
       "id": 251,
@@ -5044,7 +5044,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": true,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/result-status-of-online-preliminary-examination-for-crp-rrbs-xv-officer-scale-i.html": {
       "id": 243,
@@ -5073,7 +5073,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": true,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/result-status-of-online-main-examination-for-crp-spl-xvi.html": {
       "id": 244,
@@ -5160,7 +5160,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": true,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/rcf-recruitment-of-various-posts-registration-from-05-dec-2026.html": {
       "id": 247,
@@ -5218,7 +5218,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/nlc-india-executive-recruitment-2026-145-posts.html": {
       "id": 249,
@@ -5247,7 +5247,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/up-police-constable-2027.html": {
       "id": 250,
@@ -5312,12 +5312,12 @@
       "id": 250,
       "url": "posts/admit-card/upessc-up-tgt-2026.html",
       "slug": "upessc-up-tgt-2026",
-      "title": "UPESSC UP TGT Admit Card OUT (17,735) — Exam 23–24 Dec",
+      "title": "UPESSC UP TGT (17,735 Posts) — Final Exam Day Today 24 Dec",
       "category": "Admit Card,UPESSC,State Exams",
-      "status": "Admit Card Released",
-      "badge": "Admit Card Out",
+      "status": "Exam LIVE Today (23–24 Dec)",
+      "badge": "Exam LIVE Today",
       "date": "2026-12-14",
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-24",
       "organization": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "shortName": "UPESSC",
       "state": "Uttar Pradesh",
@@ -5336,7 +5336,7 @@
       "isComingSoon": false,
       "updateCount": 1,
       "createdByAutomation": true,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html": {
       "id": 254,
@@ -5366,7 +5366,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/cwc-assistant-manager-junior-executive-2026.html": {
       "id": 255,
@@ -5394,7 +5394,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": true,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/ippb-junior-associate-assistant-manager-recruitment-2026-285-posts.html": {
       "id": 278,
@@ -5422,7 +5422,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bihar-biada-area-officer-manager-recruitment-2026-92-posts.html": {
       "id": 277,
@@ -5450,7 +5450,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bihar-bseidc-ae-je-civil-recruitment-2026-264-posts.html": {
       "id": 276,
@@ -5478,7 +5478,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/answer-key/cat-2026-final-answer-key-result-iim-indore.html": {
       "id": 275,
@@ -5506,7 +5506,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/gate-2027-exam-schedule-city-slip-admit-card-iit-madras.html": {
       "id": 274,
@@ -5533,7 +5533,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admission/ignou-january-2027-re-registration-fresh-admission.html": {
       "id": 273,
@@ -5560,7 +5560,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admission/nta-cuet-pg-2027-online-form-exam-date-eligibility.html": {
       "id": 272,
@@ -5588,7 +5588,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/htet-2026-admit-card-prt-tgt-pgt-download.html": {
       "id": 271,
@@ -5616,7 +5616,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/rrb-section-controller-cen-03-2026-result-scorecard.html": {
       "id": 270,
@@ -5644,7 +5644,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/indian-navy-10-2-btech-cadet-entry-july-2027-batch.html": {
       "id": 269,
@@ -5672,7 +5672,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/up-police-si-confidential-asi-clerk-accounts-recruitment-2026-151-posts.html": {
       "id": 268,
@@ -5700,7 +5700,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/upsc-civil-services-cse-ias-ifos-2027-upcoming-notification-exam-date.html": {
       "id": 267,
@@ -5729,7 +5729,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/ssc-cht-jht-2025-final-result-merit-list-2026.html": {
       "id": 266,
@@ -5756,7 +5756,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/ibps-clerk-crp-csa-xv-3rd-reserve-list-provisional-allotment-2026.html": {
       "id": 265,
@@ -5783,7 +5783,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/rrb-alp-cen-01-2025-cbat-result-dv-shortlist-scorecard-2026.html": {
       "id": 264,
@@ -5812,7 +5812,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/answer-key/upsssc-pet-2026-final-answer-key-pdf.html": {
       "id": 263,
@@ -5840,7 +5840,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/answer-key/ssc-cpo-si-capf-paper-1-answer-key-2026.html": {
       "id": 262,
@@ -5868,7 +5868,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts.html": {
       "id": 261,
@@ -5896,7 +5896,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/rrc-er-eastern-railway-apprentice-recruitment-2026-3304-posts.html": {
       "id": 260,
@@ -5925,7 +5925,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/uksssc-graduate-level-recruitment-2026-293-posts.html": {
       "id": 259,
@@ -5953,18 +5953,18 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/rvunl-junior-assistant-commercial-assistant-admit-card-2026.html": {
       "id": 258,
       "url": "posts/admit-card/rvunl-junior-assistant-commercial-assistant-admit-card-2026.html",
       "slug": "rvunl-junior-assistant-commercial-assistant-admit-card-2026",
-      "title": "RVUNL Junior Assistant Admit Card — Final Exam Today (22 Dec)",
+      "title": "RVUNL Junior Assistant — Exam Concluded 22 Dec, Key Soon",
       "category": "Admit Card,PSU,State Exams",
-      "status": "Final Exam Day (22 Dec)",
-      "badge": "Final Exam Today",
+      "status": "Exam Concluded (22 Dec) • Key Soon",
+      "badge": "Exam Held (22 Dec)",
       "date": "2026-12-15",
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-24",
       "organization": "Rajasthan Rajya Vidyut Utpadan Nigam Limited (RVUNL)",
       "shortName": "RVUNL",
       "state": "Rajasthan",
@@ -5980,7 +5980,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/ibps-rrb-po-scale-1-2-3-mains-admit-card-2026.html": {
       "id": 257,
@@ -6008,7 +6008,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/answer-key/bssc-stenographer-answer-key-2026-advt-07-25.html": {
       "id": 256,
@@ -6036,7 +6036,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/rank-card-of-pgmac-ayurveda-homeopath-unani-2026-stray-vacancy-round-i.html": {
       "id": 279,
@@ -6211,7 +6211,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/bihar-board-12th-inter-exam-2027-timetable-practical-admit-card.html": {
       "id": 282,
@@ -6219,10 +6219,10 @@
       "slug": "bihar-board-12th-inter-exam-2027-timetable-practical-admit-card",
       "title": "Bihar Board 12th Inter Exam 2027 — Timetable & Practical Admit",
       "category": "Admit Card,Bihar Board,BSEB,Bihar",
-      "status": "Practical Admit Card 27 Dec • Theory 1–12 Feb",
+      "status": "Practical Admit Card 27 Dec (3 Days) • Theory 1–12 Feb",
       "badge": "Inter Practical 27 Dec",
       "date": "2026-12-22",
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-24",
       "organization": "Bihar School Examination Board (BSEB), Patna",
       "shortName": "BSEB Bihar Board",
       "state": "Bihar",
@@ -6241,7 +6241,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/upsc-direct-recruitment-advt-15-2026-assistant-legislative-counsel.html": {
       "id": 281,
@@ -6269,7 +6269,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/aiims-cre-5th-group-b-c-result-2026-merit-list.html": {
       "id": 280,
@@ -6297,7 +6297,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/results/rrb-je-cen-04-2026-cbt-1-result-scorecard-cutoff.html": {
       "id": 279,
@@ -6326,36 +6326,35 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": false,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/supreme-court-junior-court-attendant-2026.html": {
       "id": 284,
       "url": "posts/admit-card/supreme-court-junior-court-attendant-2026.html",
       "slug": "supreme-court-junior-court-attendant-2026",
-      "title": "Supreme Court Junior Court Attendant Admit Card 2026 – Out",
+      "title": "Supreme Court JCA Admit Card 2026 OUT — Exam 26 Dec",
       "category": "Admit Card,SCI,Central Jobs",
-      "status": "Admit Card Released",
-      "badge": "Admit Card Out",
+      "status": "Admit Card OUT (22 Dec) • Exam 26 Dec",
+      "badge": "⚠️ Exam in 2 Days (26 Dec)",
       "date": "2026-12-22",
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-24",
       "organization": "Supreme Court of India (SCI)",
-      "shortName": "SCI",
+      "shortName": "Supreme Court (SCI)",
       "state": "All India",
-      "officialWebsite": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf",
+      "officialWebsite": "https://www.sci.gov.in/",
       "keywords": [
-        "Supreme Court Junior Court Attendant Admit Card 2026 – Out",
-        "SCI 2026",
-        "Admit Card",
-        "All India Govt Exams",
-        "Admit Card Released"
+        "Supreme Court Junior Court Attendant Admit Card 2026",
+        "SCI JCA Admit Card Download",
+        "SCI JCA Exam Date 26 Dec 2026",
+        "sci.gov.in"
       ],
-      "description": "Supreme Court Junior Court Attendant Admit Card 2026 – Out — Verified SCI (All India) Admit Card Released update with dates, eligibility.",
+      "description": "Supreme Court of India (SCI) Junior Court Attendant (JCA) Admit Card 2026 OUT on 22 Dec for Objective Type MCQ Test on 26 Dec 2026 at sci.gov.in.",
       "examId": "exam_mxyqv14x_ec09b8e6",
       "lifecycleStage": "ADMIT_CARD_RELEASED",
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": true,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/admit-card/bpsc-72nd-pre-2026.html": {
       "id": 285,
@@ -6390,10 +6389,10 @@
       "id": 286,
       "url": "posts/admit-card/online-exam-call-letter-for-direct-recruitment-of-server-administrator-assistant.html",
       "slug": "online-exam-call-letter-for-direct-recruitment-of-server-administrator-assistant",
-      "title": "Online Exam Call Letter for Direct Recruitment of Server",
+      "title": "IBPS Server Administrator & Assistant Call Letter OUT",
       "category": "Admit Card,IBPS,Central Jobs",
-      "status": "Admit Card Released",
-      "badge": "Admit Card Out",
+      "status": "Call Letter OUT (22 Dec)",
+      "badge": "Call Letter OUT",
       "date": "2026-12-22",
       "lastUpdated": "2026-12-22",
       "organization": "Institute of Banking Personnel Selection (IBPS)",
@@ -6413,16 +6412,16 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": true,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026.html": {
       "id": 287,
       "url": "posts/jobs/dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026.html",
       "slug": "dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026",
-      "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+      "title": "DPA AEE & ATM Recruitment 2026 — Apply Online (IBPS)",
       "category": "Latest Jobs,IBPS,Central Jobs",
-      "status": "Notification Released",
-      "badge": "Notification Released",
+      "status": "Apply LIVE (Started 5 Dec)",
+      "badge": "Apply LIVE",
       "date": "2026-12-22",
       "lastUpdated": "2026-12-22",
       "organization": "Institute of Banking Personnel Selection (IBPS)",
@@ -6442,7 +6441,7 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": true,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/rbi-recruitment-for-the-post-of-officers-registration-from-04-dec-2026.html": {
       "id": 288,
@@ -6477,59 +6476,57 @@
       "id": 289,
       "url": "posts/jobs/rcf-recruitment-of-operator-chemical-trainee-registration-from-23-dec-26.html",
       "slug": "rcf-recruitment-of-operator-chemical-trainee-registration-from-23-dec-26",
-      "title": "RCF Recruitment of Operator (Chemical) Trainee Registration",
-      "category": "Latest Jobs,IBPS,Central Jobs",
-      "status": "Notification Released",
-      "badge": "Notification Released",
+      "title": "RCF Operator (Chemical) Trainee (50 Posts) — Apply 23 Dec–6 Jan",
+      "category": "Latest Jobs,Jobs,PSU,Central Jobs,All India Jobs",
+      "status": "Apply LIVE (23 Dec–6 Jan • 50 Posts)",
+      "badge": "Apply LIVE • 50 Posts",
       "date": "2026-12-23",
-      "lastUpdated": "2026-12-23",
-      "organization": "Institute of Banking Personnel Selection (IBPS)",
-      "shortName": "IBPS",
+      "lastUpdated": "2026-12-24",
+      "organization": "Rashtriya Chemicals and Fertilizers Limited (RCF Ltd)",
+      "shortName": "RCF Ltd",
       "state": "All India",
-      "officialWebsite": "https://ibpsreg.ibps.in/rcflocedec26/",
+      "officialWebsite": "https://www.rcfltd.com/",
       "keywords": [
-        "RCF Recruitment of Operator (Chemical) Trainee Registration",
-        "IBPS 2026",
-        "Latest Jobs",
-        "All India Govt Exams",
-        "Notification Released"
+        "RCF Operator Chemical Trainee 2026",
+        "RCF Ltd 50 Posts Advt 10122026",
+        "ibpsreg.ibps.in/rcflocedec26",
+        "rcfltd.com recruitment"
       ],
-      "description": "RCF Recruitment of Operator (Chemical) Trainee Registration — Verified IBPS (All India) Notification Released update with dates, eligibility.",
+      "description": "RCF Ltd Operator (Chemical) Trainee (Advt. 10122026, 50 Posts, Stipend ₹22,000): Apply online 23 Dec – 6 Jan 2027 at rcfltd.com / ibpsreg.ibps.in.",
       "examId": "exam_mxzr0ztv_e49995c0",
       "lifecycleStage": "NOTIFICATION_RELEASED",
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": true,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/nabard-recruitment-to-the-post-of-assistant-manager-registration-from-23-dec-26.html": {
       "id": 290,
       "url": "posts/jobs/nabard-recruitment-to-the-post-of-assistant-manager-registration-from-23-dec-26.html",
       "slug": "nabard-recruitment-to-the-post-of-assistant-manager-registration-from-23-dec-26",
-      "title": "NABARD Recruitment to the post of Assistant Manager",
-      "category": "Latest Jobs,IBPS,Central Jobs",
-      "status": "Notification Released",
-      "badge": "Notification Released",
+      "title": "NABARD Grade-A Assistant Manager (158 Posts) — Apply 23 Dec–11 Jan",
+      "category": "Latest Jobs,Jobs,Banking,Central Jobs,All India Jobs",
+      "status": "Apply LIVE (23 Dec–11 Jan • 158 Posts)",
+      "badge": "🔴 Apply LIVE • 158 Posts",
       "date": "2026-12-23",
-      "lastUpdated": "2026-12-23",
-      "organization": "Institute of Banking Personnel Selection (IBPS)",
-      "shortName": "IBPS",
+      "lastUpdated": "2026-12-24",
+      "organization": "National Bank for Agriculture and Rural Development (NABARD)",
+      "shortName": "NABARD",
       "state": "All India",
-      "officialWebsite": "https://www.ibps.in/",
+      "officialWebsite": "https://www.nabard.org/",
       "keywords": [
-        "NABARD Recruitment to the post of Assistant Manager",
-        "IBPS 2026",
-        "Latest Jobs",
-        "All India Govt Exams",
-        "Notification Released"
+        "NABARD Grade A Recruitment 2026",
+        "NABARD Assistant Manager 158 Posts",
+        "NABARD Advt 06/Grade A/2026-27",
+        "nabard.org careers"
       ],
-      "description": "NABARD Recruitment to the post of Assistant Manager — Verified IBPS (All India) Notification Released update with dates, eligibility and official.",
+      "description": "NABARD Grade A Assistant Manager 2026–27 (Advt. 06/2026-27, 158 Posts): Apply online 23 Dec – 11 Jan 2027 at nabard.org. Prelims 1 Feb, Mains 14 Mar 2027.",
       "examId": "exam_mxzr10ew_4f98e98c",
       "lifecycleStage": "NOTIFICATION_RELEASED",
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": true,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/ippbl-recruitment-of-junior-associate-no-scale-and-assistant-manager-scale-i-reg.html": {
       "id": 291,
@@ -6593,12 +6590,12 @@
       "id": 293,
       "url": "posts/jobs/corrigendum-dated-23-12-2026-in-connection-with-crp-csa-xvi.html",
       "slug": "corrigendum-dated-23-12-2026-in-connection-with-crp-csa-xvi",
-      "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
+      "title": "IBPS Clerk XVI (CRP-CSA-XVI) Corrigendum Notice (23 Dec)",
       "category": "Latest Jobs,IBPS,Central Jobs",
-      "status": "Updated / Corrigendum (Notification Released)",
-      "badge": "Revised Notice",
+      "status": "Corrigendum Notice OUT (23 Dec)",
+      "badge": "Corrigendum (23 Dec)",
       "date": "2026-12-23",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-24",
       "organization": "Institute of Banking Personnel Selection (IBPS)",
       "shortName": "IBPS",
       "state": "All India",
@@ -6616,18 +6613,18 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": true,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     },
     "posts/jobs/updated-vacancies-as-on-23-12-2026-for-common-recruitment-process-for-crp-csa-xv.html": {
       "id": 294,
       "url": "posts/jobs/updated-vacancies-as-on-23-12-2026-for-common-recruitment-process-for-crp-csa-xv.html",
       "slug": "updated-vacancies-as-on-23-12-2026-for-common-recruitment-process-for-crp-csa-xv",
-      "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment",
+      "title": "IBPS Clerk XV Updated Vacancies Notice (23 Dec 2026)",
       "category": "Latest Jobs,IBPS,Central Jobs",
-      "status": "Notification Released",
-      "badge": "Notification Released",
+      "status": "Updated Vacancies Notice OUT (23 Dec)",
+      "badge": "Revised Vacancies",
       "date": "2026-12-23",
-      "lastUpdated": "2026-12-23",
+      "lastUpdated": "2026-12-24",
       "organization": "Institute of Banking Personnel Selection (IBPS)",
       "shortName": "IBPS",
       "state": "All India",
@@ -6645,7 +6642,147 @@
       "isComingSoon": false,
       "updateCount": 0,
       "createdByAutomation": true,
-      "syncedAt": "2026-12-23T23:21:57.985Z"
+      "syncedAt": "2026-12-24T04:55:24.978Z"
+    },
+    "posts/admit-card/upsssc-lower-pcs-mains-exam-date-2026-1784-posts.html": {
+      "id": 299,
+      "url": "posts/admit-card/upsssc-lower-pcs-mains-exam-date-2026-1784-posts.html",
+      "slug": "upsssc-lower-pcs-mains-exam-date-2026-1784-posts",
+      "title": "UPSSSC Lower PCS Mains Exam Date OUT (1,784 Posts) — 7 Mar",
+      "category": "Admit Card,UPSSSC,Exam Date,State Exams",
+      "status": "Exam Date OUT (23 Dec) • Mains 7 Mar 2027",
+      "badge": "1,784 Posts • Exam 7 Mar",
+      "date": "2026-12-23",
+      "lastUpdated": "2026-12-24",
+      "organization": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+      "shortName": "UPSSSC",
+      "state": "Uttar Pradesh",
+      "officialWebsite": "https://upsssc.gov.in/",
+      "keywords": [
+        "UPSSSC Lower PCS Mains Exam Date 2027",
+        "UPSSSC Advt 26-Exam/2026 1784 Posts",
+        "UPSSSC Combined Lower Subordinate Mains 7 March",
+        "upsssc.gov.in"
+      ],
+      "description": "UPSSSC Combined Lower Subordinate Services (Lower PCS, Advt. 26-Exam/2026, 1,784 Posts) Mains Exam Date officially announced for 7 March 2027 at upsssc.gov.in.",
+      "examId": null,
+      "lifecycleStage": null,
+      "isComingSoon": false,
+      "updateCount": 0,
+      "createdByAutomation": false,
+      "syncedAt": "2026-12-24T04:55:24.978Z"
+    },
+    "posts/jobs/bpsc-associate-professor-recruitment-2026-advt-23-25-bihar.html": {
+      "id": 298,
+      "url": "posts/jobs/bpsc-associate-professor-recruitment-2026-advt-23-25-bihar.html",
+      "slug": "bpsc-associate-professor-recruitment-2026-advt-23-25-bihar",
+      "title": "BPSC Associate Professor (12 Posts) — Apply 22 Dec–22 Jan",
+      "category": "Latest Jobs,Jobs,BPSC,Bihar,State Exams",
+      "status": "Apply LIVE (22 Dec–22 Jan • 12 Posts)",
+      "badge": "Bihar • Apply LIVE",
+      "date": "2026-12-23",
+      "lastUpdated": "2026-12-24",
+      "organization": "Bihar Public Service Commission (BPSC)",
+      "shortName": "BPSC Bihar",
+      "state": "Bihar",
+      "officialWebsite": "https://bpsc.bihar.gov.in/",
+      "keywords": [
+        "BPSC Associate Professor Recruitment 2026",
+        "BPSC Advt 23/2026 24/2026 25/2026",
+        "Bihar Engineering College Associate Professor",
+        "bpsconline.bihar.gov.in"
+      ],
+      "description": "BPSC Associate Professor 2026 (Advt. 23–25/2026, 12 Posts, Pay ₹1,31,400): Apply online 22 Dec–22 Jan 2027 at bpsconline.bihar.gov.in.",
+      "examId": null,
+      "lifecycleStage": null,
+      "isComingSoon": false,
+      "updateCount": 0,
+      "createdByAutomation": false,
+      "syncedAt": "2026-12-24T04:55:24.978Z"
+    },
+    "posts/answer-key/upsssc-auditor-assistant-accountant-mains-answer-key-2026.html": {
+      "id": 297,
+      "url": "posts/answer-key/upsssc-auditor-assistant-accountant-mains-answer-key-2026.html",
+      "slug": "upsssc-auditor-assistant-accountant-mains-answer-key-2026",
+      "title": "UPSSSC Auditor & Asst Accountant Mains Answer Key 2026 OUT",
+      "category": "Answer Key,UPSSSC,State Exams",
+      "status": "Provisional Key OUT (23 Dec) • Mains Held 20 Dec",
+      "badge": "Answer Key OUT (23 Dec)",
+      "date": "2026-12-23",
+      "lastUpdated": "2026-12-24",
+      "organization": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+      "shortName": "UPSSSC",
+      "state": "Uttar Pradesh",
+      "officialWebsite": "https://upsssc.gov.in/",
+      "keywords": [
+        "UPSSSC Auditor Answer Key 2026",
+        "UPSSSC Assistant Accountant Mains Answer Key",
+        "Advt 14-Exam/2026 Answer Key PDF",
+        "upsssc.gov.in"
+      ],
+      "description": "UPSSSC Auditor & Assistant Accountant Mains (Advt. 14-Exam/2026, Exam 20 Dec) Provisional Answer Key & Master Set PDF OUT on 23 Dec at upsssc.gov.in.",
+      "examId": null,
+      "lifecycleStage": null,
+      "isComingSoon": false,
+      "updateCount": 0,
+      "createdByAutomation": false,
+      "syncedAt": "2026-12-24T04:55:24.978Z"
+    },
+    "posts/answer-key/indian-navy-incet-01-2025-updated-answer-key-objection-2026.html": {
+      "id": 296,
+      "url": "posts/answer-key/indian-navy-incet-01-2025-updated-answer-key-objection-2026.html",
+      "slug": "indian-navy-incet-01-2025-updated-answer-key-objection-2026",
+      "title": "Indian Navy INCET-01/2025 Updated Key — Last Date Today 24 Dec",
+      "category": "Answer Key,Defence,Central Jobs",
+      "status": "⚠️ LAST DATE TODAY (24 Dec, 11:59 PM)",
+      "badge": "⚠️ Closes Tonight 11:59 PM",
+      "date": "2026-12-23",
+      "lastUpdated": "2026-12-24",
+      "organization": "Indian Navy (Civilian Entrance Test)",
+      "shortName": "Indian Navy INCET",
+      "state": "All India",
+      "officialWebsite": "https://www.joinindiannavy.gov.in/",
+      "keywords": [
+        "Indian Navy INCET 01/2025 Answer Key",
+        "INCET Updated Answer Key 24 Dec 2026",
+        "Indian Navy Civilian Answer Key Feedback",
+        "joinindiannavy.gov.in"
+      ],
+      "description": "Indian Navy INCET-01/2025 Master Question Paper & Updated Answer Key feedback window closes TODAY 24 Dec 2026 (11:59 PM) at joinindiannavy.gov.in.",
+      "examId": null,
+      "lifecycleStage": null,
+      "isComingSoon": false,
+      "updateCount": 0,
+      "createdByAutomation": false,
+      "syncedAt": "2026-12-24T04:55:24.978Z"
+    },
+    "posts/answer-key/upsc-epfo-apfc-provisional-answer-key-2026-objection.html": {
+      "id": 295,
+      "url": "posts/answer-key/upsc-epfo-apfc-provisional-answer-key-2026-objection.html",
+      "slug": "upsc-epfo-apfc-provisional-answer-key-2026-objection",
+      "title": "UPSC EPFO APFC Answer Key 2026 OUT — Objection Till 27 Dec",
+      "category": "Answer Key,UPSC,Central Jobs",
+      "status": "Provisional Key OUT (23 Dec) • Objection Till 27 Dec",
+      "badge": "⚠️ Objection Till 27 Dec",
+      "date": "2026-12-23",
+      "lastUpdated": "2026-12-24",
+      "organization": "Union Public Service Commission (UPSC)",
+      "shortName": "UPSC EPFO",
+      "state": "All India",
+      "officialWebsite": "https://www.upsc.gov.in/",
+      "keywords": [
+        "UPSC EPFO APFC Answer Key 2026",
+        "UPSC APFC Provisional Answer Key PDF",
+        "UPSC Advt 52/2026 QPRep Objection",
+        "upsc.gov.in"
+      ],
+      "description": "UPSC EPFO APFC (Advt. 52/2026, 80 Posts) Provisional Answer Key PDF (Set A, B, C, D) OUT on 23 Dec at upsc.gov.in. Raise QPRep objections till 27 Dec.",
+      "examId": null,
+      "lifecycleStage": null,
+      "isComingSoon": false,
+      "updateCount": 0,
+      "createdByAutomation": false,
+      "syncedAt": "2026-12-24T04:55:24.978Z"
     }
   }
 }

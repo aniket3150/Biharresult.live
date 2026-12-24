@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T23:31:01.595Z",
+  "updatedAt": "2026-12-24T04:57:42.471Z",
   "items": [
     {
       "eventId": "evt_mxiscexb_26d390af",
@@ -7284,6 +7284,147 @@
             "sourceId": "biharhelp-wp-api",
             "sourceName": "BiharHelp.in WordPress Public API",
             "sourceUrl": "https://biharhelp.in/rrb-group-d-recruitment-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my139xao_716ab81a",
+      "firstDetectedAt": "2026-12-24T04:55:45.380Z",
+      "lastCheckedAt": "2026-12-24T04:56:17.616Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Bihar BSEB DElEd 2027 Online Form – Date Extend",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/bseb-deled-2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official URL domain not on allowlist: https://deledregistration.cbrt.co.in/register"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/bseb-deled-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my13au10_3c33bf40",
+      "firstDetectedAt": "2026-12-24T04:55:45.380Z",
+      "lastCheckedAt": "2026-12-24T04:57:00.036Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UPSSSC Computer Operator Answer Key 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsssc-computer-operator-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "ANSWER_KEY_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/upsssc-computer-operator-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my13bqre_04358d94",
+      "firstDetectedAt": "2026-12-24T04:55:45.380Z",
+      "lastCheckedAt": "2026-12-24T04:57:42.458Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "SSC Stenographer Result 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/ssc-stenographer-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/ssc-stenographer-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my13bqrr_959b5f21",
+      "firstDetectedAt": "2026-12-24T04:55:45.380Z",
+      "lastCheckedAt": "2026-12-24T04:57:42.471Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UP Ballia ECCE Educator Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-ballia-ecce-educator-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/up-ballia-ecce-educator-2026/",
+            "sourcePriority": 4
+          },
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/up-balrampur-ecce-educator-2026/",
+            "sourcePriority": 4
+          },
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/up-saharanpur-ecce-educator-2026/",
             "sourcePriority": 4
           }
         ],

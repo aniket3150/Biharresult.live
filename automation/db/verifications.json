@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T23:31:01.593Z",
+  "updatedAt": "2026-12-24T04:57:42.469Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -3637,6 +3637,71 @@
       "conflicts": [],
       "reasons": [
         "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my139xam_fcf17e25",
+      "verifiedAt": "2026-12-24T04:56:17.614Z",
+      "candidateTitle": "Bihar BSEB DElEd 2027 Online Form – Date Extend",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/bseb-deled-2027/",
+      "officialUrl": null,
+      "authorityKey": "BSEB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official URL domain not on allowlist: https://deledregistration.cbrt.co.in/register"
+      ]
+    },
+    {
+      "verificationId": "ver_my13au0y_202a9588",
+      "verifiedAt": "2026-12-24T04:57:00.034Z",
+      "candidateTitle": "UPSSSC Computer Operator Answer Key 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsssc-computer-operator-2026/",
+      "officialUrl": null,
+      "authorityKey": "UPSSSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my13bqrc_37cb85ad",
+      "verifiedAt": "2026-12-24T04:57:42.456Z",
+      "candidateTitle": "SSC Stenographer Result 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/ssc-stenographer-2026/",
+      "officialUrl": null,
+      "authorityKey": "SSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ]
+    },
+    {
+      "verificationId": "ver_my13bqrp_b4c958e7",
+      "verifiedAt": "2026-12-24T04:57:42.469Z",
+      "candidateTitle": "UP Ballia ECCE Educator Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-ballia-ecce-educator-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
       ]
     }
   ]

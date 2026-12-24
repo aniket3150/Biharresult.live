@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T23:25:23.401Z",
+  "updatedAt": "2026-12-24T04:55:34.569Z",
   "items": [
     {
       "jobId": "job_mxis9dyd_47e055e5",
@@ -475,12 +475,12 @@
         "url": "https://bpssc.bihar.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 2,
+      "attempts": 3,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-23T22:36:16.534Z",
-      "lastAttemptAt": "2026-12-23T23:22:34.612Z",
-      "nextRetryAt": "2026-12-23T23:32:34.612Z"
+      "lastAttemptAt": "2026-12-24T04:55:34.569Z",
+      "nextRetryAt": "2026-12-24T05:15:34.569Z"
     },
     {
       "jobId": "job_my0rdq7g_f5d9b953",
