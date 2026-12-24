@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T19:49:50.715Z",
+  "updatedAt": "2026-12-24T23:57:58.503Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -4467,6 +4467,86 @@
     {
       "verificationId": "ver_my1z71ff_d0d513f2",
       "verifiedAt": "2026-12-24T19:49:50.715Z",
+      "candidateTitle": "UPSC Principal, Vice Principal Admit Card 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsc-principal-2026/",
+      "officialUrl": null,
+      "authorityKey": "UPSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 403,
+      "conflicts": [],
+      "reasons": [
+        "Official portal returned HTTP 403"
+      ]
+    },
+    {
+      "verificationId": "ver_my2822ms_4dec3902",
+      "verifiedAt": "2026-12-24T23:57:55.540Z",
+      "candidateTitle": "Indian Navy SSC Officer January 2028 Batch Online Form",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/",
+      "officialUrl": null,
+      "authorityKey": "SSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my2822nf_8e342a03",
+      "verifiedAt": "2026-12-24T23:57:55.563Z",
+      "candidateTitle": "HTET Online Form 2027 – Re-Open",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/haryana-htet-2027/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my282465_39f4b4b5",
+      "verifiedAt": "2026-12-24T23:57:57.533Z",
+      "candidateTitle": "Delhi High Court SPA Typing Test Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/delhi-high-court-spa-pa-2026/",
+      "officialUrl": "https://www.delhihighcourt.nic.in/files/2026-11/recuritment/admit_card_pa_stage-1.pdf",
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ]
+    },
+    {
+      "verificationId": "ver_my28247v_59e7b36e",
+      "verifiedAt": "2026-12-24T23:57:57.595Z",
+      "candidateTitle": "United Insurance UIIC Assistant Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/uiic-assistant-2027/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my2824x3_54d33bca",
+      "verifiedAt": "2026-12-24T23:57:58.503Z",
       "candidateTitle": "UPSC Principal, Vice Principal Admit Card 2026 – Out",
       "sourceId": "sarkariresult-wp-api",
       "sourceUrl": "https://sarkariresult.com.cm/upsc-principal-2026/",

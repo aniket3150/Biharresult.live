@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-24T19:48:33.954Z",
+  "detectedAt": "2026-12-24T23:56:40.998Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/haryana-htet-2027/",
     "officialUrlHint": "https://bseh.org.in/uploads/files/c6d7f04263f6ea58661d4a2fc2f97f22.pdf",
@@ -114,7 +114,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-24T19:48:33.954Z",
+    "detectedAt": "2026-12-24T23:56:40.998Z",
     "examYear": "2027",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -145,7 +145,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-24T19:49:48.244Z",
+    "verifiedAt": "2026-12-24T23:57:55.563Z",
     "reasons": [
       "No official Indian examination authority matched"
     ]
