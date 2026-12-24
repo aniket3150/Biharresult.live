@@ -1,0 +1,81 @@
+{
+  "detectedAt": "2026-12-24T19:08:07.448Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/rrb-group-d-syllabus-2027/",
+    "officialUrlHint": null,
+    "title": "RRB Group D Syllabus 2027 PDF Download – Exam Pattern & Subject Wise Details",
+    "slug": "rrb-group-d-syllabus-2027",
+    "publishedDate": "2026-12-24",
+    "modifiedDate": "2026-12-24",
+    "excerpt": "RRB Group D Syllabus 2027: रेलवे भर्ती बोर्ड (RRB) द्वारा वर्ष 2027 के लिए आयोजित होने वाली RRB Group D (Level-1) परीक्षा देश की सबसे बड़ी सरकारी नौकरियों में से एक है। इस भर्ती के माध्यम से भारतीय रेलवे में Track Maintainer, Pointsman, Assistant (विभिन्न विभागों में) जैसे कई महत्वपूर्ण पदों पर नियुक्ति की जाती [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-24T19:08:07.448Z",
+    "examYear": "2027",
+    "lifecycleStage": "NOTIFICATION_RELEASED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "syllabus",
+    "category": "Syllabus",
+    "breadcrumbName": "Syllabus",
+    "breadcrumbUrl": "syllabus.html",
+    "categoryString": "Syllabus,Central Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/rrb-group-d-syllabus-2027/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "RRB",
+      "name": "Railway Recruitment Boards / Cells (RRB / RRC)",
+      "state": "All India",
+      "url": "https://www.rrbcdg.gov.in/",
+      "keywords": [
+        "rrb",
+        "rrc",
+        "railway",
+        "ntpc",
+        "alp",
+        "rpf",
+        "group d",
+        "paramedical",
+        "station master",
+        "railway apprentice",
+        "technician",
+        "cen"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-24T19:10:08.680Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)"
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T06:33:31.753Z",
+  "updatedAt": "2026-12-24T19:09:23.886Z",
   "items": [
     {
       "pubId": "pub_mxiscpmn_9621650e",
@@ -429,6 +429,39 @@
       "examId": "exam_my16qyxx_c0b334a2",
       "previousStage": null,
       "newStage": "ANSWER_KEY_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_my1xpj3j_b262a66a",
+      "timestamp": "2026-12-24T19:08:14.191Z",
+      "action": "CORRECTED",
+      "postUrl": "posts/jobs/corrigendum-dated-23-12-2026-in-connection-with-crp-csa-xvi.html",
+      "postId": 293,
+      "examId": "exam_my07sr78_8926a9bf",
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_my1xpjsf_ea1ec71d",
+      "timestamp": "2026-12-24T19:08:15.087Z",
+      "action": "CREATED",
+      "postUrl": "posts/jobs/rcf-recruitment-for-the-post-of-officer-finance-e1-grade-registration-from-24-de.html",
+      "postId": 302,
+      "examId": "exam_my1xpjsb_16c583c2",
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_my1xr0vi_1aaa1c95",
+      "timestamp": "2026-12-24T19:09:23.886Z",
+      "action": "CREATED",
+      "postUrl": "posts/admission/kvs-class-1-2027.html",
+      "postId": 303,
+      "examId": "exam_my1xr0ve_1fda7edd",
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
       "provider": "deterministic-template"
     }
   ]

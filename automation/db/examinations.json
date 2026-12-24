@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T06:33:31.749Z",
+  "updatedAt": "2026-12-24T19:09:23.882Z",
   "items": {
     "exam_mxiscpmm_8e3771fc": {
       "authorityKey": "NTA",
@@ -1102,14 +1102,14 @@
     "exam_my07sr78_8926a9bf": {
       "authorityKey": "IBPS",
       "department": "Institute of Banking Personnel Selection (IBPS)",
-      "examName": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
+      "examName": "IBPS Clerk XVI (CRP-CSA-XVI) Corrigendum Notice (23 Dec)",
       "normalizedKey": "ibps::connection::crp::csa::dated::in::xvi::2026",
       "year": "2026",
       "advtNo": null,
       "category": "Latest Jobs,IBPS,Central Jobs",
       "state": "All India",
       "lifecycleStage": "NOTIFICATION_RELEASED",
-      "status": "Updated / Corrigendum (Notification Released)",
+      "status": "Revised / Notification Released",
       "isComingSoon": false,
       "postUrl": "posts/jobs/corrigendum-dated-23-12-2026-in-connection-with-crp-csa-xvi.html",
       "postId": 293,
@@ -1121,7 +1121,7 @@
       "firstDetectedAt": "2026-12-23T14:12:35.055Z",
       "officialReleaseAt": "2026-12-23",
       "lastSourceUrl": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
-      "stageNote": "Published verified official post",
+      "stageNote": "Official corrigendum / revised information verified (Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI). Earlier history preserved.",
       "examId": "exam_my07sr78_8926a9bf",
       "stageHistory": [
         {
@@ -1133,8 +1133,8 @@
           "note": "Published verified official post"
         }
       ],
-      "lastCheckedAt": "2026-12-23T14:15:08.468Z",
-      "lastUpdatedAt": "2026-12-23T14:15:08.468Z"
+      "lastCheckedAt": "2026-12-24T19:08:14.186Z",
+      "lastUpdatedAt": "2026-12-24T19:08:14.186Z"
     },
     "exam_my07st0z_a3459430": {
       "authorityKey": "IBPS",
@@ -1244,6 +1244,78 @@
       ],
       "lastCheckedAt": "2026-12-24T06:33:31.749Z",
       "lastUpdatedAt": "2026-12-24T06:33:31.749Z"
+    },
+    "exam_my1xpjsb_16c583c2": {
+      "authorityKey": "IBPS",
+      "department": "Institute of Banking Personnel Selection (IBPS)",
+      "examName": "RCF Recruitment for the post of Officer (Finance) E1 Grade",
+      "normalizedKey": "ibps::e1::finance::grade::of::officer::rcf::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Latest Jobs,IBPS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "NOTIFICATION_RELEASED",
+      "status": "Notification Released",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/rcf-recruitment-for-the-post-of-officer-finance-e1-grade-registration-from-24-de.html",
+      "postId": 302,
+      "slug": "rcf-recruitment-for-the-post-of-officer-finance-e1-grade-registration-from-24-de",
+      "officialUrls": [
+        "https://www.ibps.in/"
+      ],
+      "firstDetectedAt": "2026-12-24T19:05:40.974Z",
+      "officialReleaseAt": "2026-12-24",
+      "lastSourceUrl": "https://ibpsreg.ibps.in/rcffodec26/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_my1xpjsb_16c583c2",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "NOTIFICATION_RELEASED",
+          "statusLabel": "Notification Released",
+          "timestamp": "2026-12-24T19:08:15.083Z",
+          "sourceUrl": "https://ibpsreg.ibps.in/rcffodec26/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-24T19:08:15.083Z",
+      "lastUpdatedAt": "2026-12-24T19:08:15.083Z"
+    },
+    "exam_my1xr0ve_1fda7edd": {
+      "authorityKey": "KVS",
+      "department": "Kendriya Vidyalaya Sangathan / NVS",
+      "examName": "KVS Class 1 Online Form 2027",
+      "normalizedKey": "kvs::class::kvs::2027",
+      "year": "2027",
+      "advtNo": null,
+      "category": "Admission,KVS,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "APPLICATION_STARTED",
+      "status": "Applications Open",
+      "isComingSoon": false,
+      "postUrl": "posts/admission/kvs-class-1-2027.html",
+      "postId": 303,
+      "slug": "kvs-class-1-2027",
+      "officialUrls": [
+        "https://kvsangathan.nic.in/"
+      ],
+      "firstDetectedAt": "2026-12-24T19:07:57.598Z",
+      "officialReleaseAt": "2026-12-24",
+      "lastSourceUrl": "https://sarkariresult.com.cm/kvs-class-1-2027/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_my1xr0ve_1fda7edd",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "APPLICATION_STARTED",
+          "statusLabel": "Applications Open",
+          "timestamp": "2026-12-24T19:09:23.882Z",
+          "sourceUrl": "https://sarkariresult.com.cm/kvs-class-1-2027/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-24T19:09:23.882Z",
+      "lastUpdatedAt": "2026-12-24T19:09:23.882Z"
     }
   }
 }
