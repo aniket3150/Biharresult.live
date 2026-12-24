@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T04:55:34.569Z",
+  "updatedAt": "2026-12-24T06:32:37.779Z",
   "items": [
     {
       "jobId": "job_mxis9dyd_47e055e5",
@@ -475,12 +475,12 @@
         "url": "https://bpssc.bihar.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 3,
+      "attempts": 4,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-23T22:36:16.534Z",
-      "lastAttemptAt": "2026-12-24T04:55:34.569Z",
-      "nextRetryAt": "2026-12-24T05:15:34.569Z"
+      "lastAttemptAt": "2026-12-24T06:31:40.582Z",
+      "nextRetryAt": "2026-12-24T07:11:40.582Z"
     },
     {
       "jobId": "job_my0rdq7g_f5d9b953",
@@ -491,13 +491,30 @@
         "sourceId": "sbi-careers",
         "url": "https://sbi.co.in/web/careers/current-openings"
       },
-      "error": "HTTP 404",
-      "attempts": 1,
+      "error": "fetch failed",
+      "attempts": 2,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-23T23:23:19.660Z",
-      "lastAttemptAt": "2026-12-23T23:23:19.660Z",
-      "nextRetryAt": "2026-12-23T23:28:19.660Z"
+      "lastAttemptAt": "2026-12-24T06:32:37.779Z",
+      "nextRetryAt": "2026-12-24T06:42:37.779Z"
+    },
+    {
+      "jobId": "job_my16pk99_e5b37bc3",
+      "key": "source:ssc-official",
+      "type": "SOURCE_FETCH",
+      "payload": {
+        "key": "source:ssc-official",
+        "sourceId": "ssc-official",
+        "url": "https://ssc.gov.in/"
+      },
+      "error": "fetch failed",
+      "attempts": 1,
+      "maxAttempts": 5,
+      "status": "PENDING",
+      "createdAt": "2026-12-24T06:32:26.061Z",
+      "lastAttemptAt": "2026-12-24T06:32:26.061Z",
+      "nextRetryAt": "2026-12-24T06:37:26.061Z"
     }
   ]
 }

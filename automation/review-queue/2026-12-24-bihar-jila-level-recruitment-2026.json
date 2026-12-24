@@ -1,0 +1,62 @@
+{
+  "detectedAt": "2026-12-24T06:33:00.845Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/bihar-jila-level-recruitment-2026/",
+    "officialUrlHint": null,
+    "title": "Bihar Jila Level Recruitment 2026: Apply for Vikas Mitra & Shakti Sadan Vacancies, District Wise Details, Eligibility, Salary, Age Limit & Application Form",
+    "slug": "bihar-jila-level-recruitment-2026",
+    "publishedDate": "2026-12-23",
+    "modifiedDate": "2026-12-23",
+    "excerpt": "Bihar Jila Level Recruitment 2026: अगर आप भी बिहार में अपने ही जिले या पंचायत में नौकरी ढूंढ रहे हैं, तो आपके लिए अच्छी खबर है। पूर्वी चम्पारण (मोतिहारी) में शक्ति सदन के 08 पदों पर और समस्तीपुर, सीवान, वैशाली व शेखपुरा में विकास मित्र के 05 पदों पर भर्ती निकली है। दोनों में कोई [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-24T06:33:00.845Z",
+    "examYear": "2026",
+    "lifecycleStage": "NOTIFICATION_RELEASED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs,Bihar",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/bihar-jila-level-recruitment-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": null,
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-24T06:37:00.009Z",
+    "reasons": [
+      "No official Indian examination authority matched"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "No official Indian examination authority matched"
+  ]
+}

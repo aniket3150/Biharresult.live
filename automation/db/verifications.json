@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T04:57:42.469Z",
+  "updatedAt": "2026-12-24T06:38:04.925Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -3702,6 +3702,276 @@
       "conflicts": [],
       "reasons": [
         "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my16qfwj_27959cbb",
+      "verifiedAt": "2026-12-24T06:33:07.075Z",
+      "candidateTitle": "Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order).",
+      "sourceId": "uppsc-official",
+      "sourceUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+      "officialUrl": null,
+      "authorityKey": "UPPSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 404,
+      "conflicts": [],
+      "reasons": [
+        "Official portal returned HTTP 404"
+      ]
+    },
+    {
+      "verificationId": "ver_my16qy13_3c72637b",
+      "verifiedAt": "2026-12-24T06:33:30.567Z",
+      "candidateTitle": "Railway RRC WR Apprentice Online Form 2027 (6473 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rrc-wr-apprentice-2027/",
+      "officialUrl": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+      "authorityKey": "RRB",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_my16qyxu_eeab3d40",
+      "verifiedAt": "2026-12-24T06:33:31.746Z",
+      "candidateTitle": "Supreme Court SCI Court Assistant Answer Key 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/supreme-court-assistant-2026/",
+      "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122440.pdf",
+      "authorityKey": "SCI",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_my16t8sn_aa8a72f9",
+      "verifiedAt": "2026-12-24T06:35:17.831Z",
+      "candidateTitle": "UPSSSC Regional Youth Welfare Officer Eligibility Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsssc-regional-youth-welfare-officer-2026/",
+      "officialUrl": null,
+      "authorityKey": "UPSSSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [
+        {
+          "field": "totalVacancies",
+          "primarySource": "sarkariresult-wp-api",
+          "primaryValue": "412 Posts",
+          "conflictingSource": "sarkariresult-wp-api",
+          "conflictingValue": "108 Posts",
+          "resolution": "Prioritized higher-priority/official source"
+        },
+        {
+          "field": "totalVacancies",
+          "primarySource": "sarkariresult-wp-api",
+          "primaryValue": "412 Posts",
+          "conflictingSource": "sarkariresult-wp-api",
+          "conflictingValue": "1784 Posts",
+          "resolution": "Prioritized higher-priority/official source"
+        }
+      ],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ]
+    },
+    {
+      "verificationId": "ver_my16u5j2_0f1003e6",
+      "verifiedAt": "2026-12-24T06:36:00.254Z",
+      "candidateTitle": "CRPF Paramedical Staff Online Form 2027",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my16urvc_0df03c9f",
+      "verifiedAt": "2026-12-24T06:36:29.208Z",
+      "candidateTitle": "Bihar BSEB DElEd 2027 Online Form – Date Extend",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/bseb-deled-2027/",
+      "officialUrl": null,
+      "authorityKey": "BSEB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my16urvm_845ce95a",
+      "verifiedAt": "2026-12-24T06:36:29.218Z",
+      "candidateTitle": "Bihar Jila Court Paricharak Vacancy 2026: बिहार जिला कोर्ट में 10वीं पास के लिए परिचारक के 15 पदों पर भर्ती, आवेदन शुरू",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/bihar-jila-court-paricharak-vacancy-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my16urvt_9adeddc8",
+      "verifiedAt": "2026-12-24T06:36:29.225Z",
+      "candidateTitle": "NABARD Grade A Recruitment 2026 Online Apply (Started) for 158 Posts: Check Notification, Eligibility, Age Limit, Fee, Salary & Last Date",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/nabard-grade-a-recruitment-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my16veab_9c2b448d",
+      "verifiedAt": "2026-12-24T06:36:58.259Z",
+      "candidateTitle": "Bihar DElEd Entrance Exam 2027-29 (Last Date Extended): Notification Out, Apply Dates, Eligibility, Exam Pattern, Apply Online",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/bihar-deled-entrance-exam-2027-29/",
+      "officialUrl": null,
+      "authorityKey": "BSEB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my16vfmp_efd30808",
+      "verifiedAt": "2026-12-24T06:37:00.001Z",
+      "candidateTitle": "CUET PG Admission 2027: Online Registration Started, Check Eligibility, Application Fee, Exam Date, Exam Pattern, Last Date & Apply Online",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/cuet-pg-admission-2027/",
+      "officialUrl": "https://nta.ac.in/",
+      "authorityKey": "NTA",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ]
+    },
+    {
+      "verificationId": "ver_my16vfmx_276e99d7",
+      "verifiedAt": "2026-12-24T06:37:00.009Z",
+      "candidateTitle": "Bihar Jila Level Recruitment 2026: Apply for Vikas Mitra & Shakti Sadan Vacancies, District Wise Details, Eligibility, Salary, Age Limit & Application Form",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/bihar-jila-level-recruitment-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my16vfn4_1605cae3",
+      "verifiedAt": "2026-12-24T06:37:00.016Z",
+      "candidateTitle": "Air Force School Bani Camp Recruitment 2026: Apply for Headmaster, TGT, PRT, NTT and Helper Posts, Check Eligibility, Age Limit, Salary, Selection Process, Last Date & Application Form",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/air-force-school-bani-camp-recruitment-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my16vfnc_2145922a",
+      "verifiedAt": "2026-12-24T06:37:00.024Z",
+      "candidateTitle": "IOCL Apprentice Recruitment 2026-27: Apply For 75 Vacancies at Haldia Refinery, Check Eligibility, Stipend, Selection Process, Last Date & Notification PDF",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/iocl-apprentice-recruitment-2026-27/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my16vfni_0739a1fa",
+      "verifiedAt": "2026-12-24T06:37:00.030Z",
+      "candidateTitle": "Maha Metro Pune Recruitment 2026: Apply for 41 Manager and Section Engineer Vacancies, Check Eligibility, Experience, Age Limit, Salary, Selection Process & Application Form",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/maha-metro-pune-recruitment-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my16wcdk_d28a2f4c",
+      "verifiedAt": "2026-12-24T06:37:42.440Z",
+      "candidateTitle": "RRB Station Master Admit Card 2027: Tentative CBT Exam Date Announced for 1265 Vacancies, Check Exam City Intimation Slip, Admit Card Release Date, Exam Pattern & Download Link",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/rrb-station-master-admit-card-2027/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my16wtq5_f9c6c527",
+      "verifiedAt": "2026-12-24T06:38:04.925Z",
+      "candidateTitle": "BSEB Bihar Board 10th & 12th Time Table 2027 Released: Download Matric & Intermediate Date Sheet PDF, Subject-Wise Exam Dates, Practical Exam Schedule, Shift Timings and Important Guidelines",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/bseb-bihar-board-10th-12th-time-table-2027/",
+      "officialUrl": null,
+      "authorityKey": "BSEB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (fetch failed)"
       ]
     }
   ]

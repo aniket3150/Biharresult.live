@@ -1,0 +1,81 @@
+{
+  "detectedAt": "2026-12-24T06:33:00.845Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/rrb-station-master-admit-card-2027/",
+    "officialUrlHint": null,
+    "title": "RRB Station Master Admit Card 2027: Tentative CBT Exam Date Announced for 1265 Vacancies, Check Exam City Intimation Slip, Admit Card Release Date, Exam Pattern & Download Link",
+    "slug": "rrb-station-master-admit-card-2027",
+    "publishedDate": "2026-12-21",
+    "modifiedDate": "2026-12-21",
+    "excerpt": "RRB Station Master Admit Card 2027: अगर आपने भी CEN 08/2026 के तहत रेलवे में Station Master के पदों के लिए आवेदन किया है और अब इसकी CBT परीक्षा के लिए अपने एडमिट कार्ड और एग्जाम डेट की जानकारी लेना चाहते हैं, तो आपके लिए एक अच्छी खबर आ गई है। आपको बता दें कि [...]",
+    "advtNo": "08/2026",
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-24T06:33:00.845Z",
+    "examYear": "2027",
+    "lifecycleStage": "ADMIT_CARD_RELEASED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "admit-card",
+    "category": "Admit Card",
+    "breadcrumbName": "Admit Card",
+    "breadcrumbUrl": "admit-card.html",
+    "categoryString": "Admit Card,Central Jobs,Exam Date",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/rrb-station-master-admit-card-2027/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "RRB",
+      "name": "Railway Recruitment Boards / Cells (RRB / RRC)",
+      "state": "All India",
+      "url": "https://www.rrbcdg.gov.in/",
+      "keywords": [
+        "rrb",
+        "rrc",
+        "railway",
+        "ntpc",
+        "alp",
+        "rpf",
+        "group d",
+        "paramedical",
+        "station master",
+        "railway apprentice",
+        "technician",
+        "cen"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-24T06:37:42.440Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)"
+    ]
+  },
+  "classification": "UPDATE_EXISTING",
+  "existingPostUrl": "posts/jobs/railway-rrb-station-master-2026.html",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)"
+  ]
+}

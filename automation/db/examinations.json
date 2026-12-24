@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T14:15:10.835Z",
+  "updatedAt": "2026-12-24T06:33:31.749Z",
   "items": {
     "exam_mxiscpmm_8e3771fc": {
       "authorityKey": "NTA",
@@ -1172,6 +1172,78 @@
       ],
       "lastCheckedAt": "2026-12-23T14:15:10.835Z",
       "lastUpdatedAt": "2026-12-23T14:15:10.835Z"
+    },
+    "exam_my16qy18_bf2d4454": {
+      "authorityKey": "RRB",
+      "department": "Railway Recruitment Boards / Cells (RRB / RRC)",
+      "examName": "Railway RRC WR Apprentice Online Form 2027 (6473 Posts)",
+      "normalizedKey": "rrb::6473::apprentice::railway::rrc::wr::2027",
+      "year": "2027",
+      "advtNo": null,
+      "category": "Latest Jobs,RRB,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "APPLICATION_STARTED",
+      "status": "Applications Open",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/rrc-wr-apprentice-2027.html",
+      "postId": 300,
+      "slug": "rrc-wr-apprentice-2027",
+      "officialUrls": [
+        "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf"
+      ],
+      "firstDetectedAt": "2026-12-24T06:32:48.584Z",
+      "officialReleaseAt": "2026-12-24",
+      "lastSourceUrl": "https://sarkariresult.com.cm/rrc-wr-apprentice-2027/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_my16qy18_bf2d4454",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "APPLICATION_STARTED",
+          "statusLabel": "Applications Open",
+          "timestamp": "2026-12-24T06:33:30.572Z",
+          "sourceUrl": "https://sarkariresult.com.cm/rrc-wr-apprentice-2027/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-24T06:33:30.572Z",
+      "lastUpdatedAt": "2026-12-24T06:33:30.572Z"
+    },
+    "exam_my16qyxx_c0b334a2": {
+      "authorityKey": "SCI",
+      "department": "Supreme Court of India (SCI)",
+      "examName": "Supreme Court SCI Court Assistant Answer Key 2026 – Out",
+      "normalizedKey": "sci::assistant::court::sci::supreme::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Answer Key,SCI,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "ANSWER_KEY_RELEASED",
+      "status": "Answer Key Released",
+      "isComingSoon": false,
+      "postUrl": "posts/answer-key/supreme-court-assistant-2026.html",
+      "postId": 301,
+      "slug": "supreme-court-assistant-2026",
+      "officialUrls": [
+        "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122440.pdf"
+      ],
+      "firstDetectedAt": "2026-12-24T06:32:48.584Z",
+      "officialReleaseAt": "2026-12-24",
+      "lastSourceUrl": "https://sarkariresult.com.cm/supreme-court-assistant-2026/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_my16qyxx_c0b334a2",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "ANSWER_KEY_RELEASED",
+          "statusLabel": "Answer Key Released",
+          "timestamp": "2026-12-24T06:33:31.749Z",
+          "sourceUrl": "https://sarkariresult.com.cm/supreme-court-assistant-2026/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-24T06:33:31.749Z",
+      "lastUpdatedAt": "2026-12-24T06:33:31.749Z"
     }
   }
 }
