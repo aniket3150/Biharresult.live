@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "199",
   "slug": "ccl-central-coalfields-apprentice-recruitment-2026",
-  "title": "CCL Apprentice (1,181 Posts, ₹0 Fee) — Last Date Today (22 Dec)",
+  "title": "CCL Apprentice (1,181 Posts) — Closed 22 Dec, Merit Soon",
   "articleTitle": "CCL Apprentice (1,181 Posts, ₹0 Fee) — Last Date Today (22 Dec)",
   "summary": "Central Coalfields Limited (CCL) Apprentice Recruitment 2026 (1,181 posts): Apply online 2 Dec – 22 Dec 2026 with ₹0 fee.",
   "primaryCategory": "latest-jobs",
@@ -14,12 +14,12 @@
     "All India Jobs",
     "CCL"
   ],
-  "status": "⚠️ LAST DATE TODAY (22 Dec)",
-  "lifecycleStatus": "ACTIVE",
-  "badge": "Last Date Today (22 Dec)",
-  "priority": true,
+  "status": "Application Closed (22 Dec) • Merit Soon",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Closed • Merit Soon",
+  "priority": false,
   "publishedDate": "2026-12-06",
-  "updatedDate": "2026-12-22",
+  "updatedDate": "2026-12-24",
   "organization": "Central Coalfields Limited (CCL)",
   "shortName": "CCL",
   "state": "All India",
@@ -621,5 +621,5 @@
       ]
     }
   ],
-  "contentHash": "cd93457d6c307df5"
+  "contentHash": "20499d09dbcf2478"
 }

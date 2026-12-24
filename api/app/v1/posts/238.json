@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "238",
   "slug": "vksu-ara-admit-card-exam-form-result-2026",
-  "title": "VKSU Ara UG Sem 7 Admit Card OUT — Exam 21–24 Dec",
+  "title": "VKSU Ara UG Sem 7 Admit Card — Final Exam Day Today 24 Dec",
   "articleTitle": "VKSU Ara UG Sem 7 Admit Card OUT — Exam 21–24 Dec",
   "summary": "Download VKSU Ara Admit Cards (including LL.B. Semester II 2025–28), check UG/PG CBCS examination forms and semester results directly at vksuexams.com.",
   "primaryCategory": "university",
@@ -13,12 +13,12 @@
     "University",
     "Bihar"
   ],
-  "status": "Exam Starts Today (21–24 Dec)",
-  "lifecycleStatus": "UPCOMING",
-  "badge": "🔴 Exam Today (21–24 Dec)",
+  "status": "Exam Final Day (21–24 Dec)",
+  "lifecycleStatus": "ACTIVE",
+  "badge": "Final Day Today",
   "priority": true,
   "publishedDate": "2026-12-10",
-  "updatedDate": "2026-12-21",
+  "updatedDate": "2026-12-24",
   "organization": "Veer Kunwar Singh University (VKSU), Ara",
   "shortName": "VKSU Ara",
   "state": "Bihar",
@@ -624,5 +624,5 @@
       ]
     }
   ],
-  "contentHash": "e21792d45e3c91d7"
+  "contentHash": "93facb5c9cffe6d8"
 }

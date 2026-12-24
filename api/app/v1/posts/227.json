@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "227",
   "slug": "upsc-epfo-apfc-2026-exam-schedule-admit-card",
-  "title": "UPSC EPFO APFC / EO-AO Exam Held (20 Dec) — Result Soon",
+  "title": "UPSC EPFO APFC Exam Held — Provisional Answer Key OUT",
   "articleTitle": "UPSC EPFO APFC / EO-AO Exam Held (20 Dec) — Result Soon",
   "summary": "UPSC EPFO Assistant Provident Fund Commissioner (APFC) Advt. 52/2026 Recruitment Test runs on 20 December 2026 (11:30 AM–1:30 PM).",
   "primaryCategory": "admit-cards",
@@ -14,12 +14,12 @@
     "UPSC",
     "Central Exams"
   ],
-  "status": "Exam Concluded (20 Dec) • Result Soon",
-  "lifecycleStatus": "ARCHIVED",
-  "badge": "Exam Held (20 Dec)",
-  "priority": false,
+  "status": "Answer Key OUT (23 Dec) • Objection 27 Dec",
+  "lifecycleStatus": "ADMIT_CARD_RELEASED",
+  "badge": "Answer Key OUT",
+  "priority": true,
   "publishedDate": "2026-12-14",
-  "updatedDate": "2026-12-21",
+  "updatedDate": "2026-12-24",
   "organization": "Union Public Service Commission (UPSC)",
   "shortName": "UPSC EPFO",
   "state": "All India",
@@ -66,6 +66,11 @@
       "host": "www.upsc.gov.in"
     },
     {
+      "label": "Check Direct Answer Key PDF & QPRep Link Here →",
+      "url": "https://biharresult.live/posts/answer-key/upsc-epfo-apfc-provisional-answer-key-2026-objection.html",
+      "type": "internal"
+    },
+    {
       "label": "IBPS RRB PO (Officer Scale-I) Mains & Scale-II/III Admit Card 2026 OUT (15 Dec) — Exam 20 Dec @ ibps.in",
       "url": "https://biharresult.live/posts/admit-card/ibps-rrb-po-scale-1-2-3-mains-admit-card-2026.html",
       "type": "internal"
@@ -107,7 +112,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-10"
+          "text": " 24 December 2026"
         }
       ]
     },
@@ -178,25 +183,30 @@
       "type": "notice",
       "runs": [
         {
-          "text": "🔥 ADMIT CARD OUT (Updated 14 Dec 2026):",
+          "text": "🔴 PROVISIONAL ANSWER KEY OUT (Updated 24 Dec 2026):",
           "bold": true
         },
         {
-          "text": " UPSC ne EPFO APFC / EO-AO Recruitment Test 2026 ka "
+          "text": " UPSC released the EPFO APFC (Advt. 52/2026) Provisional Answer Key PDF (Booklet Series A, B, C, D) on "
         },
         {
-          "text": "e-Admit Card release kar diya hai!",
+          "text": "23 Dec 2026",
           "bold": true
         },
         {
-          "text": " Exam "
+          "text": "! QPRep objections close "
         },
         {
-          "text": "20 December 2026 (Sunday, 11:30 AM – 1:30 PM, Reporting 10:00 AM, Gate Close 11:00 AM)",
+          "text": "27 Dec (6:00 PM)",
           "bold": true
         },
         {
-          "text": " ko hoga. Apna Registration ID / Roll Number aur DOB se abhi upsconline.nic.in par admit card download karein."
+          "text": " — "
+        },
+        {
+          "text": "Check Direct Answer Key PDF & QPRep Link Here →",
+          "bold": true,
+          "href": "https://biharresult.live/posts/answer-key/upsc-epfo-apfc-provisional-answer-key-2026-objection.html"
         }
       ]
     },
@@ -615,5 +625,5 @@
       ]
     }
   ],
-  "contentHash": "46872084e62f5f10"
+  "contentHash": "e664217d21351d67"
 }

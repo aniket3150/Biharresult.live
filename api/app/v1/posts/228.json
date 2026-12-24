@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "228",
   "slug": "bbose-class-10-december-2026-exam-timetable",
-  "title": "BBOSE Class 10 Admit Card 2026 — Exam 15–23 Dec",
+  "title": "BBOSE Class 10 Exam Concluded (23 Dec) — Result Soon",
   "articleTitle": "BBOSE Class 10 Admit Card 2026 — Exam 15–23 Dec",
   "summary": "Bihar BBOSE Class 10 December 2026 Theory exams start tomorrow (15–23 Dec 2026). Check shift timings (9:30 AM & 2:00 PM), subject timetable &amp.",
   "primaryCategory": "admit-cards",
@@ -16,12 +16,12 @@
     "Admit Card",
     "Bihar"
   ],
-  "status": "Exam Ongoing (15–23 Dec)",
-  "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Exam Ongoing (15–23 Dec)",
-  "priority": true,
+  "status": "Exam Concluded (23 Dec) • Result Soon",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Exam Held (23 Dec)",
+  "priority": false,
   "publishedDate": "2026-12-14",
-  "updatedDate": "2026-12-16",
+  "updatedDate": "2026-12-24",
   "organization": "Bihar Board of Open Schooling and Examination (BBOSE)",
   "shortName": "BBOSE",
   "state": "Bihar",
@@ -708,5 +708,5 @@
       ]
     }
   ],
-  "contentHash": "f65883b84c7ebd48"
+  "contentHash": "4311b74d4dc8083a"
 }

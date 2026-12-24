@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "258",
   "slug": "rvunl-junior-assistant-commercial-assistant-admit-card-2026",
-  "title": "RVUNL Junior Assistant Admit Card — Final Exam Today (22 Dec)",
+  "title": "RVUNL Junior Assistant — Exam Concluded 22 Dec, Key Soon",
   "articleTitle": "RVUNL Junior Assistant Admit Card — Final Exam Today (22 Dec)",
   "summary": "RVUNL Junior Assistant / Commercial Assistant-II Admit Card 2026 OUT (15 Dec) for 19, 20 & 22 Dec CBT. Download @ energy.rajasthan.gov.in.",
   "primaryCategory": "admit-cards",
@@ -14,12 +14,12 @@
     "PSU",
     "State Exams"
   ],
-  "status": "Final Exam Day (22 Dec)",
-  "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Final Exam Today",
-  "priority": true,
+  "status": "Exam Concluded (22 Dec) • Key Soon",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Exam Held (22 Dec)",
+  "priority": false,
   "publishedDate": "2026-12-15",
-  "updatedDate": "2026-12-22",
+  "updatedDate": "2026-12-24",
   "organization": "Rajasthan Rajya Vidyut Utpadan Nigam Limited (RVUNL)",
   "shortName": "RVUNL",
   "state": "Rajasthan",
@@ -671,5 +671,5 @@
       ]
     }
   ],
-  "contentHash": "3dcca3f3a7c535ee"
+  "contentHash": "27c1e7a1fccccfb7"
 }

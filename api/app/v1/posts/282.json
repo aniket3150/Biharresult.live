@@ -16,12 +16,12 @@
     "BSEB",
     "Bihar"
   ],
-  "status": "Practical Admit Card 27 Dec • Theory 1–12 Feb",
+  "status": "Practical Admit Card 27 Dec (3 Days) • Theory 1–12 Feb",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
   "badge": "Inter Practical 27 Dec",
   "priority": true,
   "publishedDate": "2026-12-22",
-  "updatedDate": "2026-12-22",
+  "updatedDate": "2026-12-24",
   "organization": "Bihar School Examination Board (BSEB), Patna",
   "shortName": "BSEB Bihar Board",
   "state": "Bihar",
@@ -935,5 +935,5 @@
       ]
     }
   ],
-  "contentHash": "a78072bba44c9aed"
+  "contentHash": "f3143047fcbaf64b"
 }

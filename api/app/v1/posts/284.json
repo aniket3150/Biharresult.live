@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "284",
   "slug": "supreme-court-junior-court-attendant-2026",
-  "title": "Supreme Court Junior Court Attendant Admit Card 2026 – Out",
-  "articleTitle": "Supreme Court Junior Court Attendant Admit Card 2026 – Out",
-  "summary": "Supreme Court Junior Court Attendant Admit Card 2026 – Out — Verified SCI (All India) Admit Card Released update with dates, eligibility.",
+  "title": "Supreme Court JCA Admit Card 2026 OUT — Exam 26 Dec",
+  "articleTitle": "Supreme Court JCA Admit Card 2026 OUT — Exam 26 Dec",
+  "summary": "Supreme Court of India (SCI) Junior Court Attendant (JCA) Admit Card 2026 OUT on 22 Dec for Objective Type MCQ Test on 26 Dec 2026 at sci.gov.in.",
   "primaryCategory": "admit-cards",
   "categories": [
     "admit-cards"
@@ -14,61 +14,88 @@
     "SCI",
     "Central Jobs"
   ],
-  "status": "Admit Card Released",
+  "status": "Admit Card OUT (22 Dec) • Exam 26 Dec",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Admit Card Out",
+  "badge": "⚠️ Exam in 2 Days (26 Dec)",
   "priority": true,
   "publishedDate": "2026-12-22",
-  "updatedDate": "2026-12-22",
-  "applicationDeadline": "2026-11-25",
+  "updatedDate": "2026-12-24",
   "organization": "Supreme Court of India (SCI)",
-  "shortName": "SCI",
+  "shortName": "Supreme Court (SCI)",
   "state": "All India",
   "sector": "Central Govt",
-  "qualification": "12th Pass",
+  "qualification": "Medical / Nursing",
   "canonicalUrl": "https://biharresult.live/posts/admit-card/supreme-court-junior-court-attendant-2026.html",
   "relativeUrl": "posts/admit-card/supreme-court-junior-court-attendant-2026.html",
-  "officialWebsite": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf",
+  "officialWebsite": "https://www.sci.gov.in/",
   "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
   "keywords": [
-    "Supreme Court Junior Court Attendant Admit Card 2026 – Out",
-    "SCI 2026",
-    "Admit Card",
-    "All India Govt Exams",
-    "Admit Card Released"
+    "Supreme Court Junior Court Attendant Admit Card 2026",
+    "SCI JCA Admit Card Download",
+    "SCI JCA Exam Date 26 Dec 2026",
+    "sci.gov.in"
   ],
   "sections": [
-    "Some Useful Important Links",
-    "Important Highlights",
-    "Important Dates",
-    "Application Fee",
-    "Age Limit (As on 01 October 2026)",
-    "Vacancy Details",
-    "Educational Qualification & Eligibility",
-    "Selection Process",
-    "Required Documents",
-    "How to Apply / Check Official Update",
-    "Important Instructions",
-    "Update History & Lifecycle Timeline",
-    "Frequently Asked Questions"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Important Highlights (मुख्य जानकारी)",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
+    "How to Download Supreme Court JCA Admit Card 2026",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Related Updates (अन्य महत्वपूर्ण अपडेट)"
   ],
   "quickActions": {
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf",
-    "notificationLabel": "Click Here",
-    "officialUrl": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf",
-    "officialLabel": "Click Here"
+    "notificationLabel": "Official SCI Recruitment Notice PDF (22 Dec)",
+    "downloadUrl": "https://www.sci.gov.in/",
+    "downloadLabel": "Download SCI JCA Admit Card (Recruitments Portal)",
+    "officialUrl": "https://www.sci.gov.in/",
+    "officialLabel": "Download SCI JCA Admit Card (Recruitments Portal)"
   },
   "links": [
     {
-      "label": "Click Here",
+      "label": "Download SCI JCA Admit Card (Recruitments Portal)",
+      "action": "Click Here",
+      "url": "https://www.sci.gov.in/",
+      "type": "download",
+      "host": "www.sci.gov.in"
+    },
+    {
+      "label": "Official SCI Recruitment Notice PDF (22 Dec)",
+      "action": "Click Here",
       "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf",
       "type": "notification",
       "host": "cdnbbsr.s3waas.gov.in"
     },
     {
-      "label": "Check Latest Sarkari Result",
+      "label": "CISF ASI Paramedical Admit Card OUT — Exam 26 Dec",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
+      "url": "https://biharresult.live/posts/admit-card/cisf-asi-paramedical-staff-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "All Latest Admit Cards 2026",
+      "action": "Click Here",
+      "url": "https://biharresult.live/admit-card.html",
+      "type": "internal"
+    },
+    {
+      "label": "HTET 2026 Admit Card OUT — Exam 26–27 Dec",
+      "url": "https://biharresult.live/posts/admit-card/htet-2026-admit-card-prt-tgt-pgt-download.html",
+      "type": "internal"
+    },
+    {
+      "label": "IBPS Clerk Mains Admit Card OUT — Exam 27 Dec",
+      "url": "https://biharresult.live/posts/admit-card/ibps-clerk-mains-2026-exam-date-pattern-admit-card.html",
+      "type": "internal"
+    },
+    {
+      "label": "RRB NTPC Graduate CBT-1 Exam LIVE (23–31 Dec)",
+      "url": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Board 12th Inter 2027 Practical Admit Card (27 Dec)",
+      "url": "https://biharresult.live/posts/admit-card/bihar-board-12th-inter-exam-2027-timetable-practical-admit-card.html",
       "type": "internal"
     }
   ],
@@ -88,15 +115,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-22"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "runs": [
-        {
-          "text": "Supreme Court of India (SCI) has issued the official admit card (hall ticket) for Supreme Court Junior Court Attendant Admit Card 2026 – Out. Registered candidates can check exam dates, reporting instructions, and download their hall ticket directly through the official SCI portal."
+          "text": " 24 December 2026"
         }
       ]
     },
@@ -112,7 +131,29 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Supreme Court of India (SCI) द्वारा Supreme Court Junior Court Attendant Admit Card 2026 – Out से जुड़ा एडमिट कार्ड / परीक्षा अपडेट (Admit Card Released) जारी किया गया है। छात्र अपना रजिस्ट्रेशन नंबर व जन्म तिथि तैयार रखें और नीचे दिए गए डायरेक्ट ऑफिशियल लिंक (cdnbbsr.s3waas.gov.in) से एडमिट कार्ड व परीक्षा केंद्र की जानकारी डाउनलोड करें।"
+          "text": "भारत के सर्वोच्च न्यायालय (Supreme Court of India — SCI) ने "
+        },
+        {
+          "text": "Junior Court Attendant (JCA) ऑब्जेक्टिव टाइप (MCQ) परीक्षा 2026",
+          "bold": true
+        },
+        {
+          "text": " का एडमिट कार्ड जारी कर दिया है। परीक्षा "
+        },
+        {
+          "text": "शनिवार, 26 दिसंबर 2026 (सिर्फ 2 दिन शेष)",
+          "bold": true
+        },
+        {
+          "text": " को आयोजित होगी। अभ्यर्थी अपना एप्लीकेशन नंबर व जन्म तिथि/पासवर्ड डालकर sci.gov.in से तुरंत प्रवेश पत्र डाउनलोड करें।"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "The Supreme Court of India (SCI) has released the e-Admit Card for the Junior Court Attendant (JCA) Objective Type (MCQ) Examination scheduled on 26 December 2026. Registered candidates should download their hall ticket immediately from sci.gov.in and verify exam center address, shift timing, and reporting instructions."
         }
       ]
     },
@@ -120,15 +161,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Official Source Verified (https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf): Current stage is Admit Card Released. Always confirm final deadlines, eligibility rules, and instructions directly on the official SCI portal.",
+          "text": "🔴 EXAM IN 2 DAYS (26 Dec 2026):",
           "bold": true
+        },
+        {
+          "text": " Supreme Court of India (SCI) Junior Court Attendant Objective MCQ Admit Card is live on sci.gov.in! Print your hall ticket and carry original Photo ID to the center on "
+        },
+        {
+          "text": "26 December 2026",
+          "bold": true
+        },
+        {
+          "text": "."
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -137,7 +188,28 @@
           {
             "runs": [
               {
-                "text": "Download Official Admit Card"
+                "text": "Download SCI JCA Admit Card (Recruitments Portal)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.sci.gov.in/"
+              },
+              {
+                "text": " sci.gov.in • Exam 26 Dec"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Official SCI Recruitment Notice PDF (22 Dec)"
               }
             ],
             "header": true
@@ -149,7 +221,7 @@
                 "href": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf"
               },
               {
-                "text": " Admit Card Out"
+                "text": " Official PDF"
               }
             ]
           }
@@ -158,7 +230,7 @@
           {
             "runs": [
               {
-                "text": "Check Latest Sarkari Result"
+                "text": "CISF ASI Paramedical Admit Card OUT — Exam 26 Dec"
               }
             ],
             "header": true
@@ -167,7 +239,28 @@
             "runs": [
               {
                 "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
+                "href": "https://biharresult.live/posts/admit-card/cisf-asi-paramedical-staff-2026.html"
+              },
+              {
+                "text": " Exam 26 Dec"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Latest Admit Cards 2026"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admit-card.html"
               }
             ]
           }
@@ -178,7 +271,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Highlights"
+      "text": "Important Highlights (मुख्य जानकारी)"
     },
     {
       "type": "table",
@@ -187,7 +280,7 @@
           {
             "runs": [
               {
-                "text": "Organization Name"
+                "text": "Conducting Authority"
               }
             ],
             "header": true
@@ -195,7 +288,7 @@
           {
             "runs": [
               {
-                "text": "Supreme Court of India (SCI)"
+                "text": "Supreme Court of India (SCI), New Delhi"
               }
             ]
           }
@@ -204,7 +297,7 @@
           {
             "runs": [
               {
-                "text": "Post / Examination Name"
+                "text": "Post Name"
               }
             ],
             "header": true
@@ -212,7 +305,7 @@
           {
             "runs": [
               {
-                "text": "Supreme Court Junior Court Attendant Admit Card 2026 – Out"
+                "text": "Junior Court Attendant (JCA)"
               }
             ]
           }
@@ -221,7 +314,7 @@
           {
             "runs": [
               {
-                "text": "Category"
+                "text": "Exam Stage"
               }
             ],
             "header": true
@@ -229,153 +322,24 @@
           {
             "runs": [
               {
-                "text": "Admit Card"
+                "text": "Objective Type Written Test (MCQ)"
               }
             ]
           }
         ],
         [
-          {
-            "runs": [
-              {
-                "text": "Current Status"
-              }
-            ],
-            "header": true
-          },
           {
             "runs": [
               {
                 "text": "Admit Card Released"
               }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Region / Coverage"
-              }
             ],
             "header": true
           },
           {
             "runs": [
               {
-                "text": "All India"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Total Vacancies"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "130 Posts"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Last Verified Date"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "2026-12-22"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf"
-              }
-            ]
-          }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Important Dates"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Apply Online Start Date"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "04 November 2026"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Apply Online Last Date"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "25 November 2026"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Last Date For Fee Payment"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "25 November 2026"
+                "text": "22 December 2026"
               }
             ]
           }
@@ -392,7 +356,8 @@
           {
             "runs": [
               {
-                "text": "26 December 2026"
+                "text": "26 December 2026 (Saturday)",
+                "bold": true
               }
             ]
           }
@@ -401,7 +366,7 @@
           {
             "runs": [
               {
-                "text": "Admit Card"
+                "text": "Official Portal"
               }
             ],
             "header": true
@@ -409,24 +374,8 @@
           {
             "runs": [
               {
-                "text": "22 December 2026 Available Now"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Result Declared Date"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Will Be Updated Here Soon"
+                "text": "sci.gov.in",
+                "href": "https://www.sci.gov.in/"
               }
             ]
           }
@@ -436,7 +385,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Application Fee"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -445,7 +394,7 @@
           {
             "runs": [
               {
-                "text": "For General/Unreserved"
+                "text": "Admit Card Release Date"
               }
             ],
             "header": true
@@ -453,7 +402,7 @@
           {
             "runs": [
               {
-                "text": "₹ 1500/-"
+                "text": "22 December 2026"
               }
             ]
           }
@@ -462,7 +411,7 @@
           {
             "runs": [
               {
-                "text": "For SC, ST, OBC"
+                "text": "Objective Type (MCQ) Exam Date"
               }
             ],
             "header": true
@@ -470,24 +419,8 @@
           {
             "runs": [
               {
-                "text": "NCL, PwBD Candidates : ₹ 750/-"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Payment Mode"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+                "text": "26 December 2026 (2 Days Left)",
+                "bold": true
               }
             ]
           }
@@ -497,158 +430,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Age Limit (As on 01 October 2026)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Minimum Age"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "18 Years."
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Maximum Age"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "27 Years"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Age Relaxation"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "As per official recruitment rules"
-              }
-            ]
-          }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Vacancy Details"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "Supreme Court Junior Court Attendant"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Minimum 10th Standard examination conducted by any Board/Institute recognized by the Government. Maximum 12th Standard/10+2 examination conducted by any Board/Institute recognized by the Government."
-              }
-            ]
-          }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Educational Qualification & Eligibility"
-    },
-    {
-      "type": "list",
-      "ordered": false,
-      "items": [
-        [
-          {
-            "text": "Supreme Court Junior Court Attendant: Minimum 10th Standard examination conducted by any Board/Institute recognized by the Government. Maximum 12th Standard/10+2 examination conducted by any Board/Institute recognized by the Government."
-          }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Selection Process"
-    },
-    {
-      "type": "list",
-      "ordered": true,
-      "items": [
-        [
-          {
-            "text": "Objective Type Written Test Personal Interview Medical Examination Document Verification"
-          }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Required Documents"
-    },
-    {
-      "type": "list",
-      "ordered": false,
-      "items": [
-        [
-          {
-            "text": "Recent passport-size colour photograph and scanned signature"
-          }
-        ],
-        [
-          {
-            "text": "Valid Photo ID proof (Aadhaar Card / PAN / Voter ID / Driving Licence)"
-          }
-        ],
-        [
-          {
-            "text": "Educational qualification certificates and mark sheets"
-          }
-        ],
-        [
-          {
-            "text": "Category, EWS, Domicile, or PwD certificate (if applicable)"
-          }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "How to Apply / Check Official Update"
+      "text": "How to Download Supreme Court JCA Admit Card 2026"
     },
     {
       "type": "table",
@@ -682,7 +464,21 @@
           {
             "runs": [
               {
-                "text": "Open the official SCI portal at https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf or use the direct verified link in the Important Links table."
+                "text": "Visit the official Supreme Court of India website at "
+              },
+              {
+                "text": "sci.gov.in",
+                "bold": true
+              },
+              {
+                "text": " and open the "
+              },
+              {
+                "text": "Recruitments",
+                "bold": true
+              },
+              {
+                "text": " section."
               }
             ]
           }
@@ -698,7 +494,14 @@
           {
             "runs": [
               {
-                "text": "Click on the link for Supreme Court Junior Court Attendant Admit Card 2026 – Out."
+                "text": "Click on the active link for "
+              },
+              {
+                "text": "Admit Card — Objective Type Test for Junior Court Attendant",
+                "bold": true
+              },
+              {
+                "text": "."
               }
             ]
           }
@@ -714,7 +517,21 @@
           {
             "runs": [
               {
-                "text": "Enter your Registration Number / Application ID and Date of Birth / Password."
+                "text": "Enter your "
+              },
+              {
+                "text": "Application / Registration Number",
+                "bold": true
+              },
+              {
+                "text": " and "
+              },
+              {
+                "text": "Date of Birth / Password",
+                "bold": true
+              },
+              {
+                "text": "."
               }
             ]
           }
@@ -730,7 +547,30 @@
           {
             "runs": [
               {
-                "text": "Verify exam date, shift timing, and exam centre details, then print a clear copy of the admit card."
+                "text": "Download the hall ticket PDF, check your exam city, reporting time, and shift details carefully."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Take a clear printout and carry a valid original Photo ID proof (Aadhaar/PAN/Voter ID) to the exam center on "
+              },
+              {
+                "text": "26 Dec 2026",
+                "bold": true
+              },
+              {
+                "text": "."
               }
             ]
           }
@@ -740,7 +580,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Instructions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "When is the Supreme Court Junior Court Attendant (JCA) 2026 exam?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "The Supreme Court of India JCA Objective Type (MCQ) test is scheduled on Saturday, 26 December 2026."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "How can I download the SCI JCA Admit Card 2026?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Visit sci.gov.in >> Recruitments, open the Junior Court Attendant Admit Card link, and log in using your Registration Number and Password/DOB."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Updates (अन्य महत्वपूर्ण अपडेट)"
     },
     {
       "type": "list",
@@ -748,108 +619,55 @@
       "items": [
         [
           {
-            "text": "Always cross-check dates, vacancy breakups, and instructions against the official SCI notification PDF at https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf."
+            "text": "CISF ASI Paramedical Admit Card OUT (23 Dec) — Exam 26 Dec",
+            "href": "https://biharresult.live/posts/admit-card/cisf-asi-paramedical-staff-2026.html"
           }
         ],
         [
           {
-            "text": "Submit forms or download documents well before the deadline to avoid last-minute server congestion."
+            "text": "HTET 2026 Admit Card OUT — Exam 26–27 Dec",
+            "href": "https://biharresult.live/posts/admit-card/htet-2026-admit-card-prt-tgt-pgt-download.html"
           }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Update History & Lifecycle Timeline"
-    },
-    {
-      "type": "list",
-      "ordered": false,
-      "items": [
+        ],
         [
           {
-            "text": "2026-12-22 — Admit Card Released:",
-            "bold": true
-          },
+            "text": "IBPS Clerk Mains Admit Card OUT — Exam 27 Dec",
+            "href": "https://biharresult.live/posts/admit-card/ibps-clerk-mains-2026-exam-date-pattern-admit-card.html"
+          }
+        ],
+        [
           {
-            "text": " Initial verified update published (Admit Card Released). ("
-          },
+            "text": "RRB NTPC Graduate CBT-1 Exam LIVE (23–31 Dec)",
+            "href": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html"
+          }
+        ],
+        [
           {
-            "text": "Official Source",
-            "href": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf"
-          },
-          {
-            "text": ")"
+            "text": "Bihar Board 12th Inter 2027 Practical Admit Card (27 Dec)",
+            "href": "https://biharresult.live/posts/admit-card/bihar-board-12th-inter-exam-2027-timetable-practical-admit-card.html"
           }
         ]
       ]
     },
     {
-      "type": "heading",
-      "level": 2,
-      "text": "Frequently Asked Questions"
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "What is the current status of Supreme Court Junior Court Attendant Admit Card 2026 – Out?"
-    },
-    {
       "type": "paragraph",
       "runs": [
         {
-          "text": "The current verified status is \"Admit Card Released\" as issued by Supreme Court of India (SCI). Check the Important Links table for official portal access."
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "Where can I check the official notification and direct links for SCI?"
-    },
-    {
-      "type": "paragraph",
-      "runs": [
+          "text": "Disclaimer:",
+          "bold": true
+        },
         {
-          "text": "All official notifications, corrigendums, admit cards, and results are published directly on https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf."
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "How many total vacancies are announced in Supreme Court Junior Court Attendant Admit Card 2026 – Out?"
-    },
-    {
-      "type": "paragraph",
-      "runs": [
+          "text": " BiharResult.Live is an independent educational information portal and is not affiliated with any government agency. Always confirm final dates, eligibility, and official notices directly on "
+        },
         {
-          "text": "According to the verified recruitment update, there are 130 Posts. Check the official notification PDF for detailed category-wise posts."
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "Is BiharResult.Live an official government website?"
-    },
-    {
-      "type": "paragraph",
-      "runs": [
+          "text": "https://www.sci.gov.in/",
+          "href": "https://www.sci.gov.in/"
+        },
         {
-          "text": "No. BiharResult.Live is an independent educational information portal. Always verify official notices and final deadlines at https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf."
-        }
-      ]
-    },
-    {
-      "type": "disclaimer",
-      "runs": [
-        {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "."
         }
       ]
     }
   ],
-  "contentHash": "71bde15e0e87b936"
+  "contentHash": "1e52473d973a0d99"
 }
