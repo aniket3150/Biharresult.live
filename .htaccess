@@ -150,6 +150,10 @@ LimitRequestBody 1048576
   RewriteRule ^posts/jobs/up-police-si-2027\.html$ /posts/jobs/up-police-si-recruitment-2026-online-form.html [L,R=301]
 
   # 7b. SEO Pruning 301 Redirects (Zero 404s — Duplicates & Low-Value Posts Consolidated)
+  RewriteRule ^posts/jobs/bom-recruitment-of-generalist-officers-in-scale-ii-registration-from-16-dec-26\.html$ /posts/jobs/bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts.html [L,R=301]
+  RewriteRule ^posts/jobs/ippbl-recruitment-of-junior-associate-no-scale-and-assistant-manager-scale-i-reg\.html$ /posts/jobs/ippb-junior-associate-assistant-manager-recruitment-2026-285-posts.html [L,R=301]
+  RewriteRule ^posts/jobs/rbi-recruitment-for-the-post-of-officers-registration-from-04-dec-2026\.html$ /posts/jobs/rbi-officers-grade-a-recruitment-2026-online-form.html [L,R=301]
+  RewriteRule ^posts/admit-card/bpsc-72nd-pre-2026\.html$ /posts/jobs/bpsc-72nd-pre-recruitment-2026.html [L,R=301]
   RewriteRule ^posts/answer-key/bihar-stet-2026\.html$ /posts/answer-key/bihar-stet-2026-answer-key-objection-window.html [L,R=301]
   RewriteRule ^posts/jobs/bpsc-tre-4-vacancy-2026\.html$ /posts/jobs/bpsc-tre-4-recruitment-2026-notification.html [L,R=301]
   RewriteRule ^posts/admit-card/ctet-december-2026-exam-city-admit-card\.html$ /posts/admit-card/ctet-december-2026-admit-card-exam-pattern-qualifying-marks.html [L,R=301]
