@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T06:37:00.036Z",
+  "updatedAt": "2026-12-24T13:18:26.568Z",
   "items": [
     {
       "recordId": "dup_mxisccgz_ce1a2095",
@@ -4521,6 +4521,179 @@
       ],
       "similarityScore": 0.756,
       "resolution": "MERGED_UPDATE"
+    },
+    {
+      "recordId": "dup_my1l7n9a_f12b04f6",
+      "detectedAt": "2026-12-24T13:18:24.382Z",
+      "incomingTitle": "Important Notice (Updated) regarding Advt No-20/2025 (Dentist) (Letter No. 3885,3887)",
+      "incomingSourceId": "btsc-notices",
+      "incomingSourceUrl": "https://btsc.bihar.gov.in/node/1245",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "advt-no:20/2025"
+      ],
+      "similarityScore": 0.95,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my1l7n9c_78ca3c0c",
+      "detectedAt": "2026-12-24T13:18:24.384Z",
+      "incomingTitle": "online Counselling Portal of DCECE[PMM]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc4oAjPo6RjLXOzIXlOYKjmacB5MxI6Qc8v3OUE2cfIDZ",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my1l7n9e_86c03bfd",
+      "detectedAt": "2026-12-24T13:18:24.386Z",
+      "incomingTitle": "online Counselling Portal of BCECE[PCM/PCB/PCMB]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc5wulgtLg9pWGm9omP884uPShiS0dtQRvyXb/8/Nx4DK",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my1l7n9g_85adcaba",
+      "detectedAt": "2026-12-24T13:18:24.388Z",
+      "incomingTitle": "online Counselling Portal of BCECE[CBA/MBA/MCA/PCA]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdcxyUH/pwQgFfmwZZGPHvTo7ncObmEq4fTE92BPm3sEfF",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my1l7n9i_4a69d61c",
+      "detectedAt": "2026-12-24T13:18:24.390Z",
+      "incomingTitle": "online Counselling Portal of ITICAT-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/bihar/applicant/root/home.aspx?enc=89xw0ctRCXfaXHy3CACizBv3STpzp0gmriwwA/xEJOmSIpKXQbSm7LyRPbvqtm5DBPGZoDwrNAaetcdFgBivKg==",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my1l7n9k_17d08a27",
+      "detectedAt": "2026-12-24T13:18:24.392Z",
+      "incomingTitle": "UPSC CDS-I Online Form 2027 – Last Date Today",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/upsc-cds-i-2027/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my1l7na6_41d08867",
+      "detectedAt": "2026-12-24T13:18:24.414Z",
+      "incomingTitle": "online Counselling Portal of DCECE[PM]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc1sjrjFrL0cu3InLn6qCXCuLcNFeQJcZJxvqVjBrkjcw",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/admission/online-counselling-portal-of-dcece-pm-2026.html",
+      "matchSignals": [
+        "exact-slug:online-counselling-portal-of-dcece-pm-2026"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my1l7nac_38368e4f",
+      "detectedAt": "2026-12-24T13:18:24.420Z",
+      "incomingTitle": "Willingness for ITICAT-2026 Mop-up Round Offline Counselling",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://bceceboard.bihar.gov.in/Willingness/ITICAT_OPTION/ITICAT_option",
+      "matchedExamId": "exam_mxjt8px8_4caecbdd",
+      "matchedPostUrl": "posts/admission/willingness-for-iticat-2026-mop-up-round-offline-counselling.html",
+      "matchSignals": [
+        "exact-slug:willingness-for-iticat-2026-mop-up-round-offline-counselling",
+        "combined-title-similarity:0.67/0.71"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my1l7oxe_edcbaa34",
+      "detectedAt": "2026-12-24T13:18:26.546Z",
+      "incomingTitle": "Railway RRC WR Apprentice Online Form 2027 (6473 Posts)",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/rrc-wr-apprentice-2027/",
+      "matchedExamId": "exam_my16qy18_bf2d4454",
+      "matchedPostUrl": "posts/jobs/rrc-wr-apprentice-2027.html",
+      "matchSignals": [
+        "exact-slug:rrc-wr-apprentice-2027",
+        "official-url:https://www.rrc-wr.com/rrwc/files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my1l7oxi_061d5351",
+      "detectedAt": "2026-12-24T13:18:26.550Z",
+      "incomingTitle": "UPSC NDA / NA-I Online Form 2027 – Last Date Today",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/upsc-nda-na-i-2027/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/jobs/upsc-nda-na-i-2027.html",
+      "matchSignals": [
+        "exact-slug:upsc-nda-na-i-2027",
+        "official-url:https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth",
+        "core-exam-similarity:0.86"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my1l7oxv_03f46725",
+      "detectedAt": "2026-12-24T13:18:26.563Z",
+      "incomingTitle": "UP Police Constable Online Form 2026 (2954 Posts)",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "matchedExamId": "exam_mxzr1r1w_a2757a9c",
+      "matchedPostUrl": "posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
+      "matchSignals": [
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my1l7oy0_de1f0f9e",
+      "detectedAt": "2026-12-24T13:18:26.568Z",
+      "incomingTitle": "UP Police SI Online Form 2026 (1668 Posts)",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/up-police-si-2027/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/jobs/up-police-si-recruitment-2026-online-form.html",
+      "matchSignals": [
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
     }
   ]
 }

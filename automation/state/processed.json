@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-24T06:38:04.991Z",
+  "lastRunAt": "2026-12-24T13:19:09.829Z",
   "processedUrls": [
     "https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/kaagaz_20260502_160639877178_bpsc-20260502-zjmn51.pdf",
     "https://cuet.nta.nic.in",
@@ -199,15 +199,15 @@
       "lastError": null
     },
     "bpsc-notices": {
-      "lastChecked": "2026-12-24T06:31:20.946Z",
-      "lastSuccess": "2026-12-24T06:31:20.946Z",
+      "lastChecked": "2026-12-24T13:16:03.981Z",
+      "lastSuccess": "2026-12-24T13:16:03.981Z",
       "errorCount": 0,
       "lastError": null
     },
     "ssc-official": {
-      "lastChecked": "2026-12-24T06:31:50.982Z",
+      "lastChecked": "2026-12-24T13:16:55.488Z",
       "lastSuccess": "2026-12-14T10:34:11.877Z",
-      "errorCount": 11,
+      "errorCount": 12,
       "lastError": "fetch failed"
     },
     "upsc-official": {
@@ -217,32 +217,32 @@
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "nta-official": {
-      "lastChecked": "2026-12-24T06:32:27.563Z",
-      "lastSuccess": "2026-12-24T06:32:27.563Z",
+      "lastChecked": "2026-12-24T13:18:08.659Z",
+      "lastSuccess": "2026-12-24T13:18:08.659Z",
       "errorCount": 0,
       "lastError": null
     },
     "bssc-notices": {
-      "lastChecked": "2026-12-23T23:21:59.108Z",
+      "lastChecked": "2026-12-24T13:16:05.238Z",
       "lastSuccess": null,
-      "errorCount": 29,
+      "errorCount": 30,
       "lastError": "fetch failed"
     },
     "bpssc-notices": {
-      "lastChecked": "2026-12-24T06:31:29.376Z",
+      "lastChecked": "2026-12-24T13:16:41.693Z",
       "lastSuccess": "2026-12-13T23:00:01.964Z",
-      "errorCount": 14,
+      "errorCount": 15,
       "lastError": "fetch failed"
     },
     "csbc-notices": {
-      "lastChecked": "2026-12-24T06:31:42.083Z",
-      "lastSuccess": "2026-12-24T06:31:42.083Z",
+      "lastChecked": "2026-12-24T13:16:50.027Z",
+      "lastSuccess": "2026-12-24T13:16:50.027Z",
       "errorCount": 0,
       "lastError": null
     },
     "bceceb-notices": {
-      "lastChecked": "2026-12-24T06:31:44.724Z",
-      "lastSuccess": "2026-12-24T06:31:44.724Z",
+      "lastChecked": "2026-12-24T13:16:51.295Z",
+      "lastSuccess": "2026-12-24T13:16:51.295Z",
       "errorCount": 0,
       "lastError": null
     },
@@ -253,27 +253,27 @@
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "sarkariresult-wp-api": {
-      "lastChecked": "2026-12-24T06:32:48.584Z",
-      "lastSuccess": "2026-12-24T06:32:48.584Z",
+      "lastChecked": "2026-12-24T13:18:12.555Z",
+      "lastSuccess": "2026-12-24T13:18:12.555Z",
       "errorCount": 1,
       "lastError": null
     },
     "btsc-notices": {
-      "lastChecked": "2026-12-24T06:31:24.835Z",
-      "lastSuccess": "2026-12-24T06:31:24.835Z",
+      "lastChecked": "2026-12-24T13:16:12.967Z",
+      "lastSuccess": "2026-12-24T13:16:12.967Z",
       "errorCount": 0,
       "lastError": null
     },
     "bseb-official": {
-      "lastChecked": "2026-12-23T23:22:06.551Z",
+      "lastChecked": "2026-12-24T13:16:16.018Z",
       "lastSuccess": null,
-      "errorCount": 20,
+      "errorCount": 21,
       "lastError": "fetch failed"
     },
     "rrb-cdg-official": {
-      "lastChecked": "2026-12-23T23:22:37.353Z",
+      "lastChecked": "2026-12-24T13:17:32.076Z",
       "lastSuccess": null,
-      "errorCount": 20,
+      "errorCount": 21,
       "lastError": "fetch failed"
     },
     "bseb-sakshamta": {
