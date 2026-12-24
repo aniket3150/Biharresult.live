@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-24T19:11:35.403Z",
+  "lastRunAt": "2026-12-24T19:49:50.808Z",
   "processedUrls": [
     "https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/kaagaz_20260502_160639877178_bpsc-20260502-zjmn51.pdf",
     "https://cuet.nta.nic.in",
@@ -203,15 +203,15 @@
       "lastError": null
     },
     "bpsc-notices": {
-      "lastChecked": "2026-12-24T19:03:30.971Z",
-      "lastSuccess": "2026-12-24T19:03:30.971Z",
+      "lastChecked": "2026-12-24T19:46:50.375Z",
+      "lastSuccess": "2026-12-24T19:46:50.375Z",
       "errorCount": 0,
       "lastError": null
     },
     "ssc-official": {
-      "lastChecked": "2026-12-24T19:04:20.905Z",
+      "lastChecked": "2026-12-24T19:47:20.784Z",
       "lastSuccess": "2026-12-14T10:34:11.877Z",
-      "errorCount": 13,
+      "errorCount": 14,
       "lastError": "fetch failed"
     },
     "upsc-official": {
@@ -227,9 +227,9 @@
       "lastError": null
     },
     "bssc-notices": {
-      "lastChecked": "2026-12-24T19:03:41.285Z",
+      "lastChecked": "2026-12-24T19:46:53.764Z",
       "lastSuccess": null,
-      "errorCount": 31,
+      "errorCount": 32,
       "lastError": "fetch failed"
     },
     "bpssc-notices": {
@@ -257,8 +257,8 @@
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "sarkariresult-wp-api": {
-      "lastChecked": "2026-12-24T19:07:57.598Z",
-      "lastSuccess": "2026-12-24T19:07:57.598Z",
+      "lastChecked": "2026-12-24T19:48:33.954Z",
+      "lastSuccess": "2026-12-24T19:48:33.954Z",
       "errorCount": 1,
       "lastError": null
     },
@@ -269,15 +269,15 @@
       "lastError": null
     },
     "bseb-official": {
-      "lastChecked": "2026-12-24T19:03:52.588Z",
+      "lastChecked": "2026-12-24T19:47:01.068Z",
       "lastSuccess": null,
-      "errorCount": 22,
+      "errorCount": 23,
       "lastError": "fetch failed"
     },
     "rrb-cdg-official": {
-      "lastChecked": "2026-12-24T19:04:59.067Z",
+      "lastChecked": "2026-12-24T19:47:57.371Z",
       "lastSuccess": null,
-      "errorCount": 22,
+      "errorCount": 23,
       "lastError": "fetch failed"
     },
     "bseb-sakshamta": {

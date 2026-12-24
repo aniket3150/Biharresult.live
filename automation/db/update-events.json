@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T19:11:35.351Z",
+  "updatedAt": "2026-12-24T19:49:50.716Z",
   "items": [
     {
       "eventId": "evt_mxiscexb_26d390af",
@@ -8815,6 +8815,166 @@
             "sourceId": "biharhelp-wp-api",
             "sourceName": "BiharHelp.in WordPress Public API",
             "sourceUrl": "https://biharhelp.in/iocl-apprentice-recruitment-2026-27/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my1z6zi3_6f288687",
+      "firstDetectedAt": "2026-12-24T19:48:33.954Z",
+      "lastCheckedAt": "2026-12-24T19:49:48.219Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Indian Navy SSC Officer January 2028 Batch Online Form",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my1z6zit_dabfe6e7",
+      "firstDetectedAt": "2026-12-24T19:48:33.954Z",
+      "lastCheckedAt": "2026-12-24T19:49:48.245Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "HTET Online Form 2027 – Re-Open",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/haryana-htet-2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/haryana-htet-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my1z710l_27410ef6",
+      "firstDetectedAt": "2026-12-24T19:48:33.954Z",
+      "lastCheckedAt": "2026-12-24T19:49:50.181Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Delhi High Court SPA Typing Test Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/delhi-high-court-spa-pa-2026/",
+      "officialUrl": "https://www.delhihighcourt.nic.in/files/2026-11/recuritment/admit_card_pa_stage-1.pdf",
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/delhi-high-court-spa-pa-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my1z7122_0892f941",
+      "firstDetectedAt": "2026-12-24T19:48:33.954Z",
+      "lastCheckedAt": "2026-12-24T19:49:50.234Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "United Insurance UIIC Assistant Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/uiic-assistant-2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/uiic-assistant-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my1z71fg_4659bc4e",
+      "firstDetectedAt": "2026-12-24T19:48:33.954Z",
+      "lastCheckedAt": "2026-12-24T19:49:50.716Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UPSC Principal, Vice Principal Admit Card 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsc-principal-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "ADMIT_CARD_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal returned HTTP 403"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/upsc-principal-2026/",
             "sourcePriority": 4
           }
         ],

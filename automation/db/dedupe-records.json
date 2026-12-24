@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T19:09:25.754Z",
+  "updatedAt": "2026-12-24T19:49:50.226Z",
   "items": [
     {
       "recordId": "dup_mxisccgz_ce1a2095",
@@ -4959,6 +4959,95 @@
     {
       "recordId": "dup_my1xr2be_016078ef",
       "detectedAt": "2026-12-24T19:09:25.754Z",
+      "incomingTitle": "UP Police SI Online Form 2026 (1668 Posts)",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/up-police-si-2027/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/jobs/up-police-si-recruitment-2026-online-form.html",
+      "matchSignals": [
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my1z6zic_c8882ec5",
+      "detectedAt": "2026-12-24T19:49:48.228Z",
+      "incomingTitle": "KVS Class 1 Online Form 2027",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/kvs-class-1-2027/",
+      "matchedExamId": "exam_my1xr0ve_1fda7edd",
+      "matchedPostUrl": "posts/admission/kvs-class-1-2027.html",
+      "matchSignals": [
+        "exact-slug:kvs-class-1-2027",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my1z710x_c2aa8038",
+      "detectedAt": "2026-12-24T19:49:50.193Z",
+      "incomingTitle": "Railway RRC WR Apprentice Online Form 2027 (6473 Posts)",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/rrc-wr-apprentice-2027/",
+      "matchedExamId": "exam_my16qy18_bf2d4454",
+      "matchedPostUrl": "posts/jobs/rrc-wr-apprentice-2027.html",
+      "matchSignals": [
+        "exact-slug:rrc-wr-apprentice-2027",
+        "official-url:https://www.rrc-wr.com/rrwc/files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my1z7113_4bd2cc5a",
+      "detectedAt": "2026-12-24T19:49:50.199Z",
+      "incomingTitle": "UPSC NDA / NA-I Online Form 2027 – Last Date Today",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/upsc-nda-na-i-2027/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/jobs/upsc-nda-na-i-2027.html",
+      "matchSignals": [
+        "exact-slug:upsc-nda-na-i-2027",
+        "core-exam-similarity:0.86"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my1z711a_cf1d6f4a",
+      "detectedAt": "2026-12-24T19:49:50.206Z",
+      "incomingTitle": "UPSC CDS-I Online Form 2027 – Last Date Today",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/upsc-cds-i-2027/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/jobs/upsc-cds-i-2027.html",
+      "matchSignals": [
+        "exact-slug:upsc-cds-i-2027",
+        "core-exam-similarity:0.82"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my1z711o_f730c6ac",
+      "detectedAt": "2026-12-24T19:49:50.220Z",
+      "incomingTitle": "UP Police Constable Online Form 2026 (2954 Posts)",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "matchedExamId": "exam_mxzr1r1w_a2757a9c",
+      "matchedPostUrl": "posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
+      "matchSignals": [
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my1z711u_e28c60c4",
+      "detectedAt": "2026-12-24T19:49:50.226Z",
       "incomingTitle": "UP Police SI Online Form 2026 (1668 Posts)",
       "incomingSourceId": "sarkariresult-wp-api",
       "incomingSourceUrl": "https://sarkariresult.com.cm/up-police-si-2027/",

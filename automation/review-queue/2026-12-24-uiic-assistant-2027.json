@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-24T19:07:57.598Z",
+  "detectedAt": "2026-12-24T19:48:33.954Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/uiic-assistant-2027/",
     "officialUrlHint": null,
@@ -19,7 +19,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-24T19:07:57.598Z",
+    "detectedAt": "2026-12-24T19:48:33.954Z",
     "examYear": "2026",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -50,7 +50,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-24T19:09:25.758Z",
+    "verifiedAt": "2026-12-24T19:49:50.233Z",
     "reasons": [
       "No official Indian examination authority matched"
     ]

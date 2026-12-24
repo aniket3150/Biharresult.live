@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T19:08:05.946Z",
+  "updatedAt": "2026-12-24T19:48:43.094Z",
   "items": {
     "bpsconline.bihar.gov.in": {
       "domain": "bpsconline.bihar.gov.in",
@@ -490,8 +490,8 @@
       ],
       "discoveredFrom": "sarkariresult-wp-api",
       "firstSeenAt": "2026-12-12T17:35:44.754Z",
-      "lastSeenAt": "2026-12-24T19:08:04.412Z",
-      "occurrences": 21,
+      "lastSeenAt": "2026-12-24T19:48:41.563Z",
+      "occurrences": 22,
       "status": "CANDIDATE"
     },
     "www.rrbapply.gov.in": {
@@ -513,8 +513,8 @@
       ],
       "discoveredFrom": "sarkariresult-wp-api",
       "firstSeenAt": "2026-12-12T17:35:50.949Z",
-      "lastSeenAt": "2026-12-24T19:08:05.946Z",
-      "occurrences": 18,
+      "lastSeenAt": "2026-12-24T19:48:43.094Z",
+      "occurrences": 20,
       "status": "CANDIDATE"
     },
     "ecerecprd01.ecil.gov.in": {
@@ -612,8 +612,8 @@
       ],
       "discoveredFrom": "sarkariresult-wp-api",
       "firstSeenAt": "2026-12-24T13:18:14.666Z",
-      "lastSeenAt": "2026-12-24T19:08:02.869Z",
-      "occurrences": 2,
+      "lastSeenAt": "2026-12-24T19:48:40.035Z",
+      "occurrences": 3,
       "status": "CANDIDATE"
     },
     "delhihighcourt.nic.in": {
@@ -623,8 +623,8 @@
       ],
       "discoveredFrom": "sarkariresult-wp-api",
       "firstSeenAt": "2026-12-24T13:18:14.667Z",
-      "lastSeenAt": "2026-12-24T19:08:02.870Z",
-      "occurrences": 2,
+      "lastSeenAt": "2026-12-24T19:48:40.035Z",
+      "occurrences": 3,
       "status": "CANDIDATE"
     },
     "kvsangathan.nic.in": {
@@ -634,8 +634,8 @@
       ],
       "discoveredFrom": "sarkariresult-wp-api",
       "firstSeenAt": "2026-12-24T19:07:59.807Z",
-      "lastSeenAt": "2026-12-24T19:07:59.807Z",
-      "occurrences": 1,
+      "lastSeenAt": "2026-12-24T19:48:36.954Z",
+      "occurrences": 2,
       "status": "CANDIDATE"
     }
   }

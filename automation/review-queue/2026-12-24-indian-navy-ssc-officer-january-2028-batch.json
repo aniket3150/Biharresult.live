@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-24T19:07:57.598Z",
+  "detectedAt": "2026-12-24T19:48:33.954Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/",
     "officialUrlHint": "https://www.joinindiannavy.gov.in/files/SSC_Jan_28_Notification.pdf",
@@ -81,7 +81,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-24T19:07:57.598Z",
+    "detectedAt": "2026-12-24T19:48:33.954Z",
     "examYear": "2028",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -128,7 +128,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-24T19:09:20.580Z",
+    "verifiedAt": "2026-12-24T19:49:48.217Z",
     "reasons": [
       "Official portal unreachable (This operation was aborted)"
     ]
