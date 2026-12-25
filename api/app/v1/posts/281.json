@@ -16,7 +16,7 @@
     "Central Jobs"
   ],
   "status": "Apply LIVE (12 Dec–1 Jan 2027)",
-  "lifecycleStatus": "ACTIVE",
+  "lifecycleStatus": "CLOSING_SOON",
   "badge": "Apply LIVE • Last 1 Jan",
   "priority": true,
   "publishedDate": "2026-12-22",
@@ -548,5 +548,5 @@
       ]
     }
   ],
-  "contentHash": "e6668e1250fa1531"
+  "contentHash": "f73830f0281a0289"
 }
