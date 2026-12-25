@@ -1,0 +1,183 @@
+{
+  "detectedAt": "2026-12-25T13:05:42.532Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-women-oct2027/",
+    "officialUrlHint": "https://joinindianarmy.nic.in/Authentication.aspx",
+    "title": "Indian Army SSC Technical 69th Women October 2027 Online Form",
+    "slug": "indian-army-ssc-technical-69th-women-oct2027",
+    "publishedDate": "2026-12-25",
+    "modifiedDate": "2026-12-25",
+    "excerpt": "Indian Army SSC Technical 69th Women October 2027 Online Form — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      5,
+      7
+    ],
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "04 January 2027"
+        ],
+        [
+          "Online Apply Last Date",
+          "02 February 2027"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "02 February 2027"
+        ],
+        [
+          "Exam Date",
+          "Notify Soon"
+        ],
+        [
+          "Admit Card",
+          "Before Exam"
+        ],
+        [
+          "Result Date",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "20 Years"
+        ],
+        [
+          "Maximum Age",
+          "27 Years"
+        ],
+        [
+          "Maximum Age",
+          "35 Yrs. (For Widows)"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "01 October 2027",
+      "totalVacancies": null,
+      "vacancyDetails": [
+        [
+          "SSC (Tech) Women",
+          "—"
+        ],
+        [
+          "SSCW (Tech)",
+          "—"
+        ],
+        [
+          "SSCW (Non-Tech)",
+          "—"
+        ],
+        [
+          "Short Service Commission 69th Women Various Post",
+          "Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment."
+        ],
+        [
+          "SSCW (Non-Tech)",
+          "Candidates who have Bachelor Degree any Discipline from any recognized university / college will be considered for this post. For More Details regarding eligibility criteria, Candidates are must advised to read the official notification carefully before applying for this recruitment."
+        ]
+      ],
+      "eligibility": [
+        "Short Service Commission 69th Women Various Post: Candidates who have Bachelor Degree in Engineering in Related Trade will be eligible for this recruitment."
+      ],
+      "selectionProcess": [
+        "Shortlisting SSB Interview Document Verification Medical Examination"
+      ],
+      "officialLinks": {
+        "applyUrl": null,
+        "notificationPdfUrl": null,
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://joinindianarmy.nic.in/Authentication.aspx",
+        "allCandidates": [
+          {
+            "label": "Indian Army Official Website",
+            "url": "https://joinindianarmy.nic.in/Authentication.aspx",
+            "isPdf": false
+          },
+          {
+            "label": "Join Indian Army (Bhartiya Sena)",
+            "url": "https://joinindianarmy.nic.in/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-25T13:05:42.532Z",
+    "examYear": "2027",
+    "lifecycleStage": "APPLICATION_STARTED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs,Central Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-women-oct2027/",
+        "sourcePriority": 4
+      },
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-men-oct27/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "SSC",
+      "name": "Staff Selection Commission (SSC)",
+      "state": "All India",
+      "url": "https://ssc.gov.in/",
+      "keywords": [
+        "ssc",
+        "ssc cgl",
+        "ssc chsl",
+        "ssc mts",
+        "ssc gd",
+        "ssc cpo",
+        "ssc je",
+        "ssc stenographer",
+        "selection post"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-25T13:08:22.379Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)"
+  ]
+}

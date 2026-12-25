@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T19:09:23.882Z",
+  "updatedAt": "2026-12-25T13:06:36.261Z",
   "items": {
     "exam_mxiscpmm_8e3771fc": {
       "authorityKey": "NTA",
@@ -441,14 +441,14 @@
     "exam_mxmw8gsf_b76c3b9b": {
       "authorityKey": "UPESSC",
       "department": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
-      "examName": "UPESSC UP TGT Admit Card OUT (17,735) — Exam 23–24 Dec",
+      "examName": "UPESSC UP TGT (17,735 Posts) — Final Exam Day Today 24 Dec",
       "normalizedKey": "upessc::details::tgt::up::upessc::advt-07-2026::2026",
       "year": "2026",
       "advtNo": "07/2026",
-      "category": "Admit Card,UPESSC,State Exams",
+      "category": "Admit Card,UPESSC,State Exams,Answer Key",
       "state": "Uttar Pradesh",
-      "lifecycleStage": "ADMIT_CARD_RELEASED",
-      "status": "Admit Card Released",
+      "lifecycleStage": "ANSWER_KEY_RELEASED",
+      "status": "Answer Key Released",
       "isComingSoon": false,
       "postUrl": "posts/admit-card/upessc-up-tgt-2026.html",
       "postId": 250,
@@ -460,7 +460,7 @@
       "firstDetectedAt": "2026-12-14T06:28:51.589Z",
       "officialReleaseAt": "2026-12-14",
       "lastSourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
-      "stageNote": "Admit Card Released verified (UPESSC UP TGT Admit Card 2026).",
+      "stageNote": "Answer Key Released verified (UPESSC UP TGT Answer Key 2026).",
       "examId": "exam_mxmw8gsf_b76c3b9b",
       "stageHistory": [
         {
@@ -478,10 +478,18 @@
           "timestamp": "2026-12-22T13:34:03.466Z",
           "sourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
           "note": "Admit Card Released verified (UPESSC UP TGT Admit Card 2026)."
+        },
+        {
+          "fromStage": "ADMIT_CARD_RELEASED",
+          "toStage": "ANSWER_KEY_RELEASED",
+          "statusLabel": "Answer Key Released",
+          "timestamp": "2026-12-25T13:06:36.261Z",
+          "sourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+          "note": "Answer Key Released verified (UPESSC UP TGT Answer Key 2026)."
         }
       ],
-      "lastCheckedAt": "2026-12-22T13:34:03.466Z",
-      "lastUpdatedAt": "2026-12-22T13:34:03.466Z"
+      "lastCheckedAt": "2026-12-25T13:06:36.261Z",
+      "lastUpdatedAt": "2026-12-25T13:06:36.261Z"
     },
     "exam_mxmw9hwt_a578df9c": {
       "authorityKey": "CBSE",

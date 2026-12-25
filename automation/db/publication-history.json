@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T19:09:23.886Z",
+  "updatedAt": "2026-12-25T13:06:36.266Z",
   "items": [
     {
       "pubId": "pub_mxiscpmn_9621650e",
@@ -462,6 +462,17 @@
       "examId": "exam_my1xr0ve_1fda7edd",
       "previousStage": null,
       "newStage": "APPLICATION_STARTED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_my308bje_a763afaf",
+      "timestamp": "2026-12-25T13:06:36.266Z",
+      "action": "UPDATED",
+      "postUrl": "posts/admit-card/upessc-up-tgt-2026.html",
+      "postId": 250,
+      "examId": "exam_mxmw8gsf_b76c3b9b",
+      "previousStage": "ADMIT_CARD_RELEASED",
+      "newStage": "ANSWER_KEY_RELEASED",
       "provider": "deterministic-template"
     }
   ]

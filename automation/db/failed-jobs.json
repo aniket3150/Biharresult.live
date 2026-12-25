@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T06:43:21.716Z",
+  "updatedAt": "2026-12-25T13:05:36.989Z",
   "items": [
     {
       "jobId": "job_mxis9dyd_47e055e5",
@@ -645,12 +645,29 @@
         "url": "https://bpssc.bihar.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 2,
+      "attempts": 3,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-25T04:42:31.604Z",
-      "lastAttemptAt": "2026-12-25T06:41:02.597Z",
-      "nextRetryAt": "2026-12-25T06:51:02.597Z"
+      "lastAttemptAt": "2026-12-25T13:04:55.097Z",
+      "nextRetryAt": "2026-12-25T13:24:55.097Z"
+    },
+    {
+      "jobId": "job_my3071st_8c93565c",
+      "key": "source:ssc-official",
+      "type": "SOURCE_FETCH",
+      "payload": {
+        "key": "source:ssc-official",
+        "sourceId": "ssc-official",
+        "url": "https://ssc.gov.in/"
+      },
+      "error": "fetch failed",
+      "attempts": 1,
+      "maxAttempts": 5,
+      "status": "PENDING",
+      "createdAt": "2026-12-25T13:05:36.988Z",
+      "lastAttemptAt": "2026-12-25T13:05:36.988Z",
+      "nextRetryAt": "2026-12-25T13:10:36.989Z"
     }
   ]
 }

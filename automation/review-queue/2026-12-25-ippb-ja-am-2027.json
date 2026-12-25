@@ -1,0 +1,161 @@
+{
+  "detectedAt": "2026-12-25T13:05:42.532Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/ippb-ja-am-2027/",
+    "officialUrlHint": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+    "title": "IPPB Junior Associate / Assistant Manager Online Form 2027",
+    "slug": "ippb-ja-am-2027",
+    "publishedDate": "2026-12-24",
+    "modifiedDate": "2026-12-25",
+    "excerpt": "IPPB Junior Associate / Assistant Manager Online Form 2027 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      5,
+      7
+    ],
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "21 December 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "10 January 2027"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "10 January 2027"
+        ],
+        [
+          "Exam Date",
+          "Notify Later"
+        ],
+        [
+          "Admit Card",
+          "Before Exam"
+        ],
+        [
+          "Result Date",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For All Category Candidates",
+          "₹ 750/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "20 Years"
+        ],
+        [
+          "Maximum Age",
+          "32 Years (For Junior Associate)"
+        ],
+        [
+          "Maximum Age",
+          "35 Years (For Assistant Manager)"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "01 October 2026",
+      "totalVacancies": "285 Posts",
+      "vacancyDetails": [
+        [
+          "Junior Associate",
+          "176"
+        ],
+        [
+          "Assistant Manager",
+          "109"
+        ]
+      ],
+      "eligibility": [],
+      "selectionProcess": [
+        "Shortlisting Interview Merit List"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://ibpsreg.ibps.in/ippblmay26/",
+        "notificationPdfUrl": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://ippbonline.bank.in/en/web/ippb/current-openings",
+        "allCandidates": [
+          {
+            "label": "Apply Online Link",
+            "url": "https://ibpsreg.ibps.in/ippblmay26/",
+            "isPdf": false
+          },
+          {
+            "label": "Check Official Notification",
+            "url": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "IPPB Official Website",
+            "url": "https://ippbonline.bank.in/en/web/ippb/current-openings",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-25T13:05:42.532Z",
+    "examYear": "2027",
+    "lifecycleStage": "APPLICATION_STARTED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/ippb-ja-am-2027/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": null,
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-25T13:08:26.071Z",
+    "reasons": [
+      "No official Indian examination authority matched"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "No official Indian examination authority matched"
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T06:49:46.059Z",
+  "updatedAt": "2026-12-25T13:09:50.922Z",
   "items": [
     {
       "eventId": "evt_mxiscexb_26d390af",
@@ -10097,6 +10097,234 @@
             "sourceId": "biharhelp-wp-api",
             "sourceName": "BiharHelp.in WordPress Public API",
             "sourceUrl": "https://biharhelp.in/iocl-apprentice-recruitment-2026-27/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my308bjb_b3e55f86",
+      "firstDetectedAt": "2026-12-25T13:05:42.532Z",
+      "lastCheckedAt": "2026-12-25T13:06:36.263Z",
+      "officialReleaseAt": "2026-12-25",
+      "examId": "exam_mxmw8gsf_b76c3b9b",
+      "postUrl": "posts/admit-card/upessc-up-tgt-2026.html",
+      "title": "UPESSC UP TGT (17,735 Posts) — Final Exam Day Today 24 Dec",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+      "officialUrl": "https://apply.upessc.org/login",
+      "previousStatus": "Exam LIVE Today (23–24 Dec)",
+      "newStatus": "Answer Key Released",
+      "previousStage": "ADMIT_CARD_RELEASED",
+      "newStage": "ANSWER_KEY_RELEASED",
+      "verificationStatus": "VERIFIED",
+      "action": "UPDATED",
+      "changes": [
+        "Updated status banner to Answer Key Released (2026-12-25)",
+        "Recorded lifecycle history event (ADMIT_CARD_RELEASED -> ANSWER_KEY_RELEASED)"
+      ],
+      "evidence": {
+        "verifiedLinks": {
+          "admitCardUrl": "https://apply.upessc.org/login",
+          "applyUrl": "https://apply.upessc.org/"
+        },
+        "sourcePriority": 4
+      }
+    },
+    {
+      "eventId": "evt_my309oot_e8d8d0c8",
+      "firstDetectedAt": "2026-12-25T13:05:42.532Z",
+      "lastCheckedAt": "2026-12-25T13:07:39.965Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UPSRTC Bus Conductor Online Form 2027 (4087 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my30alf1_ba4d5a96",
+      "firstDetectedAt": "2026-12-25T13:05:42.532Z",
+      "lastCheckedAt": "2026-12-25T13:08:22.381Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Indian Army SSC Technical 69th Women October 2027 Online Form",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-women-oct2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-women-oct2027/",
+            "sourcePriority": 4
+          },
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-men-oct27/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my30ao9l_ed7b5912",
+      "firstDetectedAt": "2026-12-25T13:05:42.532Z",
+      "lastCheckedAt": "2026-12-25T13:08:26.073Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "IPPB Junior Associate / Assistant Manager Online Form 2027",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/ippb-ja-am-2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/ippb-ja-am-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my30bkzn_4a0b91fa",
+      "firstDetectedAt": "2026-12-25T13:05:42.532Z",
+      "lastCheckedAt": "2026-12-25T13:09:08.483Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Indian Navy SSC Officer January 2028 Batch Online Form",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my30chpx_6b073f47",
+      "firstDetectedAt": "2026-12-25T13:05:42.532Z",
+      "lastCheckedAt": "2026-12-25T13:09:50.901Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "MPPSC Pre 2027 Online Form",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/mppsc-pre-2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/mppsc-pre-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my30chqi_1dce5e90",
+      "firstDetectedAt": "2026-12-25T13:05:42.532Z",
+      "lastCheckedAt": "2026-12-25T13:09:50.922Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Delhi High Court SPA Typing Test Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/delhi-high-court-spa-pa-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/delhi-high-court-spa-pa-2026/",
             "sourcePriority": 4
           }
         ],
