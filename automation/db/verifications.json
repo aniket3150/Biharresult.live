@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T23:57:58.503Z",
+  "updatedAt": "2026-12-25T04:45:21.741Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -4558,6 +4558,134 @@
       "conflicts": [],
       "reasons": [
         "Official portal returned HTTP 403"
+      ]
+    },
+    {
+      "verificationId": "ver_my2iar7p_cee7f937",
+      "verifiedAt": "2026-12-25T04:44:36.805Z",
+      "candidateTitle": "Indian Navy SSC Officer January 2028 Batch Online Form",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/",
+      "officialUrl": null,
+      "authorityKey": "SSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my2iar8c_199d779b",
+      "verifiedAt": "2026-12-25T04:44:36.828Z",
+      "candidateTitle": "HTET Online Form 2027 – Re-Open",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/haryana-htet-2027/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my2iasrv_5ab9b37a",
+      "verifiedAt": "2026-12-25T04:44:38.827Z",
+      "candidateTitle": "Delhi High Court SPA Typing Test Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/delhi-high-court-spa-pa-2026/",
+      "officialUrl": "https://www.delhihighcourt.nic.in/files/2026-11/recuritment/admit_card_pa_stage-1.pdf",
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ]
+    },
+    {
+      "verificationId": "ver_my2iasst_a882dc3a",
+      "verifiedAt": "2026-12-25T04:44:38.861Z",
+      "candidateTitle": "United Insurance UIIC Assistant Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/uiic-assistant-2027/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my2iat5h_5ae36a02",
+      "verifiedAt": "2026-12-25T04:44:39.317Z",
+      "candidateTitle": "UPSC Principal, Vice Principal Admit Card 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsc-principal-2026/",
+      "officialUrl": null,
+      "authorityKey": "UPSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 403,
+      "conflicts": [],
+      "reasons": [
+        "Official portal returned HTTP 403"
+      ]
+    },
+    {
+      "verificationId": "ver_my2ibpve_b7c0f850",
+      "verifiedAt": "2026-12-25T04:45:21.722Z",
+      "candidateTitle": "Indian Coast Guard CGEPT 01/2027 & 02/2027 Answer Key – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/indian-coast-guard-cgept-01-2027-02-2027/",
+      "officialUrl": null,
+      "authorityKey": "ARMY",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my2ibpvo_8781abfe",
+      "verifiedAt": "2026-12-25T04:45:21.732Z",
+      "candidateTitle": "Allahabad High Court UPHJS Online Form 2027",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/allahabad-high-court-uphjs-2027/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my2ibpvx_7907f4d9",
+      "verifiedAt": "2026-12-25T04:45:21.741Z",
+      "candidateTitle": "Allahabad HC Private Secretary Gr-I Stage-II Exam City Details 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/allahabad-hc-private-secretary-gr-i-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
       ]
     }
   ]

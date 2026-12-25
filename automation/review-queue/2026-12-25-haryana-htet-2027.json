@@ -1,0 +1,159 @@
+{
+  "detectedAt": "2026-12-25T04:43:22.539Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/haryana-htet-2027/",
+    "officialUrlHint": "https://bseh.org.in/uploads/files/c6d7f04263f6ea58661d4a2fc2f97f22.pdf",
+    "title": "HTET Online Form 2027 – Re-Open",
+    "slug": "haryana-htet-2027",
+    "publishedDate": "2026-12-24",
+    "modifiedDate": "2026-12-24",
+    "excerpt": "HTET Online Form 2027 – Re-Open — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      5,
+      7
+    ],
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "18 December 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "21 December 2026"
+        ],
+        [
+          "Fee Payment Last Date",
+          "21 December 2026"
+        ],
+        [
+          "Exam Date",
+          "10 January 2027"
+        ],
+        [
+          "Admit Card",
+          "Notify Soon"
+        ],
+        [
+          "Answer Key",
+          "Notify Soon"
+        ],
+        [
+          "Result",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "General, OBC, EWS",
+          "1200/-"
+        ],
+        [
+          "Other State (Including SC & PH)",
+          "1200/-"
+        ],
+        [
+          "SC, PH Candidates of Haryana",
+          "700/-"
+        ],
+        [
+          "General, OBC, EWS",
+          "Soon"
+        ],
+        [
+          "Other State (Including SC & PH)",
+          "Soon"
+        ],
+        [
+          "SC, PH Candidates of Haryana",
+          "Soon"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [],
+      "ageAsOn": null,
+      "totalVacancies": null,
+      "vacancyDetails": [],
+      "eligibility": [],
+      "selectionProcess": [
+        "Written Exam Document Verification"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://spl.htet2026.org/",
+        "notificationPdfUrl": "https://bseh.org.in/uploads/files/c6d7f04263f6ea58661d4a2fc2f97f22.pdf",
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://bseh.org.in/home",
+        "allCandidates": [
+          {
+            "label": "Apply Online",
+            "url": "https://spl.htet2026.org/",
+            "isPdf": false
+          },
+          {
+            "label": "Check Form Re-Open Notice",
+            "url": "https://bseh.org.in/uploads/files/c6d7f04263f6ea58661d4a2fc2f97f22.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "HTET Official Website",
+            "url": "https://bseh.org.in/home",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-25T04:43:22.539Z",
+    "examYear": "2027",
+    "lifecycleStage": "APPLICATION_STARTED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/haryana-htet-2027/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": null,
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-25T04:44:36.828Z",
+    "reasons": [
+      "No official Indian examination authority matched"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "No official Indian examination authority matched"
+  ]
+}

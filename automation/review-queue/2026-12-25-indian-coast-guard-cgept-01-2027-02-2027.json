@@ -1,0 +1,79 @@
+{
+  "detectedAt": "2026-12-25T04:43:22.539Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/indian-coast-guard-cgept-01-2027-02-2027/",
+    "officialUrlHint": null,
+    "title": "Indian Coast Guard CGEPT 01/2027 & 02/2027 Answer Key – Out",
+    "slug": "indian-coast-guard-cgept-01-2027-02-2027",
+    "publishedDate": "2026-12-17",
+    "modifiedDate": "2026-12-24",
+    "excerpt": "Indian Coast Guard CGEPT 01/2027 & 02/2027 Answer Key – Out — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      4
+    ],
+    "extractedFacts": null,
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-25T04:43:22.539Z",
+    "examYear": "2027",
+    "lifecycleStage": "ANSWER_KEY_RELEASED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "answer-key",
+    "category": "Answer Key",
+    "breadcrumbName": "Answer Key",
+    "breadcrumbUrl": "answer-key.html",
+    "categoryString": "Answer Key",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/indian-coast-guard-cgept-01-2027-02-2027/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "ARMY",
+      "name": "Indian Army / Defence Forces",
+      "state": "All India",
+      "url": "https://joinindianarmy.nic.in/",
+      "keywords": [
+        "indian army",
+        "agniveer",
+        "crpf",
+        "bsf",
+        "cisf",
+        "itbp",
+        "coast guard",
+        "assam rifles",
+        "territorial army"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-25T04:45:21.722Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)"
+  ]
+}
