@@ -1,0 +1,80 @@
+{
+  "detectedAt": "2026-12-25T06:43:35.168Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/upsc-nda-na-1-recruitment-2027/",
+    "officialUrlHint": null,
+    "title": "UPSC NDA & NA 1 Recruitment 2027 (Apply Start): Full Notification Out for 159th NDA & 121st Naval Academy Course, Check Vacancies, Eligibility, Exam Date & Application Process",
+    "slug": "upsc-nda-na-1-recruitment-2027",
+    "publishedDate": "2026-12-23",
+    "modifiedDate": "2026-12-23",
+    "excerpt": "UPSC NDA & NA 1 Recruitment 2027: अगर आपने भी 12वीं कक्षा पास कर ली है या अभी 12वीं कक्षा में पढ़ रहे हैं और अब National Defence Academy (NDA) या Naval Academy (NA) में जाकर भारतीय सेना, नौसेना या वायुसेना में अफसर बनना चाहते हैं, तो आपके लिए एक अच्छी खबर आ गई है। [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-25T06:43:35.168Z",
+    "examYear": "2027",
+    "lifecycleStage": "EXAM_DATE_ANNOUNCED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs,Central Jobs,Exam Date",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/upsc-nda-na-1-recruitment-2027/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 403,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "UPSC",
+      "name": "Union Public Service Commission (UPSC)",
+      "state": "All India",
+      "url": "https://www.upsc.gov.in/",
+      "keywords": [
+        "upsc",
+        "cse",
+        "nda",
+        "cds",
+        "capf",
+        "ies",
+        "iss",
+        "engineering services",
+        "epfo",
+        "apfc",
+        "cms"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-25T06:49:02.032Z",
+    "reasons": [
+      "Official portal returned HTTP 403"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 403"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "detectedAt": "2026-12-25T06:43:23.853Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/upsssc-inter-12th-level-2026/",
+    "officialUrlHint": null,
+    "title": "UPSSSC Inter (12th) Level Exam Date 2026",
+    "slug": "upsssc-inter-12th-level-2026",
+    "publishedDate": "2026-12-25",
+    "modifiedDate": "2026-12-25",
+    "excerpt": "UPSSSC Inter (12th) Level Exam Date 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      3
+    ],
+    "extractedFacts": null,
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-25T06:43:23.853Z",
+    "examYear": "2026",
+    "lifecycleStage": "EXAM_DATE_ANNOUNCED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "admit-card",
+    "category": "Admit Card",
+    "breadcrumbName": "Admit Card",
+    "breadcrumbUrl": "admit-card.html",
+    "categoryString": "Admit Card,Exam Date",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/upsssc-inter-12th-level-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "UPSSSC",
+      "name": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+      "state": "Uttar Pradesh",
+      "url": "https://upsssc.gov.in/",
+      "keywords": [
+        "upsssc",
+        "up pet",
+        "up lekhpal",
+        "up vdo",
+        "up anm"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-25T06:47:56.665Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)"
+  ]
+}

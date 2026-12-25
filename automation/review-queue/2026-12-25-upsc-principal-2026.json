@@ -1,13 +1,13 @@
 {
-  "detectedAt": "2026-12-25T04:43:22.539Z",
+  "detectedAt": "2026-12-25T06:43:23.853Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/upsc-principal-2026/",
     "officialUrlHint": null,
-    "title": "UPSC Principal, Vice Principal Admit Card 2026 – Out",
+    "title": "UPSC Principal, Vice Principal Admit Card 2026",
     "slug": "upsc-principal-2026",
-    "publishedDate": "2026-12-24",
-    "modifiedDate": "2026-12-24",
-    "excerpt": "UPSC Principal, Vice Principal Admit Card 2026 – Out — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "publishedDate": "2026-12-25",
+    "modifiedDate": "2026-12-25",
+    "excerpt": "UPSC Principal, Vice Principal Admit Card 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
     "advtNo": null,
     "wpCategories": [
       3
@@ -18,7 +18,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-25T04:43:22.539Z",
+    "detectedAt": "2026-12-25T06:43:23.853Z",
     "examYear": "2026",
     "lifecycleStage": "ADMIT_CARD_RELEASED",
     "isComingSoon": false,
@@ -67,7 +67,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-25T04:44:39.317Z",
+    "verifiedAt": "2026-12-25T06:47:14.234Z",
     "reasons": [
       "Official portal returned HTTP 403"
     ]

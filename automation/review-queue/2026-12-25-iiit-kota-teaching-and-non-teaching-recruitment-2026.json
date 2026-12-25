@@ -1,0 +1,62 @@
+{
+  "detectedAt": "2026-12-25T06:43:35.168Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/iiit-kota-teaching-and-non-teaching-recruitment-2026/",
+    "officialUrlHint": null,
+    "title": "IIIT Kota Teaching and Non Teaching Recruitment 2026 (Apply Start): Notification Out for 55 Faculty and Non-Faculty Vacancies, Apply Online, Eligibility, Age Limit, Application Fee, Selection Process & Salary",
+    "slug": "iiit-kota-teaching-and-non-teaching-recruitment-2026",
+    "publishedDate": "2026-12-24",
+    "modifiedDate": "2026-12-24",
+    "excerpt": "IIIT Kota Teaching and Non Teaching Recruitment 2026: अगर आप भी सरकारी नौकरीयों की तैयारी कर रहे हैं और IIIT जैसे संस्थान में टीचिंग या नॉन-टीचिंग स्टाफ के पद पर नौकरी पाना चाहते हैं, तो आपके लिए एक अच्छी खबर आ गई है। आपको बता दें कि Indian Institute of Information Technology Kota (IIIT Kota) [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-25T06:43:35.168Z",
+    "examYear": "2026",
+    "lifecycleStage": "APPLICATION_STARTED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/iiit-kota-teaching-and-non-teaching-recruitment-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": null,
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-25T06:47:56.701Z",
+    "reasons": [
+      "No official Indian examination authority matched"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "No official Indian examination authority matched"
+  ]
+}

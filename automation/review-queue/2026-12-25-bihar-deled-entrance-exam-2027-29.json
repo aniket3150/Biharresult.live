@@ -1,0 +1,81 @@
+{
+  "detectedAt": "2026-12-25T06:43:35.168Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/bihar-deled-entrance-exam-2027-29/",
+    "officialUrlHint": null,
+    "title": "Bihar DElEd Entrance Exam 2027-29 (Last Date Extended): Notification Out, Apply Dates, Eligibility, Exam Pattern, Apply Online",
+    "slug": "bihar-deled-entrance-exam-2027-29",
+    "publishedDate": "2026-12-23",
+    "modifiedDate": "2026-12-23",
+    "excerpt": "Bihar DElEd Entrance Exam 2027: अगर आप भी प्राथमिक और उच्च प्राथमिक विद्यालयों में शिक्षक बनने का सपना देख रहे हैं, तो आपके लिए एक अच्छी खबर आ गई है। बिहार विद्यालय परीक्षा समिति (BSEB), Patna द्वारा दो वर्षीय शिक्षक प्रशिक्षण कार्यक्रम Diploma in Elementary Education (D.El.Ed) के सत्र 2027-29 में नामांकन के लिए संयुक्त [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-25T06:43:35.168Z",
+    "examYear": "2027",
+    "lifecycleStage": "APPLICATION_STARTED",
+    "isComingSoon": false,
+    "isCorrection": true,
+    "folder": "admission",
+    "category": "Admission",
+    "breadcrumbName": "Admissions",
+    "breadcrumbUrl": "admission.html",
+    "categoryString": "Admission,Bihar,Entrance Exams",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/bihar-deled-entrance-exam-2027-29/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "BSEB",
+      "name": "Bihar School Examination Board (BSEB)",
+      "state": "Bihar",
+      "url": "https://biharboardonline.bihar.gov.in/",
+      "keywords": [
+        "bseb",
+        "bihar board",
+        "sakshamta",
+        "sav bihar",
+        "simultala",
+        "bihar deled",
+        "deled",
+        "bihar stet",
+        "stet",
+        "ofss",
+        "bihar matric",
+        "bihar inter"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-25T06:49:01.130Z",
+    "reasons": [
+      "Official portal unreachable (fetch failed)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (fetch failed)"
+  ]
+}

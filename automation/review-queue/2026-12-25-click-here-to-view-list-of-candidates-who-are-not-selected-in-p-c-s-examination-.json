@@ -1,0 +1,73 @@
+{
+  "detectedAt": "2026-12-25T06:43:11.093Z",
+  "candidate": {
+    "sourceUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+    "officialUrlHint": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+    "title": "Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order).",
+    "slug": "click-here-to-view-list-of-candidates-who-are-not-selected-in-p-c-s-examination-",
+    "publishedDate": "2026-12-25",
+    "modifiedDate": "2026-12-25",
+    "excerpt": "Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order).",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "isReplacementPdf": false,
+    "sourceId": "uppsc-official",
+    "sourceName": "UPPSC Official Portal",
+    "reliability": "primary-official",
+    "sourcePriority": 1,
+    "authorityHint": "UPPSC",
+    "detectedAt": "2026-12-25T06:43:11.093Z",
+    "examYear": null,
+    "lifecycleStage": "NOTIFICATION_RELEASED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "uppsc-official",
+        "sourceName": "UPPSC Official Portal",
+        "sourceUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+        "sourcePriority": 1
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 1,
+    "httpStatus": 404,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "UPPSC",
+      "name": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "state": "Uttar Pradesh",
+      "url": "https://uppsc.up.nic.in/",
+      "keywords": [
+        "uppsc",
+        "uppcs",
+        "up ro aro",
+        "up pcs"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-25T06:43:39.561Z",
+    "reasons": [
+      "Official portal returned HTTP 404"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 404"
+  ]
+}

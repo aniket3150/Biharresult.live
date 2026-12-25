@@ -1,87 +1,25 @@
 {
-  "detectedAt": "2026-12-25T04:43:22.539Z",
+  "detectedAt": "2026-12-25T06:43:23.853Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/",
-    "officialUrlHint": "https://www.joinindiannavy.gov.in/files/SSC_Jan_28_Notification.pdf",
+    "officialUrlHint": null,
     "title": "Indian Navy SSC Officer January 2028 Batch Online Form",
     "slug": "indian-navy-ssc-officer-january-2028-batch",
     "publishedDate": "2026-12-24",
-    "modifiedDate": "2026-12-24",
+    "modifiedDate": "2026-12-25",
     "excerpt": "Indian Navy SSC Officer January 2028 Batch Online Form — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
     "advtNo": null,
     "wpCategories": [
       5,
       7
     ],
-    "extractedFacts": {
-      "importantDates": [
-        [
-          "Online Apply Start Date",
-          "01 January 2027"
-        ],
-        [
-          "Online Apply Last Date",
-          "04 February 2027"
-        ],
-        [
-          "Last Date For Fee Payment",
-          "04 February 2027"
-        ],
-        [
-          "Exam Date",
-          "Notify Soon"
-        ],
-        [
-          "Admit Card",
-          "Before Exam"
-        ],
-        [
-          "Result Date",
-          "Will Be Updated Here Soon"
-        ]
-      ],
-      "applicationFee": [],
-      "ageLimit": [
-        [
-          "Age Relaxation",
-          "As per official recruitment rules"
-        ]
-      ],
-      "ageAsOn": null,
-      "totalVacancies": "270 Posts",
-      "vacancyDetails": [],
-      "eligibility": [],
-      "selectionProcess": [
-        "Based On Merit List SSB Interview"
-      ],
-      "officialLinks": {
-        "applyUrl": null,
-        "notificationPdfUrl": "https://www.joinindiannavy.gov.in/files/SSC_Jan_28_Notification.pdf",
-        "admitCardUrl": null,
-        "resultUrl": null,
-        "answerKeyUrl": null,
-        "officialWebsiteUrl": "https://www.joinindiannavy.gov.in/",
-        "allCandidates": [
-          {
-            "label": "Check Official Notification",
-            "url": "https://www.joinindiannavy.gov.in/files/SSC_Jan_28_Notification.pdf",
-            "isPdf": true
-          },
-          {
-            "label": "Indian Navy Official Website",
-            "url": "https://www.joinindiannavy.gov.in/",
-            "isPdf": false
-          }
-        ]
-      },
-      "advtNo": null
-    },
+    "extractedFacts": null,
     "sourceId": "sarkariresult-wp-api",
     "sourceName": "SarkariResult.com.cm Public WP Discovery API",
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-25T04:43:22.539Z",
+    "detectedAt": "2026-12-25T06:43:23.853Z",
     "examYear": "2028",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -128,7 +66,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-25T04:44:36.805Z",
+    "verifiedAt": "2026-12-25T06:47:13.646Z",
     "reasons": [
       "Official portal unreachable (This operation was aborted)"
     ]
