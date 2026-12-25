@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-25T13:05:42.532Z",
+  "detectedAt": "2026-12-25T18:59:06.040Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-women-oct2027/",
     "officialUrlHint": "https://joinindianarmy.nic.in/Authentication.aspx",
@@ -116,7 +116,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-25T13:05:42.532Z",
+    "detectedAt": "2026-12-25T18:59:06.040Z",
     "examYear": "2027",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -169,7 +169,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-25T13:08:22.379Z",
+    "verifiedAt": "2026-12-25T19:01:08.190Z",
     "reasons": [
       "Official portal unreachable (This operation was aborted)"
     ]

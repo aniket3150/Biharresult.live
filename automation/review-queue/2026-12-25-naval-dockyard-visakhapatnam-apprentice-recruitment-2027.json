@@ -1,0 +1,75 @@
+{
+  "detectedAt": "2026-12-25T18:59:16.648Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/naval-dockyard-visakhapatnam-apprentice-recruitment-2027/",
+    "officialUrlHint": null,
+    "title": "Naval Dockyard Visakhapatnam Apprentice Recruitment 2027: Apply for 320 ITI Apprentice Vacancies, Check Eligibility, Stipend, Selection Process and How to Apply",
+    "slug": "naval-dockyard-visakhapatnam-apprentice-recruitment-2027",
+    "publishedDate": "2026-12-25",
+    "modifiedDate": "2026-12-25",
+    "excerpt": "Naval Dockyard Visakhapatnam Apprentice Recruitment 2027: अगर आपने भी ITI की है और अब Indian Navy के अंडर आने वाले Naval Dockyard Visakhapatnam में अप्रेंटिस ट्रेनिंग करके अच्छी स्किल सीखना चाहते हैं, तो आपके लिए एक अच्छी खबर आ गई है। आपको बता दें कि Naval Dockyard Apprentices School, Visakhapatnam ने 2027-28 बैच के लिए [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-25T18:59:16.648Z",
+    "examYear": "2027",
+    "lifecycleStage": "NOTIFICATION_RELEASED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/naval-dockyard-visakhapatnam-apprentice-recruitment-2027/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "NAVY",
+      "name": "Indian Navy",
+      "state": "All India",
+      "url": "https://www.joinindiannavy.gov.in/",
+      "keywords": [
+        "indian navy",
+        "navy ssr",
+        "navy mr",
+        "navy agniveer",
+        "incet",
+        "navy tradesman"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-25T19:04:01.178Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)"
+  ]
+}

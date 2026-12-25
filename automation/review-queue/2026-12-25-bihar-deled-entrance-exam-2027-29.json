@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-25T06:43:35.168Z",
+  "detectedAt": "2026-12-25T18:59:16.648Z",
   "candidate": {
     "sourceUrl": "https://biharhelp.in/bihar-deled-entrance-exam-2027-29/",
     "officialUrlHint": null,
@@ -17,7 +17,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-25T06:43:35.168Z",
+    "detectedAt": "2026-12-25T18:59:16.648Z",
     "examYear": "2027",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -67,7 +67,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-25T06:49:01.130Z",
+    "verifiedAt": "2026-12-25T19:05:05.539Z",
     "reasons": [
       "Official portal unreachable (fetch failed)"
     ]
