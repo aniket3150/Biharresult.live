@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-25T18:59:06.040Z",
+  "detectedAt": "2026-12-25T23:44:03.963Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/delhi-high-court-spa-pa-2026/",
     "officialUrlHint": null,
@@ -18,7 +18,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-25T18:59:06.040Z",
+    "detectedAt": "2026-12-25T23:44:03.963Z",
     "examYear": "2026",
     "lifecycleStage": "RESULT_DECLARED",
     "isComingSoon": false,
@@ -49,7 +49,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-25T19:02:36.341Z",
+    "verifiedAt": "2026-12-25T23:47:29.127Z",
     "reasons": [
       "No official Indian examination authority matched",
       "Result claim from secondary source lacks verified official result URL or official PDF"

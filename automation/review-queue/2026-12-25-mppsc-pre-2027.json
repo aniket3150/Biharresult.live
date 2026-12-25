@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-25T18:59:06.040Z",
+  "detectedAt": "2026-12-25T23:44:03.963Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/mppsc-pre-2027/",
     "officialUrlHint": null,
@@ -19,7 +19,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-25T18:59:06.040Z",
+    "detectedAt": "2026-12-25T23:44:03.963Z",
     "examYear": "2027",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -62,7 +62,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-25T19:02:36.318Z",
+    "verifiedAt": "2026-12-25T23:47:29.101Z",
     "reasons": [
       "Official portal unreachable (This operation was aborted)"
     ]

@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-25T18:59:06.040Z",
+  "detectedAt": "2026-12-25T23:44:03.963Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/ippb-ja-am-2027/",
     "officialUrlHint": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
@@ -116,7 +116,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-25T18:59:06.040Z",
+    "detectedAt": "2026-12-25T23:44:03.963Z",
     "examYear": "2027",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -147,7 +147,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-25T19:01:11.490Z",
+    "verifiedAt": "2026-12-25T23:46:04.263Z",
     "reasons": [
       "No official Indian examination authority matched"
     ]
