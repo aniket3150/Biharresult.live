@@ -1562,14 +1562,15 @@
       "summary": "UPESSC UP TGT Exam City Details 2026 — Verified UPESSC (Uttar Pradesh) Exam City Intimation update with important dates, eligibility, selection process, and o",
       "primaryCategory": "admit-cards",
       "categories": [
-        "admit-cards"
+        "admit-cards",
+        "answer-keys"
       ],
-      "status": "Exam LIVE Today (23–24 Dec)",
+      "status": "Answer Key Released",
       "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "Exam LIVE Today",
+      "badge": "Answer Key Out",
       "priority": true,
       "publishedDate": "2026-12-14",
-      "updatedDate": "2026-12-24",
+      "updatedDate": "2026-12-25",
       "applicationDeadline": "2026-11-28",
       "organization": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "shortName": "UPESSC",
@@ -1587,7 +1588,7 @@
         "Exam City Intimation",
         "Advt 07/2026"
       ],
-      "contentHash": "2e22996a1aafac67"
+      "contentHash": "1bdca56a4b23e5df"
     },
     {
       "id": "228",

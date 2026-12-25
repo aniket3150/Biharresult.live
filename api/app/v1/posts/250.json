@@ -7,19 +7,21 @@
   "summary": "UPESSC UP TGT Exam City Details 2026 — Verified UPESSC (Uttar Pradesh) Exam City Intimation update with important dates, eligibility, selection process, and o",
   "primaryCategory": "admit-cards",
   "categories": [
-    "admit-cards"
+    "admit-cards",
+    "answer-keys"
   ],
   "tags": [
     "Admit Card",
     "UPESSC",
-    "State Exams"
+    "State Exams",
+    "Answer Key"
   ],
-  "status": "Exam LIVE Today (23–24 Dec)",
+  "status": "Answer Key Released",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Exam LIVE Today",
+  "badge": "Answer Key Out",
   "priority": true,
   "publishedDate": "2026-12-14",
-  "updatedDate": "2026-12-24",
+  "updatedDate": "2026-12-25",
   "applicationDeadline": "2026-11-28",
   "organization": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
   "shortName": "UPESSC",
@@ -156,7 +158,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-22"
+          "text": " 2026-12-25"
         }
       ]
     },
@@ -164,11 +166,11 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Admit Card Released (2026-12-22):",
+          "text": "Answer Key Released (2026-12-25):",
           "bold": true
         },
         {
-          "text": " Official Source Verified (https://apply.upessc.org/login): Current stage is Admit Card Released. Always confirm final deadlines, eligibility rules, and instructions directly on the official UPESSC portal."
+          "text": " Official Source Verified (https://apply.upessc.org/login): Current stage is Answer Key Released. Always confirm final deadlines, eligibility rules, and instructions directly on the official UPESSC portal."
         }
       ]
     },
@@ -985,6 +987,22 @@
       "items": [
         [
           {
+            "text": "2026-12-25 — Answer Key Released:",
+            "bold": true
+          },
+          {
+            "text": " Answer Key Released verified (UPESSC UP TGT Answer Key 2026). ("
+          },
+          {
+            "text": "Official Source",
+            "href": "https://apply.upessc.org/login"
+          },
+          {
+            "text": ")"
+          }
+        ],
+        [
+          {
             "text": "2026-12-22 — Admit Card Released:",
             "bold": true
           },
@@ -1124,5 +1142,5 @@
       ]
     }
   ],
-  "contentHash": "2e22996a1aafac67"
+  "contentHash": "1bdca56a4b23e5df"
 }
