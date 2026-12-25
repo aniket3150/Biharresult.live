@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T18:59:18.721Z",
+  "updatedAt": "2026-12-25T19:36:17.342Z",
   "items": {
     "bpsc-notices": {
       "id": "bpsc-notices",
@@ -16,20 +16,20 @@
       "rateLimitMs": 1500,
       "enabled": true,
       "respectRobotsTxt": false,
-      "lastCheckedAt": "2026-12-25T18:54:47.496Z",
-      "lastSuccessAt": "2026-12-25T18:54:47.496Z",
-      "nextCheckAfter": "2026-12-25T19:24:47.496Z",
+      "lastCheckedAt": "2026-12-25T19:34:11.841Z",
+      "lastSuccessAt": "2026-12-25T19:34:11.841Z",
+      "nextCheckAfter": "2026-12-25T20:04:11.841Z",
       "consecutiveFailures": 0,
       "backoffUntil": null,
       "etag": "\"bea1-6637746f37201\"",
       "lastModified": "Fri, 25 Dec 2026 15:50:02 GMT",
       "contentHash": "a6d4e517ebd6226a0ee064afb5c595a49990fb02297d30d3317ef2d8b7ca785d",
       "lastError": null,
-      "status": "OK",
-      "totalRuns": 32,
-      "totalSuccesses": 32,
+      "status": "UNCHANGED",
+      "totalRuns": 33,
+      "totalSuccesses": 33,
       "totalDiscovered": 44,
-      "updatedAt": "2026-12-25T18:54:47.496Z"
+      "updatedAt": "2026-12-25T19:34:11.841Z"
     },
     "bssc-notices": {
       "id": "bssc-notices",
@@ -45,20 +45,20 @@
       "rateLimitMs": 1500,
       "enabled": true,
       "respectRobotsTxt": false,
-      "lastCheckedAt": "2026-12-25T18:54:55.238Z",
+      "lastCheckedAt": "2026-12-25T19:34:18.313Z",
       "lastSuccessAt": null,
-      "nextCheckAfter": "2026-12-26T06:54:55.238Z",
-      "consecutiveFailures": 26,
-      "backoffUntil": "2026-12-26T06:54:55.238Z",
+      "nextCheckAfter": "2026-12-26T07:34:18.313Z",
+      "consecutiveFailures": 27,
+      "backoffUntil": "2026-12-26T07:34:18.313Z",
       "etag": null,
       "lastModified": null,
       "contentHash": null,
       "lastError": "fetch failed",
       "status": "FAILED",
-      "totalRuns": 26,
+      "totalRuns": 27,
       "totalSuccesses": 0,
       "totalDiscovered": 0,
-      "updatedAt": "2026-12-25T18:54:55.238Z"
+      "updatedAt": "2026-12-25T19:34:18.313Z"
     },
     "btsc-notices": {
       "id": "btsc-notices",
@@ -87,7 +87,7 @@
       "totalRuns": 29,
       "totalSuccesses": 29,
       "totalDiscovered": 19,
-      "updatedAt": "2026-12-25T18:54:59.841Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "bseb-official": {
       "id": "bseb-official",
@@ -103,20 +103,20 @@
       "rateLimitMs": 1500,
       "enabled": true,
       "respectRobotsTxt": false,
-      "lastCheckedAt": "2026-12-25T18:55:18.108Z",
+      "lastCheckedAt": "2026-12-25T19:34:43.970Z",
       "lastSuccessAt": null,
-      "nextCheckAfter": "2026-12-26T06:55:18.108Z",
-      "consecutiveFailures": 26,
-      "backoffUntil": "2026-12-26T06:55:18.108Z",
+      "nextCheckAfter": "2026-12-26T07:34:43.970Z",
+      "consecutiveFailures": 27,
+      "backoffUntil": "2026-12-26T07:34:43.970Z",
       "etag": null,
       "lastModified": null,
       "contentHash": null,
       "lastError": "fetch failed",
       "status": "FAILED",
-      "totalRuns": 26,
+      "totalRuns": 27,
       "totalSuccesses": 0,
       "totalDiscovered": 0,
-      "updatedAt": "2026-12-25T18:55:18.108Z"
+      "updatedAt": "2026-12-25T19:34:43.970Z"
     },
     "bseb-sakshamta": {
       "id": "bseb-sakshamta",
@@ -145,7 +145,7 @@
       "totalRuns": 14,
       "totalSuccesses": 14,
       "totalDiscovered": 0,
-      "updatedAt": "2026-12-25T18:55:21.127Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "bpssc-notices": {
       "id": "bpssc-notices",
@@ -174,7 +174,7 @@
       "totalRuns": 27,
       "totalSuccesses": 8,
       "totalDiscovered": 8,
-      "updatedAt": "2026-12-25T18:55:27.355Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "csbc-notices": {
       "id": "csbc-notices",
@@ -203,7 +203,7 @@
       "totalRuns": 29,
       "totalSuccesses": 29,
       "totalDiscovered": 8,
-      "updatedAt": "2026-12-25T18:55:30.166Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "biharpolice-official": {
       "id": "biharpolice-official",
@@ -232,7 +232,7 @@
       "totalRuns": 14,
       "totalSuccesses": 14,
       "totalDiscovered": 0,
-      "updatedAt": "2026-12-25T18:55:31.503Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "bceceb-notices": {
       "id": "bceceb-notices",
@@ -261,7 +261,7 @@
       "totalRuns": 29,
       "totalSuccesses": 29,
       "totalDiscovered": 232,
-      "updatedAt": "2026-12-25T18:55:34.382Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "ssc-official": {
       "id": "ssc-official",
@@ -277,20 +277,20 @@
       "rateLimitMs": 1500,
       "enabled": true,
       "respectRobotsTxt": false,
-      "lastCheckedAt": "2026-12-25T18:56:10.967Z",
+      "lastCheckedAt": "2026-12-25T19:35:20.554Z",
       "lastSuccessAt": "2026-12-14T10:34:12.692Z",
-      "nextCheckAfter": "2026-12-26T06:56:10.967Z",
-      "consecutiveFailures": 17,
-      "backoffUntil": "2026-12-26T06:56:10.967Z",
+      "nextCheckAfter": "2026-12-26T07:35:20.554Z",
+      "consecutiveFailures": 18,
+      "backoffUntil": "2026-12-26T07:35:20.554Z",
       "etag": "W/\"6b1259aa-13b09\"",
       "lastModified": "Fri, 04 Dec 2026 06:11:54 GMT",
       "contentHash": "46fea9315e31270398331aacdbe831fed13f8d7a40a7b539535341e7bd752949",
       "lastError": "fetch failed",
       "status": "FAILED",
-      "totalRuns": 27,
+      "totalRuns": 28,
       "totalSuccesses": 10,
       "totalDiscovered": 0,
-      "updatedAt": "2026-12-25T18:56:10.967Z"
+      "updatedAt": "2026-12-25T19:35:20.554Z"
     },
     "upsc-official": {
       "id": "upsc-official",
@@ -319,7 +319,7 @@
       "totalRuns": 14,
       "totalSuccesses": 0,
       "totalDiscovered": 0,
-      "updatedAt": "2026-12-25T18:54:38.853Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "rrb-cdg-official": {
       "id": "rrb-cdg-official",
@@ -335,20 +335,20 @@
       "rateLimitMs": 1500,
       "enabled": true,
       "respectRobotsTxt": false,
-      "lastCheckedAt": "2026-12-25T18:56:47.555Z",
+      "lastCheckedAt": "2026-12-25T19:35:57.136Z",
       "lastSuccessAt": null,
-      "nextCheckAfter": "2026-12-26T06:56:47.555Z",
-      "consecutiveFailures": 26,
-      "backoffUntil": "2026-12-26T06:56:47.555Z",
+      "nextCheckAfter": "2026-12-26T07:35:57.136Z",
+      "consecutiveFailures": 27,
+      "backoffUntil": "2026-12-26T07:35:57.136Z",
       "etag": null,
       "lastModified": null,
       "contentHash": null,
       "lastError": "fetch failed",
       "status": "FAILED",
-      "totalRuns": 26,
+      "totalRuns": 27,
       "totalSuccesses": 0,
       "totalDiscovered": 0,
-      "updatedAt": "2026-12-25T18:56:47.555Z"
+      "updatedAt": "2026-12-25T19:35:57.136Z"
     },
     "nta-official": {
       "id": "nta-official",
@@ -377,7 +377,7 @@
       "totalRuns": 29,
       "totalSuccesses": 29,
       "totalDiscovered": 23,
-      "updatedAt": "2026-12-25T18:56:51.567Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "ibps-official": {
       "id": "ibps-official",
@@ -406,7 +406,7 @@
       "totalRuns": 14,
       "totalSuccesses": 11,
       "totalDiscovered": 53,
-      "updatedAt": "2026-12-25T18:56:55.496Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "sbi-careers": {
       "id": "sbi-careers",
@@ -435,7 +435,7 @@
       "totalRuns": 14,
       "totalSuccesses": 4,
       "totalDiscovered": 32,
-      "updatedAt": "2026-12-25T18:57:00.143Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "indian-army-official": {
       "id": "indian-army-official",
@@ -453,9 +453,9 @@
       "respectRobotsTxt": false,
       "lastCheckedAt": "2026-12-25T18:57:36.731Z",
       "lastSuccessAt": null,
-      "nextCheckAfter": "2026-12-26T06:57:36.731Z",
+      "nextCheckAfter": null,
       "consecutiveFailures": 13,
-      "backoffUntil": "2026-12-26T06:57:36.731Z",
+      "backoffUntil": null,
       "etag": null,
       "lastModified": null,
       "contentHash": null,
@@ -464,7 +464,7 @@
       "totalRuns": 13,
       "totalSuccesses": 0,
       "totalDiscovered": 0,
-      "updatedAt": "2026-12-25T18:57:36.731Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "indian-navy-official": {
       "id": "indian-navy-official",
@@ -482,9 +482,9 @@
       "respectRobotsTxt": false,
       "lastCheckedAt": "2026-12-25T18:58:13.318Z",
       "lastSuccessAt": null,
-      "nextCheckAfter": "2026-12-26T06:58:13.318Z",
+      "nextCheckAfter": null,
       "consecutiveFailures": 13,
-      "backoffUntil": "2026-12-26T06:58:13.318Z",
+      "backoffUntil": null,
       "etag": null,
       "lastModified": null,
       "contentHash": null,
@@ -493,7 +493,7 @@
       "totalRuns": 13,
       "totalSuccesses": 0,
       "totalDiscovered": 0,
-      "updatedAt": "2026-12-25T18:58:13.318Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "upsssc-official": {
       "id": "upsssc-official",
@@ -511,9 +511,9 @@
       "respectRobotsTxt": false,
       "lastCheckedAt": "2026-12-25T18:58:49.908Z",
       "lastSuccessAt": null,
-      "nextCheckAfter": "2026-12-26T06:58:49.908Z",
+      "nextCheckAfter": null,
       "consecutiveFailures": 13,
-      "backoffUntil": "2026-12-26T06:58:49.908Z",
+      "backoffUntil": null,
       "etag": null,
       "lastModified": null,
       "contentHash": null,
@@ -522,7 +522,7 @@
       "totalRuns": 13,
       "totalSuccesses": 0,
       "totalDiscovered": 0,
-      "updatedAt": "2026-12-25T18:58:49.908Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "uppsc-official": {
       "id": "uppsc-official",
@@ -551,7 +551,7 @@
       "totalRuns": 14,
       "totalSuccesses": 14,
       "totalDiscovered": 14,
-      "updatedAt": "2026-12-25T18:58:53.523Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "uppbpb-official": {
       "id": "uppbpb-official",
@@ -580,7 +580,7 @@
       "totalRuns": 14,
       "totalSuccesses": 14,
       "totalDiscovered": 0,
-      "updatedAt": "2026-12-25T18:58:56.920Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "rpsc-official": {
       "id": "rpsc-official",
@@ -598,9 +598,9 @@
       "respectRobotsTxt": false,
       "lastCheckedAt": "2026-12-25T18:59:01.927Z",
       "lastSuccessAt": null,
-      "nextCheckAfter": "2026-12-26T06:59:01.927Z",
+      "nextCheckAfter": null,
       "consecutiveFailures": 13,
-      "backoffUntil": "2026-12-26T06:59:01.927Z",
+      "backoffUntil": null,
       "etag": null,
       "lastModified": null,
       "contentHash": null,
@@ -609,7 +609,7 @@
       "totalRuns": 13,
       "totalSuccesses": 0,
       "totalDiscovered": 0,
-      "updatedAt": "2026-12-25T18:59:01.927Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "cbse-notices": {
       "id": "cbse-notices",
@@ -638,7 +638,7 @@
       "totalRuns": 11,
       "totalSuccesses": 0,
       "totalDiscovered": 0,
-      "updatedAt": "2026-12-25T18:59:03.780Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "aiims-exams": {
       "id": "aiims-exams",
@@ -667,7 +667,7 @@
       "totalRuns": 14,
       "totalSuccesses": 14,
       "totalDiscovered": 0,
-      "updatedAt": "2026-12-25T18:59:06.039Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     },
     "sarkariresult-wp-api": {
       "id": "sarkariresult-wp-api",
@@ -683,20 +683,20 @@
       "rateLimitMs": 1500,
       "enabled": true,
       "respectRobotsTxt": true,
-      "lastCheckedAt": "2026-12-25T18:59:15.148Z",
+      "lastCheckedAt": "2026-12-25T19:36:17.342Z",
       "lastSuccessAt": "2026-12-25T18:59:15.148Z",
-      "nextCheckAfter": "2026-12-25T19:29:15.148Z",
-      "consecutiveFailures": 0,
-      "backoffUntil": null,
+      "nextCheckAfter": "2026-12-25T19:51:17.342Z",
+      "consecutiveFailures": 1,
+      "backoffUntil": "2026-12-25T19:51:17.342Z",
       "etag": null,
       "lastModified": null,
       "contentHash": "d0cd529b107a44ed176e96a6462ec2dcc751786fb63eba34d159ba3da28900d3",
-      "lastError": null,
-      "status": "OK",
-      "totalRuns": 32,
+      "lastError": "Skipped per robots.txt: robots.txt fetch error: fetch failed",
+      "status": "FAILED",
+      "totalRuns": 33,
       "totalSuccesses": 31,
       "totalDiscovered": 436,
-      "updatedAt": "2026-12-25T18:59:15.148Z"
+      "updatedAt": "2026-12-25T19:36:17.342Z"
     },
     "biharhelp-wp-api": {
       "id": "biharhelp-wp-api",
@@ -725,7 +725,7 @@
       "totalRuns": 14,
       "totalSuccesses": 10,
       "totalDiscovered": 128,
-      "updatedAt": "2026-12-25T18:59:18.721Z"
+      "updatedAt": "2026-12-25T19:34:10.398Z"
     }
   }
 }

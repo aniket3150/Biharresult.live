@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-25T19:05:07.849Z",
+  "lastRunAt": "2026-12-25T19:36:18.902Z",
   "processedUrls": [
     "https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/kaagaz_20260502_160639877178_bpsc-20260502-zjmn51.pdf",
     "https://cuet.nta.nic.in",
@@ -203,15 +203,15 @@
       "lastError": null
     },
     "bpsc-notices": {
-      "lastChecked": "2026-12-25T18:54:38.853Z",
-      "lastSuccess": "2026-12-25T18:54:38.853Z",
+      "lastChecked": "2026-12-25T19:34:10.399Z",
+      "lastSuccess": "2026-12-25T19:34:10.399Z",
       "errorCount": 0,
       "lastError": null
     },
     "ssc-official": {
-      "lastChecked": "2026-12-25T18:55:35.883Z",
+      "lastChecked": "2026-12-25T19:34:45.473Z",
       "lastSuccess": "2026-12-14T10:34:11.877Z",
-      "errorCount": 17,
+      "errorCount": 18,
       "lastError": "fetch failed"
     },
     "upsc-official": {
@@ -227,9 +227,9 @@
       "lastError": null
     },
     "bssc-notices": {
-      "lastChecked": "2026-12-25T18:54:48.997Z",
+      "lastChecked": "2026-12-25T19:34:11.841Z",
       "lastSuccess": null,
-      "errorCount": 35,
+      "errorCount": 36,
       "lastError": "fetch failed"
     },
     "bpssc-notices": {
@@ -257,10 +257,10 @@
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "sarkariresult-wp-api": {
-      "lastChecked": "2026-12-25T18:59:06.040Z",
+      "lastChecked": "2026-12-25T19:35:58.646Z",
       "lastSuccess": "2026-12-25T18:59:06.040Z",
-      "errorCount": 1,
-      "lastError": null
+      "errorCount": 2,
+      "lastError": "Skipped per robots.txt: robots.txt fetch error: fetch failed"
     },
     "btsc-notices": {
       "lastChecked": "2026-12-25T18:54:56.740Z",
@@ -269,15 +269,15 @@
       "lastError": null
     },
     "bseb-official": {
-      "lastChecked": "2026-12-25T18:54:59.841Z",
+      "lastChecked": "2026-12-25T19:34:19.815Z",
       "lastSuccess": null,
-      "errorCount": 26,
+      "errorCount": 27,
       "lastError": "fetch failed"
     },
     "rrb-cdg-official": {
-      "lastChecked": "2026-12-25T18:56:12.470Z",
+      "lastChecked": "2026-12-25T19:35:22.056Z",
       "lastSuccess": null,
-      "errorCount": 26,
+      "errorCount": 27,
       "lastError": "fetch failed"
     },
     "bseb-sakshamta": {
