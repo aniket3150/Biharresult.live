@@ -392,7 +392,7 @@
           {
             "runs": [
               {
-                "text": "Total Vacancies"
+                "text": "Update Scope"
               }
             ],
             "header": true
@@ -400,7 +400,7 @@
           {
             "runs": [
               {
-                "text": "Not Available"
+                "text": "Official Merit / Counselling / Call Letter Portal"
               }
             ]
           }
@@ -1023,5 +1023,5 @@
       ]
     }
   ],
-  "contentHash": "27ec4799da130ce1"
+  "contentHash": "9009f0116c891079"
 }

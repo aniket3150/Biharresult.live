@@ -43,10 +43,19 @@
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
-    "officialUrl": "https://www.ibps.in/",
-    "officialLabel": "Check IBPS Clerk XV 3rd Reserve List Status"
+    "notificationUrl": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+    "notificationLabel": "Updated State-Wise Vacancies (23 Dec 2026)",
+    "officialUrl": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+    "officialLabel": "Updated State-Wise Vacancies (23 Dec 2026)"
   },
   "links": [
+    {
+      "label": "Updated State-Wise Vacancies (23 Dec 2026)",
+      "action": "Click Here",
+      "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+      "type": "notification",
+      "host": "www.ibps.in"
+    },
     {
       "label": "Check IBPS Clerk XV 3rd Reserve List Status",
       "action": "Click Here",
@@ -225,6 +234,27 @@
     {
       "type": "table",
       "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Updated State-Wise Vacancies (23 Dec 2026)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf"
+              },
+              {
+                "text": " IBPS Official PDF"
+              }
+            ]
+          }
+        ],
         [
           {
             "runs": [
@@ -632,5 +662,5 @@
       ]
     }
   ],
-  "contentHash": "3269e3871735dcfb"
+  "contentHash": "3035977ec4bfcfe2"
 }

@@ -302,7 +302,7 @@
           {
             "runs": [
               {
-                "text": "Total Vacancies"
+                "text": "Update Scope"
               }
             ],
             "header": true
@@ -310,7 +310,7 @@
           {
             "runs": [
               {
-                "text": "Not Available"
+                "text": "Official Merit / Counselling / Call Letter Portal"
               }
             ]
           }
@@ -388,7 +388,7 @@
           {
             "runs": [
               {
-                "text": "Refer to official notification PDF on the conducting portal"
+                "text": "Check official schedule and reporting instructions on the verified portal link above"
               }
             ]
           }
@@ -676,5 +676,5 @@
       ]
     }
   ],
-  "contentHash": "1790eae1db7d42a8"
+  "contentHash": "eb2f07f8445845df"
 }

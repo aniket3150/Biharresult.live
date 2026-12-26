@@ -44,10 +44,19 @@
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
+    "notificationUrl": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+    "notificationLabel": "Official Corrigendum Notice (23 Dec 2026)",
     "officialUrl": "https://www.ibps.in/",
     "officialLabel": "IBPS Official Website (Call Letter)"
   },
   "links": [
+    {
+      "label": "Official Corrigendum Notice (23 Dec 2026)",
+      "action": "Click Here",
+      "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+      "type": "notification",
+      "host": "www.ibps.in"
+    },
     {
       "label": "IBPS Official Website (Call Letter)",
       "action": "Click Here",
@@ -249,6 +258,27 @@
     {
       "type": "table",
       "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Official Corrigendum Notice (23 Dec 2026)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf"
+              },
+              {
+                "text": " IBPS Official PDF"
+              }
+            ]
+          }
+        ],
         [
           {
             "runs": [
@@ -788,5 +818,5 @@
       ]
     }
   ],
-  "contentHash": "e58954ba1166badf"
+  "contentHash": "bbf2617797e7d7b3"
 }
