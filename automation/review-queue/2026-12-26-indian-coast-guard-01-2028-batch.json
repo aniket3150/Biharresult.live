@@ -1,0 +1,80 @@
+{
+  "detectedAt": "2026-12-26T06:27:28.428Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/indian-coast-guard-01-2028-batch/",
+    "officialUrlHint": null,
+    "title": "Indian Coast Guard AC 01/2028 Batch Online Form",
+    "slug": "indian-coast-guard-01-2028-batch",
+    "publishedDate": "2026-12-26",
+    "modifiedDate": "2026-12-26",
+    "excerpt": "Indian Coast Guard AC 01/2028 Batch Online Form — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      5,
+      7
+    ],
+    "extractedFacts": null,
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-26T06:27:28.428Z",
+    "examYear": "2028",
+    "lifecycleStage": "APPLICATION_STARTED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/indian-coast-guard-01-2028-batch/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "ARMY",
+      "name": "Indian Army / Defence Forces",
+      "state": "All India",
+      "url": "https://joinindianarmy.nic.in/",
+      "keywords": [
+        "indian army",
+        "agniveer",
+        "crpf",
+        "bsf",
+        "cisf",
+        "itbp",
+        "coast guard",
+        "assam rifles",
+        "territorial army"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-26T06:30:41.845Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)"
+    ]
+  },
+  "classification": "UPDATE_EXISTING",
+  "existingPostUrl": "posts/jobs/indian-coast-guard-assistant-commandant-01-2028-batch.html",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "detectedAt": "2026-12-26T06:27:39.949Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/bihar-jila-court-paricharak-vacancy-2026/",
+    "officialUrlHint": null,
+    "title": "Bihar Jila Court Paricharak Vacancy 2026: बिहार जिला कोर्ट में 10वीं पास के लिए परिचारक के 15 पदों पर भर्ती, आवेदन शुरू",
+    "slug": "bihar-jila-court-paricharak-vacancy-2026",
+    "publishedDate": "2026-12-24",
+    "modifiedDate": "2026-12-24",
+    "excerpt": "Bihar Jila Court Paricharak Vacancy 2026: बिहार में 10वीं पास उम्मीदवारों के लिए परिचारक के पद पर नौकरी पाने का अवसर आया है। जिला नियोजनालय, अरवल द्वारा प्रधान जिला एवं सत्र न्यायाधीश, अरवल के पत्रांक 1879, दिनांक 15 दिसंबर 2026 के आलोक में परिचारक (Attenders) के कुल 15 पदों पर आवेदन आमंत्रित किए गए हैं। [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-26T06:27:39.949Z",
+    "examYear": "2026",
+    "lifecycleStage": "NOTIFICATION_RELEASED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs,Bihar",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/bihar-jila-court-paricharak-vacancy-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": null,
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-26T06:32:50.799Z",
+    "reasons": [
+      "No official Indian examination authority matched"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "No official Indian examination authority matched"
+  ]
+}

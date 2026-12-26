@@ -1,0 +1,62 @@
+{
+  "detectedAt": "2026-12-26T06:27:39.949Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/azim-premji-scholarship-2026-27/",
+    "officialUrlHint": null,
+    "title": "Azim Premji Scholarship 2026-27 (Round 2): Apply Online from 10 January for ₹30,000 Per Year Scholarship for Girls, Check Eligibility, Documents & Last Date",
+    "slug": "azim-premji-scholarship-2026-27",
+    "publishedDate": "2026-12-25",
+    "modifiedDate": "2026-12-25",
+    "excerpt": "Azim Premji Scholarship 2026-27: अगर आप एक छात्रा हैं और आपने 12वीं पास करने के बाद किसी मान्यता प्राप्त कॉलेज या यूनिवर्सिटी में अंडरग्रेजुएट (UG) डिग्री या डिप्लोमा कोर्स में एडमिशन ली है, तो आपके लिए एक बहुत अच्छी खबर आ गई है। आपको बता दें कि Azim Premji Foundation ने वित्तीय वर्ष 2026-27 के [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-26T06:27:39.949Z",
+    "examYear": "2026",
+    "lifecycleStage": "APPLICATION_STARTED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "scholarships",
+    "category": "Scholarships",
+    "breadcrumbName": "Scholarships",
+    "breadcrumbUrl": "scholarships.html",
+    "categoryString": "Scholarships",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/azim-premji-scholarship-2026-27/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": null,
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-26T06:30:43.539Z",
+    "reasons": [
+      "No official Indian examination authority matched"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "No official Indian examination authority matched"
+  ]
+}

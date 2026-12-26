@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T04:40:23.527Z",
+  "updatedAt": "2026-12-26T06:27:26.124Z",
   "items": [
     {
       "jobId": "job_mxis9dyd_47e055e5",
@@ -577,12 +577,12 @@
         "url": "https://joinindianarmy.nic.in/"
       },
       "error": "fetch failed",
-      "attempts": 3,
+      "attempts": 4,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-24T19:06:28.548Z",
-      "lastAttemptAt": "2026-12-25T18:57:36.731Z",
-      "nextRetryAt": "2026-12-25T19:17:36.731Z"
+      "lastAttemptAt": "2026-12-26T06:26:01.049Z",
+      "nextRetryAt": "2026-12-26T07:06:01.049Z"
     },
     {
       "jobId": "job_my1xo1tc_ad3d0301",
@@ -594,12 +594,12 @@
         "url": "https://www.joinindiannavy.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 3,
+      "attempts": 4,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-24T19:07:05.136Z",
-      "lastAttemptAt": "2026-12-25T18:58:13.318Z",
-      "nextRetryAt": "2026-12-25T19:18:13.318Z"
+      "lastAttemptAt": "2026-12-26T06:26:37.635Z",
+      "nextRetryAt": "2026-12-26T07:06:37.635Z"
     },
     {
       "jobId": "job_my1xou1p_9bdd3ef4",
@@ -611,12 +611,12 @@
         "url": "https://upsssc.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 3,
+      "attempts": 4,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-24T19:07:41.725Z",
-      "lastAttemptAt": "2026-12-25T18:58:49.909Z",
-      "nextRetryAt": "2026-12-25T19:18:49.909Z"
+      "lastAttemptAt": "2026-12-26T06:27:14.219Z",
+      "nextRetryAt": "2026-12-26T07:07:14.219Z"
     },
     {
       "jobId": "job_my1xp32x_edd75374",
@@ -628,12 +628,12 @@
         "url": "https://rpsc.rajasthan.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 3,
+      "attempts": 4,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-24T19:07:53.433Z",
-      "lastAttemptAt": "2026-12-25T18:59:01.927Z",
-      "nextRetryAt": "2026-12-25T19:19:01.927Z"
+      "lastAttemptAt": "2026-12-26T06:27:26.124Z",
+      "nextRetryAt": "2026-12-26T07:07:26.124Z"
     },
     {
       "jobId": "job_my2i82lw_d5db3816",
@@ -679,12 +679,12 @@
         "url": "https://bssc.bihar.gov.in/NoticeBoard.htm"
       },
       "error": "fetch failed",
-      "attempts": 4,
+      "attempts": 5,
       "maxAttempts": 5,
-      "status": "PENDING",
+      "status": "EXHAUSTED",
       "createdAt": "2026-12-25T18:54:55.239Z",
-      "lastAttemptAt": "2026-12-26T04:38:42.705Z",
-      "nextRetryAt": "2026-12-26T05:18:42.705Z"
+      "lastAttemptAt": "2026-12-26T06:23:49.813Z",
+      "nextRetryAt": null
     },
     {
       "jobId": "job_my3coqxp_8b50489e",
@@ -696,12 +696,12 @@
         "url": "https://biharboardonline.bihar.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 4,
+      "attempts": 5,
       "maxAttempts": 5,
-      "status": "PENDING",
+      "status": "EXHAUSTED",
       "createdAt": "2026-12-25T18:55:18.109Z",
-      "lastAttemptAt": "2026-12-26T04:39:03.514Z",
-      "nextRetryAt": "2026-12-26T05:19:03.514Z"
+      "lastAttemptAt": "2026-12-26T06:24:27.909Z",
+      "nextRetryAt": null
     },
     {
       "jobId": "job_my3cqnyc_ea73b9d0",
@@ -713,12 +713,12 @@
         "url": "https://www.rrbcdg.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 4,
+      "attempts": 5,
       "maxAttempts": 5,
-      "status": "PENDING",
+      "status": "EXHAUSTED",
       "createdAt": "2026-12-25T18:56:47.556Z",
-      "lastAttemptAt": "2026-12-26T04:40:23.527Z",
-      "nextRetryAt": "2026-12-26T05:20:23.527Z"
+      "lastAttemptAt": "2026-12-26T06:25:11.785Z",
+      "nextRetryAt": null
     },
     {
       "jobId": "job_my3e5ghr_b99450b1",

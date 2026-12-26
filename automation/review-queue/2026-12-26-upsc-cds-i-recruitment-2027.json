@@ -1,0 +1,80 @@
+{
+  "detectedAt": "2026-12-26T06:27:39.949Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/upsc-cds-i-recruitment-2027/",
+    "officialUrlHint": null,
+    "title": "UPSC CDS I Recruitment 2027 (Last Date Extended): Apply Online for 451 Vacancies, Check Eligibility, Age Limit, Exam Date, Selection Process, Exam Pattern, Salary & Apply Online Link",
+    "slug": "upsc-cds-i-recruitment-2027",
+    "publishedDate": "2026-12-23",
+    "modifiedDate": "2026-12-23",
+    "excerpt": "UPSC CDS I Recruitment 2027: अगर आपने भी ग्रेजुएशन की है या अभी कर रहे हैं और इसके बाद CDS का एग्जाम पास करके भारतीय सेना, नौसेना या वायुसेना में अफसर बनना चाहते हैं, तो आपके लिए एक अच्छी खबर आ गई है। आपको बता दें कि Union Public Service Commission (UPSC) ने आज यानि [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-26T06:27:39.949Z",
+    "examYear": "2027",
+    "lifecycleStage": "EXAM_DATE_ANNOUNCED",
+    "isComingSoon": false,
+    "isCorrection": true,
+    "folder": "syllabus",
+    "category": "Syllabus",
+    "breadcrumbName": "Syllabus",
+    "breadcrumbUrl": "syllabus.html",
+    "categoryString": "Syllabus,Central Jobs,Exam Date",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/upsc-cds-i-recruitment-2027/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 403,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "UPSC",
+      "name": "Union Public Service Commission (UPSC)",
+      "state": "All India",
+      "url": "https://www.upsc.gov.in/",
+      "keywords": [
+        "upsc",
+        "cse",
+        "nda",
+        "cds",
+        "capf",
+        "ies",
+        "iss",
+        "engineering services",
+        "epfo",
+        "apfc",
+        "cms"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-26T06:33:33.529Z",
+    "reasons": [
+      "Official portal returned HTTP 403"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal returned HTTP 403"
+  ]
+}

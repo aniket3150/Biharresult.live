@@ -1,0 +1,62 @@
+{
+  "detectedAt": "2026-12-26T06:27:39.949Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/sebi-grade-a-recruitment-2026-27/",
+    "officialUrlHint": null,
+    "title": "SEBI Grade A Recruitment 2026-27: Notification Out for 184 Assistant Manager Vacancies, Check Eligibility, Age Limit, Salary, Selection Process & Application Fee",
+    "slug": "sebi-grade-a-recruitment-2026-27",
+    "publishedDate": "2026-12-26",
+    "modifiedDate": "2026-12-26",
+    "excerpt": "SEBI Grade A Recruitment 2026-27: अगर आप भी सरकारी नौकरी की तैयारी कर रहे हैं और SEBI जैसे बड़े सरकारी Organization में ऑफिसर के पद पर जॉब करना चाहते हैं, तो आपके लिए एक बहुत अच्छी खबर आ गई है। आपको बता दें कि Securities and Exchange Board of India (SEBI) ने 23 दिसंबर 2026 [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-26T06:27:39.949Z",
+    "examYear": "2026",
+    "lifecycleStage": "NOTIFICATION_RELEASED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/sebi-grade-a-recruitment-2026-27/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": null,
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-26T06:30:43.530Z",
+    "reasons": [
+      "No official Indian examination authority matched"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "No official Indian examination authority matched"
+  ]
+}
