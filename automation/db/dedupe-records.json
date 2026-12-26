@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T12:32:07.742Z",
+  "updatedAt": "2026-12-26T13:41:09.822Z",
   "items": [
     {
       "recordId": "dup_mxisccgz_ce1a2095",
@@ -6706,6 +6706,232 @@
         "core-exam-similarity:0.82"
       ],
       "similarityScore": 0.817,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my4gqyi9_e8d7a60d",
+      "detectedAt": "2026-12-26T13:36:45.873Z",
+      "incomingTitle": "online Counselling Portal of DCECE[PMM]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc4oAjPo6RjLXOzIXlOYKjmacB5MxI6Qc8v3OUE2cfIDZ",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my4gqyib_c45a3b8a",
+      "detectedAt": "2026-12-26T13:36:45.875Z",
+      "incomingTitle": "online Counselling Portal of BCECE[PCM/PCB/PCMB]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc5wulgtLg9pWGm9omP884uPShiS0dtQRvyXb/8/Nx4DK",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my4gqyie_4afcbd67",
+      "detectedAt": "2026-12-26T13:36:45.878Z",
+      "incomingTitle": "online Counselling Portal of BCECE[CBA/MBA/MCA/PCA]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdcxyUH/pwQgFfmwZZGPHvTo7ncObmEq4fTE92BPm3sEfF",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my4gqyig_3f2b642f",
+      "detectedAt": "2026-12-26T13:36:45.880Z",
+      "incomingTitle": "online Counselling Portal of ITICAT-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/bihar/applicant/root/home.aspx?enc=89xw0ctRCXfaXHy3CACizBv3STpzp0gmriwwA/xEJOmSIpKXQbSm7LyRPbvqtm5DBPGZoDwrNAaetcdFgBivKg==",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "official-url:https://admissions.nic.in/bihar/applicant/root/home.aspx"
+      ],
+      "similarityScore": 0.96,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my4gqyip_517cda54",
+      "detectedAt": "2026-12-26T13:36:45.889Z",
+      "incomingTitle": "RRB NTPC Under Graduate Admit Card 2027 (Exam City Slip Out): CBT 1 Exam Date Out for 1688 Vacancies, Exam from 2 to 11 January, Check City Slip, Admit Card Date, Download Link",
+      "incomingSourceId": "biharhelp-wp-api",
+      "incomingSourceUrl": "https://biharhelp.in/rrb-ntpc-under-graduate-admit-card-2027/",
+      "matchedExamId": null,
+      "matchedPostUrl": null,
+      "matchSignals": [
+        "advt-no:07/2026"
+      ],
+      "similarityScore": 0.95,
+      "resolution": "MULTI_SOURCE_COLLAPSED"
+    },
+    {
+      "recordId": "dup_my4gqyj2_b97096fe",
+      "detectedAt": "2026-12-26T13:36:45.903Z",
+      "incomingTitle": "online Counselling Portal of DCECE[PM]-2026",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://admissions.nic.in/Bihar/Applicant/Root/Home.aspx?enc=yVQCIiq12npg+pcvNJRdc1sjrjFrL0cu3InLn6qCXCuLcNFeQJcZJxvqVjBrkjcw",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/admission/online-counselling-portal-of-dcece-pm-2026.html",
+      "matchSignals": [
+        "exact-slug:online-counselling-portal-of-dcece-pm-2026"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my4gqyjb_a72dbb2d",
+      "detectedAt": "2026-12-26T13:36:45.911Z",
+      "incomingTitle": "Willingness for ITICAT-2026 Mop-up Round Offline Counselling",
+      "incomingSourceId": "bceceb-notices",
+      "incomingSourceUrl": "https://bceceboard.bihar.gov.in/Willingness/ITICAT_OPTION/ITICAT_option",
+      "matchedExamId": "exam_mxjt8px8_4caecbdd",
+      "matchedPostUrl": "posts/admission/willingness-for-iticat-2026-mop-up-round-offline-counselling.html",
+      "matchSignals": [
+        "exact-slug:willingness-for-iticat-2026-mop-up-round-offline-counselling",
+        "combined-title-similarity:0.67/0.71"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my4gse6g_0a7b48be",
+      "detectedAt": "2026-12-26T13:37:52.840Z",
+      "incomingTitle": "MPPSC Pre 2027 Online Form – Start",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/mppsc-pre-2027/",
+      "matchedExamId": "exam_my4edg3s_1ebc7710",
+      "matchedPostUrl": "posts/jobs/mppsc-pre-2027.html",
+      "matchSignals": [
+        "exact-slug:mppsc-pre-2027",
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my4gsh5t_a774bbf4",
+      "detectedAt": "2026-12-26T13:37:56.705Z",
+      "incomingTitle": "RRB NTPC 10+2 UG Exam City Details 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/admit-card/rrb-ntpc-inter-level-07-2026.html",
+      "matchSignals": [
+        "exact-slug:rrb-ntpc-inter-level-07-2026"
+      ],
+      "similarityScore": 1,
+      "resolution": "MERGED_UPDATE"
+    },
+    {
+      "recordId": "dup_my4gtv2s_650a4ea0",
+      "detectedAt": "2026-12-26T13:39:01.396Z",
+      "incomingTitle": "IBPS Clerk (CSA) 16th Mains Admit Card 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/ibps-clerk-16th-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/results/ibps-clerk-16th-2026.html",
+      "matchSignals": [
+        "exact-slug:ibps-clerk-16th-2026"
+      ],
+      "similarityScore": 1,
+      "resolution": "MERGED_UPDATE"
+    },
+    {
+      "recordId": "dup_my4gtvy8_ac913dc9",
+      "detectedAt": "2026-12-26T13:39:02.528Z",
+      "incomingTitle": "SSC CHSL 10+2 Tier-I Admit Card 2026",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/ssc-chsl-sep-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/admit-card/ssc-chsl-tier-1-admit-card-2026.html",
+      "matchSignals": [
+        "core-exam-similarity:0.86"
+      ],
+      "similarityScore": 0.863,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my4gtvye_fae21f78",
+      "detectedAt": "2026-12-26T13:39:02.534Z",
+      "incomingTitle": "UP Police Constable Online Form 2026 (2954 Posts)",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "matchedExamId": "exam_mxzr1r1w_a2757a9c",
+      "matchedPostUrl": "posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
+      "matchSignals": [
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my4gtvyj_57541d3a",
+      "detectedAt": "2026-12-26T13:39:02.539Z",
+      "incomingTitle": "Indian Coast Guard AC 01/2028 Batch Online Form",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/indian-coast-guard-01-2028-batch/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/jobs/indian-coast-guard-assistant-commandant-01-2028-batch.html",
+      "matchSignals": [
+        "core-exam-similarity:0.73"
+      ],
+      "similarityScore": 0.727,
+      "resolution": "MERGED_UPDATE"
+    },
+    {
+      "recordId": "dup_my4gusoq_050e723a",
+      "detectedAt": "2026-12-26T13:39:44.954Z",
+      "incomingTitle": "UP Police SI Online Form 2026 (1668 Posts)",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/up-police-si-2027/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/jobs/up-police-si-recruitment-2026-online-form.html",
+      "matchSignals": [
+        "core-exam-similarity:1.00"
+      ],
+      "similarityScore": 1,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my4gusov_f87d4013",
+      "detectedAt": "2026-12-26T13:39:44.959Z",
+      "incomingTitle": "Bihar BSEB DElEd 2027 Online Form",
+      "incomingSourceId": "sarkariresult-wp-api",
+      "incomingSourceUrl": "https://sarkariresult.com.cm/bseb-deled-2027/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/answer-key/bihar-deled-answer-key-2026.html",
+      "matchSignals": [
+        "core-exam-similarity:0.82"
+      ],
+      "similarityScore": 0.817,
+      "resolution": "SKIPPED_DUPLICATE"
+    },
+    {
+      "recordId": "dup_my4gwm66_2a2664b1",
+      "detectedAt": "2026-12-26T13:41:09.822Z",
+      "incomingTitle": "RRB NTPC Graduate Admit Card 2026 (Out): Admit Card, Check CBT-1 Exam Date, Application Status for 3548 Vacancies (CEN 06/2026) & Official Notice",
+      "incomingSourceId": "biharhelp-wp-api",
+      "incomingSourceUrl": "https://biharhelp.in/rrb-ntpc-graduate-application-status-2026/",
+      "matchedExamId": null,
+      "matchedPostUrl": "posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
+      "matchSignals": [
+        "core-exam-similarity:0.76"
+      ],
+      "similarityScore": 0.764,
       "resolution": "SKIPPED_DUPLICATE"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-26T12:28:14.082Z",
+  "detectedAt": "2026-12-26T13:36:32.645Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
     "officialUrlHint": "https://rrb.indianrailways.gov.in/-/image/1797057703427Notice_on_Application_Status_CEN-07_2026_(English).pdf/examsDocuments",
@@ -178,7 +178,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-26T12:28:14.082Z",
+    "detectedAt": "2026-12-26T13:36:32.645Z",
     "examYear": "2026",
     "lifecycleStage": "EXAM_CITY_INTIMATION",
     "isComingSoon": false,
@@ -193,6 +193,12 @@
         "sourceId": "sarkariresult-wp-api",
         "sourceName": "SarkariResult.com.cm Public WP Discovery API",
         "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
+        "sourcePriority": 4
+      },
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/rrb-ntpc-under-graduate-admit-card-2027/",
         "sourcePriority": 4
       }
     ],
@@ -228,7 +234,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-26T12:31:24.187Z",
+    "verifiedAt": "2026-12-26T13:39:01.387Z",
     "reasons": [
       "Official portal unreachable (This operation was aborted)"
     ]

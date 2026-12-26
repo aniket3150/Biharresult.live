@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-26T06:27:39.949Z",
+  "detectedAt": "2026-12-26T13:36:43.232Z",
   "candidate": {
     "sourceUrl": "https://biharhelp.in/naval-dockyard-visakhapatnam-apprentice-recruitment-2027/",
     "officialUrlHint": null,
@@ -17,7 +17,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-26T06:27:39.949Z",
+    "detectedAt": "2026-12-26T13:36:43.232Z",
     "examYear": "2027",
     "lifecycleStage": "NOTIFICATION_RELEASED",
     "isComingSoon": false,
@@ -61,7 +61,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-26T06:32:08.362Z",
+    "verifiedAt": "2026-12-26T13:41:09.814Z",
     "reasons": [
       "Official portal unreachable (This operation was aborted)"
     ]

@@ -1,0 +1,62 @@
+{
+  "detectedAt": "2026-12-26T13:36:43.232Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/uiic-assistant-recruitment-2026/",
+    "officialUrlHint": null,
+    "title": "UIIC Assistant Recruitment 2026: Notification Out for 400 Permanent Posts, Check Eligibility and Apply Online",
+    "slug": "uiic-assistant-recruitment-2026",
+    "publishedDate": "2026-12-26",
+    "modifiedDate": "2026-12-26",
+    "excerpt": "UIIC Assistant Recruitment 2026: अगर आप भी सरकारी नौकरियों की तैयारी कर रहे हैं और अच्छी सरकारी इंश्योरेंस कंपनी में Assistant के पद पर काम करना चाहते हैं, तो आपके लिए एक बहुत अच्छी खबर आ गई है। आपको बता दें कि United India Insurance Company Limited (UIIC) ने 24 दिसंबर 2026 को अपनी आधिकारिक [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-26T13:36:43.232Z",
+    "examYear": "2026",
+    "lifecycleStage": "APPLICATION_STARTED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/uiic-assistant-recruitment-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": null,
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-26T13:39:44.965Z",
+    "reasons": [
+      "No official Indian examination authority matched"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "No official Indian examination authority matched"
+  ]
+}

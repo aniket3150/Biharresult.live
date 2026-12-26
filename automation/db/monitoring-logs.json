@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T12:32:07.791Z",
+  "updatedAt": "2026-12-26T13:42:15.591Z",
   "items": [
     {
       "runId": "run_mxiscsdc_6016c641",
@@ -721,6 +721,25 @@
       "updatedPosts": 0,
       "duplicatesPrevented": 16,
       "pendingReview": 6,
+      "failedJobs": 0,
+      "qaOk": true
+    },
+    {
+      "runId": "run_my4gy0x3_6f79b1ae",
+      "loggedAt": "2026-12-26T13:42:15.591Z",
+      "startedAt": "2026-12-26T13:33:59.718Z",
+      "finishedAt": "2026-12-26T13:42:15.591Z",
+      "mode": "PRODUCTION",
+      "tier": "all",
+      "sourcesChecked": 25,
+      "sourcesWorking": 13,
+      "sourcesFailed": 7,
+      "discoveredCount": 32,
+      "newPosts": 0,
+      "comingSoonPosts": 0,
+      "updatedPosts": 0,
+      "duplicatesPrevented": 17,
+      "pendingReview": 20,
       "failedJobs": 0,
       "qaOk": true
     }
