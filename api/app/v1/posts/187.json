@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "187",
   "slug": "rbi-officers-grade-a-recruitment-2026-online-form",
-  "title": "RBI Officers Grade 'A' (40 Posts) — Last Date Today 24 Dec",
+  "title": "RBI Officers Grade 'A' (40 Posts) — Closed 24 Dec",
   "articleTitle": "RBI Officers Grade 'A' (40 Posts) — Last Date 24 Dec",
   "summary": "Reserve Bank of India (RBI) Officers Grade A (General) Recruitment 2026 Online Form for 40 Posts: check eligibility, age limit, exam pattern, fee &amp.",
   "primaryCategory": "latest-jobs",
@@ -13,12 +13,12 @@
     "Latest Jobs",
     "Banking"
   ],
-  "status": "⚠️ LAST DATE TODAY (24 Dec • 40 Posts)",
-  "lifecycleStatus": "ACTIVE",
-  "badge": "⚠️ LAST DATE TODAY",
-  "priority": true,
+  "status": "Application Closed (24 Dec)",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Closed (24 Dec)",
+  "priority": false,
   "publishedDate": "2026-12-05",
-  "updatedDate": "2026-12-24",
+  "updatedDate": "2026-12-26",
   "organization": "Reserve Bank of India (RBI)",
   "shortName": "RBI",
   "state": "All India",
@@ -599,5 +599,5 @@
       ]
     }
   ],
-  "contentHash": "0ec82aceb202cda8"
+  "contentHash": "c64c20480d9c6d7a"
 }

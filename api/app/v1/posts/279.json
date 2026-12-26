@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "279",
   "slug": "rrb-je-cen-04-2026-cbt-1-result-scorecard-cutoff",
-  "title": "RRB JE CBT-1 Result & Scorecard OUT (CEN 04/2026) — CBT-2 19 Jan",
+  "title": "RRB JE CBT-1 Result OUT — RRB Patna (1,638) & Muzaffarpur (376)",
   "articleTitle": "RRB JE CBT-1 Result & Scorecard OUT (CEN 04/2026) — CBT-2 19 Jan",
   "summary": "RRB JE CEN 04/2026 CBT-1 Result, Cut-Off PDF & Scorecard OUT (21 Dec–5 Jan). RRB Patna (1,638) & Muzaffarpur (376) shortlisted; CBT-2 on 19 Jan 2027.",
   "primaryCategory": "latest-results",
@@ -15,12 +15,12 @@
     "Central Jobs",
     "Bihar"
   ],
-  "status": "Result & Scorecard OUT (Till 5 Jan)",
+  "status": "Result & Scorecard LIVE (Till 5 Jan) • CBT-2 19 Jan",
   "lifecycleStatus": "RESULT_DECLARED",
-  "badge": "Result OUT • CBT-2 19 Jan",
+  "badge": "Bihar RRB Patna • OUT",
   "priority": true,
   "publishedDate": "2026-12-22",
-  "updatedDate": "2026-12-22",
+  "updatedDate": "2026-12-26",
   "organization": "Railway Recruitment Boards (RRBs)",
   "shortName": "RRB Railway",
   "state": "All India",
@@ -623,5 +623,5 @@
       ]
     }
   ],
-  "contentHash": "d7215483e4c18565"
+  "contentHash": "0d7ec464f34ef786"
 }

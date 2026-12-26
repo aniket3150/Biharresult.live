@@ -19,7 +19,7 @@
   "badge": "Model Papers OUT",
   "priority": true,
   "publishedDate": "2026-12-08",
-  "updatedDate": "2026-12-20",
+  "updatedDate": "2026-12-26",
   "organization": "Bihar School Examination Board (BSEB)",
   "shortName": "BSEB",
   "state": "Bihar",
@@ -821,5 +821,5 @@
       ]
     }
   ],
-  "contentHash": "3f7eabd641ea565b"
+  "contentHash": "3096d979af520f29"
 }

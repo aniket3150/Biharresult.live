@@ -18,7 +18,7 @@
   "badge": "⚠️ Sem 7 Postponed",
   "priority": true,
   "publishedDate": "2026-12-10",
-  "updatedDate": "2026-12-20",
+  "updatedDate": "2026-12-26",
   "organization": "Magadh University (Bodh Gaya)",
   "shortName": "Magadh Univ",
   "state": "Bihar",
@@ -645,5 +645,5 @@
       ]
     }
   ],
-  "contentHash": "928ed2f9cec16d27"
+  "contentHash": "7a4403b7ec5fa4cb"
 }

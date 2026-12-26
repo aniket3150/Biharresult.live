@@ -15,12 +15,12 @@
     "Bihar Board",
     "BSEB"
   ],
-  "status": "Final Key Soon • Pass Marks",
+  "status": "Final Answer Key & Result Awaited (BSEB)",
   "lifecycleStatus": "ARCHIVED",
-  "badge": "Final Key Soon",
+  "badge": "Bihar STET • Final Key Soon",
   "priority": false,
   "publishedDate": "2026-12-14",
-  "updatedDate": "2026-12-14",
+  "updatedDate": "2026-12-26",
   "organization": "Bihar School Examination Board (BSEB)",
   "shortName": "BSEB",
   "state": "Bihar",
@@ -1217,5 +1217,5 @@
       ]
     }
   ],
-  "contentHash": "72b5870ec47e7b0f"
+  "contentHash": "c7a5a0608d91ce3d"
 }

@@ -20,7 +20,7 @@
   "badge": "Check DBT Status",
   "priority": true,
   "publishedDate": "2026-12-02",
-  "updatedDate": "2026-12-20",
+  "updatedDate": "2026-12-26",
   "organization": "Education Department, Government of Bihar (PMS)",
   "shortName": "PMS Bihar",
   "state": "Bihar",
@@ -697,5 +697,5 @@
       ]
     }
   ],
-  "contentHash": "1c17858359f6610c"
+  "contentHash": "bfa11e9d81b09af9"
 }

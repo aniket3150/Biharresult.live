@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "282",
   "slug": "bihar-board-12th-inter-exam-2027-timetable-practical-admit-card",
-  "title": "Bihar Board 12th Inter Exam 2027 — Timetable & Practical Admit",
+  "title": "Bihar Board 12th Inter Practical Admit Card — Tomorrow 27 Dec",
   "articleTitle": "Bihar Board 12th Inter Exam 2027 — Timetable & Practical Admit",
   "summary": "Bihar Board 12th Inter Exam 2027 (Hindi+English): Practical Admit Card 27 Dec, Practical 11–21 Jan, Theory 1–12 Feb 2027, Subject Timetable & Model Paper.",
   "primaryCategory": "admit-cards",
@@ -16,12 +16,12 @@
     "BSEB",
     "Bihar"
   ],
-  "status": "Practical Admit Card 27 Dec (3 Days) • Theory 1–12 Feb",
+  "status": "Practical Admit Card Tomorrow (27 Dec–10 Jan)",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Inter Practical 27 Dec",
+  "badge": "🔴 Releases Tomorrow 27 Dec",
   "priority": true,
   "publishedDate": "2026-12-22",
-  "updatedDate": "2026-12-24",
+  "updatedDate": "2026-12-26",
   "organization": "Bihar School Examination Board (BSEB), Patna",
   "shortName": "BSEB Bihar Board",
   "state": "Bihar",
@@ -935,5 +935,5 @@
       ]
     }
   ],
-  "contentHash": "f3143047fcbaf64b"
+  "contentHash": "b9a5611070b8b6bf"
 }

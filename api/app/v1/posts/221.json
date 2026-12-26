@@ -15,12 +15,12 @@
     "BPSC",
     "Bihar Board"
   ],
-  "status": "No Stay (18 Dec Clarified) • Exam Date Soon",
-  "lifecycleStatus": "ADMIT_CARD_EXPECTED",
-  "badge": "BPSC TRE 4 • 33,320 Posts",
+  "status": "Bihar Teacher 33,320 Posts • Exam 2027 Tracker",
+  "lifecycleStatus": "UPCOMING",
+  "badge": "Bihar TRE 4.0 • 33,320",
   "priority": true,
   "publishedDate": "2026-12-08",
-  "updatedDate": "2026-12-22",
+  "updatedDate": "2026-12-26",
   "organization": "Bihar Public Service Commission (BPSC)",
   "shortName": "BPSC TRE 4.0",
   "state": "Bihar",
@@ -1230,5 +1230,5 @@
       ]
     }
   ],
-  "contentHash": "1c7f9c3180e54d6f"
+  "contentHash": "0614e9ff1af66c31"
 }

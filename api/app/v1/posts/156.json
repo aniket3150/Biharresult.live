@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "156",
   "slug": "ibps-clerk-16th-2026",
-  "title": "IBPS Clerk XVI Prelims Result OUT (11,403) — Mains 27 Dec",
+  "title": "IBPS Clerk XVI Mains Tomorrow (27 Dec) — 11,403 Posts",
   "articleTitle": "IBPS Clerk XVI Prelims Result OUT (11,403) — Mains 27 Dec",
   "summary": "IBPS Clerk (CRP CSA-XVI) Prelims Result 2026 OUT on 15 Dec @ ibps.in for 11,403 vacancies. Check qualifying status & Mains exam (27 Dec) instructions.",
   "primaryCategory": "latest-results",
@@ -15,12 +15,12 @@
     "Banking",
     "Central Jobs"
   ],
-  "status": "Result OUT (15 Dec) • Mains 27 Dec",
+  "status": "Mains Exam Tomorrow (27 Dec)",
   "lifecycleStatus": "RESULT_DECLARED",
-  "badge": "RESULT OUT • 15 DEC",
+  "badge": "🔴 Mains Tomorrow 27 Dec",
   "priority": true,
   "publishedDate": "2026-12-15",
-  "updatedDate": "2026-12-15",
+  "updatedDate": "2026-12-26",
   "applicationDeadline": "2026-08-28",
   "organization": "Institute of Banking Personnel Selection (IBPS)",
   "shortName": "IBPS",
@@ -977,5 +977,5 @@
       ]
     }
   ],
-  "contentHash": "976ec3ae7a1ab855"
+  "contentHash": "dfdf51dc7daec73a"
 }

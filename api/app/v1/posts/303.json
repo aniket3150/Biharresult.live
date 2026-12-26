@@ -2,72 +2,97 @@
   "schemaVersion": 2,
   "id": "303",
   "slug": "kvs-class-1-2027",
-  "title": "KVS Class 1 Online Form 2027",
-  "articleTitle": "KVS Class 1 Online Form 2027",
-  "summary": "KVS Class 1 Online Form 2027 — Verified KVS (All India) Application Started update with dates, eligibility and official links on BiharResult.Live.",
+  "title": "KVS Class 1 & Balvatika Admission 2027–28 — Apply 4–23 Jan",
+  "articleTitle": "KVS Class 1 & Balvatika Admission 2027–28 — Apply 4–23 Jan",
+  "summary": "KVS Class 1 & Balvatika (1 & 3) Admission 2027–28 online registration opens 4 Jan to 23 Jan 2027 (₹0 Fee) at kvsonlineadmission.kvs.gov.in.",
   "primaryCategory": "admissions",
   "categories": [
     "admissions"
   ],
   "tags": [
     "Admission",
-    "KVS",
     "Central Jobs"
   ],
-  "status": "Applications Open",
+  "status": "Schedule OUT • Apply 4–23 Jan 2027 (₹0 Fee)",
   "lifecycleStatus": "ACTIVE",
-  "badge": "Apply Online",
+  "badge": "₹0 Fee • Starts 4 Jan",
   "priority": true,
   "publishedDate": "2026-12-24",
-  "updatedDate": "2026-12-24",
+  "updatedDate": "2026-12-26",
   "applicationDeadline": "2027-01-23",
-  "organization": "Kendriya Vidyalaya Sangathan / NVS",
-  "shortName": "KVS",
+  "organization": "Kendriya Vidyalaya Sangathan (KVS)",
+  "shortName": "KVS Admission",
   "state": "All India",
   "sector": "Central Govt",
-  "qualification": "Check Official Notice",
+  "qualification": "12th Pass",
   "canonicalUrl": "https://biharresult.live/posts/admission/kvs-class-1-2027.html",
   "relativeUrl": "posts/admission/kvs-class-1-2027.html",
-  "officialWebsite": "https://kvsangathan.nic.in/",
+  "officialWebsite": "https://kvsonlineadmission.kvs.gov.in/",
   "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admission-1200x675.png",
   "keywords": [
-    "KVS Class 1 Online Form 2027",
-    "KVS 2027",
-    "Admission",
-    "All India Govt Exams",
-    "Application Started"
+    "KVS Class 1 Admission 2027-28",
+    "KVS Balvatika Online Form 2027",
+    "kvsonlineadmission.kvs.gov.in",
+    "Kendriya Vidyalaya Admission Date"
   ],
   "sections": [
-    "Some Useful Important Links",
-    "Important Highlights",
-    "Important Dates",
-    "Age Limit",
-    "Educational Qualification & Eligibility",
-    "Selection Process",
-    "Required Documents",
-    "How to Apply / Check Official Update",
-    "Important Instructions",
-    "Update History & Lifecycle Timeline",
-    "Frequently Asked Questions"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Important Highlights (मुख्य जानकारी)",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
+    "Age Criteria (As on 31 March 2027) & Required Documents",
+    "How to Apply Online for KVS Class 1 Admission 2027–28",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Related Updates (अन्य महत्वपूर्ण अपडेट)"
   ],
   "quickActions": {
-    "applyUrl": "https://kvsangathan.nic.in/",
-    "applyLabel": "Official Update / Apply Online",
-    "officialUrl": "https://kvsangathan.nic.in/",
-    "officialLabel": "Official Update / Apply Online"
+    "officialUrl": "https://kvsonlineadmission.kvs.gov.in/",
+    "officialLabel": "KVS Online Admission Portal (Class 1 / Balvatika)"
   },
   "links": [
     {
-      "label": "Official Update / Apply Online",
+      "label": "KVS Online Admission Portal (Class 1 / Balvatika)",
+      "action": "Click Here",
+      "url": "https://kvsonlineadmission.kvs.gov.in/",
+      "type": "official",
+      "host": "kvsonlineadmission.kvs.gov.in"
+    },
+    {
+      "label": "KVS Main Official Website",
       "action": "Click Here",
       "url": "https://kvsangathan.nic.in/",
-      "type": "apply",
+      "type": "official",
       "host": "kvsangathan.nic.in"
     },
     {
-      "label": "Check Latest Sarkari Result",
+      "label": "IGNOU January 2027 Admission & Re-Registration (Till 31 Jan)",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
+      "url": "https://biharresult.live/posts/admission/ignou-january-2027-re-registration-fresh-admission.html",
+      "type": "internal"
+    },
+    {
+      "label": "All Admissions Hub 2026–27",
+      "action": "Click Here",
+      "url": "https://biharresult.live/admission.html",
+      "type": "internal"
+    },
+    {
+      "label": "NTA CUET PG 2027 Advisory & Exam Date (March 2027)",
+      "url": "https://biharresult.live/posts/admission/nta-cuet-pg-2027-online-form-exam-date-eligibility.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Board 12th Inter 2027 Practical Admit Card (27 Dec)",
+      "url": "https://biharresult.live/posts/admit-card/bihar-board-12th-inter-exam-2027-timetable-practical-admit-card.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Board 10th Matric Exam 2027 — Admit Card 8 Jan",
+      "url": "https://biharresult.live/posts/admit-card/bihar-board-10th-matric-exam-2027-timetable-admit-card-model-paper.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Post Matric Scholarship (PMS) 2026–27 — DBT Status",
+      "url": "https://biharresult.live/posts/scholarships/bihar-post-matric-scholarship-pms-2026-27-online-apply.html",
       "type": "internal"
     }
   ],
@@ -87,15 +112,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-24"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "runs": [
-        {
-          "text": "Kendriya Vidyalaya Sangathan / NVS (KVS) has released an official recruitment/examination update for KVS Class 1 Online Form 2027 (All India). Eligible candidates can review the verified highlights, important dates, eligibility criteria, selection process, and direct official links below. The reported closing date is 23 January 2027."
+          "text": " 26 December 2026"
         }
       ]
     },
@@ -111,7 +128,36 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Kendriya Vidyalaya Sangathan / NVS ने KVS Class 1 Online Form 2027 से संबंधित प्रवेश / काउंसलिंग अपडेट (Applications Open) जारी किया है। विद्यार्थी पात्रता, महत्वपूर्ण तिथियाँ व आवश्यक दस्तावेज़ नीचे पढ़कर आधिकारिक वेबसाइट (kvsangathan.nic.in) से आवेदन/काउंसलिंग पूरा करें।"
+          "text": "केंद्रीय विद्यालय संगठन (KVS) ने शैक्षणिक सत्र "
+        },
+        {
+          "text": "2027–28 के लिए कक्षा 1 एवं बालवाटिका (1 व 3)",
+          "bold": true
+        },
+        {
+          "text": " का संभावित प्रवेश कार्यक्रम जारी कर दिया है। ऑनलाइन रजिस्ट्रेशन "
+        },
+        {
+          "text": "4 जनवरी 2027 (सुबह 10 बजे) से 23 जनवरी 2027",
+          "bold": true
+        },
+        {
+          "text": " तक kvsonlineadmission.kvs.gov.in पर बिल्कुल "
+        },
+        {
+          "text": "निःशुल्क (₹0)",
+          "bold": true
+        },
+        {
+          "text": " होगा।"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Kendriya Vidyalaya Sangathan (KVS) has announced the tentative online registration schedule for Class 1 and Balvatika (1 & 3) admissions for the 2027–28 academic session across India, including all KVs in Bihar. Fresh online applications open on 4 January 2027 (10:00 AM) and close on 23 January 2027 with ₹0 application fee at kvsonlineadmission.kvs.gov.in."
         }
       ]
     },
@@ -119,15 +165,39 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Official Source Verified (https://kvsangathan.nic.in/): Current stage is Application Started. Always confirm final deadlines, eligibility rules, and instructions directly on the official KVS portal.",
+          "text": "🟢 SCHEDULE ANNOUNCED (Session 2027–28):",
           "bold": true
+        },
+        {
+          "text": " KVS Class 1 & Balvatika (1 & 3) online admission form opens on "
+        },
+        {
+          "text": "04 January 2027 (10:00 AM)",
+          "bold": true
+        },
+        {
+          "text": " and closes on "
+        },
+        {
+          "text": "23 January 2027",
+          "bold": true
+        },
+        {
+          "text": ". Application Fee: "
+        },
+        {
+          "text": "₹0 (Free for All)",
+          "bold": true
+        },
+        {
+          "text": "."
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -136,7 +206,28 @@
           {
             "runs": [
               {
-                "text": "Official Update / Apply Online"
+                "text": "KVS Online Admission Portal (Class 1 / Balvatika)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://kvsonlineadmission.kvs.gov.in/"
+              },
+              {
+                "text": " Opens 4 Jan 2027 • ₹0 Fee"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "KVS Main Official Website"
               }
             ],
             "header": true
@@ -148,7 +239,7 @@
                 "href": "https://kvsangathan.nic.in/"
               },
               {
-                "text": " Apply Online"
+                "text": " kvsangathan.nic.in"
               }
             ]
           }
@@ -157,7 +248,7 @@
           {
             "runs": [
               {
-                "text": "Check Latest Sarkari Result"
+                "text": "IGNOU January 2027 Admission & Re-Registration (Till 31 Jan)"
               }
             ],
             "header": true
@@ -166,7 +257,25 @@
             "runs": [
               {
                 "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
+                "href": "https://biharresult.live/posts/admission/ignou-january-2027-re-registration-fresh-admission.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All Admissions Hub 2026–27"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/admission.html"
               }
             ]
           }
@@ -177,7 +286,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Highlights"
+      "text": "Important Highlights (मुख्य जानकारी)"
     },
     {
       "type": "table",
@@ -186,7 +295,7 @@
           {
             "runs": [
               {
-                "text": "Organization Name"
+                "text": "Organization"
               }
             ],
             "header": true
@@ -194,7 +303,7 @@
           {
             "runs": [
               {
-                "text": "Kendriya Vidyalaya Sangathan / NVS (KVS)"
+                "text": "Kendriya Vidyalaya Sangathan (KVS), Ministry of Education"
               }
             ]
           }
@@ -203,7 +312,7 @@
           {
             "runs": [
               {
-                "text": "Post / Examination Name"
+                "text": "Admission Classes"
               }
             ],
             "header": true
@@ -211,7 +320,18 @@
           {
             "runs": [
               {
-                "text": "KVS Class 1 Online Form 2027"
+                "text": "Class 1",
+                "bold": true
+              },
+              {
+                "text": " & "
+              },
+              {
+                "text": "Balvatika 1 & 3",
+                "bold": true
+              },
+              {
+                "text": " (Session 2027–28)"
               }
             ]
           }
@@ -220,7 +340,7 @@
           {
             "runs": [
               {
-                "text": "Category"
+                "text": "Registration Window"
               }
             ],
             "header": true
@@ -228,7 +348,8 @@
           {
             "runs": [
               {
-                "text": "Admission"
+                "text": "04 January 2027 (10:00 AM) to 23 January 2027",
+                "bold": true
               }
             ]
           }
@@ -237,7 +358,7 @@
           {
             "runs": [
               {
-                "text": "Current Status"
+                "text": "Class 2+ &amp; Balvatika-2"
               }
             ],
             "header": true
@@ -245,7 +366,7 @@
           {
             "runs": [
               {
-                "text": "Applications Open"
+                "text": "First Week of April 2027 (subject to seat availability)"
               }
             ]
           }
@@ -254,7 +375,7 @@
           {
             "runs": [
               {
-                "text": "Region / Coverage"
+                "text": "Application Fee"
               }
             ],
             "header": true
@@ -262,7 +383,8 @@
           {
             "runs": [
               {
-                "text": "All India"
+                "text": "₹0 (Nil for all categories)",
+                "bold": true
               }
             ]
           }
@@ -271,7 +393,7 @@
           {
             "runs": [
               {
-                "text": "Total Vacancies"
+                "text": "Official Portal"
               }
             ],
             "header": true
@@ -279,41 +401,8 @@
           {
             "runs": [
               {
-                "text": "Not Available"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Last Verified Date"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "2026-12-24"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Official Website"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "https://kvsangathan.nic.in/"
+                "text": "kvsonlineadmission.kvs.gov.in",
+                "href": "https://kvsonlineadmission.kvs.gov.in/"
               }
             ]
           }
@@ -323,7 +412,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -332,7 +421,7 @@
           {
             "runs": [
               {
-                "text": "Online Apply Start Date"
+                "text": "Class 1 &amp; Balvatika 1/3 Online Form Start"
               }
             ],
             "header": true
@@ -340,7 +429,8 @@
           {
             "runs": [
               {
-                "text": "04 January 2027"
+                "text": "04 January 2027 (10:00 AM)",
+                "bold": true
               }
             ]
           }
@@ -349,7 +439,7 @@
           {
             "runs": [
               {
-                "text": "Online Apply Last Date"
+                "text": "Online Registration Last Date"
               }
             ],
             "header": true
@@ -357,7 +447,8 @@
           {
             "runs": [
               {
-                "text": "23 January 2027"
+                "text": "23 January 2027",
+                "bold": true
               }
             ]
           }
@@ -366,7 +457,7 @@
           {
             "runs": [
               {
-                "text": "Complete Form Last Date"
+                "text": "Class 2 Onwards &amp; Balvatika-2 Registration"
               }
             ],
             "header": true
@@ -374,24 +465,7 @@
           {
             "runs": [
               {
-                "text": "23 January 2027"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "1st Provisional List"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Will Be Updated Here Soon"
+                "text": "First week of April 2027 (subject to vacancy)"
               }
             ]
           }
@@ -401,7 +475,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Age Limit"
+      "text": "Age Criteria (As on 31 March 2027) & Required Documents"
     },
     {
       "type": "table",
@@ -410,7 +484,7 @@
           {
             "runs": [
               {
-                "text": "Age Limit 06"
+                "text": "Class 1 Age Limit"
               }
             ],
             "header": true
@@ -418,7 +492,70 @@
           {
             "runs": [
               {
-                "text": "08 Years"
+                "text": "6 to 8 Years",
+                "bold": true
+              },
+              {
+                "text": " (as on 31 March 2027)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Balvatika-1 Age Limit"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "3 to 4 Years",
+                "bold": true
+              },
+              {
+                "text": " (as on 31 March 2027)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Balvatika-3 Age Limit"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "5 to 6 Years",
+                "bold": true
+              },
+              {
+                "text": " (as on 31 March 2027)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Key Documents Needed"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Birth Certificate, Child Photo, Address Proof, Parent Service Cert (if Govt/Defence), Caste/EWS/BPL/RTE/CwSN Cert"
               }
             ]
           }
@@ -428,70 +565,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Educational Qualification & Eligibility"
-    },
-    {
-      "type": "list",
-      "ordered": false,
-      "items": [
-        [
-          {
-            "text": "Verify post-wise educational qualification, minimum percentage, and reservation rules in the official KVS notification."
-          }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Selection Process"
-    },
-    {
-      "type": "list",
-      "ordered": true,
-      "items": [
-        [
-          {
-            "text": "Lottery System Priority Categories Reservation Criteria Document Verification"
-          }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Required Documents"
-    },
-    {
-      "type": "list",
-      "ordered": false,
-      "items": [
-        [
-          {
-            "text": "Recent passport-size colour photograph and scanned signature"
-          }
-        ],
-        [
-          {
-            "text": "Valid Photo ID proof (Aadhaar Card / PAN / Voter ID / Driving Licence)"
-          }
-        ],
-        [
-          {
-            "text": "Educational qualification certificates and mark sheets"
-          }
-        ],
-        [
-          {
-            "text": "Category, EWS, Domicile, or PwD certificate (if applicable)"
-          }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "How to Apply / Check Official Update"
+      "text": "How to Apply Online for KVS Class 1 Admission 2027–28"
     },
     {
       "type": "table",
@@ -525,7 +599,21 @@
           {
             "runs": [
               {
-                "text": "Visit the official KVS portal at https://kvsangathan.nic.in/."
+                "text": "Visit "
+              },
+              {
+                "text": "kvsonlineadmission.kvs.gov.in",
+                "bold": true
+              },
+              {
+                "text": " once the portal opens on "
+              },
+              {
+                "text": "04 January 2027 (10:00 AM)",
+                "bold": true
+              },
+              {
+                "text": "."
               }
             ]
           }
@@ -541,7 +629,7 @@
           {
             "runs": [
               {
-                "text": "Download and read the official notification PDF for KVS Class 1 Online Form 2027 carefully before applying."
+                "text": "Register with a valid Indian mobile number and email ID to obtain your Login Code."
               }
             ]
           }
@@ -557,7 +645,7 @@
           {
             "runs": [
               {
-                "text": "Complete online registration using an active mobile number and email address."
+                "text": "Fill child details, parent information, priority service category, and select up to 3 preferred Kendriya Vidyalayas."
               }
             ]
           }
@@ -573,7 +661,30 @@
           {
             "runs": [
               {
-                "text": "Fill in personal and educational details, upload required documents, pay the applicable fee, and save the confirmation printout."
+                "text": "Upload scanned Birth Certificate and passport-size photograph of the child."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Verify all entries, submit before "
+              },
+              {
+                "text": "23 January 2027",
+                "bold": true
+              },
+              {
+                "text": " (₹0 fee), and print the application confirmation."
               }
             ]
           }
@@ -583,7 +694,51 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Instructions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "When does KVS Class 1 admission 2027–28 registration start?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Online registration for Class 1 and Balvatika 1/3 tentatively starts on 4 January 2027 (10:00 AM) and closes on 23 January 2027."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What is the minimum age for KVS Class 1 admission 2027?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "The child must be between 6 and 8 years old as on 31 March 2027."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Is there any application fee for KVS Class 1 online form?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "No, KVS online admission registration is completely free (₹0) for all categories."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Updates (अन्य महत्वपूर्ण अपडेट)"
     },
     {
       "type": "list",
@@ -591,95 +746,55 @@
       "items": [
         [
           {
-            "text": "Always cross-check dates, vacancy breakups, and instructions against the official KVS notification PDF at https://kvsangathan.nic.in/."
+            "text": "IGNOU Jan 2027 Admission & Re-Registration — Last Date 31 Jan",
+            "href": "https://biharresult.live/posts/admission/ignou-january-2027-re-registration-fresh-admission.html"
           }
         ],
         [
           {
-            "text": "Submit forms or download documents well before the deadline to avoid last-minute server congestion."
+            "text": "NTA CUET PG 2027 Advisory & Exam Date (March 2027)",
+            "href": "https://biharresult.live/posts/admission/nta-cuet-pg-2027-online-form-exam-date-eligibility.html"
           }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Update History & Lifecycle Timeline"
-    },
-    {
-      "type": "list",
-      "ordered": false,
-      "items": [
+        ],
         [
           {
-            "text": "2026-12-24 — Application Started:",
-            "bold": true
-          },
+            "text": "Bihar Board 12th Inter 2027 Practical Admit Card (27 Dec)",
+            "href": "https://biharresult.live/posts/admit-card/bihar-board-12th-inter-exam-2027-timetable-practical-admit-card.html"
+          }
+        ],
+        [
           {
-            "text": " Initial verified update published (Applications Open). ("
-          },
+            "text": "Bihar Board 10th Matric Exam 2027 — Admit Card 8 Jan",
+            "href": "https://biharresult.live/posts/admit-card/bihar-board-10th-matric-exam-2027-timetable-admit-card-model-paper.html"
+          }
+        ],
+        [
           {
-            "text": "Official Source",
-            "href": "https://kvsangathan.nic.in/"
-          },
-          {
-            "text": ")"
+            "text": "Bihar Post Matric Scholarship (PMS) 2026–27 — DBT Status",
+            "href": "https://biharresult.live/posts/scholarships/bihar-post-matric-scholarship-pms-2026-27-online-apply.html"
           }
         ]
       ]
     },
     {
-      "type": "heading",
-      "level": 2,
-      "text": "Frequently Asked Questions"
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "What is the current status of KVS Class 1 Online Form 2027?"
-    },
-    {
       "type": "paragraph",
       "runs": [
         {
-          "text": "The current verified status is \"Applications Open\" as issued by Kendriya Vidyalaya Sangathan / NVS (KVS). Check the Important Links table for official portal access."
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "Where can I check the official notification and direct links for KVS?"
-    },
-    {
-      "type": "paragraph",
-      "runs": [
+          "text": "Disclaimer:",
+          "bold": true
+        },
         {
-          "text": "All official notifications, corrigendums, admit cards, and results are published directly on https://kvsangathan.nic.in/."
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "Is BiharResult.Live an official government website?"
-    },
-    {
-      "type": "paragraph",
-      "runs": [
+          "text": " BiharResult.Live is an independent educational information portal and is not affiliated with any government agency. Always confirm final dates, eligibility, and official notices directly on "
+        },
         {
-          "text": "No. BiharResult.Live is an independent educational information portal. Always verify official notices and final deadlines at https://kvsangathan.nic.in/."
-        }
-      ]
-    },
-    {
-      "type": "disclaimer",
-      "runs": [
+          "text": "https://kvsonlineadmission.kvs.gov.in/",
+          "href": "https://kvsonlineadmission.kvs.gov.in/"
+        },
         {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "."
         }
       ]
     }
   ],
-  "contentHash": "4312cfb47c03a918"
+  "contentHash": "d9bdd4eb7e73ce57"
 }

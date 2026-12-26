@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "283",
   "slug": "bihar-board-10th-matric-exam-2027-timetable-admit-card-model-paper",
-  "title": "Bihar Board 10th Matric Exam 2027 — Timetable & Admit Card",
+  "title": "Bihar Board 10th Matric Exam 2027 — Admit Card 8 Jan & Routine",
   "articleTitle": "Bihar Board 10th Matric Exam 2027 — Timetable & Admit Card",
   "summary": "Bihar Board 10th Matric Exam 2027 (Hindi+English): Final Admit Card 8 Jan, Practical 20–22 Jan, Theory 17–26 Feb 2027, Subject Routine & Model Paper PDF.",
   "primaryCategory": "admit-cards",
@@ -16,12 +16,12 @@
     "BSEB",
     "Bihar"
   ],
-  "status": "Admit Card 8 Jan • Exam 17–26 Feb 2027",
+  "status": "Final Admit Card 8 Jan • Exam 17–26 Feb 2027",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Matric Admit 8 Jan",
+  "badge": "Bihar Matric • 8 Jan",
   "priority": true,
   "publishedDate": "2026-12-22",
-  "updatedDate": "2026-12-22",
+  "updatedDate": "2026-12-26",
   "organization": "Bihar School Examination Board (BSEB), Patna",
   "shortName": "BSEB Bihar Board",
   "state": "Bihar",
@@ -942,5 +942,5 @@
       ]
     }
   ],
-  "contentHash": "a2a5b8f1235f8cdf"
+  "contentHash": "fe29c4529b540aec"
 }

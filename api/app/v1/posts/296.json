@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "296",
   "slug": "indian-navy-incet-01-2025-updated-answer-key-objection-2026",
-  "title": "Indian Navy INCET-01/2025 Updated Key — Last Date Today 24 Dec",
+  "title": "Indian Navy INCET-01/2025 Updated Key — Closed 24 Dec",
   "articleTitle": "Indian Navy INCET-01/2025 Updated Key — Last Date Today 24 Dec",
   "summary": "Indian Navy INCET-01/2025 Master Question Paper & Updated Answer Key feedback window closes TODAY 24 Dec 2026 (11:59 PM) at joinindiannavy.gov.in.",
   "primaryCategory": "answer-keys",
@@ -14,12 +14,12 @@
     "Defence",
     "Central Jobs"
   ],
-  "status": "⚠️ LAST DATE TODAY (24 Dec, 11:59 PM)",
-  "lifecycleStatus": "ANSWER_KEY_RELEASED",
-  "badge": "⚠️ Closes Tonight 11:59 PM",
-  "priority": true,
+  "status": "Feedback Window Closed (24 Dec) • Result Soon",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Closed • Result Soon",
+  "priority": false,
   "publishedDate": "2026-12-23",
-  "updatedDate": "2026-12-24",
+  "updatedDate": "2026-12-26",
   "applicationDeadline": "2026-12-24",
   "organization": "Indian Navy (Civilian Entrance Test)",
   "shortName": "Indian Navy INCET",
@@ -709,5 +709,5 @@
       ]
     }
   ],
-  "contentHash": "e5ea8cb79548baae"
+  "contentHash": "0df02655d9fb9d38"
 }

@@ -1,56 +1,86 @@
 {
   "schemaVersion": 2,
   "siteUrl": "https://biharresult.live",
-  "postCount": 182,
+  "postCount": 185,
   "posts": [
+    {
+      "id": "304",
+      "slug": "ssc-gd-constable-2026-pet-pst-result-dme-dv-shortlist",
+      "title": "SSC GD Constable PET/PST Result 2026 OUT — 47,295 for DME/DV",
+      "summary": "SSC GD Constable PET/PST Result 2026 declared on 24 Dec at ssc.gov.in. 47,295 candidates (43,657 Male, 3,638 Female) shortlisted for DME & DV.",
+      "primaryCategory": "latest-results",
+      "categories": [
+        "latest-results"
+      ],
+      "status": "PET/PST Result OUT (24 Dec) • 47,295 DME/DV",
+      "lifecycleStatus": "RESULT_DECLARED",
+      "badge": "🔴 Result OUT (47,295)",
+      "priority": true,
+      "publishedDate": "2026-12-24",
+      "updatedDate": "2026-12-26",
+      "organization": "Staff Selection Commission (SSC)",
+      "shortName": "SSC GD",
+      "state": "All India",
+      "sector": "SSC",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/results/ssc-gd-constable-2026-pet-pst-result-dme-dv-shortlist.html",
+      "relativeUrl": "posts/results/ssc-gd-constable-2026-pet-pst-result-dme-dv-shortlist.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-results-1200x675.png",
+      "keywords": [
+        "SSC GD PET PST Result 2026",
+        "SSC GD Constable DME DV Shortlist PDF",
+        "SSC GD 47295 Candidates List",
+        "ssc.gov.in result"
+      ],
+      "contentHash": "f3e618f67c0afa55"
+    },
     {
       "id": "303",
       "slug": "kvs-class-1-2027",
-      "title": "KVS Class 1 Online Form 2027",
-      "summary": "KVS Class 1 Online Form 2027 — Verified KVS (All India) Application Started update with dates, eligibility and official links on BiharResult.Live.",
+      "title": "KVS Class 1 & Balvatika Admission 2027–28 — Apply 4–23 Jan",
+      "summary": "KVS Class 1 & Balvatika (1 & 3) Admission 2027–28 online registration opens 4 Jan to 23 Jan 2027 (₹0 Fee) at kvsonlineadmission.kvs.gov.in.",
       "primaryCategory": "admissions",
       "categories": [
         "admissions"
       ],
-      "status": "Applications Open",
+      "status": "Schedule OUT • Apply 4–23 Jan 2027 (₹0 Fee)",
       "lifecycleStatus": "ACTIVE",
-      "badge": "Apply Online",
+      "badge": "₹0 Fee • Starts 4 Jan",
       "priority": true,
       "publishedDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
+      "updatedDate": "2026-12-26",
       "applicationDeadline": "2027-01-23",
-      "organization": "Kendriya Vidyalaya Sangathan / NVS",
-      "shortName": "KVS",
+      "organization": "Kendriya Vidyalaya Sangathan (KVS)",
+      "shortName": "KVS Admission",
       "state": "All India",
       "sector": "Central Govt",
-      "qualification": "Check Official Notice",
+      "qualification": "12th Pass",
       "canonicalUrl": "https://biharresult.live/posts/admission/kvs-class-1-2027.html",
       "relativeUrl": "posts/admission/kvs-class-1-2027.html",
       "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admission-1200x675.png",
       "keywords": [
-        "KVS Class 1 Online Form 2027",
-        "KVS 2027",
-        "Admission",
-        "All India Govt Exams",
-        "Application Started"
+        "KVS Class 1 Admission 2027-28",
+        "KVS Balvatika Online Form 2027",
+        "kvsonlineadmission.kvs.gov.in",
+        "Kendriya Vidyalaya Admission Date"
       ],
-      "contentHash": "4312cfb47c03a918"
+      "contentHash": "d9bdd4eb7e73ce57"
     },
     {
       "id": "302",
       "slug": "rcf-recruitment-for-the-post-of-officer-finance-e1-grade-registration-from-24-de",
-      "title": "RCF Recruitment for the post of Officer (Finance) E1 Grade",
+      "title": "RCF Officer (Finance) E1 Grade Recruitment 2026 — Apply LIVE",
       "summary": "RCF Recruitment for the post of Officer (Finance) E1 Grade — Verified IBPS (All India) Notification Released update with dates, eligibility.",
       "primaryCategory": "latest-jobs",
       "categories": [
         "latest-jobs"
       ],
-      "status": "Notification Released",
+      "status": "Apply LIVE (Started 24 Dec)",
       "lifecycleStatus": "ACTIVE",
-      "badge": "Notification Released",
+      "badge": "Apply LIVE (24 Dec)",
       "priority": true,
       "publishedDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
+      "updatedDate": "2026-12-26",
       "organization": "Institute of Banking Personnel Selection (IBPS)",
       "shortName": "IBPS",
       "state": "All India",
@@ -66,23 +96,23 @@
         "All India Govt Exams",
         "Notification Released"
       ],
-      "contentHash": "d9adb22b337a90c7"
+      "contentHash": "ca7fc5cf5b58dec7"
     },
     {
       "id": "301",
       "slug": "supreme-court-assistant-2026",
-      "title": "Supreme Court SCI Court Assistant Answer Key 2026 – Out",
+      "title": "Supreme Court (SCI) Court Assistant Answer Key 2026 OUT",
       "summary": "Supreme Court SCI Court Assistant Answer Key 2026 – Out — Verified SCI (All India) Answer Key Released update with dates, eligibility.",
       "primaryCategory": "answer-keys",
       "categories": [
         "answer-keys"
       ],
-      "status": "Answer Key Released",
+      "status": "Answer Key OUT (24 Dec)",
       "lifecycleStatus": "ANSWER_KEY_RELEASED",
-      "badge": "Answer Key Out",
+      "badge": "Answer Key OUT",
       "priority": true,
       "publishedDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
+      "updatedDate": "2026-12-26",
       "applicationDeadline": "2026-11-24",
       "organization": "Supreme Court of India (SCI)",
       "shortName": "SCI",
@@ -99,26 +129,26 @@
         "All India Govt Exams",
         "Answer Key Released"
       ],
-      "contentHash": "bca1135661b44b1f"
+      "contentHash": "6782105dfc4e0d6e"
     },
     {
       "id": "300",
       "slug": "rrc-wr-apprentice-2027",
-      "title": "Railway RRC WR Apprentice Online Form 2027 (6473 Posts)",
-      "summary": "Railway RRC WR Apprentice Online Form 2027 (6473 Posts) — Verified RRB (All India) Application Started update with dates, eligibility.",
+      "title": "RRC Western Railway Apprentice (6,473 Posts) — Apply 24 Dec–23 Jan",
+      "summary": "RRC Western Railway Apprentice 2026–27 (Advt. RRC/WR/02/2026, 6,473 Posts, 10th+ITI Merit, No Exam): Apply online 24 Dec–23 Jan 2027 at rrc-wr.com.",
       "primaryCategory": "latest-jobs",
       "categories": [
         "latest-jobs"
       ],
-      "status": "Applications Open",
+      "status": "Apply LIVE (24 Dec–23 Jan • 6,473 Posts)",
       "lifecycleStatus": "ACTIVE",
-      "badge": "Apply Online",
+      "badge": "🔴 6,473 Posts • No Exam",
       "priority": true,
       "publishedDate": "2026-12-24",
-      "updatedDate": "2026-12-24",
+      "updatedDate": "2026-12-26",
       "applicationDeadline": "2027-01-23",
-      "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
-      "shortName": "RRB",
+      "organization": "Railway Recruitment Cell (RRC), Western Railway",
+      "shortName": "RRC Western Railway",
       "state": "All India",
       "sector": "Railway",
       "qualification": "ITI / Diploma / Engg",
@@ -126,13 +156,170 @@
       "relativeUrl": "posts/jobs/rrc-wr-apprentice-2027.html",
       "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
       "keywords": [
-        "Railway RRC WR Apprentice Online Form 2027 (6473 Posts)",
-        "RRB 2027",
-        "Latest Jobs",
-        "All India Govt Exams",
-        "Application Started"
+        "RRC WR Apprentice 2027",
+        "Western Railway 6473 Apprentice Posts",
+        "RRC/WR/02/2026 Online Form",
+        "rrc-wr.com"
       ],
-      "contentHash": "708c04322f8c2f70"
+      "contentHash": "7296667c95c83e9b"
+    },
+    {
+      "id": "306",
+      "slug": "cat-2026-result-scorecard-declared-iim-indore",
+      "title": "CAT 2026 Result & Scorecard OUT (IIM Indore) — Download PDF",
+      "summary": "IIM Indore declared CAT 2026 Result & Percentile Scorecard on 23 Dec 2026 at iimcat.ac.in. Login with CAT User ID & Password to download PDF.",
+      "primaryCategory": "latest-results",
+      "categories": [
+        "latest-results"
+      ],
+      "status": "Result & Scorecard OUT (23 Dec) • Valid Till Dec 2027",
+      "lifecycleStatus": "RESULT_DECLARED",
+      "badge": "Scorecard LIVE",
+      "priority": true,
+      "publishedDate": "2026-12-23",
+      "updatedDate": "2026-12-26",
+      "organization": "Indian Institute of Management (IIM) Indore",
+      "shortName": "IIM CAT 2026",
+      "state": "All India",
+      "sector": "Central Govt",
+      "qualification": "Post Graduate / Law",
+      "canonicalUrl": "https://biharresult.live/posts/results/cat-2026-result-scorecard-declared-iim-indore.html",
+      "relativeUrl": "posts/results/cat-2026-result-scorecard-declared-iim-indore.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-results-1200x675.png",
+      "keywords": [
+        "CAT 2026 Result Declared",
+        "CAT 2026 Scorecard Download PDF",
+        "IIM Indore CAT Percentile",
+        "iimcat.ac.in login"
+      ],
+      "contentHash": "6eee3308267309f8"
+    },
+    {
+      "id": "305",
+      "slug": "ssc-stenographer-grade-c-d-2026-result-cutoff-skill-test",
+      "title": "SSC Stenographer Grade C & D Result 2026 OUT — 24,410 Pass",
+      "summary": "SSC Stenographer Grade C & D CBE Result 2026 declared on 23 Dec at ssc.gov.in. 24,410 qualified (Grade C: 5,744, Grade D: 18,666) for Jan 2027 Skill Test.",
+      "primaryCategory": "latest-results",
+      "categories": [
+        "latest-results"
+      ],
+      "status": "CBE Result OUT (23 Dec) • Skill Test Late Jan",
+      "lifecycleStatus": "RESULT_DECLARED",
+      "badge": "Result OUT (24,410)",
+      "priority": true,
+      "publishedDate": "2026-12-23",
+      "updatedDate": "2026-12-26",
+      "organization": "Staff Selection Commission (SSC)",
+      "shortName": "SSC Steno",
+      "state": "All India",
+      "sector": "SSC",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/results/ssc-stenographer-grade-c-d-2026-result-cutoff-skill-test.html",
+      "relativeUrl": "posts/results/ssc-stenographer-grade-c-d-2026-result-cutoff-skill-test.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-results-1200x675.png",
+      "keywords": [
+        "SSC Stenographer Result 2026",
+        "SSC Steno Grade C D Cutoff 2026",
+        "SSC Steno Skill Test Jan 2027",
+        "ssc.gov.in"
+      ],
+      "contentHash": "b77fd3be6cb1759e"
+    },
+    {
+      "id": "298",
+      "slug": "bpsc-associate-professor-recruitment-2026-advt-23-25-bihar",
+      "title": "BPSC Associate Professor (12 Posts) — Apply LIVE (22 Dec–22 Jan)",
+      "summary": "BPSC Associate Professor 2026 (Advt. 23–25/2026, 12 Posts, Pay ₹1,31,400): Apply online 22 Dec–22 Jan 2027 at bpsconline.bihar.gov.in.",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Apply LIVE (22 Dec–22 Jan • Bihar Govt Engg)",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "Bihar BPSC • Apply LIVE",
+      "priority": true,
+      "publishedDate": "2026-12-23",
+      "updatedDate": "2026-12-26",
+      "applicationDeadline": "2027-01-22",
+      "organization": "Bihar Public Service Commission (BPSC)",
+      "shortName": "BPSC Bihar",
+      "state": "Bihar",
+      "sector": "Teaching",
+      "qualification": "Post Graduate / Law",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-associate-professor-recruitment-2026-advt-23-25-bihar.html",
+      "relativeUrl": "posts/jobs/bpsc-associate-professor-recruitment-2026-advt-23-25-bihar.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
+      "keywords": [
+        "BPSC Associate Professor Recruitment 2026",
+        "BPSC Advt 23/2026 24/2026 25/2026",
+        "Bihar Engineering College Associate Professor",
+        "bpsconline.bihar.gov.in"
+      ],
+      "contentHash": "03f3103ad49d28fd"
+    },
+    {
+      "id": "296",
+      "slug": "indian-navy-incet-01-2025-updated-answer-key-objection-2026",
+      "title": "Indian Navy INCET-01/2025 Updated Key — Closed 24 Dec",
+      "summary": "Indian Navy INCET-01/2025 Master Question Paper & Updated Answer Key feedback window closes TODAY 24 Dec 2026 (11:59 PM) at joinindiannavy.gov.in.",
+      "primaryCategory": "answer-keys",
+      "categories": [
+        "answer-keys"
+      ],
+      "status": "Feedback Window Closed (24 Dec) • Result Soon",
+      "lifecycleStatus": "ARCHIVED",
+      "badge": "Closed • Result Soon",
+      "priority": false,
+      "publishedDate": "2026-12-23",
+      "updatedDate": "2026-12-26",
+      "applicationDeadline": "2026-12-24",
+      "organization": "Indian Navy (Civilian Entrance Test)",
+      "shortName": "Indian Navy INCET",
+      "state": "All India",
+      "sector": "Defence",
+      "qualification": "Medical / Nursing",
+      "canonicalUrl": "https://biharresult.live/posts/answer-key/indian-navy-incet-01-2025-updated-answer-key-objection-2026.html",
+      "relativeUrl": "posts/answer-key/indian-navy-incet-01-2025-updated-answer-key-objection-2026.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-answer-key-1200x675.png",
+      "keywords": [
+        "Indian Navy INCET 01/2025 Answer Key",
+        "INCET Updated Answer Key 24 Dec 2026",
+        "Indian Navy Civilian Answer Key Feedback",
+        "joinindiannavy.gov.in"
+      ],
+      "contentHash": "0df02655d9fb9d38"
+    },
+    {
+      "id": "295",
+      "slug": "upsc-epfo-apfc-provisional-answer-key-2026-objection",
+      "title": "UPSC EPFO APFC Answer Key OUT — Objection Tomorrow 27 Dec",
+      "summary": "UPSC EPFO APFC (Advt. 52/2026, 80 Posts) Provisional Answer Key PDF (Set A, B, C, D) OUT on 23 Dec at upsc.gov.in. Raise QPRep objections till 27 Dec.",
+      "primaryCategory": "answer-keys",
+      "categories": [
+        "answer-keys"
+      ],
+      "status": "⚠️ QPRep Objection Closes Tomorrow (27 Dec 6 PM)",
+      "lifecycleStatus": "ANSWER_KEY_RELEASED",
+      "badge": "⚠️ Closes 27 Dec 6 PM",
+      "priority": true,
+      "publishedDate": "2026-12-23",
+      "updatedDate": "2026-12-26",
+      "applicationDeadline": "2026-12-27",
+      "organization": "Union Public Service Commission (UPSC)",
+      "shortName": "UPSC EPFO",
+      "state": "All India",
+      "sector": "UPSC",
+      "qualification": "Check Official Notice",
+      "canonicalUrl": "https://biharresult.live/posts/answer-key/upsc-epfo-apfc-provisional-answer-key-2026-objection.html",
+      "relativeUrl": "posts/answer-key/upsc-epfo-apfc-provisional-answer-key-2026-objection.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-answer-key-1200x675.png",
+      "keywords": [
+        "UPSC EPFO APFC Answer Key 2026",
+        "UPSC APFC Provisional Answer Key PDF",
+        "UPSC Advt 52/2026 QPRep Objection",
+        "upsc.gov.in"
+      ],
+      "contentHash": "8737adecba553a6a"
     },
     {
       "id": "299",
@@ -166,38 +353,6 @@
       "contentHash": "9805672e76c6e3ab"
     },
     {
-      "id": "298",
-      "slug": "bpsc-associate-professor-recruitment-2026-advt-23-25-bihar",
-      "title": "BPSC Associate Professor (12 Posts) — Apply 22 Dec–22 Jan",
-      "summary": "BPSC Associate Professor 2026 (Advt. 23–25/2026, 12 Posts, Pay ₹1,31,400): Apply online 22 Dec–22 Jan 2027 at bpsconline.bihar.gov.in.",
-      "primaryCategory": "latest-jobs",
-      "categories": [
-        "latest-jobs"
-      ],
-      "status": "Apply LIVE (22 Dec–22 Jan • 12 Posts)",
-      "lifecycleStatus": "ACTIVE",
-      "badge": "Bihar • Apply LIVE",
-      "priority": true,
-      "publishedDate": "2026-12-23",
-      "updatedDate": "2026-12-24",
-      "applicationDeadline": "2027-01-22",
-      "organization": "Bihar Public Service Commission (BPSC)",
-      "shortName": "BPSC Bihar",
-      "state": "Bihar",
-      "sector": "Teaching",
-      "qualification": "Post Graduate / Law",
-      "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-associate-professor-recruitment-2026-advt-23-25-bihar.html",
-      "relativeUrl": "posts/jobs/bpsc-associate-professor-recruitment-2026-advt-23-25-bihar.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
-      "keywords": [
-        "BPSC Associate Professor Recruitment 2026",
-        "BPSC Advt 23/2026 24/2026 25/2026",
-        "Bihar Engineering College Associate Professor",
-        "bpsconline.bihar.gov.in"
-      ],
-      "contentHash": "2e32adf9a0a39860"
-    },
-    {
       "id": "297",
       "slug": "upsssc-auditor-assistant-accountant-mains-answer-key-2026",
       "title": "UPSSSC Auditor & Asst Accountant Mains Answer Key 2026 OUT",
@@ -227,70 +382,6 @@
         "upsssc.gov.in"
       ],
       "contentHash": "59bde7584a12979c"
-    },
-    {
-      "id": "296",
-      "slug": "indian-navy-incet-01-2025-updated-answer-key-objection-2026",
-      "title": "Indian Navy INCET-01/2025 Updated Key — Last Date Today 24 Dec",
-      "summary": "Indian Navy INCET-01/2025 Master Question Paper & Updated Answer Key feedback window closes TODAY 24 Dec 2026 (11:59 PM) at joinindiannavy.gov.in.",
-      "primaryCategory": "answer-keys",
-      "categories": [
-        "answer-keys"
-      ],
-      "status": "⚠️ LAST DATE TODAY (24 Dec, 11:59 PM)",
-      "lifecycleStatus": "ANSWER_KEY_RELEASED",
-      "badge": "⚠️ Closes Tonight 11:59 PM",
-      "priority": true,
-      "publishedDate": "2026-12-23",
-      "updatedDate": "2026-12-24",
-      "applicationDeadline": "2026-12-24",
-      "organization": "Indian Navy (Civilian Entrance Test)",
-      "shortName": "Indian Navy INCET",
-      "state": "All India",
-      "sector": "Defence",
-      "qualification": "Medical / Nursing",
-      "canonicalUrl": "https://biharresult.live/posts/answer-key/indian-navy-incet-01-2025-updated-answer-key-objection-2026.html",
-      "relativeUrl": "posts/answer-key/indian-navy-incet-01-2025-updated-answer-key-objection-2026.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-answer-key-1200x675.png",
-      "keywords": [
-        "Indian Navy INCET 01/2025 Answer Key",
-        "INCET Updated Answer Key 24 Dec 2026",
-        "Indian Navy Civilian Answer Key Feedback",
-        "joinindiannavy.gov.in"
-      ],
-      "contentHash": "e5ea8cb79548baae"
-    },
-    {
-      "id": "295",
-      "slug": "upsc-epfo-apfc-provisional-answer-key-2026-objection",
-      "title": "UPSC EPFO APFC Answer Key 2026 OUT — Objection Till 27 Dec",
-      "summary": "UPSC EPFO APFC (Advt. 52/2026, 80 Posts) Provisional Answer Key PDF (Set A, B, C, D) OUT on 23 Dec at upsc.gov.in. Raise QPRep objections till 27 Dec.",
-      "primaryCategory": "answer-keys",
-      "categories": [
-        "answer-keys"
-      ],
-      "status": "Provisional Key OUT (23 Dec) • Objection Till 27 Dec",
-      "lifecycleStatus": "ANSWER_KEY_RELEASED",
-      "badge": "⚠️ Objection Till 27 Dec",
-      "priority": true,
-      "publishedDate": "2026-12-23",
-      "updatedDate": "2026-12-24",
-      "applicationDeadline": "2026-12-27",
-      "organization": "Union Public Service Commission (UPSC)",
-      "shortName": "UPSC EPFO",
-      "state": "All India",
-      "sector": "UPSC",
-      "qualification": "Check Official Notice",
-      "canonicalUrl": "https://biharresult.live/posts/answer-key/upsc-epfo-apfc-provisional-answer-key-2026-objection.html",
-      "relativeUrl": "posts/answer-key/upsc-epfo-apfc-provisional-answer-key-2026-objection.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-answer-key-1200x675.png",
-      "keywords": [
-        "UPSC EPFO APFC Answer Key 2026",
-        "UPSC APFC Provisional Answer Key PDF",
-        "UPSC Advt 52/2026 QPRep Objection",
-        "upsc.gov.in"
-      ],
-      "contentHash": "b871e5fe4a5a0f72"
     },
     {
       "id": "294",
@@ -421,18 +512,18 @@
     {
       "id": "284",
       "slug": "supreme-court-junior-court-attendant-2026",
-      "title": "Supreme Court JCA Admit Card 2026 OUT — Exam 26 Dec",
+      "title": "Supreme Court JCA Admit Card — MCQ Exam Today 26 Dec",
       "summary": "Supreme Court of India (SCI) Junior Court Attendant (JCA) Admit Card 2026 OUT on 22 Dec for Objective Type MCQ Test on 26 Dec 2026 at sci.gov.in.",
       "primaryCategory": "admit-cards",
       "categories": [
         "admit-cards"
       ],
-      "status": "Admit Card OUT (22 Dec) • Exam 26 Dec",
+      "status": "MCQ Exam LIVE Today (26 Dec)",
       "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "⚠️ Exam in 2 Days (26 Dec)",
+      "badge": "🔴 Exam Today 26 Dec",
       "priority": true,
       "publishedDate": "2026-12-22",
-      "updatedDate": "2026-12-24",
+      "updatedDate": "2026-12-26",
       "organization": "Supreme Court of India (SCI)",
       "shortName": "Supreme Court (SCI)",
       "state": "All India",
@@ -447,24 +538,58 @@
         "SCI JCA Exam Date 26 Dec 2026",
         "sci.gov.in"
       ],
-      "contentHash": "1e52473d973a0d99"
+      "contentHash": "05c1dd1914570ab3"
+    },
+    {
+      "id": "283",
+      "slug": "bihar-board-10th-matric-exam-2027-timetable-admit-card-model-paper",
+      "title": "Bihar Board 10th Matric Exam 2027 — Admit Card 8 Jan & Routine",
+      "summary": "Bihar Board 10th Matric Exam 2027 (Hindi+English): Final Admit Card 8 Jan, Practical 20–22 Jan, Theory 17–26 Feb 2027, Subject Routine & Model Paper PDF.",
+      "primaryCategory": "admit-cards",
+      "categories": [
+        "admit-cards",
+        "bihar-board"
+      ],
+      "status": "Final Admit Card 8 Jan • Exam 17–26 Feb 2027",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
+      "badge": "Bihar Matric • 8 Jan",
+      "priority": true,
+      "publishedDate": "2026-12-22",
+      "updatedDate": "2026-12-26",
+      "organization": "Bihar School Examination Board (BSEB), Patna",
+      "shortName": "BSEB Bihar Board",
+      "state": "Bihar",
+      "sector": "Board Exams",
+      "qualification": "12th Pass",
+      "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-board-10th-matric-exam-2027-timetable-admit-card-model-paper.html",
+      "relativeUrl": "posts/admit-card/bihar-board-10th-matric-exam-2027-timetable-admit-card-model-paper.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/bihar-board-2027-discover.png",
+      "keywords": [
+        "Bihar Board 10th Exam Date 2027",
+        "BSEB Matric Time Table 2027",
+        "Bihar Board Matric Admit Card 2027",
+        "BSEB 10th Model Paper 2027 PDF Download",
+        "Bihar Board 10th Practical Exam Date 2027",
+        "secondary.biharboardonline.com"
+      ],
+      "contentHash": "fe29c4529b540aec"
     },
     {
       "id": "282",
       "slug": "bihar-board-12th-inter-exam-2027-timetable-practical-admit-card",
-      "title": "Bihar Board 12th Inter Exam 2027 — Timetable & Practical Admit",
+      "title": "Bihar Board 12th Inter Practical Admit Card — Tomorrow 27 Dec",
       "summary": "Bihar Board 12th Inter Exam 2027 (Hindi+English): Practical Admit Card 27 Dec, Practical 11–21 Jan, Theory 1–12 Feb 2027, Subject Timetable & Model Paper.",
       "primaryCategory": "admit-cards",
       "categories": [
         "admit-cards",
         "bihar-board"
       ],
-      "status": "Practical Admit Card 27 Dec (3 Days) • Theory 1–12 Feb",
+      "status": "Practical Admit Card Tomorrow (27 Dec–10 Jan)",
       "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "Inter Practical 27 Dec",
+      "badge": "🔴 Releases Tomorrow 27 Dec",
       "priority": true,
       "publishedDate": "2026-12-22",
-      "updatedDate": "2026-12-24",
+      "updatedDate": "2026-12-26",
       "organization": "Bihar School Examination Board (BSEB), Patna",
       "shortName": "BSEB Bihar Board",
       "state": "Bihar",
@@ -481,7 +606,39 @@
         "Bihar Board 12th Model Paper 2027 PDF",
         "intermediate.biharboardonline.com"
       ],
-      "contentHash": "f3143047fcbaf64b"
+      "contentHash": "b9a5611070b8b6bf"
+    },
+    {
+      "id": "279",
+      "slug": "rrb-je-cen-04-2026-cbt-1-result-scorecard-cutoff",
+      "title": "RRB JE CBT-1 Result OUT — RRB Patna (1,638) & Muzaffarpur (376)",
+      "summary": "RRB JE CEN 04/2026 CBT-1 Result, Cut-Off PDF & Scorecard OUT (21 Dec–5 Jan). RRB Patna (1,638) & Muzaffarpur (376) shortlisted; CBT-2 on 19 Jan 2027.",
+      "primaryCategory": "latest-results",
+      "categories": [
+        "latest-results"
+      ],
+      "status": "Result & Scorecard LIVE (Till 5 Jan) • CBT-2 19 Jan",
+      "lifecycleStatus": "RESULT_DECLARED",
+      "badge": "Bihar RRB Patna • OUT",
+      "priority": true,
+      "publishedDate": "2026-12-22",
+      "updatedDate": "2026-12-26",
+      "organization": "Railway Recruitment Boards (RRBs)",
+      "shortName": "RRB Railway",
+      "state": "All India",
+      "sector": "Railway",
+      "qualification": "Check Official Notice",
+      "canonicalUrl": "https://biharresult.live/posts/results/rrb-je-cen-04-2026-cbt-1-result-scorecard-cutoff.html",
+      "relativeUrl": "posts/results/rrb-je-cen-04-2026-cbt-1-result-scorecard-cutoff.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-results-1200x675.png",
+      "keywords": [
+        "RRB JE Result 2026",
+        "RRB JE CEN 04/2026 Scorecard",
+        "RRB Patna JE Result 2026",
+        "RRB Muzaffarpur JE CBT 1 Result",
+        "RRB JE CBT 2 Date 19 Jan 2027"
+      ],
+      "contentHash": "0d7ec464f34ef786"
     },
     {
       "id": "287",
@@ -548,40 +705,6 @@
       "contentHash": "74bf657866fc5662"
     },
     {
-      "id": "283",
-      "slug": "bihar-board-10th-matric-exam-2027-timetable-admit-card-model-paper",
-      "title": "Bihar Board 10th Matric Exam 2027 — Timetable & Admit Card",
-      "summary": "Bihar Board 10th Matric Exam 2027 (Hindi+English): Final Admit Card 8 Jan, Practical 20–22 Jan, Theory 17–26 Feb 2027, Subject Routine & Model Paper PDF.",
-      "primaryCategory": "admit-cards",
-      "categories": [
-        "admit-cards",
-        "bihar-board"
-      ],
-      "status": "Admit Card 8 Jan • Exam 17–26 Feb 2027",
-      "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "Matric Admit 8 Jan",
-      "priority": true,
-      "publishedDate": "2026-12-22",
-      "updatedDate": "2026-12-22",
-      "organization": "Bihar School Examination Board (BSEB), Patna",
-      "shortName": "BSEB Bihar Board",
-      "state": "Bihar",
-      "sector": "Board Exams",
-      "qualification": "12th Pass",
-      "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-board-10th-matric-exam-2027-timetable-admit-card-model-paper.html",
-      "relativeUrl": "posts/admit-card/bihar-board-10th-matric-exam-2027-timetable-admit-card-model-paper.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/bihar-board-2027-discover.png",
-      "keywords": [
-        "Bihar Board 10th Exam Date 2027",
-        "BSEB Matric Time Table 2027",
-        "Bihar Board Matric Admit Card 2027",
-        "BSEB 10th Model Paper 2027 PDF Download",
-        "Bihar Board 10th Practical Exam Date 2027",
-        "secondary.biharboardonline.com"
-      ],
-      "contentHash": "a2a5b8f1235f8cdf"
-    },
-    {
       "id": "281",
       "slug": "upsc-direct-recruitment-advt-15-2026-assistant-legislative-counsel",
       "title": "UPSC Direct Recruitment (Advt. 15/2026) — Last Date 1 Jan",
@@ -645,36 +768,68 @@
       "contentHash": "0053cc9bab3fd40c"
     },
     {
-      "id": "279",
-      "slug": "rrb-je-cen-04-2026-cbt-1-result-scorecard-cutoff",
-      "title": "RRB JE CBT-1 Result & Scorecard OUT (CEN 04/2026) — CBT-2 19 Jan",
-      "summary": "RRB JE CEN 04/2026 CBT-1 Result, Cut-Off PDF & Scorecard OUT (21 Dec–5 Jan). RRB Patna (1,638) & Muzaffarpur (376) shortlisted; CBT-2 on 19 Jan 2027.",
-      "primaryCategory": "latest-results",
+      "id": "277",
+      "slug": "bihar-biada-area-officer-manager-recruitment-2026-92-posts",
+      "title": "Bihar BIADA Area Officer & Manager (92 Posts) — Last Date 31 Dec",
+      "summary": "Bihar BIADA Recruitment 2026 for 92 posts (Area Officer 60, Managers & Technical): Apply till 31 Dec 2026 at biada1.bihar.gov.in. Salary ₹46,600–₹70,000.",
+      "primaryCategory": "latest-jobs",
       "categories": [
-        "latest-results"
+        "latest-jobs"
       ],
-      "status": "Result & Scorecard OUT (Till 5 Jan)",
-      "lifecycleStatus": "RESULT_DECLARED",
-      "badge": "Result OUT • CBT-2 19 Jan",
+      "status": "⚠️ Last Date 31 Dec (5 Days Left • 92 Posts)",
+      "lifecycleStatus": "CLOSING_SOON",
+      "badge": "⚠️ Bihar • Last Date 31 Dec",
       "priority": true,
-      "publishedDate": "2026-12-22",
-      "updatedDate": "2026-12-22",
-      "organization": "Railway Recruitment Boards (RRBs)",
-      "shortName": "RRB Railway",
-      "state": "All India",
-      "sector": "Railway",
-      "qualification": "Check Official Notice",
-      "canonicalUrl": "https://biharresult.live/posts/results/rrb-je-cen-04-2026-cbt-1-result-scorecard-cutoff.html",
-      "relativeUrl": "posts/results/rrb-je-cen-04-2026-cbt-1-result-scorecard-cutoff.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-results-1200x675.png",
+      "publishedDate": "2026-12-21",
+      "updatedDate": "2026-12-26",
+      "applicationDeadline": "2026-12-31",
+      "organization": "Bihar Industrial Area Development Authority (BIADA), Govt. of Bihar",
+      "shortName": "BIADA Bihar",
+      "state": "Bihar",
+      "sector": "Central Govt",
+      "qualification": "ITI / Diploma / Engg",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/bihar-biada-area-officer-manager-recruitment-2026-92-posts.html",
+      "relativeUrl": "posts/jobs/bihar-biada-area-officer-manager-recruitment-2026-92-posts.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
       "keywords": [
-        "RRB JE Result 2026",
-        "RRB JE CEN 04/2026 Scorecard",
-        "RRB Patna JE Result 2026",
-        "RRB Muzaffarpur JE CBT 1 Result",
-        "RRB JE CBT 2 Date 19 Jan 2027"
+        "Bihar BIADA Recruitment 2026",
+        "BIADA Area Officer 92 Posts",
+        "BIADA Manager Vacancy Bihar",
+        "biada1.bihar.gov.in"
       ],
-      "contentHash": "d7215483e4c18565"
+      "contentHash": "ed7725b001510bc7"
+    },
+    {
+      "id": "276",
+      "slug": "bihar-bseidc-ae-je-civil-recruitment-2026-264-posts",
+      "title": "Bihar BSEIDC AE & JE Civil (264 Posts) — Last Date 31 Dec",
+      "summary": "Bihar BSEIDC AE & JE Civil 2026 (264 posts): Apply online 21 Dec – 31 Dec 2026 at bseidc.bihar.gov.in. Check salary, fee, age & eligibility.",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "⚠️ Last Date 31 Dec (5 Days Left • 264 Posts)",
+      "lifecycleStatus": "CLOSING_SOON",
+      "badge": "⚠️ Bihar • Last Date 31 Dec",
+      "priority": true,
+      "publishedDate": "2026-12-21",
+      "updatedDate": "2026-12-26",
+      "applicationDeadline": "2026-12-31",
+      "organization": "Bihar State Educational Infrastructure Development Corporation Ltd. (BSEIDC)",
+      "shortName": "BSEIDC Bihar",
+      "state": "Bihar",
+      "sector": "Engineering",
+      "qualification": "ITI / Diploma / Engg",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/bihar-bseidc-ae-je-civil-recruitment-2026-264-posts.html",
+      "relativeUrl": "posts/jobs/bihar-bseidc-ae-je-civil-recruitment-2026-264-posts.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
+      "keywords": [
+        "Bihar BSEIDC Recruitment 2026",
+        "BSEIDC AE JE 264 Posts",
+        "Bihar Civil Engineer Vacancy 2026",
+        "bseidc.bihar.gov.in"
+      ],
+      "contentHash": "089a2cb9f60443d2"
     },
     {
       "id": "278",
@@ -708,84 +863,20 @@
       "contentHash": "ee492833bbd27cd2"
     },
     {
-      "id": "277",
-      "slug": "bihar-biada-area-officer-manager-recruitment-2026-92-posts",
-      "title": "Bihar BIADA Area Officer & Manager (92 Posts) — Apply 10–31 Dec",
-      "summary": "Bihar BIADA Recruitment 2026 for 92 posts (Area Officer 60, Managers & Technical): Apply till 31 Dec 2026 at biada1.bihar.gov.in. Salary ₹46,600–₹70,000.",
-      "primaryCategory": "latest-jobs",
-      "categories": [
-        "latest-jobs"
-      ],
-      "status": "Apply LIVE (Last Date 31 Dec • 92 Posts)",
-      "lifecycleStatus": "CLOSING_SOON",
-      "badge": "⚠️ Last Date 31 Dec • 92 Posts",
-      "priority": true,
-      "publishedDate": "2026-12-21",
-      "updatedDate": "2026-12-21",
-      "applicationDeadline": "2026-12-31",
-      "organization": "Bihar Industrial Area Development Authority (BIADA), Govt. of Bihar",
-      "shortName": "BIADA Bihar",
-      "state": "Bihar",
-      "sector": "Central Govt",
-      "qualification": "ITI / Diploma / Engg",
-      "canonicalUrl": "https://biharresult.live/posts/jobs/bihar-biada-area-officer-manager-recruitment-2026-92-posts.html",
-      "relativeUrl": "posts/jobs/bihar-biada-area-officer-manager-recruitment-2026-92-posts.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
-      "keywords": [
-        "Bihar BIADA Recruitment 2026",
-        "BIADA Area Officer 92 Posts",
-        "BIADA Manager Vacancy Bihar",
-        "biada1.bihar.gov.in"
-      ],
-      "contentHash": "d9940059b2728b4b"
-    },
-    {
-      "id": "276",
-      "slug": "bihar-bseidc-ae-je-civil-recruitment-2026-264-posts",
-      "title": "Bihar BSEIDC AE & JE Civil (264 Posts) — Apply 21–31 Dec",
-      "summary": "Bihar BSEIDC AE & JE Civil 2026 (264 posts): Apply online 21 Dec – 31 Dec 2026 at bseidc.bihar.gov.in. Check salary, fee, age & eligibility.",
-      "primaryCategory": "latest-jobs",
-      "categories": [
-        "latest-jobs"
-      ],
-      "status": "Apply LIVE Today (21–31 Dec • 264 Posts)",
-      "lifecycleStatus": "CLOSING_SOON",
-      "badge": "🔴 Apply LIVE • 264 Posts",
-      "priority": true,
-      "publishedDate": "2026-12-21",
-      "updatedDate": "2026-12-21",
-      "applicationDeadline": "2026-12-31",
-      "organization": "Bihar State Educational Infrastructure Development Corporation Ltd. (BSEIDC)",
-      "shortName": "BSEIDC Bihar",
-      "state": "Bihar",
-      "sector": "Engineering",
-      "qualification": "ITI / Diploma / Engg",
-      "canonicalUrl": "https://biharresult.live/posts/jobs/bihar-bseidc-ae-je-civil-recruitment-2026-264-posts.html",
-      "relativeUrl": "posts/jobs/bihar-bseidc-ae-je-civil-recruitment-2026-264-posts.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
-      "keywords": [
-        "Bihar BSEIDC Recruitment 2026",
-        "BSEIDC AE JE 264 Posts",
-        "Bihar Civil Engineer Vacancy 2026",
-        "bseidc.bihar.gov.in"
-      ],
-      "contentHash": "bee0612a46d64953"
-    },
-    {
       "id": "275",
       "slug": "cat-2026-final-answer-key-result-iim-indore",
-      "title": "CAT 2026 Final Answer Key OUT (18 Dec) & Result Tracker",
+      "title": "CAT 2026 Final Answer Key & Result Declared (23 Dec)",
       "summary": "IIM Indore released CAT 2026 Final Answer Key on 18 Dec 2026 (3 of 91 objections accepted). Check final key & upcoming CAT 2026 Result at iimcat.ac.in.",
       "primaryCategory": "answer-keys",
       "categories": [
         "answer-keys"
       ],
-      "status": "Final Key OUT (18 Dec) • Result Soon",
-      "lifecycleStatus": "UPCOMING",
-      "badge": "Final Key OUT • Result Next",
+      "status": "Result & Scorecard Declared (23 Dec)",
+      "lifecycleStatus": "ANSWER_KEY_RELEASED",
+      "badge": "Result Declared",
       "priority": true,
       "publishedDate": "2026-12-20",
-      "updatedDate": "2026-12-20",
+      "updatedDate": "2026-12-26",
       "organization": "IIM Indore (CAT 2026)",
       "shortName": "IIM CAT",
       "state": "All India",
@@ -800,7 +891,38 @@
         "IIM Indore CAT 2026",
         "iimcat.ac.in"
       ],
-      "contentHash": "6f582ad0ef72642a"
+      "contentHash": "c6ae44e2c000f402"
+    },
+    {
+      "id": "271",
+      "slug": "htet-2026-admit-card-prt-tgt-pgt-download",
+      "title": "HTET 2026 Admit Card (PRT/TGT/PGT) — Exam LIVE Today 26–27 Dec",
+      "summary": "Haryana TET (HTET) 2026 Admit Card OUT at bseh.org.in for Level 1 (PRT), Level 2 (TGT) & Level 3 (PGT). Exam on 26–27 Dec 2026. Download hall ticket.",
+      "primaryCategory": "admit-cards",
+      "categories": [
+        "admit-cards"
+      ],
+      "status": "Exam LIVE Today (26–27 Dec)",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
+      "badge": "🔴 Exam LIVE Today",
+      "priority": true,
+      "publishedDate": "2026-12-20",
+      "updatedDate": "2026-12-26",
+      "organization": "Board of School Education Haryana (BSEH)",
+      "shortName": "BSEH Haryana",
+      "state": "Haryana",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/admit-card/htet-2026-admit-card-prt-tgt-pgt-download.html",
+      "relativeUrl": "posts/admit-card/htet-2026-admit-card-prt-tgt-pgt-download.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
+      "keywords": [
+        "HTET 2026 Admit Card",
+        "Haryana TET Hall Ticket 2026",
+        "HTET PRT TGT PGT 26 27 Dec",
+        "bseh.org.in"
+      ],
+      "contentHash": "f159bdaa1bc8c4b0"
     },
     {
       "id": "274",
@@ -894,37 +1016,6 @@
         "exams.nta.ac.in"
       ],
       "contentHash": "e45fca06a8829fba"
-    },
-    {
-      "id": "271",
-      "slug": "htet-2026-admit-card-prt-tgt-pgt-download",
-      "title": "HTET 2026 Admit Card OUT (PRT/TGT/PGT) — Exam 26–27 Dec",
-      "summary": "Haryana TET (HTET) 2026 Admit Card OUT at bseh.org.in for Level 1 (PRT), Level 2 (TGT) & Level 3 (PGT). Exam on 26–27 Dec 2026. Download hall ticket.",
-      "primaryCategory": "admit-cards",
-      "categories": [
-        "admit-cards"
-      ],
-      "status": "Admit Card OUT (Exam 26–27 Dec)",
-      "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "Admit Card OUT • 26–27 Dec",
-      "priority": true,
-      "publishedDate": "2026-12-20",
-      "updatedDate": "2026-12-20",
-      "organization": "Board of School Education Haryana (BSEH)",
-      "shortName": "BSEH Haryana",
-      "state": "Haryana",
-      "sector": "Teaching",
-      "qualification": "B.Ed / TET",
-      "canonicalUrl": "https://biharresult.live/posts/admit-card/htet-2026-admit-card-prt-tgt-pgt-download.html",
-      "relativeUrl": "posts/admit-card/htet-2026-admit-card-prt-tgt-pgt-download.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
-      "keywords": [
-        "HTET 2026 Admit Card",
-        "Haryana TET Hall Ticket 2026",
-        "HTET PRT TGT PGT 26 27 Dec",
-        "bseh.org.in"
-      ],
-      "contentHash": "7b42bedd0f4e0def"
     },
     {
       "id": "270",
@@ -1273,6 +1364,103 @@
       "contentHash": "9ff71d4665b452d3"
     },
     {
+      "id": "156",
+      "slug": "ibps-clerk-16th-2026",
+      "title": "IBPS Clerk XVI Mains Tomorrow (27 Dec) — 11,403 Posts",
+      "summary": "IBPS Clerk (CRP CSA-XVI) Prelims Result 2026 OUT on 15 Dec @ ibps.in for 11,403 vacancies. Check qualifying status & Mains exam (27 Dec) instructions.",
+      "primaryCategory": "latest-results",
+      "categories": [
+        "latest-results"
+      ],
+      "status": "Mains Exam Tomorrow (27 Dec)",
+      "lifecycleStatus": "RESULT_DECLARED",
+      "badge": "🔴 Mains Tomorrow 27 Dec",
+      "priority": true,
+      "publishedDate": "2026-12-15",
+      "updatedDate": "2026-12-26",
+      "applicationDeadline": "2026-08-28",
+      "organization": "Institute of Banking Personnel Selection (IBPS)",
+      "shortName": "IBPS",
+      "state": "All India",
+      "sector": "Banking",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/results/ibps-clerk-16th-2026.html",
+      "relativeUrl": "posts/results/ibps-clerk-16th-2026.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-results-1200x675.png",
+      "keywords": [
+        "IBPS Clerk (CSA) 16th Pre Result 2026",
+        "IBPS 2026",
+        "Result",
+        "All India Exams"
+      ],
+      "contentHash": "dfdf51dc7daec73a"
+    },
+    {
+      "id": "125",
+      "slug": "bpsc-ageqd-2026",
+      "title": "BPSC AGEQD Home Dept (6 Posts) — Apply LIVE (22 Dec–14 Jan)",
+      "summary": "BPSC Assistant Government Examiner of Questioned Documents (AGEQD, Advt. 22/2026) online form LIVE from 15 Dec 2026 to 14 Jan 2027 @ onlinebpsc.bihar.gov.in.",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Apply LIVE (22 Dec–14 Jan • Bihar)",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "Bihar BPSC • Apply LIVE",
+      "priority": true,
+      "publishedDate": "2026-12-15",
+      "updatedDate": "2026-12-26",
+      "applicationDeadline": "2027-01-14",
+      "organization": "Bihar Public Service Commission (BPSC)",
+      "shortName": "BPSC",
+      "state": "Bihar",
+      "sector": "State Govt",
+      "qualification": "Post Graduate / Law",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-ageqd-2026.html",
+      "relativeUrl": "posts/jobs/bpsc-ageqd-2026.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
+      "keywords": [
+        "BPSC AGEQD Online Form 2026",
+        "BPSC 2026",
+        "Latest Jobs",
+        "Bihar Exams"
+      ],
+      "contentHash": "86196cddb8866896"
+    },
+    {
+      "id": "100",
+      "slug": "bpsc-agriculture-department-recruitment-2026",
+      "title": "BPSC Agriculture Dept (147 Posts) — Apply LIVE (Till 12 Jan)",
+      "summary": "BPSC Agriculture Department Recruitment 2026 (147 Posts, Advt. 17–21/2026) online apply LIVE from 15 Dec 2026 to 12 Jan 2027 @ onlinebpsc.bihar.gov.in.",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Apply LIVE (15 Dec–12 Jan • 147 Posts)",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "Bihar BPSC • 147 Posts",
+      "priority": true,
+      "publishedDate": "2026-12-15",
+      "updatedDate": "2026-12-26",
+      "applicationDeadline": "2027-01-12",
+      "organization": "Bihar Public Service Commission",
+      "shortName": "BPSC",
+      "state": "Bihar",
+      "sector": "State Govt",
+      "qualification": "Graduate",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
+      "relativeUrl": "posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
+      "keywords": [
+        "BPSC Agriculture Department Recruitment 2026",
+        "BPSC 147 posts",
+        "Assistant Director Agriculture",
+        "Assistant Controller Weights Measures",
+        "BPSC jobs 2026"
+      ],
+      "contentHash": "b4023abaf8358134"
+    },
+    {
       "id": "258",
       "slug": "rvunl-junior-assistant-commercial-assistant-admit-card-2026",
       "title": "RVUNL Junior Assistant — Exam Concluded 22 Dec, Key Soon",
@@ -1301,38 +1489,6 @@
         "energy.rajasthan.gov.in"
       ],
       "contentHash": "27c1e7a1fccccfb7"
-    },
-    {
-      "id": "125",
-      "slug": "bpsc-ageqd-2026",
-      "title": "BPSC AGEQD Home Dept (6 Posts) — Apply LIVE (22 Dec–14 Jan)",
-      "summary": "BPSC Assistant Government Examiner of Questioned Documents (AGEQD, Advt. 22/2026) online form LIVE from 15 Dec 2026 to 14 Jan 2027 @ onlinebpsc.bihar.gov.in.",
-      "primaryCategory": "latest-jobs",
-      "categories": [
-        "latest-jobs"
-      ],
-      "status": "Apply LIVE Today (22 Dec–14 Jan)",
-      "lifecycleStatus": "ACTIVE",
-      "badge": "Apply LIVE Today",
-      "priority": true,
-      "publishedDate": "2026-12-15",
-      "updatedDate": "2026-12-22",
-      "applicationDeadline": "2027-01-14",
-      "organization": "Bihar Public Service Commission (BPSC)",
-      "shortName": "BPSC",
-      "state": "Bihar",
-      "sector": "State Govt",
-      "qualification": "Post Graduate / Law",
-      "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-ageqd-2026.html",
-      "relativeUrl": "posts/jobs/bpsc-ageqd-2026.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
-      "keywords": [
-        "BPSC AGEQD Online Form 2026",
-        "BPSC 2026",
-        "Latest Jobs",
-        "Bihar Exams"
-      ],
-      "contentHash": "85fb1b63abce2a8b"
     },
     {
       "id": "257",
@@ -1460,39 +1616,6 @@
       "contentHash": "4e9f9dfd8d054302"
     },
     {
-      "id": "100",
-      "slug": "bpsc-agriculture-department-recruitment-2026",
-      "title": "BPSC Agriculture Dept (147 Posts) — Apply 15 Dec–12 Jan",
-      "summary": "BPSC Agriculture Department Recruitment 2026 (147 Posts, Advt. 17–21/2026) online apply LIVE from 15 Dec 2026 to 12 Jan 2027 @ onlinebpsc.bihar.gov.in.",
-      "primaryCategory": "latest-jobs",
-      "categories": [
-        "latest-jobs"
-      ],
-      "status": "Apply LIVE (15 Dec – 12 Jan)",
-      "lifecycleStatus": "ACTIVE",
-      "badge": "Apply LIVE • 147 Posts",
-      "priority": true,
-      "publishedDate": "2026-12-15",
-      "updatedDate": "2026-12-16",
-      "applicationDeadline": "2027-01-12",
-      "organization": "Bihar Public Service Commission",
-      "shortName": "BPSC",
-      "state": "Bihar",
-      "sector": "State Govt",
-      "qualification": "Graduate",
-      "canonicalUrl": "https://biharresult.live/posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
-      "relativeUrl": "posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
-      "keywords": [
-        "BPSC Agriculture Department Recruitment 2026",
-        "BPSC 147 posts",
-        "Assistant Director Agriculture",
-        "Assistant Controller Weights Measures",
-        "BPSC jobs 2026"
-      ],
-      "contentHash": "630faa526ebc7de1"
-    },
-    {
       "id": "259",
       "slug": "uksssc-graduate-level-recruitment-2026-293-posts",
       "title": "UKSSSC Graduate Level (293 Posts) — Apply Till 10 Jan",
@@ -1524,53 +1647,21 @@
       "contentHash": "44cabf21e958e65b"
     },
     {
-      "id": "156",
-      "slug": "ibps-clerk-16th-2026",
-      "title": "IBPS Clerk XVI Prelims Result OUT (11,403) — Mains 27 Dec",
-      "summary": "IBPS Clerk (CRP CSA-XVI) Prelims Result 2026 OUT on 15 Dec @ ibps.in for 11,403 vacancies. Check qualifying status & Mains exam (27 Dec) instructions.",
-      "primaryCategory": "latest-results",
-      "categories": [
-        "latest-results"
-      ],
-      "status": "Result OUT (15 Dec) • Mains 27 Dec",
-      "lifecycleStatus": "RESULT_DECLARED",
-      "badge": "RESULT OUT • 15 DEC",
-      "priority": true,
-      "publishedDate": "2026-12-15",
-      "updatedDate": "2026-12-15",
-      "applicationDeadline": "2026-08-28",
-      "organization": "Institute of Banking Personnel Selection (IBPS)",
-      "shortName": "IBPS",
-      "state": "All India",
-      "sector": "Banking",
-      "qualification": "B.Ed / TET",
-      "canonicalUrl": "https://biharresult.live/posts/results/ibps-clerk-16th-2026.html",
-      "relativeUrl": "posts/results/ibps-clerk-16th-2026.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-results-1200x675.png",
-      "keywords": [
-        "IBPS Clerk (CSA) 16th Pre Result 2026",
-        "IBPS 2026",
-        "Result",
-        "All India Exams"
-      ],
-      "contentHash": "976ec3ae7a1ab855"
-    },
-    {
       "id": "250",
       "slug": "upessc-up-tgt-2026",
-      "title": "UPESSC UP TGT (17,735 Posts) — Final Exam Day Today 24 Dec",
+      "title": "UPESSC UP TGT (17,735 Posts) — Exam Held 23–24 Dec",
       "summary": "UPESSC UP TGT Exam City Details 2026 — Verified UPESSC (Uttar Pradesh) Exam City Intimation update with important dates, eligibility, selection process, and o",
       "primaryCategory": "admit-cards",
       "categories": [
         "admit-cards",
         "answer-keys"
       ],
-      "status": "Answer Key Released",
-      "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "Answer Key Out",
-      "priority": true,
+      "status": "Exam Concluded (23–24 Dec) • Answer Key Soon",
+      "lifecycleStatus": "ARCHIVED",
+      "badge": "Exam Held (24 Dec)",
+      "priority": false,
       "publishedDate": "2026-12-14",
-      "updatedDate": "2026-12-25",
+      "updatedDate": "2026-12-26",
       "applicationDeadline": "2026-11-28",
       "organization": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
       "shortName": "UPESSC",
@@ -1588,7 +1679,104 @@
         "Exam City Intimation",
         "Advt 07/2026"
       ],
-      "contentHash": "1bdca56a4b23e5df"
+      "contentHash": "6d9612912adad334"
+    },
+    {
+      "id": "202",
+      "slug": "bihar-stet-2026-answer-key-objection-window",
+      "title": "Bihar STET 2026 Answer Key (Closed 12 Dec) & Final Key",
+      "summary": "BSEB Bihar STET 2026 Answer Key objection window closed on 12 Dec. Check Final Answer Key, expected Result Date, passing marks (75/60) & normalization.",
+      "primaryCategory": "answer-keys",
+      "categories": [
+        "answer-keys",
+        "bihar-board"
+      ],
+      "status": "Final Answer Key & Result Awaited (BSEB)",
+      "lifecycleStatus": "ARCHIVED",
+      "badge": "Bihar STET • Final Key Soon",
+      "priority": false,
+      "publishedDate": "2026-12-14",
+      "updatedDate": "2026-12-26",
+      "organization": "Bihar School Examination Board (BSEB)",
+      "shortName": "BSEB",
+      "state": "Bihar",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
+      "relativeUrl": "posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/bihar-stet-answer-key-2026-banner.png",
+      "keywords": [
+        "Bihar STET 2026 Answer Key",
+        "BSEB STET Passing Marks 2026",
+        "stetqrs.cbrt.co.in",
+        "Answer Key"
+      ],
+      "contentHash": "c7a5a0608d91ce3d"
+    },
+    {
+      "id": "126",
+      "slug": "rrb-ntpc-graduate-level-06-2026",
+      "title": "RRB NTPC Graduate Admit Card — CBT-1 LIVE (23–31 Dec)",
+      "summary": "RRB NTPC Graduate Level (CEN 06/2026) CBT-1 Admit Card & City Slip OUT for 23–31 Dec 2026 exams. Download zone-wise e-Call Letter & Sarkari Result link.",
+      "primaryCategory": "admit-cards",
+      "categories": [
+        "admit-cards"
+      ],
+      "status": "CBT-1 Exam LIVE (23–31 Dec)",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
+      "badge": "🔴 CBT-1 LIVE Now",
+      "priority": true,
+      "publishedDate": "2026-12-14",
+      "updatedDate": "2026-12-26",
+      "applicationDeadline": "2026-11-08",
+      "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
+      "shortName": "RRB",
+      "state": "All India",
+      "sector": "Railway",
+      "qualification": "Graduate",
+      "canonicalUrl": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
+      "relativeUrl": "posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
+      "keywords": [
+        "RRB NTPC Graduate Level Exam Date 2026",
+        "RRB 2026",
+        "Admit Card",
+        "All India Exams"
+      ],
+      "contentHash": "e47345b88abc797b"
+    },
+    {
+      "id": "10",
+      "slug": "bihar-stet-result-2026",
+      "title": "Bihar STET Result 2026, Final Key & Passing Marks Tracker",
+      "summary": "Bihar STET 2026 Result Date, Final Answer Key & Scorecard (21 Dec): Check Paper-1 & Paper-2 passing marks (75/67.5) & direct link at bsebstet.org.",
+      "primaryCategory": "latest-results",
+      "categories": [
+        "latest-results",
+        "bihar-board"
+      ],
+      "status": "Final Answer Key & Result Expected Soon (BSEB)",
+      "lifecycleStatus": "UPCOMING",
+      "badge": "🔥 Bihar STET Result Next",
+      "priority": true,
+      "publishedDate": "2026-12-14",
+      "updatedDate": "2026-12-26",
+      "organization": "Bihar School Examination Board (BSEB)",
+      "shortName": "BSEB STET",
+      "state": "Bihar",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/results/bihar-stet-result-2026.html",
+      "relativeUrl": "posts/results/bihar-stet-result-2026.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/bihar-stet-result-2026-banner.png",
+      "keywords": [
+        "Bihar STET Result 2026",
+        "Bihar STET 2026 Result Date",
+        "STET Passing Marks Normalization",
+        "BPSC TRE 4.0 STET Eligibility",
+        "bsebstet.org"
+      ],
+      "contentHash": "1de6d039f160b7c8"
     },
     {
       "id": "228",
@@ -1652,38 +1840,6 @@
         "upsc.gov.in"
       ],
       "contentHash": "e664217d21351d67"
-    },
-    {
-      "id": "126",
-      "slug": "rrb-ntpc-graduate-level-06-2026",
-      "title": "RRB NTPC Graduate Admit Card OUT — CBT-1 LIVE (23–31 Dec)",
-      "summary": "RRB NTPC Graduate Level (CEN 06/2026) CBT-1 Admit Card & City Slip OUT for 23–31 Dec 2026 exams. Download zone-wise e-Call Letter & Sarkari Result link.",
-      "primaryCategory": "admit-cards",
-      "categories": [
-        "admit-cards"
-      ],
-      "status": "CBT-1 Exam LIVE (23–31 Dec)",
-      "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "🔴 Exam LIVE Now",
-      "priority": true,
-      "publishedDate": "2026-12-14",
-      "updatedDate": "2026-12-24",
-      "applicationDeadline": "2026-11-08",
-      "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
-      "shortName": "RRB",
-      "state": "All India",
-      "sector": "Railway",
-      "qualification": "Graduate",
-      "canonicalUrl": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
-      "relativeUrl": "posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
-      "keywords": [
-        "RRB NTPC Graduate Level Exam Date 2026",
-        "RRB 2026",
-        "Admit Card",
-        "All India Exams"
-      ],
-      "contentHash": "289ab568d2d34cc9"
     },
     {
       "id": "203",
@@ -1810,38 +1966,6 @@
       "contentHash": "c8314b64153c5920"
     },
     {
-      "id": "202",
-      "slug": "bihar-stet-2026-answer-key-objection-window",
-      "title": "Bihar STET 2026 Answer Key (Closed 12 Dec) & Final Key",
-      "summary": "BSEB Bihar STET 2026 Answer Key objection window closed on 12 Dec. Check Final Answer Key, expected Result Date, passing marks (75/60) & normalization.",
-      "primaryCategory": "answer-keys",
-      "categories": [
-        "answer-keys",
-        "bihar-board"
-      ],
-      "status": "Final Key Soon • Pass Marks",
-      "lifecycleStatus": "ARCHIVED",
-      "badge": "Final Key Soon",
-      "priority": false,
-      "publishedDate": "2026-12-14",
-      "updatedDate": "2026-12-14",
-      "organization": "Bihar School Examination Board (BSEB)",
-      "shortName": "BSEB",
-      "state": "Bihar",
-      "sector": "Teaching",
-      "qualification": "B.Ed / TET",
-      "canonicalUrl": "https://biharresult.live/posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
-      "relativeUrl": "posts/answer-key/bihar-stet-2026-answer-key-objection-window.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/bihar-stet-answer-key-2026-banner.png",
-      "keywords": [
-        "Bihar STET 2026 Answer Key",
-        "BSEB STET Passing Marks 2026",
-        "stetqrs.cbrt.co.in",
-        "Answer Key"
-      ],
-      "contentHash": "72b5870ec47e7b0f"
-    },
-    {
       "id": "182",
       "slug": "ctet-december-2026-admit-card-exam-pattern-qualifying-marks",
       "title": "CTET Dec 2026 Exam Held (12–13 Dec) — Answer Key Soon",
@@ -1875,70 +1999,6 @@
         "CBSE CTET 22nd Edition"
       ],
       "contentHash": "01413d83860abe0a"
-    },
-    {
-      "id": "127",
-      "slug": "rrb-ntpc-inter-level-07-2026",
-      "title": "RRB NTPC 10+2 Inter Level Exam Date — CBT 2–11 Jan 2027",
-      "summary": "RRB NTPC Inter Level (10+2, CEN 07/2026) CBT-1 scheduled 2–11 Jan 2027. Check city slip date, 4-day admit card release & regional RRB download links.",
-      "primaryCategory": "admit-cards",
-      "categories": [
-        "admit-cards"
-      ],
-      "status": "Exam Date OUT (2–11 Jan 2027)",
-      "lifecycleStatus": "UPCOMING",
-      "badge": "RRB Official Update",
-      "priority": true,
-      "publishedDate": "2026-12-14",
-      "updatedDate": "2026-12-14",
-      "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
-      "shortName": "RRB",
-      "state": "All India",
-      "sector": "Railway",
-      "qualification": "Graduate",
-      "canonicalUrl": "https://biharresult.live/posts/admit-card/rrb-ntpc-inter-level-07-2026.html",
-      "relativeUrl": "posts/admit-card/rrb-ntpc-inter-level-07-2026.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
-      "keywords": [
-        "RRB NTPC 10+2 UG Exam Date 2026",
-        "RRB 2026",
-        "Admit Card",
-        "All India Exams"
-      ],
-      "contentHash": "b6200d3b57f92837"
-    },
-    {
-      "id": "10",
-      "slug": "bihar-stet-result-2026",
-      "title": "Bihar STET Result 2026 Date, Final Key & Passing Marks",
-      "summary": "Bihar STET 2026 Result Date, Final Answer Key & Scorecard (21 Dec): Check Paper-1 & Paper-2 passing marks (75/67.5) & direct link at bsebstet.org.",
-      "primaryCategory": "latest-results",
-      "categories": [
-        "latest-results",
-        "bihar-board"
-      ],
-      "status": "Final Key & Result Soon",
-      "lifecycleStatus": "ARCHIVED",
-      "badge": "Objection Closed • Result Soon",
-      "priority": false,
-      "publishedDate": "2026-12-14",
-      "updatedDate": "2026-12-14",
-      "organization": "Bihar School Examination Board (BSEB)",
-      "shortName": "BSEB STET",
-      "state": "Bihar",
-      "sector": "Teaching",
-      "qualification": "B.Ed / TET",
-      "canonicalUrl": "https://biharresult.live/posts/results/bihar-stet-result-2026.html",
-      "relativeUrl": "posts/results/bihar-stet-result-2026.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/bihar-stet-result-2026-banner.png",
-      "keywords": [
-        "Bihar STET Result 2026",
-        "Bihar STET 2026 Result Date",
-        "STET Passing Marks Normalization",
-        "BPSC TRE 4.0 STET Eligibility",
-        "bsebstet.org"
-      ],
-      "contentHash": "101936f89e138dd0"
     },
     {
       "id": "206",
@@ -2119,7 +2179,7 @@
       "badge": "",
       "priority": false,
       "publishedDate": "2026-12-12",
-      "updatedDate": "2026-12-16",
+      "updatedDate": "2026-12-26",
       "organization": "Bihar Combined Entrance Competitive Examination Board (BCECEB)",
       "shortName": "BCECEB UGMAC",
       "state": "Bihar",
@@ -2129,7 +2189,7 @@
       "relativeUrl": "posts/jobs/rank-card-of-ugmac-ayush-2026-stray-vacancy-round-ii.html",
       "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
       "keywords": [],
-      "contentHash": "9142f7d6a4dbd346"
+      "contentHash": "5f7e830f347994c0"
     },
     {
       "id": "246",
@@ -2191,20 +2251,51 @@
       "contentHash": "1790eae1db7d42a8"
     },
     {
+      "id": "239",
+      "slug": "magadh-university-result-admit-card-2026",
+      "title": "Magadh University UG Sem 7 Exam Postponed (17 Dec Notice)",
+      "summary": "Download Magadh University Bodh Gaya UG Semester III (2025–29) Admit Card and check UG Semester II Result & BA/BSc/BCom marksheets at magadhonline.in.",
+      "primaryCategory": "university",
+      "categories": [
+        "university"
+      ],
+      "status": "⚠️ Sem 7 Exam Postponed (Notice 17 Dec)",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "⚠️ Sem 7 Postponed",
+      "priority": true,
+      "publishedDate": "2026-12-10",
+      "updatedDate": "2026-12-26",
+      "organization": "Magadh University (Bodh Gaya)",
+      "shortName": "Magadh Univ",
+      "state": "Bihar",
+      "sector": "University & Entrance",
+      "qualification": "Check Official Notice",
+      "canonicalUrl": "https://biharresult.live/posts/university/magadh-university-result-admit-card-2026.html",
+      "relativeUrl": "posts/university/magadh-university-result-admit-card-2026.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
+      "keywords": [
+        "Magadh University Result 2026",
+        "Magadh University Sem 3 Admit Card 2025-29",
+        "magadhonline.in",
+        "magadhuniversity.ac.in"
+      ],
+      "contentHash": "7a4403b7ec5fa4cb"
+    },
+    {
       "id": "238",
       "slug": "vksu-ara-admit-card-exam-form-result-2026",
-      "title": "VKSU Ara UG Sem 7 Admit Card — Final Exam Day Today 24 Dec",
+      "title": "VKSU Ara UG Sem 7 Exams Concluded (24 Dec) — Result Soon",
       "summary": "Download VKSU Ara Admit Cards (including LL.B. Semester II 2025–28), check UG/PG CBCS examination forms and semester results directly at vksuexams.com.",
       "primaryCategory": "university",
       "categories": [
         "university"
       ],
-      "status": "Exam Final Day (21–24 Dec)",
-      "lifecycleStatus": "ACTIVE",
-      "badge": "Final Day Today",
-      "priority": true,
+      "status": "Exams Concluded (24 Dec) • Result Soon",
+      "lifecycleStatus": "ARCHIVED",
+      "badge": "Exams Done (24 Dec)",
+      "priority": false,
       "publishedDate": "2026-12-10",
-      "updatedDate": "2026-12-24",
+      "updatedDate": "2026-12-26",
       "organization": "Veer Kunwar Singh University (VKSU), Ara",
       "shortName": "VKSU Ara",
       "state": "Bihar",
@@ -2220,7 +2311,7 @@
         "VKSU LLB Sem 2 Admit Card",
         "Veer Kunwar Singh University Ara"
       ],
-      "contentHash": "93facb5c9cffe6d8"
+      "contentHash": "484ca05df851dae5"
     },
     {
       "id": "231",
@@ -2233,10 +2324,10 @@
       ],
       "status": "Apply LIVE (23 Dec–22 Jan • Bihar)",
       "lifecycleStatus": "ACTIVE",
-      "badge": "Bihar • Apply LIVE",
+      "badge": "Bihar BPSC • Apply LIVE",
       "priority": true,
       "publishedDate": "2026-12-10",
-      "updatedDate": "2026-12-24",
+      "updatedDate": "2026-12-26",
       "applicationDeadline": "2027-01-22",
       "organization": "Bihar Public Service Commission (BPSC)",
       "shortName": "BPSC",
@@ -2252,7 +2343,7 @@
         "BPSC Assistant Director Conservation",
         "bpsc.bihar.gov.in"
       ],
-      "contentHash": "ec2793daa32a3f39"
+      "contentHash": "73d3da35c29a29f2"
     },
     {
       "id": "232",
@@ -2284,37 +2375,6 @@
         "UP Police New Vacancy 2026"
       ],
       "contentHash": "4925f5dbe790ae32"
-    },
-    {
-      "id": "239",
-      "slug": "magadh-university-result-admit-card-2026",
-      "title": "Magadh University UG Sem 7 Exam Postponed (17 Dec Notice)",
-      "summary": "Download Magadh University Bodh Gaya UG Semester III (2025–29) Admit Card and check UG Semester II Result & BA/BSc/BCom marksheets at magadhonline.in.",
-      "primaryCategory": "university",
-      "categories": [
-        "university"
-      ],
-      "status": "⚠️ Sem 7 Exam Postponed (Notice 17 Dec)",
-      "lifecycleStatus": "ACTIVE",
-      "badge": "⚠️ Sem 7 Postponed",
-      "priority": true,
-      "publishedDate": "2026-12-10",
-      "updatedDate": "2026-12-20",
-      "organization": "Magadh University (Bodh Gaya)",
-      "shortName": "Magadh Univ",
-      "state": "Bihar",
-      "sector": "University & Entrance",
-      "qualification": "Check Official Notice",
-      "canonicalUrl": "https://biharresult.live/posts/university/magadh-university-result-admit-card-2026.html",
-      "relativeUrl": "posts/university/magadh-university-result-admit-card-2026.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
-      "keywords": [
-        "Magadh University Result 2026",
-        "Magadh University Sem 3 Admit Card 2025-29",
-        "magadhonline.in",
-        "magadhuniversity.ac.in"
-      ],
-      "contentHash": "928ed2f9cec16d27"
     },
     {
       "id": "240",
@@ -2578,10 +2638,10 @@
       ],
       "status": "Apply LIVE (23 Dec–22 Jan • Bihar)",
       "lifecycleStatus": "ACTIVE",
-      "badge": "Bihar • Apply LIVE",
+      "badge": "Bihar BPSC • Apply LIVE",
       "priority": true,
       "publishedDate": "2026-12-09",
-      "updatedDate": "2026-12-24",
+      "updatedDate": "2026-12-26",
       "applicationDeadline": "2027-01-22",
       "organization": "Bihar Public Service Commission (BPSC)",
       "shortName": "BPSC",
@@ -2597,7 +2657,7 @@
         "bpsc.bihar.gov.in",
         "Bihar Jobs"
       ],
-      "contentHash": "b5129632dbeefc2f"
+      "contentHash": "78829e5bf20d2e99"
     },
     {
       "id": "226",
@@ -2693,20 +2753,53 @@
       "contentHash": "971e3a3d512d5702"
     },
     {
+      "id": "221",
+      "slug": "bpsc-tre-4-exam-date-2027-syllabus-admit-card",
+      "title": "BPSC TRE 4.0 Exam Date 2027 (33,320 Posts) & Syllabus",
+      "summary": "BPSC TRE 4.0 Exam Date 2027 latest update (Advt. 15/2026, 33,320 Teacher posts): Expected schedule, 150-MCQ pattern (no negative marking) & admit card.",
+      "primaryCategory": "admit-cards",
+      "categories": [
+        "admit-cards",
+        "bihar-board"
+      ],
+      "status": "Bihar Teacher 33,320 Posts • Exam 2027 Tracker",
+      "lifecycleStatus": "UPCOMING",
+      "badge": "Bihar TRE 4.0 • 33,320",
+      "priority": true,
+      "publishedDate": "2026-12-08",
+      "updatedDate": "2026-12-26",
+      "organization": "Bihar Public Service Commission (BPSC)",
+      "shortName": "BPSC TRE 4.0",
+      "state": "Bihar",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html",
+      "relativeUrl": "posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/bpsc-tre-4-2026-27-banner.png",
+      "keywords": [
+        "BPSC TRE 4.0 Exam Date 2027",
+        "BPSC TRE 4 Admit Card",
+        "BPSC TRE 4.0 Syllabus",
+        "33320 Teacher Posts Bihar",
+        "bpsc.bihar.gov.in"
+      ],
+      "contentHash": "0614e9ff1af66c31"
+    },
+    {
       "id": "220",
       "slug": "indian-coast-guard-assistant-commandant-01-2028-batch",
-      "title": "Indian Coast Guard AC (170 Posts) — Last Date 27 Dec",
+      "title": "Indian Coast Guard AC (170 Posts) — Last Date Tomorrow 27 Dec",
       "summary": "Indian Coast Guard Assistant Commandant (01/2028 Batch) 170 posts online form open till 27 Dec 2026. Check eligibility, age, fee & direct apply link.",
       "primaryCategory": "latest-jobs",
       "categories": [
         "latest-jobs"
       ],
-      "status": "⚠️ Last Date 27 Dec (3 Days Left)",
+      "status": "⚠️ LAST DATE TOMORROW (27 Dec • 170 Posts)",
       "lifecycleStatus": "CLOSING_SOON",
-      "badge": "⚠️ Last Date 27 Dec",
+      "badge": "⚠️ Tomorrow 27 Dec",
       "priority": true,
       "publishedDate": "2026-12-08",
-      "updatedDate": "2026-12-24",
+      "updatedDate": "2026-12-26",
       "applicationDeadline": "2026-12-27",
       "organization": "Indian Coast Guard (Ministry of Defence)",
       "shortName": "ICG",
@@ -2722,7 +2815,104 @@
         "joinindiancoastguard.cdac.in",
         "Latest Jobs"
       ],
-      "contentHash": "1575dde3d3f57dc0"
+      "contentHash": "13cf1696fe6b86ef"
+    },
+    {
+      "id": "211",
+      "slug": "nhpc-trainee-engineer-gate-recruitment-2026",
+      "title": "NHPC Trainee Engineer (GATE) — Last Date Today 26 Dec",
+      "summary": "NHPC Limited (Navratna PSU) Trainee Engineer & Trainee Officer Recruitment 2026 through GATE 2025/2026 (Civil, Electrical, Mechanical, E&C, IT).",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "⚠️ LAST DATE TODAY (26 Dec)",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "⚠️ LAST DATE TODAY",
+      "priority": true,
+      "publishedDate": "2026-12-08",
+      "updatedDate": "2026-12-26",
+      "organization": "NHPC Limited (Navratna PSU)",
+      "shortName": "NHPC",
+      "state": "All India",
+      "sector": "Engineering",
+      "qualification": "ITI / Diploma / Engg",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/nhpc-trainee-engineer-gate-recruitment-2026.html",
+      "relativeUrl": "posts/jobs/nhpc-trainee-engineer-gate-recruitment-2026.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/nhpc-trainee-engineer-2026-banner.png",
+      "keywords": [
+        "NHPC Trainee Engineer Recruitment 2026",
+        "NHPC GATE 2025 2026",
+        "nhpcindia.com",
+        "Latest Jobs"
+      ],
+      "contentHash": "8e53c46937497613"
+    },
+    {
+      "id": "188",
+      "slug": "bihar-board-10th-12th-final-admit-card-2027-exam-schedule",
+      "title": "Bihar Board 10th & 12th 2027 — Practical Admit Card 27 Dec",
+      "summary": "Bihar Board (BSEB) Class 10th Matric & 12th Inter 2027 Official Exam Schedule & Final Admit Card Dates: Inter Practical 11–21 Jan, Theory 1–12 Feb.",
+      "primaryCategory": "admit-cards",
+      "categories": [
+        "admit-cards",
+        "bihar-board"
+      ],
+      "status": "Inter Practical Admit Card 27 Dec • Matric 8 Jan",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
+      "badge": "Bihar Board • 27 Dec",
+      "priority": true,
+      "publishedDate": "2026-12-08",
+      "updatedDate": "2026-12-26",
+      "organization": "Bihar School Examination Board (BSEB)",
+      "shortName": "BSEB",
+      "state": "Bihar",
+      "sector": "Board Exams",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html",
+      "relativeUrl": "posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/bihar-board-2027-discover.png",
+      "keywords": [
+        "Bihar Board 10th 12th Final Admit Card 2027",
+        "BSEB 2027 Exam Date",
+        "Bihar Board",
+        "Bihar Result",
+        "Admit Card"
+      ],
+      "contentHash": "28a1ce38565dfb51"
+    },
+    {
+      "id": "180",
+      "slug": "bihar-board-10th-12th-exam-date-2027-model-paper-guide",
+      "title": "Bihar Board 10th & 12th Model Paper 2027 OUT & Timetable",
+      "summary": "Bihar Board (BSEB) Class 10th Matric & 12th Inter Exam 2027 guide: Official model paper download steps on biharboardonline.bihar.gov.in.",
+      "primaryCategory": "latest-results",
+      "categories": [
+        "latest-results",
+        "bihar-board"
+      ],
+      "status": "2027 Model Papers OUT • Feb Exams",
+      "lifecycleStatus": "RESULT_DECLARED",
+      "badge": "Model Papers OUT",
+      "priority": true,
+      "publishedDate": "2026-12-08",
+      "updatedDate": "2026-12-26",
+      "organization": "Bihar School Examination Board (BSEB)",
+      "shortName": "BSEB",
+      "state": "Bihar",
+      "sector": "Board Exams",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html",
+      "relativeUrl": "posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-results-1200x675.png",
+      "keywords": [
+        "Bihar Board 2027 Model Paper",
+        "BSEB 10th 12th Exam Pattern 2027",
+        "Bihar Board Dummy Admit Card Correction Kaise Kare",
+        "Bihar Board",
+        "Bihar Result"
+      ],
+      "contentHash": "3096d979af520f29"
     },
     {
       "id": "218",
@@ -2756,70 +2946,6 @@
       "contentHash": "d0935f1951dabb94"
     },
     {
-      "id": "211",
-      "slug": "nhpc-trainee-engineer-gate-recruitment-2026",
-      "title": "NHPC Trainee Engineer (GATE) — Last Date 26 Dec (2 Days)",
-      "summary": "NHPC Limited (Navratna PSU) Trainee Engineer & Trainee Officer Recruitment 2026 through GATE 2025/2026 (Civil, Electrical, Mechanical, E&C, IT).",
-      "primaryCategory": "latest-jobs",
-      "categories": [
-        "latest-jobs"
-      ],
-      "status": "⚠️ Last Date 26 Dec (2 Days Left)",
-      "lifecycleStatus": "ACTIVE",
-      "badge": "⚠️ Last Date 26 Dec",
-      "priority": true,
-      "publishedDate": "2026-12-08",
-      "updatedDate": "2026-12-24",
-      "organization": "NHPC Limited (Navratna PSU)",
-      "shortName": "NHPC",
-      "state": "All India",
-      "sector": "Engineering",
-      "qualification": "ITI / Diploma / Engg",
-      "canonicalUrl": "https://biharresult.live/posts/jobs/nhpc-trainee-engineer-gate-recruitment-2026.html",
-      "relativeUrl": "posts/jobs/nhpc-trainee-engineer-gate-recruitment-2026.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/nhpc-trainee-engineer-2026-banner.png",
-      "keywords": [
-        "NHPC Trainee Engineer Recruitment 2026",
-        "NHPC GATE 2025 2026",
-        "nhpcindia.com",
-        "Latest Jobs"
-      ],
-      "contentHash": "6c3dbc948fe1f6f5"
-    },
-    {
-      "id": "221",
-      "slug": "bpsc-tre-4-exam-date-2027-syllabus-admit-card",
-      "title": "BPSC TRE 4.0 Exam Date 2027 (33,320 Posts) & Syllabus",
-      "summary": "BPSC TRE 4.0 Exam Date 2027 latest update (Advt. 15/2026, 33,320 Teacher posts): Expected schedule, 150-MCQ pattern (no negative marking) & admit card.",
-      "primaryCategory": "admit-cards",
-      "categories": [
-        "admit-cards",
-        "bihar-board"
-      ],
-      "status": "No Stay (18 Dec Clarified) • Exam Date Soon",
-      "lifecycleStatus": "ADMIT_CARD_EXPECTED",
-      "badge": "BPSC TRE 4 • 33,320 Posts",
-      "priority": true,
-      "publishedDate": "2026-12-08",
-      "updatedDate": "2026-12-22",
-      "organization": "Bihar Public Service Commission (BPSC)",
-      "shortName": "BPSC TRE 4.0",
-      "state": "Bihar",
-      "sector": "Teaching",
-      "qualification": "B.Ed / TET",
-      "canonicalUrl": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html",
-      "relativeUrl": "posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/bpsc-tre-4-2026-27-banner.png",
-      "keywords": [
-        "BPSC TRE 4.0 Exam Date 2027",
-        "BPSC TRE 4 Admit Card",
-        "BPSC TRE 4.0 Syllabus",
-        "33320 Teacher Posts Bihar",
-        "bpsc.bihar.gov.in"
-      ],
-      "contentHash": "1c7f9c3180e54d6f"
-    },
-    {
       "id": "209",
       "slug": "sbi-sco-rajbhasha-adhikari-recruitment-2026",
       "title": "SBI SCO Rajbhasha Adhikari — Closed (20 Dec)",
@@ -2849,72 +2975,6 @@
         "Latest Jobs"
       ],
       "contentHash": "45813f43e76ca8f0"
-    },
-    {
-      "id": "188",
-      "slug": "bihar-board-10th-12th-final-admit-card-2027-exam-schedule",
-      "title": "Bihar Board 10th & 12th 2027 — Practical Admit Card 27 Dec",
-      "summary": "Bihar Board (BSEB) Class 10th Matric & 12th Inter 2027 Official Exam Schedule & Final Admit Card Dates: Inter Practical 11–21 Jan, Theory 1–12 Feb.",
-      "primaryCategory": "admit-cards",
-      "categories": [
-        "admit-cards",
-        "bihar-board"
-      ],
-      "status": "12th Practical Admit 27 Dec • Model Paper OUT",
-      "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "Practical Admit 27 Dec",
-      "priority": true,
-      "publishedDate": "2026-12-08",
-      "updatedDate": "2026-12-20",
-      "organization": "Bihar School Examination Board (BSEB)",
-      "shortName": "BSEB",
-      "state": "Bihar",
-      "sector": "Board Exams",
-      "qualification": "B.Ed / TET",
-      "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html",
-      "relativeUrl": "posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/bihar-board-2027-discover.png",
-      "keywords": [
-        "Bihar Board 10th 12th Final Admit Card 2027",
-        "BSEB 2027 Exam Date",
-        "Bihar Board",
-        "Bihar Result",
-        "Admit Card"
-      ],
-      "contentHash": "77e24da143f1ef42"
-    },
-    {
-      "id": "180",
-      "slug": "bihar-board-10th-12th-exam-date-2027-model-paper-guide",
-      "title": "Bihar Board 10th & 12th Model Paper 2027 OUT & Timetable",
-      "summary": "Bihar Board (BSEB) Class 10th Matric & 12th Inter Exam 2027 guide: Official model paper download steps on biharboardonline.bihar.gov.in.",
-      "primaryCategory": "latest-results",
-      "categories": [
-        "latest-results",
-        "bihar-board"
-      ],
-      "status": "2027 Model Papers OUT • Feb Exams",
-      "lifecycleStatus": "RESULT_DECLARED",
-      "badge": "Model Papers OUT",
-      "priority": true,
-      "publishedDate": "2026-12-08",
-      "updatedDate": "2026-12-20",
-      "organization": "Bihar School Examination Board (BSEB)",
-      "shortName": "BSEB",
-      "state": "Bihar",
-      "sector": "Board Exams",
-      "qualification": "B.Ed / TET",
-      "canonicalUrl": "https://biharresult.live/posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html",
-      "relativeUrl": "posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-results-1200x675.png",
-      "keywords": [
-        "Bihar Board 2027 Model Paper",
-        "BSEB 10th 12th Exam Pattern 2027",
-        "Bihar Board Dummy Admit Card Correction Kaise Kare",
-        "Bihar Board",
-        "Bihar Result"
-      ],
-      "contentHash": "3f7eabd641ea565b"
     },
     {
       "id": "219",
@@ -3256,18 +3316,18 @@
     {
       "id": "187",
       "slug": "rbi-officers-grade-a-recruitment-2026-online-form",
-      "title": "RBI Officers Grade 'A' (40 Posts) — Last Date Today 24 Dec",
+      "title": "RBI Officers Grade 'A' (40 Posts) — Closed 24 Dec",
       "summary": "Reserve Bank of India (RBI) Officers Grade A (General) Recruitment 2026 Online Form for 40 Posts: check eligibility, age limit, exam pattern, fee &amp.",
       "primaryCategory": "latest-jobs",
       "categories": [
         "latest-jobs"
       ],
-      "status": "⚠️ LAST DATE TODAY (24 Dec • 40 Posts)",
-      "lifecycleStatus": "ACTIVE",
-      "badge": "⚠️ LAST DATE TODAY",
-      "priority": true,
+      "status": "Application Closed (24 Dec)",
+      "lifecycleStatus": "ARCHIVED",
+      "badge": "Closed (24 Dec)",
+      "priority": false,
       "publishedDate": "2026-12-05",
-      "updatedDate": "2026-12-24",
+      "updatedDate": "2026-12-26",
       "organization": "Reserve Bank of India (RBI)",
       "shortName": "RBI",
       "state": "All India",
@@ -3283,7 +3343,7 @@
         "Banking Jobs",
         "Latest Jobs"
       ],
-      "contentHash": "0ec82aceb202cda8"
+      "contentHash": "c64c20480d9c6d7a"
     },
     {
       "id": "186",
@@ -3569,18 +3629,18 @@
     {
       "id": "184",
       "slug": "cisf-asi-paramedical-staff-2026",
-      "title": "CISF ASI Paramedical Admit Card OUT (23 Dec) — Exam 26 Dec",
+      "title": "CISF ASI Paramedical Admit Card — CBE Exam Today 26 Dec",
       "summary": "CISF ASI Paramedical Staff (Pharmacist, Lab & X-Ray Tech — 24 Posts) Admit Card OUT on 23 Dec for 26 Dec 2026 CBE at cisfrectt.cisf.gov.in.",
       "primaryCategory": "admit-cards",
       "categories": [
         "admit-cards"
       ],
-      "status": "Admit Card OUT (23 Dec) • CBE Exam 26 Dec",
+      "status": "CBE Exam LIVE Today (26 Dec)",
       "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "🔴 Admit Card OUT • 26 Dec",
+      "badge": "🔴 Exam Today 26 Dec",
       "priority": true,
       "publishedDate": "2026-12-04",
-      "updatedDate": "2026-12-24",
+      "updatedDate": "2026-12-26",
       "organization": "Central Industrial Security Force (CISF)",
       "shortName": "CISF",
       "state": "All India",
@@ -3595,7 +3655,7 @@
         "CISF ASI Pharmacist Lab X-Ray Admit Card",
         "cisfrectt.cisf.gov.in"
       ],
-      "contentHash": "e9da3655d93160b5"
+      "contentHash": "ef59cc6a2630a477"
     },
     {
       "id": "183",
@@ -3819,6 +3879,38 @@
       "contentHash": "5fbf5304177a793e"
     },
     {
+      "id": "133",
+      "slug": "bihar-post-matric-scholarship-pms-2026-27-online-apply",
+      "title": "Bihar Post Matric Scholarship (PMS) 2026–27 — DBT Status",
+      "summary": "Bihar Post Matric Scholarship (PMS) 2026–27 guide for SC, ST, BC & EBC students: eligibility, required certificates.",
+      "primaryCategory": "scholarships",
+      "categories": [
+        "scholarships",
+        "bihar-board"
+      ],
+      "status": "Check Finalized & DBT Status",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "Check DBT Status",
+      "priority": true,
+      "publishedDate": "2026-12-02",
+      "updatedDate": "2026-12-26",
+      "organization": "Education Department, Government of Bihar (PMS)",
+      "shortName": "PMS Bihar",
+      "state": "Bihar",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/scholarships/bihar-post-matric-scholarship-pms-2026-27-online-apply.html",
+      "relativeUrl": "posts/scholarships/bihar-post-matric-scholarship-pms-2026-27-online-apply.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-default-1200x675.png",
+      "keywords": [
+        "Bihar Post Matric Scholarship 2026-27",
+        "PMS Bihar Online Apply",
+        "pmsonline.bihar.gov.in",
+        "SC ST BC EBC Bihar Scholarship"
+      ],
+      "contentHash": "bfa11e9d81b09af9"
+    },
+    {
       "id": "170",
       "slug": "upsc-nda-na-i-2027",
       "title": "UPSC NDA & NA-I 2027 (394 Posts) — Closed, Exam 11 Apr",
@@ -3881,38 +3973,6 @@
         "All India Exams"
       ],
       "contentHash": "e53e4f1db57dc67d"
-    },
-    {
-      "id": "133",
-      "slug": "bihar-post-matric-scholarship-pms-2026-27-online-apply",
-      "title": "Bihar Post Matric Scholarship (PMS) 2026–27 — DBT Status",
-      "summary": "Bihar Post Matric Scholarship (PMS) 2026–27 guide for SC, ST, BC & EBC students: eligibility, required certificates.",
-      "primaryCategory": "scholarships",
-      "categories": [
-        "scholarships",
-        "bihar-board"
-      ],
-      "status": "Check Finalized & DBT Status",
-      "lifecycleStatus": "ACTIVE",
-      "badge": "Check DBT Status",
-      "priority": true,
-      "publishedDate": "2026-12-02",
-      "updatedDate": "2026-12-20",
-      "organization": "Education Department, Government of Bihar (PMS)",
-      "shortName": "PMS Bihar",
-      "state": "Bihar",
-      "sector": "Teaching",
-      "qualification": "B.Ed / TET",
-      "canonicalUrl": "https://biharresult.live/posts/scholarships/bihar-post-matric-scholarship-pms-2026-27-online-apply.html",
-      "relativeUrl": "posts/scholarships/bihar-post-matric-scholarship-pms-2026-27-online-apply.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-default-1200x675.png",
-      "keywords": [
-        "Bihar Post Matric Scholarship 2026-27",
-        "PMS Bihar Online Apply",
-        "pmsonline.bihar.gov.in",
-        "SC ST BC EBC Bihar Scholarship"
-      ],
-      "contentHash": "1c17858359f6610c"
     },
     {
       "id": "132",
@@ -4294,6 +4354,37 @@
       "contentHash": "195baafc7f5a3580"
     },
     {
+      "id": "127",
+      "slug": "rrb-ntpc-inter-level-07-2026",
+      "title": "RRB NTPC 10+2 Inter Level City Slip OUT (25 Dec) — CBT 2–11 Jan",
+      "summary": "RRB NTPC 10+2 Undergraduate (CEN 07/2026, 1,688 Posts) Exam City Slip OUT on 24–25 Dec for 2–11 Jan 2027 CBT-1. Admit Card 4 days before exam.",
+      "primaryCategory": "admit-cards",
+      "categories": [
+        "admit-cards"
+      ],
+      "status": "City Slip OUT (25 Dec) • CBT 2–11 Jan (1,688 Posts)",
+      "lifecycleStatus": "UPCOMING",
+      "badge": "🔴 City Slip OUT • 2–11 Jan",
+      "priority": true,
+      "publishedDate": "2026-12-01",
+      "updatedDate": "2026-12-26",
+      "organization": "Railway Recruitment Boards (RRBs)",
+      "shortName": "RRB Railway",
+      "state": "All India",
+      "sector": "Railway",
+      "qualification": "Graduate",
+      "canonicalUrl": "https://biharresult.live/posts/admit-card/rrb-ntpc-inter-level-07-2026.html",
+      "relativeUrl": "posts/admit-card/rrb-ntpc-inter-level-07-2026.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
+      "keywords": [
+        "RRB NTPC 10+2 City Slip 2026",
+        "RRB NTPC Inter Level CEN 07/2026 Admit Card",
+        "RRB NTPC UG Exam 2 Jan 2027",
+        "rrbpatna.gov.in"
+      ],
+      "contentHash": "7816f1d33f328edd"
+    },
+    {
       "id": "135",
       "slug": "up-scholarship-2026-27-pre-post-matric-online-form",
       "title": "UP Scholarship 2026–27 — Fresh Fund Disbursement Live (21 Dec+)",
@@ -4612,18 +4703,18 @@
     {
       "id": "104",
       "slug": "bpsc-aedo-recruitment-2026",
-      "title": "BPSC AEDO Recruitment (935 Posts) — Apply 1–31 Dec",
+      "title": "BPSC AEDO Recruitment (935 Posts) — Last Date 31 Dec",
       "summary": "BPSC AEDO Recruitment 2026 (Advt. 16/2026) online form is OPEN from 1 December to 31 December 2026 for 935 Assistant Education Development Officer posts.",
       "primaryCategory": "latest-jobs",
       "categories": [
         "latest-jobs"
       ],
-      "status": "Apply LIVE (Till 31 Dec • 935 Posts)",
+      "status": "⚠️ Last Date 31 Dec (5 Days Left • 935 Posts)",
       "lifecycleStatus": "CLOSING_SOON",
-      "badge": "Apply Till 31 Dec • 935 Posts",
+      "badge": "⚠️ Bihar BPSC • 31 Dec",
       "priority": true,
       "publishedDate": "2026-11-26",
-      "updatedDate": "2026-12-16",
+      "updatedDate": "2026-12-26",
       "applicationDeadline": "2026-12-31",
       "organization": "Bihar Public Service Commission",
       "shortName": "BPSC",
@@ -4639,7 +4730,7 @@
         "BPSC Advt 16/2026",
         "Apply from 1 December 2026"
       ],
-      "contentHash": "f58a837e07c115a2"
+      "contentHash": "6d026775ac8fb25c"
     },
     {
       "id": "31",
@@ -5074,7 +5165,7 @@
       "badge": "Registration Live",
       "priority": true,
       "publishedDate": "2026-05-17",
-      "updatedDate": "2026-12-20",
+      "updatedDate": "2026-12-26",
       "organization": "Patliputra University (PPU), Patna",
       "shortName": "PPU",
       "state": "Bihar",
@@ -5090,7 +5181,7 @@
         "PPU Admit Card 2026 Download",
         "PPU Semester 2 Exam Date 2026"
       ],
-      "contentHash": "55798531fe993d4b"
+      "contentHash": "2a47b912217fc077"
     },
     {
       "id": "23",
@@ -5474,19 +5565,19 @@
     {
       "id": "11",
       "slug": "bpsc-72nd-pre-recruitment-2026",
-      "title": "BPSC 72nd Prelims (1,187 Posts) — Exam 17 Jan 2027",
+      "title": "BPSC 72nd Prelims (1,187 Posts) — Exam 17 Jan 2027 (Bihar)",
       "summary": "BPSC lists 1,189 vacancies for the 72nd CCE and a tentative preliminary exam date of 17 January 2027. Applications are closed.",
       "primaryCategory": "latest-jobs",
       "categories": [
         "latest-jobs",
         "admit-cards"
       ],
-      "status": "Tentative Prelims 17 Jan 2027 • Admit 1st Wk Jan",
+      "status": "Exam Confirmed 17 Jan 2027 • Admit Card Soon",
       "lifecycleStatus": "ACTIVE",
-      "badge": "72nd Prelims 17 Jan",
+      "badge": "Bihar BPSC • 17 Jan",
       "priority": true,
       "publishedDate": "2026-05-07",
-      "updatedDate": "2026-12-22",
+      "updatedDate": "2026-12-26",
       "organization": "Bihar Public Service Commission (BPSC)",
       "shortName": "BPSC",
       "state": "Bihar",
@@ -5502,7 +5593,7 @@
         "Apply Online Bihar Job",
         "Bihar Latest Jobs 2026"
       ],
-      "contentHash": "95b177ee797aa2c9"
+      "contentHash": "0405ae61531a671a"
     },
     {
       "id": "33",
@@ -5579,7 +5670,7 @@
       "badge": "Sem 5 Routine Live",
       "priority": false,
       "publishedDate": "2026-05-03",
-      "updatedDate": "2026-12-20",
+      "updatedDate": "2026-12-26",
       "organization": "Lalit Narayan Mithila University",
       "shortName": "LNMU",
       "state": "Bihar",
@@ -5593,7 +5684,7 @@
         "Lalit Narayan Mithila University",
         "LNMU Exam Form Result"
       ],
-      "contentHash": "1e96ec6cadb8f5f5"
+      "contentHash": "17e99ebc78e5da8d"
     },
     {
       "id": "2",
@@ -5702,12 +5793,12 @@
         "latest-jobs",
         "admit-cards"
       ],
-      "status": "26,426 Revised Posts • Official Date Awaited",
+      "status": "26,426 Posts • Prelims Exam Date Awaited",
       "lifecycleStatus": "CLOSED",
-      "badge": "BSSC Inter • 26,426 Posts",
+      "badge": "Bihar BSSC • 26,426",
       "priority": false,
       "publishedDate": "2026-02-16",
-      "updatedDate": "2026-12-22",
+      "updatedDate": "2026-12-26",
       "applicationDeadline": "2026-02-16",
       "organization": "Bihar Staff Selection Commission",
       "shortName": "BSSC",
@@ -5724,7 +5815,7 @@
         "Panchayat Secretary Recruitment",
         "BSSC Advt 02/23A"
       ],
-      "contentHash": "09d6fbcc81c2ad95"
+      "contentHash": "5bd9aaf960d5ce6a"
     },
     {
       "id": "106",

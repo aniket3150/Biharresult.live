@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "10",
   "slug": "bihar-stet-result-2026",
-  "title": "Bihar STET Result 2026 Date, Final Key & Passing Marks",
+  "title": "Bihar STET Result 2026, Final Key & Passing Marks Tracker",
   "articleTitle": "Bihar STET Result 2026 Date, Final Key & Passing Marks",
   "summary": "Bihar STET 2026 Result Date, Final Answer Key & Scorecard (21 Dec): Check Paper-1 & Paper-2 passing marks (75/67.5) & direct link at bsebstet.org.",
   "primaryCategory": "latest-results",
@@ -15,12 +15,12 @@
     "Bihar Board",
     "BSEB"
   ],
-  "status": "Final Key & Result Soon",
-  "lifecycleStatus": "ARCHIVED",
-  "badge": "Objection Closed • Result Soon",
-  "priority": false,
+  "status": "Final Answer Key & Result Expected Soon (BSEB)",
+  "lifecycleStatus": "UPCOMING",
+  "badge": "🔥 Bihar STET Result Next",
+  "priority": true,
   "publishedDate": "2026-12-14",
-  "updatedDate": "2026-12-14",
+  "updatedDate": "2026-12-26",
   "organization": "Bihar School Examination Board (BSEB)",
   "shortName": "BSEB STET",
   "state": "Bihar",
@@ -971,5 +971,5 @@
       ]
     }
   ],
-  "contentHash": "101936f89e138dd0"
+  "contentHash": "1de6d039f160b7c8"
 }

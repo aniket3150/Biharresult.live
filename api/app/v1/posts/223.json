@@ -16,10 +16,10 @@
   ],
   "status": "Apply LIVE (23 Dec–22 Jan • Bihar)",
   "lifecycleStatus": "ACTIVE",
-  "badge": "Bihar • Apply LIVE",
+  "badge": "Bihar BPSC • Apply LIVE",
   "priority": true,
   "publishedDate": "2026-12-09",
-  "updatedDate": "2026-12-24",
+  "updatedDate": "2026-12-26",
   "applicationDeadline": "2027-01-22",
   "organization": "Bihar Public Service Commission (BPSC)",
   "shortName": "BPSC",
@@ -683,5 +683,5 @@
       ]
     }
   ],
-  "contentHash": "b5129632dbeefc2f"
+  "contentHash": "78829e5bf20d2e99"
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "250",
   "slug": "upessc-up-tgt-2026",
-  "title": "UPESSC UP TGT (17,735 Posts) — Final Exam Day Today 24 Dec",
+  "title": "UPESSC UP TGT (17,735 Posts) — Exam Held 23–24 Dec",
   "articleTitle": "UPESSC UP TGT Admit Card OUT (17,735) — Exam 23–24 Dec",
   "summary": "UPESSC UP TGT Exam City Details 2026 — Verified UPESSC (Uttar Pradesh) Exam City Intimation update with important dates, eligibility, selection process, and o",
   "primaryCategory": "admit-cards",
@@ -16,12 +16,12 @@
     "State Exams",
     "Answer Key"
   ],
-  "status": "Answer Key Released",
-  "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Answer Key Out",
-  "priority": true,
+  "status": "Exam Concluded (23–24 Dec) • Answer Key Soon",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Exam Held (24 Dec)",
+  "priority": false,
   "publishedDate": "2026-12-14",
-  "updatedDate": "2026-12-25",
+  "updatedDate": "2026-12-26",
   "applicationDeadline": "2026-11-28",
   "organization": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
   "shortName": "UPESSC",
@@ -1142,5 +1142,5 @@
       ]
     }
   ],
-  "contentHash": "1bdca56a4b23e5df"
+  "contentHash": "6d9612912adad334"
 }

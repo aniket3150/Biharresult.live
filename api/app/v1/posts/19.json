@@ -18,7 +18,7 @@
   "badge": "Registration Live",
   "priority": true,
   "publishedDate": "2026-05-17",
-  "updatedDate": "2026-12-20",
+  "updatedDate": "2026-12-26",
   "organization": "Patliputra University (PPU), Patna",
   "shortName": "PPU",
   "state": "Bihar",
@@ -615,5 +615,5 @@
       ]
     }
   ],
-  "contentHash": "55798531fe993d4b"
+  "contentHash": "2a47b912217fc077"
 }

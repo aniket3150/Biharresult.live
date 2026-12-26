@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "11",
   "slug": "bpsc-72nd-pre-recruitment-2026",
-  "title": "BPSC 72nd Prelims (1,187 Posts) — Exam 17 Jan 2027",
+  "title": "BPSC 72nd Prelims (1,187 Posts) — Exam 17 Jan 2027 (Bihar)",
   "articleTitle": "BPSC 72nd Prelims (1,187 Posts) — Exam 17 Jan 2027",
   "summary": "BPSC lists 1,189 vacancies for the 72nd CCE and a tentative preliminary exam date of 17 January 2027. Applications are closed.",
   "primaryCategory": "latest-jobs",
@@ -16,12 +16,12 @@
     "Bihar Jobs",
     "BPSC"
   ],
-  "status": "Tentative Prelims 17 Jan 2027 • Admit 1st Wk Jan",
+  "status": "Exam Confirmed 17 Jan 2027 • Admit Card Soon",
   "lifecycleStatus": "ACTIVE",
-  "badge": "72nd Prelims 17 Jan",
+  "badge": "Bihar BPSC • 17 Jan",
   "priority": true,
   "publishedDate": "2026-05-07",
-  "updatedDate": "2026-12-22",
+  "updatedDate": "2026-12-26",
   "organization": "Bihar Public Service Commission (BPSC)",
   "shortName": "BPSC",
   "state": "Bihar",
@@ -637,5 +637,5 @@
       ]
     }
   ],
-  "contentHash": "95b177ee797aa2c9"
+  "contentHash": "0405ae61531a671a"
 }

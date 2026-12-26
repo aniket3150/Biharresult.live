@@ -14,12 +14,12 @@
     "Admit Card",
     "Bihar Board"
   ],
-  "status": "12th Practical Admit 27 Dec • Model Paper OUT",
+  "status": "Inter Practical Admit Card 27 Dec • Matric 8 Jan",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Practical Admit 27 Dec",
+  "badge": "Bihar Board • 27 Dec",
   "priority": true,
   "publishedDate": "2026-12-08",
-  "updatedDate": "2026-12-20",
+  "updatedDate": "2026-12-26",
   "organization": "Bihar School Examination Board (BSEB)",
   "shortName": "BSEB",
   "state": "Bihar",
@@ -1132,5 +1132,5 @@
       ]
     }
   ],
-  "contentHash": "77e24da143f1ef42"
+  "contentHash": "28a1ce38565dfb51"
 }

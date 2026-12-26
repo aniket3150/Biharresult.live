@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "275",
   "slug": "cat-2026-final-answer-key-result-iim-indore",
-  "title": "CAT 2026 Final Answer Key OUT (18 Dec) & Result Tracker",
+  "title": "CAT 2026 Final Answer Key & Result Declared (23 Dec)",
   "articleTitle": "CAT 2026 Final Answer Key OUT (18 Dec) & Result Tracker",
   "summary": "IIM Indore released CAT 2026 Final Answer Key on 18 Dec 2026 (3 of 91 objections accepted). Check final key & upcoming CAT 2026 Result at iimcat.ac.in.",
   "primaryCategory": "answer-keys",
@@ -13,12 +13,12 @@
     "Answer Key",
     "Entrance Exams"
   ],
-  "status": "Final Key OUT (18 Dec) • Result Soon",
-  "lifecycleStatus": "UPCOMING",
-  "badge": "Final Key OUT • Result Next",
+  "status": "Result & Scorecard Declared (23 Dec)",
+  "lifecycleStatus": "ANSWER_KEY_RELEASED",
+  "badge": "Result Declared",
   "priority": true,
   "publishedDate": "2026-12-20",
-  "updatedDate": "2026-12-20",
+  "updatedDate": "2026-12-26",
   "organization": "IIM Indore (CAT 2026)",
   "shortName": "IIM CAT",
   "state": "All India",
@@ -67,6 +67,11 @@
       "type": "internal"
     },
     {
+      "label": "Download CAT 2026 Result & Scorecard PDF Here →",
+      "url": "https://biharresult.live/posts/results/cat-2026-result-scorecard-declared-iim-indore.html",
+      "type": "internal"
+    },
+    {
       "label": "UPSSSC PET 2026 Final Answer Key OUT (All 6 Shifts PDF)",
       "url": "https://biharresult.live/posts/answer-key/upsssc-pet-2026-final-answer-key-pdf.html",
       "type": "internal"
@@ -108,7 +113,7 @@
           "bold": true
         },
         {
-          "text": " 20 December 2026"
+          "text": " 26 December 2026"
         }
       ]
     },
@@ -116,39 +121,16 @@
       "type": "notice",
       "runs": [
         {
-          "text": "✅ CAT 2026 FINAL ANSWER KEY OUT (18 Dec 2026):",
+          "text": "🔴 CAT 2026 RESULT & SCORECARD DECLARED (23 Dec 2026):",
           "bold": true
         },
         {
-          "text": " IIM Indore ने 29 नवंबर 2026 को हुई "
+          "text": " IIM Indore has released the official CAT 2026 Percentile Scorecard at iimcat.ac.in! "
         },
         {
-          "text": "CAT 2026",
-          "bold": true
-        },
-        {
-          "text": " परीक्षा की "
-        },
-        {
-          "text": "Final Answer Key",
-          "bold": true
-        },
-        {
-          "text": " जारी कर दी है। कुल 91 आपत्तियों में से "
-        },
-        {
-          "text": "3 बदलाव (Quant व VARC में)",
-          "bold": true
-        },
-        {
-          "text": " स्वीकार किए गए हैं — अब iimcat.ac.in पर "
-        },
-        {
-          "text": "CAT 2026 Result & Percentile Scorecard",
-          "bold": true
-        },
-        {
-          "text": " जारी होने वाला है!"
+          "text": "Download CAT 2026 Result & Scorecard PDF Here →",
+          "bold": true,
+          "href": "https://biharresult.live/posts/results/cat-2026-result-scorecard-declared-iim-indore.html"
         }
       ]
     },
@@ -499,5 +481,5 @@
       ]
     }
   ],
-  "contentHash": "6f582ad0ef72642a"
+  "contentHash": "c6ae44e2c000f402"
 }

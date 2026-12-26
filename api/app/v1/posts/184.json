@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "184",
   "slug": "cisf-asi-paramedical-staff-2026",
-  "title": "CISF ASI Paramedical Admit Card OUT (23 Dec) — Exam 26 Dec",
+  "title": "CISF ASI Paramedical Admit Card — CBE Exam Today 26 Dec",
   "articleTitle": "CISF ASI Paramedical Admit Card OUT (23 Dec) — Exam 26 Dec",
   "summary": "CISF ASI Paramedical Staff (Pharmacist, Lab & X-Ray Tech — 24 Posts) Admit Card OUT on 23 Dec for 26 Dec 2026 CBE at cisfrectt.cisf.gov.in.",
   "primaryCategory": "admit-cards",
@@ -15,12 +15,12 @@
     "Defence",
     "Central Jobs"
   ],
-  "status": "Admit Card OUT (23 Dec) • CBE Exam 26 Dec",
+  "status": "CBE Exam LIVE Today (26 Dec)",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "🔴 Admit Card OUT • 26 Dec",
+  "badge": "🔴 Exam Today 26 Dec",
   "priority": true,
   "publishedDate": "2026-12-04",
-  "updatedDate": "2026-12-24",
+  "updatedDate": "2026-12-26",
   "organization": "Central Industrial Security Force (CISF)",
   "shortName": "CISF",
   "state": "All India",
@@ -786,5 +786,5 @@
       ]
     }
   ],
-  "contentHash": "e9da3655d93160b5"
+  "contentHash": "ef59cc6a2630a477"
 }
