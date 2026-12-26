@@ -1,0 +1,165 @@
+{
+  "detectedAt": "2026-12-26T04:40:26.537Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
+    "officialUrlHint": "https://upsrtc.up.gov.in/site/writereaddata/UploadNews/corrigendum/pdf/C_202612241646559255.pdf",
+    "title": "UPSRTC Bus Conductor Online Form 2027 (4087 Posts)",
+    "slug": "upsrtc-bus-conductor-2027",
+    "publishedDate": "2026-12-25",
+    "modifiedDate": "2026-12-25",
+    "excerpt": "UPSRTC Bus Conductor Online Form 2027 (4087 Posts) — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      5,
+      7
+    ],
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "25 December 2026"
+        ],
+        [
+          "Online Apply Last Date",
+          "08 January 2027"
+        ],
+        [
+          "Fee Payment Last Date",
+          "08 January 2027"
+        ],
+        [
+          "Merit List Date",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General/ OBC",
+          "₹ 200/-"
+        ],
+        [
+          "For SC / ST",
+          "₹ 100/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "For Minimum Age",
+          "18 years"
+        ],
+        [
+          "For Maximum Age",
+          "40 years"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": null,
+      "totalVacancies": "4087 Posts",
+      "vacancyDetails": [
+        [
+          "General",
+          "1635"
+        ],
+        [
+          "OBC",
+          "1103"
+        ],
+        [
+          "EWS",
+          "409"
+        ],
+        [
+          "SC",
+          "858"
+        ],
+        [
+          "ST",
+          "82"
+        ]
+      ],
+      "eligibility": [],
+      "selectionProcess": [
+        "Merit List"
+      ],
+      "officialLinks": {
+        "applyUrl": "https://erp.sugamyatra.up.in/recruitment",
+        "notificationPdfUrl": "https://upsrtc.up.gov.in/site/writereaddata/UploadNews/corrigendum/pdf/C_202612241646559255.pdf",
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://upsrtc.up.gov.in/",
+        "allCandidates": [
+          {
+            "label": "Apply Online",
+            "url": "https://erp.sugamyatra.up.in/recruitment",
+            "isPdf": false
+          },
+          {
+            "label": "Official Notification",
+            "url": "https://upsrtc.up.gov.in/site/writereaddata/UploadNews/corrigendum/pdf/C_202612241646559255.pdf",
+            "isPdf": true
+          },
+          {
+            "label": "UPSRTC Official Website",
+            "url": "https://upsrtc.up.gov.in/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": null
+    },
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-26T04:40:26.537Z",
+    "examYear": "2027",
+    "lifecycleStage": "APPLICATION_STARTED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": null,
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-26T04:41:40.799Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)"
+  ]
+}

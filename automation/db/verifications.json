@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T23:47:29.127Z",
+  "updatedAt": "2026-12-26T04:43:52.797Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -5541,6 +5541,119 @@
     {
       "verificationId": "ver_my3n4hyf_c9be0c70",
       "verifiedAt": "2026-12-25T23:47:29.127Z",
+      "candidateTitle": "Delhi High Court SPA Typing Test Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/delhi-high-court-spa-pa-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ]
+    },
+    {
+      "verificationId": "ver_my3xmu2n_11dc3155",
+      "verifiedAt": "2026-12-26T04:41:40.799Z",
+      "candidateTitle": "UPSRTC Bus Conductor Online Form 2027 (4087 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my3xnqsv_0c6eb618",
+      "verifiedAt": "2026-12-26T04:42:23.215Z",
+      "candidateTitle": "Indian Army SSC Technical 69th Women October 2027 Online Form",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-women-oct2027/",
+      "officialUrl": null,
+      "authorityKey": "SSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my3xntm5_d32eac43",
+      "verifiedAt": "2026-12-26T04:42:26.861Z",
+      "candidateTitle": "IPPB Junior Associate / Assistant Manager Online Form 2027",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/ippb-ja-am-2027/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my3xoqc7_1a9d3894",
+      "verifiedAt": "2026-12-26T04:43:09.271Z",
+      "candidateTitle": "Indian Navy SSC Officer January 2028 Batch Online Form",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/",
+      "officialUrl": null,
+      "authorityKey": "SSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my3xpn2h_fbe80a66",
+      "verifiedAt": "2026-12-26T04:43:51.689Z",
+      "candidateTitle": "MPPSC Pre 2027 Online Form",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/mppsc-pre-2027/",
+      "officialUrl": null,
+      "authorityKey": "MPESB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my3xpnwu_6c26b715",
+      "verifiedAt": "2026-12-26T04:43:52.782Z",
+      "candidateTitle": "IBPS Clerk (CSA) 16th Mains Admit Card 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/ibps-clerk-16th-2026/",
+      "officialUrl": "https://www.ibps.in/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ]
+    },
+    {
+      "verificationId": "ver_my3xpnx9_6d2a7a9e",
+      "verifiedAt": "2026-12-26T04:43:52.797Z",
       "candidateTitle": "Delhi High Court SPA Typing Test Result 2026",
       "sourceId": "sarkariresult-wp-api",
       "sourceUrl": "https://sarkariresult.com.cm/delhi-high-court-spa-pa-2026/",

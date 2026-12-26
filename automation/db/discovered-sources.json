@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T23:44:08.423Z",
+  "updatedAt": "2026-12-26T04:40:31.038Z",
   "items": {
     "bpsconline.bihar.gov.in": {
       "domain": "bpsconline.bihar.gov.in",
@@ -109,8 +109,8 @@
       ],
       "discoveredFrom": "bceceb-notices",
       "firstSeenAt": "2026-12-11T09:29:24.515Z",
-      "lastSeenAt": "2026-12-25T23:42:47.790Z",
-      "occurrences": 30,
+      "lastSeenAt": "2026-12-26T04:39:08.559Z",
+      "occurrences": 31,
       "status": "CANDIDATE"
     },
     "www.bceceboard.bihar.gov.in": {
@@ -120,8 +120,8 @@
       ],
       "discoveredFrom": "bceceb-notices",
       "firstSeenAt": "2026-12-11T09:29:24.516Z",
-      "lastSeenAt": "2026-12-25T23:42:47.792Z",
-      "occurrences": 30,
+      "lastSeenAt": "2026-12-26T04:39:08.561Z",
+      "occurrences": 31,
       "status": "CANDIDATE"
     },
     "neet.nta.nic.in": {
@@ -131,8 +131,8 @@
       ],
       "discoveredFrom": "nta-official",
       "firstSeenAt": "2026-12-11T09:30:09.608Z",
-      "lastSeenAt": "2026-12-25T23:44:03.959Z",
-      "occurrences": 30,
+      "lastSeenAt": "2026-12-26T04:40:26.533Z",
+      "occurrences": 31,
       "status": "CANDIDATE"
     },
     "jeemain.nta.nic.in": {
@@ -142,8 +142,8 @@
       ],
       "discoveredFrom": "nta-official",
       "firstSeenAt": "2026-12-11T09:30:09.608Z",
-      "lastSeenAt": "2026-12-25T23:44:03.960Z",
-      "occurrences": 30,
+      "lastSeenAt": "2026-12-26T04:40:26.534Z",
+      "occurrences": 31,
       "status": "CANDIDATE"
     },
     "cuet.nta.nic.in": {
@@ -153,8 +153,8 @@
       ],
       "discoveredFrom": "nta-official",
       "firstSeenAt": "2026-12-11T09:30:09.609Z",
-      "lastSeenAt": "2026-12-25T23:44:03.960Z",
-      "occurrences": 30,
+      "lastSeenAt": "2026-12-26T04:40:26.534Z",
+      "occurrences": 31,
       "status": "CANDIDATE"
     },
     "ugcnet.nta.nic.in": {
@@ -164,8 +164,8 @@
       ],
       "discoveredFrom": "nta-official",
       "firstSeenAt": "2026-12-11T09:30:09.609Z",
-      "lastSeenAt": "2026-12-25T23:44:03.961Z",
-      "occurrences": 30,
+      "lastSeenAt": "2026-12-26T04:40:26.535Z",
+      "occurrences": 31,
       "status": "CANDIDATE"
     },
     "exams.nta.nic.in": {
@@ -176,8 +176,8 @@
       ],
       "discoveredFrom": "nta-official",
       "firstSeenAt": "2026-12-11T09:30:09.609Z",
-      "lastSeenAt": "2026-12-25T23:44:03.961Z",
-      "occurrences": 30,
+      "lastSeenAt": "2026-12-26T04:40:26.535Z",
+      "occurrences": 31,
       "status": "CANDIDATE"
     },
     "csirnet.nta.nic.in": {
@@ -187,8 +187,8 @@
       ],
       "discoveredFrom": "nta-official",
       "firstSeenAt": "2026-12-11T09:30:09.609Z",
-      "lastSeenAt": "2026-12-25T23:44:03.961Z",
-      "occurrences": 31,
+      "lastSeenAt": "2026-12-26T04:40:26.535Z",
+      "occurrences": 32,
       "status": "CANDIDATE"
     },
     "cmat.nta.nic.in": {
@@ -198,8 +198,8 @@
       ],
       "discoveredFrom": "nta-official",
       "firstSeenAt": "2026-12-11T09:30:09.609Z",
-      "lastSeenAt": "2026-12-25T23:44:03.962Z",
-      "occurrences": 31,
+      "lastSeenAt": "2026-12-26T04:40:26.536Z",
+      "occurrences": 32,
       "status": "CANDIDATE"
     },
     "tpcsr.nta.ac.in": {
@@ -209,8 +209,8 @@
       ],
       "discoveredFrom": "nta-official",
       "firstSeenAt": "2026-12-11T09:30:09.609Z",
-      "lastSeenAt": "2026-12-25T23:44:03.962Z",
-      "occurrences": 30,
+      "lastSeenAt": "2026-12-26T04:40:26.536Z",
+      "occurrences": 31,
       "status": "CANDIDATE"
     },
     "examinationservices.nic.in": {
@@ -224,8 +224,8 @@
       ],
       "discoveredFrom": "nta-official",
       "firstSeenAt": "2026-12-11T09:30:09.609Z",
-      "lastSeenAt": "2026-12-25T23:44:03.962Z",
-      "occurrences": 35,
+      "lastSeenAt": "2026-12-26T04:40:26.536Z",
+      "occurrences": 36,
       "status": "CANDIDATE"
     },
     "observermanagement.nta.gov.in": {
@@ -452,8 +452,8 @@
       ],
       "discoveredFrom": "sarkariresult-wp-api",
       "firstSeenAt": "2026-12-12T05:55:05.531Z",
-      "lastSeenAt": "2026-12-25T23:44:05.342Z",
-      "occurrences": 20,
+      "lastSeenAt": "2026-12-26T04:40:27.965Z",
+      "occurrences": 21,
       "status": "CANDIDATE"
     },
     "www.upessc.up.gov.in": {
@@ -465,8 +465,8 @@
       ],
       "discoveredFrom": "sarkariresult-wp-api",
       "firstSeenAt": "2026-12-12T05:55:05.532Z",
-      "lastSeenAt": "2026-12-25T23:44:05.343Z",
-      "occurrences": 20,
+      "lastSeenAt": "2026-12-26T04:40:27.966Z",
+      "occurrences": 21,
       "status": "CANDIDATE"
     },
     "www.assamrifles.gov.in": {
@@ -490,8 +490,8 @@
       ],
       "discoveredFrom": "sarkariresult-wp-api",
       "firstSeenAt": "2026-12-12T17:35:44.754Z",
-      "lastSeenAt": "2026-12-25T23:44:08.423Z",
-      "occurrences": 27,
+      "lastSeenAt": "2026-12-26T04:40:31.038Z",
+      "occurrences": 28,
       "status": "CANDIDATE"
     },
     "www.rrbapply.gov.in": {
@@ -513,8 +513,8 @@
       ],
       "discoveredFrom": "sarkariresult-wp-api",
       "firstSeenAt": "2026-12-12T17:35:50.949Z",
-      "lastSeenAt": "2026-12-25T23:44:08.423Z",
-      "occurrences": 27,
+      "lastSeenAt": "2026-12-26T04:40:31.038Z",
+      "occurrences": 28,
       "status": "CANDIDATE"
     },
     "ecerecprd01.ecil.gov.in": {
@@ -546,8 +546,8 @@
       ],
       "discoveredFrom": "nta-official",
       "firstSeenAt": "2026-12-21T05:33:17.727Z",
-      "lastSeenAt": "2026-12-25T23:44:03.961Z",
-      "occurrences": 20,
+      "lastSeenAt": "2026-12-26T04:40:26.535Z",
+      "occurrences": 21,
       "status": "CANDIDATE"
     },
     "nats.education.gov.in": {
@@ -656,8 +656,8 @@
       ],
       "discoveredFrom": "sarkariresult-wp-api",
       "firstSeenAt": "2026-12-25T06:43:27.030Z",
-      "lastSeenAt": "2026-12-25T23:44:06.882Z",
-      "occurrences": 4,
+      "lastSeenAt": "2026-12-26T04:40:29.496Z",
+      "occurrences": 5,
       "status": "CANDIDATE"
     }
   }

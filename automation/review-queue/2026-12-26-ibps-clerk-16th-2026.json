@@ -1,0 +1,78 @@
+{
+  "detectedAt": "2026-12-26T04:40:26.537Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/ibps-clerk-16th-2026/",
+    "officialUrlHint": null,
+    "title": "IBPS Clerk (CSA) 16th Mains Admit Card 2026",
+    "slug": "ibps-clerk-16th-2026",
+    "publishedDate": "2026-12-25",
+    "modifiedDate": "2026-12-25",
+    "excerpt": "IBPS Clerk (CSA) 16th Mains Admit Card 2026 — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": null,
+    "wpCategories": [
+      3
+    ],
+    "extractedFacts": null,
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-26T04:40:26.537Z",
+    "examYear": "2026",
+    "lifecycleStage": "ADMIT_CARD_RELEASED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "admit-card",
+    "category": "Admit Card",
+    "breadcrumbName": "Admit Card",
+    "breadcrumbUrl": "admit-card.html",
+    "categoryString": "Admit Card,Central Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/ibps-clerk-16th-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 200,
+    "officialPortalReachable": true,
+    "authority": {
+      "key": "IBPS",
+      "name": "Institute of Banking Personnel Selection (IBPS)",
+      "state": "All India",
+      "url": "https://www.ibps.in/",
+      "keywords": [
+        "ibps",
+        "ibps po",
+        "ibps clerk",
+        "ibps rrb",
+        "ibps so",
+        "crp"
+      ]
+    },
+    "officialUrl": "https://www.ibps.in/",
+    "verifiedLinks": {
+      "officialWebsiteUrl": "https://www.ibps.in/"
+    },
+    "conflicts": [],
+    "verifiedAt": "2026-12-26T04:43:52.782Z",
+    "reasons": [
+      "Secondary discovery item lacks verified official notification/portal deep link"
+    ]
+  },
+  "classification": "UPDATE_EXISTING",
+  "existingPostUrl": "posts/results/ibps-clerk-16th-2026.html",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Secondary discovery item lacks verified official notification/portal deep link"
+  ]
+}

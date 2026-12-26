@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T23:44:14.510Z",
+  "updatedAt": "2026-12-26T04:40:23.527Z",
   "items": [
     {
       "jobId": "job_mxis9dyd_47e055e5",
@@ -662,12 +662,12 @@
         "url": "https://ssc.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 4,
+      "attempts": 5,
       "maxAttempts": 5,
-      "status": "PENDING",
+      "status": "EXHAUSTED",
       "createdAt": "2026-12-25T13:05:36.988Z",
-      "lastAttemptAt": "2026-12-25T23:43:24.385Z",
-      "nextRetryAt": "2026-12-26T00:23:24.385Z"
+      "lastAttemptAt": "2026-12-26T04:39:45.157Z",
+      "nextRetryAt": null
     },
     {
       "jobId": "job_my3co9af_acfcd2ed",
@@ -679,12 +679,12 @@
         "url": "https://bssc.bihar.gov.in/NoticeBoard.htm"
       },
       "error": "fetch failed",
-      "attempts": 3,
+      "attempts": 4,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-25T18:54:55.239Z",
-      "lastAttemptAt": "2026-12-25T23:41:57.325Z",
-      "nextRetryAt": "2026-12-26T00:01:57.325Z"
+      "lastAttemptAt": "2026-12-26T04:38:42.705Z",
+      "nextRetryAt": "2026-12-26T05:18:42.705Z"
     },
     {
       "jobId": "job_my3coqxp_8b50489e",
@@ -696,12 +696,12 @@
         "url": "https://biharboardonline.bihar.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 3,
+      "attempts": 4,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-25T18:55:18.109Z",
-      "lastAttemptAt": "2026-12-25T23:42:35.398Z",
-      "nextRetryAt": "2026-12-26T00:02:35.398Z"
+      "lastAttemptAt": "2026-12-26T04:39:03.514Z",
+      "nextRetryAt": "2026-12-26T05:19:03.514Z"
     },
     {
       "jobId": "job_my3cqnyc_ea73b9d0",
@@ -713,12 +713,12 @@
         "url": "https://www.rrbcdg.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 3,
+      "attempts": 4,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-25T18:56:47.556Z",
-      "lastAttemptAt": "2026-12-25T23:44:00.969Z",
-      "nextRetryAt": "2026-12-26T00:04:00.969Z"
+      "lastAttemptAt": "2026-12-26T04:40:23.527Z",
+      "nextRetryAt": "2026-12-26T05:20:23.527Z"
     },
     {
       "jobId": "job_my3e5ghr_b99450b1",
