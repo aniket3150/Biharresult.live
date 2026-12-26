@@ -1,0 +1,131 @@
+{
+  "version": "2026-12-26",
+  "description": "Immutable SEO Rank-Lock registry derived from live Google Search Console top performers. Adding new posts must NEVER rename URLs, strip core ranking keywords, delete, or cannibalize these protected pages.",
+  "lockedPages": [
+    {
+      "url": "index.html",
+      "requiredTitleTokens": ["bihar result", "sarkari result"],
+      "primaryQueries": ["bihar result", "bihar sarkari result", "result bihar", "sarkari result bihar", "bihar result 2026"]
+    },
+    {
+      "url": "admit-card.html",
+      "requiredTitleTokens": ["admit card"],
+      "primaryQueries": ["admit card 2026", "bihar admit card"]
+    },
+    {
+      "url": "latest-result.html",
+      "requiredTitleTokens": ["result"],
+      "primaryQueries": ["bihar result 2026", "sarkari result bihar"]
+    },
+    {
+      "url": "bihar-updates.html",
+      "requiredTitleTokens": ["bihar"],
+      "primaryQueries": ["bihar sarkari job", "bihar latest vacancy 2026"]
+    },
+    {
+      "url": "bihar-board.html",
+      "requiredTitleTokens": ["bihar board"],
+      "primaryQueries": ["sarkari result bihar board 12th", "bihar board 10th 12th 2027"]
+    },
+    {
+      "url": "posts/jobs/bihar-bseidc-ae-je-civil-recruitment-2026-264-posts.html",
+      "topicKey": "bihar-bseidc-ae-je-2026",
+      "requiredTitleTokens": ["bseidc"]
+    },
+    {
+      "url": "posts/jobs/bihar-biada-area-officer-manager-recruitment-2026-92-posts.html",
+      "topicKey": "bihar-biada-2026",
+      "requiredTitleTokens": ["biada"]
+    },
+    {
+      "url": "posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html",
+      "topicKey": "bpsc-tre-4-exam-date-2027",
+      "requiredTitleTokens": ["bpsc tre 4.0", "exam date"]
+    },
+    {
+      "url": "posts/jobs/bpsc-72nd-pre-recruitment-2026.html",
+      "topicKey": "bpsc-72nd-prelims",
+      "requiredTitleTokens": ["bpsc 72nd"]
+    },
+    {
+      "url": "posts/jobs/bssc-2nd-inter-level-combined-exam-2026.html",
+      "topicKey": "bssc-2nd-inter-level",
+      "requiredTitleTokens": ["bssc", "inter level"]
+    },
+    {
+      "url": "posts/results/bihar-stet-result-2026.html",
+      "topicKey": "bihar-stet-result-2026",
+      "requiredTitleTokens": ["bihar stet", "result"]
+    },
+    {
+      "url": "posts/admit-card/bihar-board-12th-inter-exam-2027-timetable-practical-admit-card.html",
+      "topicKey": "bseb-12th-inter-2027",
+      "requiredTitleTokens": ["bihar board 12th", "2027"]
+    },
+    {
+      "url": "posts/admit-card/bihar-board-10th-matric-exam-2027-timetable-admit-card-model-paper.html",
+      "topicKey": "bseb-10th-matric-2027",
+      "requiredTitleTokens": ["bihar board 10th", "2027"]
+    },
+    {
+      "url": "posts/results/bihar-board-10th-12th-exam-date-2027-model-paper-guide.html",
+      "topicKey": "bseb-model-paper-2027",
+      "requiredTitleTokens": ["bihar board", "2027"]
+    },
+    {
+      "url": "posts/university/patna-university-result-2026.html",
+      "topicKey": "patna-university-result-2026",
+      "requiredTitleTokens": ["patna university"]
+    },
+    {
+      "url": "posts/university/tmbu-bhagalpur-merit-list-result-2026.html",
+      "topicKey": "tmbu-bhagalpur-2026",
+      "requiredTitleTokens": ["tmbu"]
+    },
+    {
+      "url": "posts/university/ppu-semester-2-admit-card-2026-download-session-2025-29.html",
+      "topicKey": "ppu-patna-2026",
+      "requiredTitleTokens": ["ppu"]
+    },
+    {
+      "url": "posts/university/vksu-ara-admit-card-exam-form-result-2026.html",
+      "topicKey": "vksu-ara-2026",
+      "requiredTitleTokens": ["vksu"]
+    },
+    {
+      "url": "posts/jobs/bpsc-district-arts-culture-officer-recruitment-2026.html",
+      "topicKey": "bpsc-arts-culture-2026",
+      "requiredTitleTokens": ["bpsc", "arts"]
+    },
+    {
+      "url": "posts/jobs/bpsc-associate-professor-recruitment-2026-advt-23-25-bihar.html",
+      "topicKey": "bpsc-associate-professor-2026",
+      "requiredTitleTokens": ["bpsc", "associate professor"]
+    },
+    {
+      "url": "posts/jobs/rrc-er-eastern-railway-apprentice-recruitment-2026-3304-posts.html",
+      "topicKey": "rrc-er-apprentice-2026",
+      "requiredTitleTokens": ["rrc", "apprentice"]
+    },
+    {
+      "url": "posts/jobs/nlc-india-paramedical-staff-recruitment-2026.html",
+      "topicKey": "nlc-india-paramedical-2026",
+      "requiredTitleTokens": ["nlc"]
+    },
+    {
+      "url": "posts/jobs/up-police-constable-recruitment-2026-2954-posts.html",
+      "topicKey": "up-police-constable-2026",
+      "requiredTitleTokens": ["up police"]
+    },
+    {
+      "url": "posts/admission/bihar-graduation-admission-2026.html",
+      "topicKey": "bihar-graduation-admission-2026",
+      "requiredTitleTokens": ["bihar", "admission"]
+    },
+    {
+      "url": "posts/results/rrb-je-cen-04-2026-cbt-1-result-scorecard-cutoff.html",
+      "topicKey": "rrb-je-cen-04-2026",
+      "requiredTitleTokens": ["rrb je"]
+    }
+  ]
+}

@@ -150,6 +150,12 @@ LimitRequestBody 1048576
   RewriteRule ^posts/jobs/up-police-si-2027\.html$ /posts/jobs/up-police-si-recruitment-2026-online-form.html [L,R=301]
 
   # 7b. SEO Pruning 301 Redirects (Zero 404s — Duplicates & Low-Value Posts Consolidated)
+  RewriteRule ^posts/admit-card/bihar-board-10th-12th-final-admit-card-2027-exam-schedule\.html$ /posts/admit-card/bihar-board-12th-inter-exam-2027-timetable-practical-admit-card.html [L,R=301]
+  RewriteRule ^posts/jobs/corrigendum-dated-23-12-2026-in-connection-with-crp-csa-xvi\.html$ /posts/admit-card/ibps-clerk-mains-2026-exam-date-pattern-admit-card.html [L,R=301]
+  RewriteRule ^posts/jobs/updated-vacancies-as-on-23-12-2026-for-common-recruitment-process-for-crp-csa-xv\.html$ /posts/results/ibps-clerk-crp-csa-xv-3rd-reserve-list-provisional-allotment-2026.html [L,R=301]
+  RewriteRule ^posts/admit-card/online-exam-call-letter-for-direct-recruitment-of-server-administrator-assistant\.html$ /admit-card.html [L,R=301]
+  RewriteRule ^posts/jobs/dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026\.html$ /central-jobs.html [L,R=301]
+  RewriteRule ^posts/jobs/rcf-recruitment-for-the-post-of-officer-finance-e1-grade-registration-from-24-de\.html$ /posts/jobs/rcf-recruitment-of-operator-chemical-trainee-registration-from-23-dec-26.html [L,R=301]
   RewriteRule ^posts/jobs/bom-recruitment-of-generalist-officers-in-scale-ii-registration-from-16-dec-26\.html$ /posts/jobs/bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts.html [L,R=301]
   RewriteRule ^posts/jobs/ippbl-recruitment-of-junior-associate-no-scale-and-assistant-manager-scale-i-reg\.html$ /posts/jobs/ippb-junior-associate-assistant-manager-recruitment-2026-285-posts.html [L,R=301]
   RewriteRule ^posts/jobs/rbi-recruitment-for-the-post-of-officers-registration-from-04-dec-2026\.html$ /posts/jobs/rbi-officers-grade-a-recruitment-2026-online-form.html [L,R=301]

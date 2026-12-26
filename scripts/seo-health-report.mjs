@@ -42,6 +42,15 @@ const missingWebpHero = [];
 const missingSchema = [];
 const orphanPosts = [];
 const missingImgDims = [];
+const boilerplateStubs = [];
+const seoLockViolations = [];
+
+let seoLock = { lockedPages: [] };
+try {
+  const lp = path.join(ROOT, "automation", "seo-lock.json");
+  if (fs.existsSync(lp)) seoLock = JSON.parse(fs.readFileSync(lp, "utf8"));
+} catch {}
+const lockByUrl = new Map((seoLock.lockedPages || []).map((x) => [x.url, x]));
 
 for (const file of htmlFiles) {
   const rel = path.relative(ROOT, file).replace(/\\/g, "/");
@@ -72,10 +81,27 @@ for (const file of htmlFiles) {
     const text = (s.match(/<article[\s\S]*?<\/article>/i) || [""])[0].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
     const words = text.split(" ").filter(Boolean).length;
     if (words < 300) thinPosts.push(`${rel} (${words} words)`);
+    if (/Total Vacancies<\/th><td>Not Available|Refer to official notification PDF on the conducting portal/i.test(s)) {
+      boilerplateStubs.push(rel);
+    }
     if (s.includes('class="discover-hero"') && !s.includes('type="image/webp"')) missingWebpHero.push(rel);
     if (!/"@type"\s*:\s*"(?:Article|NewsArticle)"/.test(s) || !/"@type"\s*:\s*"BreadcrumbList"/.test(s)) {
       missingSchema.push(rel);
     }
+  }
+  if (lockByUrl.has(rel)) {
+    const lock = lockByUrl.get(rel);
+    const titleLow = (tm ? tm[1] : "").toLowerCase();
+    for (const tok of lock.requiredTitleTokens || []) {
+      if (!titleLow.includes(String(tok).toLowerCase())) {
+        seoLockViolations.push(`${rel} missing locked title keyword "${tok}"`);
+      }
+    }
+  }
+}
+for (const lp of seoLock.lockedPages || []) {
+  if (!fs.existsSync(path.join(ROOT, lp.url))) {
+    seoLockViolations.push(`Locked top-ranking page missing: ${lp.url}`);
   }
 }
 
@@ -96,6 +122,8 @@ const report = [
   `| Duplicate Titles / Meta Descriptions | ${dupTitles.length} / ${dupDescs.length} | ${dupTitles.length === 0 && dupDescs.length === 0 ? "PASS" : "WARN"} |`,
   `| Overlong Meta Descriptions (>160 chars) | ${overlongDescs.length} | ${overlongDescs.length === 0 ? "PASS" : "WARN"} |`,
   `| Thin Posts (<300 words) | ${thinPosts.length} | ${thinPosts.length === 0 ? "PASS" : "WARN"} |`,
+  `| Boilerplate Auto-Stubs ("Not Available") | ${boilerplateStubs.length} | ${boilerplateStubs.length === 0 ? "PASS" : "WARN"} |`,
+  `| SEO Rank-Lock Integrity (${(seoLock.lockedPages || []).length} top pages) | ${seoLockViolations.length} violations | ${seoLockViolations.length === 0 ? "PASS" : "FAIL"} |`,
   `| Orphan Post Files (Not in \`posts-data.js\`) | ${orphanPosts.length} | ${orphanPosts.length === 0 ? "PASS" : "FAIL"} |`,
   `| Missing Image \`width\`/\`height\` (CLS Guard) | ${new Set(missingImgDims).size} | ${missingImgDims.length === 0 ? "PASS" : "WARN"} |`,
   `| Posts Missing WebP \`<picture>\` Hero | ${missingWebpHero.length} | ${missingWebpHero.length === 0 ? "PASS" : "WARN"} |`,
@@ -107,6 +135,8 @@ const report = [
 if (qa.errors.length) report.push(`## Critical QA Errors\n${qa.errors.map((e) => `- ${e}`).join("\n")}\n`);
 if (overlongDescs.length) report.push(`## Overlong Descriptions\n${overlongDescs.map((e) => `- ${e}`).join("\n")}\n`);
 if (thinPosts.length) report.push(`## Thin Posts (<300 words)\n${thinPosts.map((e) => `- ${e}`).join("\n")}\n`);
+if (boilerplateStubs.length) report.push(`## Boilerplate Stubs\n${boilerplateStubs.map((e) => `- ${e}`).join("\n")}\n`);
+if (seoLockViolations.length) report.push(`## SEO Rank-Lock Violations\n${seoLockViolations.map((e) => `- ${e}`).join("\n")}\n`);
 if (orphanPosts.length) report.push(`## Orphan Posts\n${orphanPosts.map((e) => `- ${e}`).join("\n")}\n`);
 
 const outDir = path.join(ROOT, "automation", "reports");
@@ -114,6 +144,6 @@ fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(path.join(outDir, "seo-health-latest.md"), report.join("\n"), "utf8");
 console.log(report.join("\n"));
 
-if (strict && (!qa.ok || orphanPosts.length > 0 || missingSchema.length > 0 || dupTitles.length > 0)) {
+if (strict && (!qa.ok || orphanPosts.length > 0 || missingSchema.length > 0 || dupTitles.length > 0 || seoLockViolations.length > 0)) {
   process.exit(1);
 }

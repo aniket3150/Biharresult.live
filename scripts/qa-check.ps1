@@ -1,9 +1,15 @@
 param(
     [string]$Root = "d:\portfolio\BiharResult.Live",
-    [string]$ExpectedVersion = "20261130a"
+    [string]$ExpectedVersion = ""
 )
 
 $ErrorActionPreference = "Stop"
+if (-not $ExpectedVersion) {
+    $idxRaw = Get-Content (Join-Path $Root "index.html") -Raw -Encoding UTF8
+    if ($idxRaw -match 'css/style\.css\?v=([0-9a-zA-Z_-]+)') {
+        $ExpectedVersion = $Matches[1]
+    }
+}
 $htmlFiles = Get-ChildItem $Root -Recurse -Filter "*.html" | Where-Object { $_.Name -notlike "google*" -and $_.FullName -notmatch '\\(automation|reels-engine|generated-reels|node_modules)\\' }
 
 $brokenLinks = @()

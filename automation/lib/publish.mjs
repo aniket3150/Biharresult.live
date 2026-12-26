@@ -729,8 +729,18 @@ export function updateExistingPost(existingPost, article, candidate, verificatio
 
   // 3. If upgrading a COMING SOON post to Official Notification Released:
   //    refresh title/H1/meta/intro/sections with full official details while keeping exact canonical URL!
+  //    Rank-Shield Guard: if this page is in automation/seo-lock.json, NEVER overwrite its locked title/H1!
+  let isSeoLocked = false;
+  try {
+    const lockPath = path.join(repoRoot, "automation", "seo-lock.json");
+    if (fs.existsSync(lockPath)) {
+      const lock = JSON.parse(fs.readFileSync(lockPath, "utf8"));
+      isSeoLocked = (lock.lockedPages || []).some((lp) => lp.url === relUrl);
+    }
+  } catch {}
+
   let updatedTitle = existingPost.title;
-  if (isUpgradingFromComingSoon) {
+  if (isUpgradingFromComingSoon && !isSeoLocked) {
     updatedTitle = article.title.replace(/\s*[—-]\s*Coming Soon$/i, "").trim();
     html = html.replace(/<div class="notice-box" data-coming-soon-banner="true">[\s\S]*?<\/div>\s*/i, "");
     html = html.replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(updatedTitle)} | BiharResult.Live</title>`);
