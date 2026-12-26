@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T06:27:26.124Z",
+  "updatedAt": "2026-12-26T12:28:04.506Z",
   "items": [
     {
       "jobId": "job_mxis9dyd_47e055e5",
@@ -738,6 +738,23 @@
       "nextRetryAt": "2026-12-25T19:41:17.343Z",
       "resolvedAt": "2026-12-25T23:44:14.510Z",
       "note": "Recovered on 2026-12-25T23:44:14.509Z"
+    },
+    {
+      "jobId": "job_my4eamfu_e0ae6822",
+      "key": "source:bpssc-notices",
+      "type": "SOURCE_FETCH",
+      "payload": {
+        "key": "source:bpssc-notices",
+        "sourceId": "bpssc-notices",
+        "url": "https://bpssc.bihar.gov.in/"
+      },
+      "error": "fetch failed",
+      "attempts": 1,
+      "maxAttempts": 5,
+      "status": "PENDING",
+      "createdAt": "2026-12-26T12:28:04.506Z",
+      "lastAttemptAt": "2026-12-26T12:28:04.506Z",
+      "nextRetryAt": "2026-12-26T12:33:04.506Z"
     }
   ]
 }

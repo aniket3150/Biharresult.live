@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T13:06:36.261Z",
+  "updatedAt": "2026-12-26T12:30:16.264Z",
   "items": {
     "exam_mxiscpmm_8e3771fc": {
       "authorityKey": "NTA",
@@ -1324,6 +1324,42 @@
       ],
       "lastCheckedAt": "2026-12-24T19:09:23.882Z",
       "lastUpdatedAt": "2026-12-24T19:09:23.882Z"
+    },
+    "exam_my4edg3s_1ebc7710": {
+      "authorityKey": "MPESB",
+      "department": "Madhya Pradesh Employees Selection Board / MPPSC",
+      "examName": "MPPSC Pre 2027 Online Form – Start",
+      "normalizedKey": "mpesb::mppsc::pre::2027",
+      "year": "2027",
+      "advtNo": null,
+      "category": "Latest Jobs,MPESB,State Exams",
+      "state": "Madhya Pradesh",
+      "lifecycleStage": "APPLICATION_STARTED",
+      "status": "Applications Open",
+      "isComingSoon": false,
+      "postUrl": "posts/jobs/mppsc-pre-2027.html",
+      "postId": 307,
+      "slug": "mppsc-pre-2027",
+      "officialUrls": [
+        "http://mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx"
+      ],
+      "firstDetectedAt": "2026-12-26T12:28:14.082Z",
+      "officialReleaseAt": "2026-12-26",
+      "lastSourceUrl": "https://sarkariresult.com.cm/mppsc-pre-2027/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_my4edg3s_1ebc7710",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "APPLICATION_STARTED",
+          "statusLabel": "Applications Open",
+          "timestamp": "2026-12-26T12:30:16.264Z",
+          "sourceUrl": "https://sarkariresult.com.cm/mppsc-pre-2027/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-26T12:30:16.264Z",
+      "lastUpdatedAt": "2026-12-26T12:30:16.264Z"
     }
   }
 }

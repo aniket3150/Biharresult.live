@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T06:33:35.076Z",
+  "updatedAt": "2026-12-26T12:32:07.730Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -5955,6 +5955,117 @@
       "conflicts": [],
       "reasons": [
         "Secondary discovery item lacks verified official notification/portal deep link"
+      ]
+    },
+    {
+      "verificationId": "ver_my4ecf3m_f667a984",
+      "verifiedAt": "2026-12-26T12:29:28.307Z",
+      "candidateTitle": "UPSRTC Bus Conductor Online Form 2027 (4087 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my4ecg3x_f42afc8a",
+      "verifiedAt": "2026-12-26T12:29:29.613Z",
+      "candidateTitle": "United Insurance UIIC Assistant Online Form 2026 – Start",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/uiic-assistant-2027/",
+      "officialUrl": "https://ibpsreg.ibps.in/uiiclajul26/",
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ]
+    },
+    {
+      "verificationId": "ver_my4edg3k_9fc8df64",
+      "verifiedAt": "2026-12-26T12:30:16.256Z",
+      "candidateTitle": "MPPSC Pre 2027 Online Form – Start",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/mppsc-pre-2027/",
+      "officialUrl": "http://mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
+      "authorityKey": "MPESB",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_my4editp_b2709d4a",
+      "verifiedAt": "2026-12-26T12:30:19.789Z",
+      "candidateTitle": "UIICL Administrative Officers AO Mains Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/uiicl-ao-2026/",
+      "officialUrl": "https://ibpsreg.ibps.in/uiicljul26/",
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Result claim from secondary source lacks verified official result URL or official PDF",
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ]
+    },
+    {
+      "verificationId": "ver_my4eewij_161293f2",
+      "verifiedAt": "2026-12-26T12:31:24.188Z",
+      "candidateTitle": "RRB NTPC 10+2 UG Exam City Details 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-inter-level-07-2026/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my4eexdp_e74cdce0",
+      "verifiedAt": "2026-12-26T12:31:25.309Z",
+      "candidateTitle": "IBPS Clerk (CSA) 16th Mains Admit Card 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/ibps-clerk-16th-2026/",
+      "officialUrl": "https://www.ibps.in/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ]
+    },
+    {
+      "verificationId": "ver_my4efu42_4a4b3526",
+      "verifiedAt": "2026-12-26T12:32:07.730Z",
+      "candidateTitle": "Indian Coast Guard AC 01/2028 Batch Online Form",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/indian-coast-guard-01-2028-batch/",
+      "officialUrl": null,
+      "authorityKey": "ARMY",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
       ]
     }
   ]

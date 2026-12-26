@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-26T06:33:35.162Z",
+  "lastRunAt": "2026-12-26T12:32:07.790Z",
   "processedUrls": [
     "https://bpsc.bihar.gov.in/wp-content/uploads/bpsc_content/notices/kaagaz_20260502_160639877178_bpsc-20260502-zjmn51.pdf",
     "https://cuet.nta.nic.in",
@@ -93,7 +93,8 @@
     "https://sarkariresult.com.cm/rrc-wr-apprentice-2027",
     "https://sarkariresult.com.cm/supreme-court-assistant-2026",
     "https://ibpsreg.ibps.in/rcffodec26",
-    "https://sarkariresult.com.cm/kvs-class-1-2027"
+    "https://sarkariresult.com.cm/kvs-class-1-2027",
+    "https://sarkariresult.com.cm/mppsc-pre-2027"
   ],
   "processedSlugs": [
     "important-notice-regarding-introduction-of-5th-answer-option-e-in-mcq-based-exam",
@@ -183,7 +184,8 @@
     "rrc-wr-apprentice-2027",
     "supreme-court-assistant-2026",
     "rcf-recruitment-for-the-post-of-officer-finance-e1-grade-registration-from-24-de",
-    "kvs-class-1-2027"
+    "kvs-class-1-2027",
+    "mppsc-pre-2027"
   ],
   "processedAdvtNos": [
     "05/2026",
@@ -203,8 +205,8 @@
       "lastError": null
     },
     "bpsc-notices": {
-      "lastChecked": "2026-12-26T06:23:42.483Z",
-      "lastSuccess": "2026-12-26T06:23:42.483Z",
+      "lastChecked": "2026-12-26T12:27:53.494Z",
+      "lastSuccess": "2026-12-26T12:27:53.494Z",
       "errorCount": 0,
       "lastError": null
     },
@@ -221,8 +223,8 @@
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "nta-official": {
-      "lastChecked": "2026-12-26T06:25:13.287Z",
-      "lastSuccess": "2026-12-26T06:25:13.287Z",
+      "lastChecked": "2026-12-26T12:28:11.784Z",
+      "lastSuccess": "2026-12-26T12:28:11.784Z",
       "errorCount": 0,
       "lastError": null
     },
@@ -233,20 +235,20 @@
       "lastError": "fetch failed"
     },
     "bpssc-notices": {
-      "lastChecked": "2026-12-25T23:42:36.900Z",
+      "lastChecked": "2026-12-26T12:27:58.218Z",
       "lastSuccess": "2026-12-13T23:00:01.964Z",
-      "errorCount": 20,
+      "errorCount": 21,
       "lastError": "fetch failed"
     },
     "csbc-notices": {
-      "lastChecked": "2026-12-26T06:24:30.716Z",
-      "lastSuccess": "2026-12-26T06:24:30.716Z",
+      "lastChecked": "2026-12-26T12:28:06.007Z",
+      "lastSuccess": "2026-12-26T12:28:06.007Z",
       "errorCount": 0,
       "lastError": null
     },
     "bceceb-notices": {
-      "lastChecked": "2026-12-26T06:24:32.888Z",
-      "lastSuccess": "2026-12-26T06:24:32.888Z",
+      "lastChecked": "2026-12-26T12:28:07.364Z",
+      "lastSuccess": "2026-12-26T12:28:07.364Z",
       "errorCount": 0,
       "lastError": null
     },
@@ -257,14 +259,14 @@
       "lastError": "HTTP 403 access restriction or rate limit"
     },
     "sarkariresult-wp-api": {
-      "lastChecked": "2026-12-26T06:27:28.428Z",
-      "lastSuccess": "2026-12-26T06:27:28.428Z",
+      "lastChecked": "2026-12-26T12:28:14.082Z",
+      "lastSuccess": "2026-12-26T12:28:14.082Z",
       "errorCount": 2,
       "lastError": null
     },
     "btsc-notices": {
-      "lastChecked": "2026-12-26T06:23:51.314Z",
-      "lastSuccess": "2026-12-26T06:23:51.314Z",
+      "lastChecked": "2026-12-26T12:27:55.028Z",
+      "lastSuccess": "2026-12-26T12:27:55.028Z",
       "errorCount": 0,
       "lastError": null
     },
