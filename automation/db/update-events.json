@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T22:41:46.281Z",
+  "updatedAt": "2026-12-27T23:32:55.287Z",
   "items": [
     {
       "eventId": "evt_mxiscexb_26d390af",
@@ -16193,6 +16193,167 @@
             "sourceId": "biharhelp-wp-api",
             "sourceName": "BiharHelp.in WordPress Public API",
             "sourceUrl": "https://biharhelp.in/bihar-jila-court-paricharak-vacancy-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my6hg23b_ee3765be",
+      "firstDetectedAt": "2026-12-27T23:31:38.051Z",
+      "lastCheckedAt": "2026-12-27T23:31:49.271Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Indian Coast Guard AC 01/2028 Batch Online Form – Last Date Today",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/indian-coast-guard-01-2028-batch/",
+      "officialUrl": null,
+      "previousStatus": "⚠️ LAST DATE TODAY (27 Dec • 170 Posts)",
+      "newStatus": null,
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official URL domain not on allowlist: https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/4101395562.pdf"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/indian-coast-guard-01-2028-batch/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my6hhf6h_3e3ce7c6",
+      "firstDetectedAt": "2026-12-27T23:31:38.051Z",
+      "lastCheckedAt": "2026-12-27T23:32:52.889Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UPSRTC Bus Conductor Online Form 2027 (4087 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
+      "officialUrl": null,
+      "previousStatus": "Apply LIVE (25 Dec–8 Jan • 4,087 Posts)",
+      "newStatus": null,
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my6hhg67_f089360e",
+      "firstDetectedAt": "2026-12-27T23:31:38.051Z",
+      "lastCheckedAt": "2026-12-27T23:32:54.175Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "United Insurance UIIC Assistant Online Form 2026 – Start",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/uiic-assistant-2027/",
+      "officialUrl": "https://ibpsreg.ibps.in/uiiclajul26/",
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/uiic-assistant-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my6hhg6l_ff334771",
+      "firstDetectedAt": "2026-12-27T23:31:38.051Z",
+      "lastCheckedAt": "2026-12-27T23:32:54.189Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UIICL Administrative Officers AO Mains Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/uiicl-ao-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/uiicl-ao-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my6hhh13_e2d00273",
+      "firstDetectedAt": "2026-12-27T23:31:38.051Z",
+      "lastCheckedAt": "2026-12-27T23:32:55.287Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "IBPS Clerk (CSA) 16th Mains Admit Card 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/ibps-clerk-16th-2026/",
+      "officialUrl": "https://www.ibps.in/",
+      "previousStatus": "Mains Exam LIVE Today (27 Dec)",
+      "newStatus": null,
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "ADMIT_CARD_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/ibps-clerk-16th-2026/",
             "sourcePriority": 4
           }
         ],
