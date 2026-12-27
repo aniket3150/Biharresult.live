@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T23:29:13.452Z",
+  "updatedAt": "2026-12-27T04:26:25.813Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -6902,6 +6902,103 @@
       "conflicts": [],
       "reasons": [
         "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my5chjwk_0f9cd784",
+      "verifiedAt": "2026-12-27T04:25:14.756Z",
+      "candidateTitle": "Indian Coast Guard AC 01/2028 Batch Online Form – Last Date Today",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/indian-coast-guard-01-2028-batch/",
+      "officialUrl": null,
+      "authorityKey": "ARMY",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official URL domain not on allowlist: https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/4101395562.pdf"
+      ]
+    },
+    {
+      "verificationId": "ver_my5ciwzw_be5ea952",
+      "verifiedAt": "2026-12-27T04:26:18.380Z",
+      "candidateTitle": "UPSRTC Bus Conductor Online Form 2027 (4087 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my5cixvm_0f5eb5ec",
+      "verifiedAt": "2026-12-27T04:26:19.522Z",
+      "candidateTitle": "United Insurance UIIC Assistant Online Form 2026 – Start",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/uiic-assistant-2027/",
+      "officialUrl": "https://ibpsreg.ibps.in/uiiclajul26/",
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ]
+    },
+    {
+      "verificationId": "ver_my5cj0vq_4db9a948",
+      "verifiedAt": "2026-12-27T04:26:23.414Z",
+      "candidateTitle": "UIICL Administrative Officers AO Mains Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/uiicl-ao-2026/",
+      "officialUrl": "https://ibpsreg.ibps.in/uiicljul26/",
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Result claim from secondary source lacks verified official result URL or official PDF",
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ]
+    },
+    {
+      "verificationId": "ver_my5cj1qo_79aff5cb",
+      "verifiedAt": "2026-12-27T04:26:24.528Z",
+      "candidateTitle": "IBPS Clerk (CSA) 16th Mains Admit Card 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/ibps-clerk-16th-2026/",
+      "officialUrl": "https://www.ibps.in/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ]
+    },
+    {
+      "verificationId": "ver_my5cj2qd_1032db19",
+      "verifiedAt": "2026-12-27T04:26:25.813Z",
+      "candidateTitle": "UP Police SI Confidential ASI Clerk, Accounts Online Form 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/up-police-si-confidential-asi-clerk-asi-accounts-dec-2026/",
+      "officialUrl": "https://uppbpb.gov.in/",
+      "authorityKey": "UPPBPB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
       ]
     }
   ]
