@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-27T18:44:17.373Z",
+  "detectedAt": "2026-12-27T22:34:34.278Z",
   "candidate": {
     "sourceUrl": "https://bceceboard.bihar.gov.in/web_RankCard/PGAAC2026_MERIT_R5/PGAAC_MERIT.php",
     "officialUrlHint": "https://bceceboard.bihar.gov.in/web_RankCard/PGAAC2026_MERIT_R5/PGAAC_MERIT.php",
@@ -17,7 +17,7 @@
     "reliability": "primary-official",
     "sourcePriority": 1,
     "authorityHint": "BCECEB",
-    "detectedAt": "2026-12-27T18:44:17.373Z",
+    "detectedAt": "2026-12-27T22:34:34.278Z",
     "examYear": "2026",
     "lifecycleStage": "NOTIFICATION_RELEASED",
     "isComingSoon": false,
@@ -65,7 +65,7 @@
       "officialWebsiteUrl": "https://bceceboard.bihar.gov.in/"
     },
     "conflicts": [],
-    "verifiedAt": "2026-12-27T18:45:50.233Z",
+    "verifiedAt": "2026-12-27T22:38:26.294Z",
     "reasons": []
   },
   "article": {

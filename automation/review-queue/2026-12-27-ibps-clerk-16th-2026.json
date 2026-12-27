@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-27T18:45:38.047Z",
+  "detectedAt": "2026-12-27T22:38:11.060Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/ibps-clerk-16th-2026/",
     "officialUrlHint": null,
@@ -18,7 +18,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-27T18:45:38.047Z",
+    "detectedAt": "2026-12-27T22:38:11.060Z",
     "examYear": "2026",
     "lifecycleStage": "ADMIT_CARD_RELEASED",
     "isComingSoon": false,
@@ -64,7 +64,7 @@
       "officialWebsiteUrl": "https://www.ibps.in/"
     },
     "conflicts": [],
-    "verifiedAt": "2026-12-27T18:46:56.727Z",
+    "verifiedAt": "2026-12-27T22:39:35.045Z",
     "reasons": [
       "Secondary discovery item lacks verified official notification/portal deep link"
     ]

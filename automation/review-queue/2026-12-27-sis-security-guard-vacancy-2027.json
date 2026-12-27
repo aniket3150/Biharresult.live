@@ -1,0 +1,62 @@
+{
+  "detectedAt": "2026-12-27T22:38:21.117Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/sis-security-guard-vacancy-2027/",
+    "officialUrlHint": null,
+    "title": "SIS Security Guard Vacancy 2027 (Block-wise Camp) – Notification Out, 256 Posts, Eligibility, Height, Salary & Camp Dates",
+    "slug": "sis-security-guard-vacancy-2027",
+    "publishedDate": "2026-12-27",
+    "modifiedDate": "2026-12-27",
+    "excerpt": "SIS Security Guard Vacancy 2027: बिहार सरकार के युवा, रोजगार एवं कौशल विकास विभाग के अंतर्गत जिला नियोजनालय, बेगूसराय द्वारा SIS India Limited Training Centre, Chakai, Jamui के माध्यम से सुरक्षा कर्मी भर्ती हेतु प्रखंडवार पंजीयन शिविर आयोजित करने की आधिकारिक सूचना जारी कर दी गई है। इस अधिसूचना के तहत सुरक्षा जवान, सुरक्षा सुपरवाईज़र, [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-27T22:38:21.117Z",
+    "examYear": "2027",
+    "lifecycleStage": "NOTIFICATION_RELEASED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/sis-security-guard-vacancy-2027/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": null,
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-27T22:39:35.093Z",
+    "reasons": [
+      "No official Indian examination authority matched"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "No official Indian examination authority matched"
+  ]
+}

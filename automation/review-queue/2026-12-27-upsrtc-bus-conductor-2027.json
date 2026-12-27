@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-27T18:45:38.047Z",
+  "detectedAt": "2026-12-27T22:38:11.060Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
     "officialUrlHint": "https://upsrtc.up.gov.in/site/writereaddata/UploadNews/corrigendum/pdf/C_202612241646559255.pdf",
@@ -120,7 +120,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-27T18:45:38.047Z",
+    "detectedAt": "2026-12-27T22:38:11.060Z",
     "examYear": "2027",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -151,7 +151,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-27T18:46:53.875Z",
+    "verifiedAt": "2026-12-27T22:39:32.453Z",
     "reasons": [
       "Official portal unreachable (This operation was aborted)"
     ]

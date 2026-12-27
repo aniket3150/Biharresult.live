@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-27T18:45:38.047Z",
+  "detectedAt": "2026-12-27T22:38:11.060Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/indian-coast-guard-01-2028-batch/",
     "officialUrlHint": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/4101395562.pdf",
@@ -129,7 +129,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-27T18:45:38.047Z",
+    "detectedAt": "2026-12-27T22:38:11.060Z",
     "examYear": "2028",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -176,7 +176,7 @@
     "officialUrl": null,
     "verifiedLinks": {},
     "conflicts": [],
-    "verifiedAt": "2026-12-27T18:45:50.255Z",
+    "verifiedAt": "2026-12-27T22:38:28.826Z",
     "reasons": [
       "Official URL domain not on allowlist: https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/4101395562.pdf"
     ]
