@@ -15,12 +15,12 @@
     "Bihar",
     "State Exams"
   ],
-  "status": "⚠️ Last Date 31 Dec (5 Days Left • 264 Posts)",
+  "status": "⚠️ Last Date 31 Dec (4 Days Left • 264 Posts)",
   "lifecycleStatus": "CLOSING_SOON",
-  "badge": "⚠️ Bihar • Last Date 31 Dec",
+  "badge": "⚠️ Bihar • 4 Days Left",
   "priority": true,
   "publishedDate": "2026-12-21",
-  "updatedDate": "2026-12-26",
+  "updatedDate": "2026-12-27",
   "applicationDeadline": "2026-12-31",
   "organization": "Bihar State Educational Infrastructure Development Corporation Ltd. (BSEIDC)",
   "shortName": "BSEIDC Bihar",
@@ -619,5 +619,5 @@
       ]
     }
   ],
-  "contentHash": "089a2cb9f60443d2"
+  "contentHash": "a019504f11d87aed"
 }

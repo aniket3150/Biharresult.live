@@ -1,40 +1,165 @@
 {
   "schemaVersion": 2,
   "siteUrl": "https://biharresult.live",
-  "postCount": 180,
+  "postCount": 184,
   "posts": [
     {
-      "id": "307",
-      "slug": "mppsc-pre-2027",
-      "title": "MPPSC Pre 2027 Online Form – Start",
-      "summary": "MPPSC Pre 2027 Online Form – Start — Verified MPESB (Madhya Pradesh) Application Started update with dates, eligibility and official links.",
+      "id": "311",
+      "slug": "sebi-grade-a-assistant-manager-2026-184-posts",
+      "title": "SEBI Grade A Assistant Manager (184 Posts) — Apply 29 Jan 2027",
+      "summary": "SEBI Grade A Assistant Manager 2026–27 Advance Notice (184 Posts: General, Legal, IT, Research, Engg): Apply starts 29 Jan 2027 at sebi.gov.in.",
       "primaryCategory": "latest-jobs",
       "categories": [
         "latest-jobs"
       ],
-      "status": "Applications Open",
+      "status": "Advance Notice OUT • 184 Posts (Starts 29 Jan)",
       "lifecycleStatus": "ACTIVE",
-      "badge": "Apply Online",
+      "badge": "Upcoming • 184 Posts",
       "priority": true,
       "publishedDate": "2026-12-26",
-      "updatedDate": "2026-12-26",
-      "applicationDeadline": "2027-01-08",
-      "organization": "Madhya Pradesh Employees Selection Board / MPPSC",
-      "shortName": "MPESB",
-      "state": "Madhya Pradesh",
+      "updatedDate": "2026-12-27",
+      "applicationDeadline": "2027-01-29",
+      "organization": "Securities and Exchange Board of India (SEBI)",
+      "shortName": "SEBI",
+      "state": "All India",
       "sector": "Board Exams",
+      "qualification": "Graduate",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/sebi-grade-a-assistant-manager-2026-184-posts.html",
+      "relativeUrl": "posts/jobs/sebi-grade-a-assistant-manager-2026-184-posts.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
+      "keywords": [
+        "SEBI Grade A Recruitment 2026 2027",
+        "SEBI Assistant Manager 184 Posts",
+        "SEBI Grade A 29 Jan 2027",
+        "sebi.gov.in careers"
+      ],
+      "contentHash": "adb89491498a9ebf"
+    },
+    {
+      "id": "310",
+      "slug": "oicl-ao-scale-1-recruitment-2026-596-posts",
+      "title": "OICL AO Scale-I (596 Posts) — Apply 29 Dec–12 Jan 2027",
+      "summary": "Oriental Insurance (OICL) AO Scale-I Recruitment 2026 (596 Generalist & Specialist Posts): Online form opens 29 Dec–12 Jan 2027; Prelims 25 Jan 2027.",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Starts 29 Dec (2 Days) • 596 Posts • Prelims 25 Jan",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "Opens 29 Dec • 596 Posts",
+      "priority": true,
+      "publishedDate": "2026-12-26",
+      "updatedDate": "2026-12-27",
+      "applicationDeadline": "2027-01-12",
+      "organization": "The Oriental Insurance Company Limited (OICL)",
+      "shortName": "OICL Insurance",
+      "state": "All India",
+      "sector": "Central Govt",
       "qualification": "Check Official Notice",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/oicl-ao-scale-1-recruitment-2026-596-posts.html",
+      "relativeUrl": "posts/jobs/oicl-ao-scale-1-recruitment-2026-596-posts.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
+      "keywords": [
+        "OICL AO Recruitment 2026",
+        "Oriental Insurance 596 AO Scale I",
+        "OICL AO Exam Date 25 Jan 2027",
+        "orientalinsurance.org.in"
+      ],
+      "contentHash": "c0820e6fdd2f9e22"
+    },
+    {
+      "id": "309",
+      "slug": "uiic-assistant-recruitment-2026-400-posts-online-form",
+      "title": "UIIC Assistant Recruitment 2026 (400 Posts) — Apply Till 14 Jan",
+      "summary": "United India Insurance (UIIC) Assistant Recruitment 2026 (400 Posts): Apply online 26 Dec 2026 to 14 Jan 2027 at uiic.co.in. Prelims tentatively 20 Feb 2027.",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Apply LIVE (26 Dec–14 Jan • 400 Posts)",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "🔴 Apply LIVE • 400 Posts",
+      "priority": true,
+      "publishedDate": "2026-12-26",
+      "updatedDate": "2026-12-27",
+      "applicationDeadline": "2027-01-14",
+      "organization": "United India Insurance Company Limited (UIIC)",
+      "shortName": "UIIC Insurance",
+      "state": "All India",
+      "sector": "Central Govt",
+      "qualification": "Graduate",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/uiic-assistant-recruitment-2026-400-posts-online-form.html",
+      "relativeUrl": "posts/jobs/uiic-assistant-recruitment-2026-400-posts-online-form.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
+      "keywords": [
+        "UIIC Assistant Recruitment 2026",
+        "United India Insurance 400 Posts",
+        "UIIC Assistant Exam Date 20 Feb 2027",
+        "uiic.co.in"
+      ],
+      "contentHash": "caf1d73280ac7ea8"
+    },
+    {
+      "id": "308",
+      "slug": "upsrtc-bus-conductor-recruitment-2027-4087-posts",
+      "title": "UPSRTC Bus Conductor (4,087 Posts) — Apply 25 Dec–8 Jan",
+      "summary": "UPSRTC Bus Conductor Recruitment 2027 (4,087 Contractual Posts, 12th Pass + CCC, Age 18–40): Apply online 25 Dec–8 Jan (5 PM) via sewayojan.up.gov.in.",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Apply LIVE (25 Dec–8 Jan • 4,087 Posts)",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "🔴 4,087 Posts • 12th+CCC",
+      "priority": true,
+      "publishedDate": "2026-12-26",
+      "updatedDate": "2026-12-27",
+      "organization": "Uttar Pradesh State Road Transport Corporation (UPSRTC)",
+      "shortName": "UPSRTC",
+      "state": "Uttar Pradesh",
+      "sector": "State Govt",
+      "qualification": "12th Pass",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/upsrtc-bus-conductor-recruitment-2027-4087-posts.html",
+      "relativeUrl": "posts/jobs/upsrtc-bus-conductor-recruitment-2027-4087-posts.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
+      "keywords": [
+        "UPSRTC Bus Conductor Recruitment 2027",
+        "UP Bus Conductor 4087 Posts",
+        "UPSRTC Sewayojan Online Form",
+        "sewayojan.up.gov.in"
+      ],
+      "contentHash": "b27b87da9fddce5c"
+    },
+    {
+      "id": "307",
+      "slug": "mppsc-pre-2027",
+      "title": "MPPSC Pre 2027 (397 Posts: SSE & SFSE) — Apply 26 Dec–8 Jan",
+      "summary": "MPPSC State Service (361) & Forest Service (36) Prelims 2027 (397 Posts): Apply online 26 Dec–8 Jan at mppsc.mp.gov.in. Prelims Exam on 7 Feb 2027.",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Apply LIVE (26 Dec–8 Jan • 397 Posts)",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "🔴 Apply LIVE • 397 Posts",
+      "priority": true,
+      "publishedDate": "2026-12-26",
+      "updatedDate": "2026-12-27",
+      "organization": "Madhya Pradesh Public Service Commission (MPPSC)",
+      "shortName": "MPPSC",
+      "state": "Madhya Pradesh",
+      "sector": "Central Govt",
+      "qualification": "Graduate",
       "canonicalUrl": "https://biharresult.live/posts/jobs/mppsc-pre-2027.html",
       "relativeUrl": "posts/jobs/mppsc-pre-2027.html",
       "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
       "keywords": [
-        "MPPSC Pre 2027 Online Form – Start",
-        "MPESB 2027",
-        "Latest Jobs",
-        "Madhya Pradesh Govt Exams",
-        "Application Started"
+        "MPPSC Pre 2027 Online Form",
+        "MPPSC SSE SFSE 397 Posts",
+        "MPPSC Prelims 7 Feb 2027",
+        "mppsc.mp.gov.in"
       ],
-      "contentHash": "03f8931bb71ce938"
+      "contentHash": "9d0615582162b909"
     },
     {
       "id": "304",
@@ -165,6 +290,38 @@
       "contentHash": "7296667c95c83e9b"
     },
     {
+      "id": "295",
+      "slug": "upsc-epfo-apfc-provisional-answer-key-2026-objection",
+      "title": "UPSC EPFO APFC Answer Key — Objection Closes Today 27 Dec",
+      "summary": "UPSC EPFO APFC (Advt. 52/2026, 80 Posts) Provisional Answer Key PDF (Set A, B, C, D) OUT on 23 Dec at upsc.gov.in. Raise QPRep objections till 27 Dec.",
+      "primaryCategory": "answer-keys",
+      "categories": [
+        "answer-keys"
+      ],
+      "status": "⚠️ QPRep Objection Closes Today (27 Dec, 6 PM)",
+      "lifecycleStatus": "ANSWER_KEY_RELEASED",
+      "badge": "⚠️ Closes Today 6 PM",
+      "priority": true,
+      "publishedDate": "2026-12-23",
+      "updatedDate": "2026-12-27",
+      "applicationDeadline": "2026-12-27",
+      "organization": "Union Public Service Commission (UPSC)",
+      "shortName": "UPSC EPFO",
+      "state": "All India",
+      "sector": "UPSC",
+      "qualification": "Check Official Notice",
+      "canonicalUrl": "https://biharresult.live/posts/answer-key/upsc-epfo-apfc-provisional-answer-key-2026-objection.html",
+      "relativeUrl": "posts/answer-key/upsc-epfo-apfc-provisional-answer-key-2026-objection.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-answer-key-1200x675.png",
+      "keywords": [
+        "UPSC EPFO APFC Answer Key 2026",
+        "UPSC APFC Provisional Answer Key PDF",
+        "UPSC Advt 52/2026 QPRep Objection",
+        "upsc.gov.in"
+      ],
+      "contentHash": "d8f3deaf02cee8db"
+    },
+    {
       "id": "306",
       "slug": "cat-2026-result-scorecard-declared-iim-indore",
       "title": "CAT 2026 Result & Scorecard OUT (IIM Indore) — Download PDF",
@@ -289,38 +446,6 @@
         "joinindiannavy.gov.in"
       ],
       "contentHash": "0df02655d9fb9d38"
-    },
-    {
-      "id": "295",
-      "slug": "upsc-epfo-apfc-provisional-answer-key-2026-objection",
-      "title": "UPSC EPFO APFC Answer Key OUT — Objection Tomorrow 27 Dec",
-      "summary": "UPSC EPFO APFC (Advt. 52/2026, 80 Posts) Provisional Answer Key PDF (Set A, B, C, D) OUT on 23 Dec at upsc.gov.in. Raise QPRep objections till 27 Dec.",
-      "primaryCategory": "answer-keys",
-      "categories": [
-        "answer-keys"
-      ],
-      "status": "⚠️ QPRep Objection Closes Tomorrow (27 Dec 6 PM)",
-      "lifecycleStatus": "ANSWER_KEY_RELEASED",
-      "badge": "⚠️ Closes 27 Dec 6 PM",
-      "priority": true,
-      "publishedDate": "2026-12-23",
-      "updatedDate": "2026-12-26",
-      "applicationDeadline": "2026-12-27",
-      "organization": "Union Public Service Commission (UPSC)",
-      "shortName": "UPSC EPFO",
-      "state": "All India",
-      "sector": "UPSC",
-      "qualification": "Check Official Notice",
-      "canonicalUrl": "https://biharresult.live/posts/answer-key/upsc-epfo-apfc-provisional-answer-key-2026-objection.html",
-      "relativeUrl": "posts/answer-key/upsc-epfo-apfc-provisional-answer-key-2026-objection.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-answer-key-1200x675.png",
-      "keywords": [
-        "UPSC EPFO APFC Answer Key 2026",
-        "UPSC APFC Provisional Answer Key PDF",
-        "UPSC Advt 52/2026 QPRep Objection",
-        "upsc.gov.in"
-      ],
-      "contentHash": "8737adecba553a6a"
     },
     {
       "id": "299",
@@ -449,18 +574,18 @@
     {
       "id": "284",
       "slug": "supreme-court-junior-court-attendant-2026",
-      "title": "Supreme Court JCA Admit Card — MCQ Exam Today 26 Dec",
+      "title": "Supreme Court JCA Objective Exam Held (26 Dec) — Key Soon",
       "summary": "Supreme Court of India (SCI) Junior Court Attendant (JCA) Admit Card 2026 OUT on 22 Dec for Objective Type MCQ Test on 26 Dec 2026 at sci.gov.in.",
       "primaryCategory": "admit-cards",
       "categories": [
         "admit-cards"
       ],
-      "status": "MCQ Exam LIVE Today (26 Dec)",
-      "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "🔴 Exam Today 26 Dec",
-      "priority": true,
+      "status": "Exam Concluded (26 Dec) • Key Soon",
+      "lifecycleStatus": "ARCHIVED",
+      "badge": "Exam Held (26 Dec)",
+      "priority": false,
       "publishedDate": "2026-12-22",
-      "updatedDate": "2026-12-26",
+      "updatedDate": "2026-12-27",
       "organization": "Supreme Court of India (SCI)",
       "shortName": "Supreme Court (SCI)",
       "state": "All India",
@@ -475,7 +600,41 @@
         "SCI JCA Exam Date 26 Dec 2026",
         "sci.gov.in"
       ],
-      "contentHash": "05c1dd1914570ab3"
+      "contentHash": "2f084ddd3d680f41"
+    },
+    {
+      "id": "282",
+      "slug": "bihar-board-12th-inter-exam-2027-timetable-practical-admit-card",
+      "title": "Bihar Board 12th Inter Practical Admit Card OUT (27 Dec–9 Jan)",
+      "summary": "Bihar Board 12th Inter Exam 2027 (Hindi+English): Practical Admit Card 27 Dec, Practical 11–21 Jan, Theory 1–12 Feb 2027, Subject Timetable & Model Paper.",
+      "primaryCategory": "admit-cards",
+      "categories": [
+        "admit-cards",
+        "bihar-board"
+      ],
+      "status": "Practical Admit Card OUT TODAY (27 Dec–9 Jan)",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
+      "badge": "🔴 OUT TODAY (27 Dec)",
+      "priority": true,
+      "publishedDate": "2026-12-22",
+      "updatedDate": "2026-12-27",
+      "organization": "Bihar School Examination Board (BSEB), Patna",
+      "shortName": "BSEB Bihar Board",
+      "state": "Bihar",
+      "sector": "Board Exams",
+      "qualification": "12th Pass",
+      "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-board-12th-inter-exam-2027-timetable-practical-admit-card.html",
+      "relativeUrl": "posts/admit-card/bihar-board-12th-inter-exam-2027-timetable-practical-admit-card.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/bihar-board-2027-discover.png",
+      "keywords": [
+        "Bihar Board 12th Exam Date 2027",
+        "BSEB Inter Time Table 2027",
+        "Bihar Board 12th Practical Admit Card 2027",
+        "BSEB Inter Practical Exam 11 Jan 2027",
+        "Bihar Board 12th Model Paper 2027 PDF",
+        "intermediate.biharboardonline.com"
+      ],
+      "contentHash": "b378b7fcae7af597"
     },
     {
       "id": "283",
@@ -510,40 +669,6 @@
         "secondary.biharboardonline.com"
       ],
       "contentHash": "fe29c4529b540aec"
-    },
-    {
-      "id": "282",
-      "slug": "bihar-board-12th-inter-exam-2027-timetable-practical-admit-card",
-      "title": "Bihar Board 12th Inter Practical Admit Card — Tomorrow 27 Dec",
-      "summary": "Bihar Board 12th Inter Exam 2027 (Hindi+English): Practical Admit Card 27 Dec, Practical 11–21 Jan, Theory 1–12 Feb 2027, Subject Timetable & Model Paper.",
-      "primaryCategory": "admit-cards",
-      "categories": [
-        "admit-cards",
-        "bihar-board"
-      ],
-      "status": "Practical Admit Card Tomorrow (27 Dec–10 Jan)",
-      "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "🔴 Releases Tomorrow 27 Dec",
-      "priority": true,
-      "publishedDate": "2026-12-22",
-      "updatedDate": "2026-12-26",
-      "organization": "Bihar School Examination Board (BSEB), Patna",
-      "shortName": "BSEB Bihar Board",
-      "state": "Bihar",
-      "sector": "Board Exams",
-      "qualification": "12th Pass",
-      "canonicalUrl": "https://biharresult.live/posts/admit-card/bihar-board-12th-inter-exam-2027-timetable-practical-admit-card.html",
-      "relativeUrl": "posts/admit-card/bihar-board-12th-inter-exam-2027-timetable-practical-admit-card.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/bihar-board-2027-discover.png",
-      "keywords": [
-        "Bihar Board 12th Exam Date 2027",
-        "BSEB Inter Time Table 2027",
-        "Bihar Board 12th Practical Admit Card 2027",
-        "BSEB Inter Practical Exam 11 Jan 2027",
-        "Bihar Board 12th Model Paper 2027 PDF",
-        "intermediate.biharboardonline.com"
-      ],
-      "contentHash": "b9a5611070b8b6bf"
     },
     {
       "id": "279",
@@ -649,12 +774,12 @@
       "categories": [
         "latest-jobs"
       ],
-      "status": "⚠️ Last Date 31 Dec (5 Days Left • 92 Posts)",
+      "status": "⚠️ Last Date 31 Dec (4 Days Left • 92 Posts)",
       "lifecycleStatus": "CLOSING_SOON",
-      "badge": "⚠️ Bihar • Last Date 31 Dec",
+      "badge": "⚠️ Bihar • 4 Days Left",
       "priority": true,
       "publishedDate": "2026-12-21",
-      "updatedDate": "2026-12-26",
+      "updatedDate": "2026-12-27",
       "applicationDeadline": "2026-12-31",
       "organization": "Bihar Industrial Area Development Authority (BIADA), Govt. of Bihar",
       "shortName": "BIADA Bihar",
@@ -670,7 +795,7 @@
         "BIADA Manager Vacancy Bihar",
         "biada1.bihar.gov.in"
       ],
-      "contentHash": "ed7725b001510bc7"
+      "contentHash": "6269ac6a179c2497"
     },
     {
       "id": "276",
@@ -681,12 +806,12 @@
       "categories": [
         "latest-jobs"
       ],
-      "status": "⚠️ Last Date 31 Dec (5 Days Left • 264 Posts)",
+      "status": "⚠️ Last Date 31 Dec (4 Days Left • 264 Posts)",
       "lifecycleStatus": "CLOSING_SOON",
-      "badge": "⚠️ Bihar • Last Date 31 Dec",
+      "badge": "⚠️ Bihar • 4 Days Left",
       "priority": true,
       "publishedDate": "2026-12-21",
-      "updatedDate": "2026-12-26",
+      "updatedDate": "2026-12-27",
       "applicationDeadline": "2026-12-31",
       "organization": "Bihar State Educational Infrastructure Development Corporation Ltd. (BSEIDC)",
       "shortName": "BSEIDC Bihar",
@@ -702,7 +827,7 @@
         "Bihar Civil Engineer Vacancy 2026",
         "bseidc.bihar.gov.in"
       ],
-      "contentHash": "089a2cb9f60443d2"
+      "contentHash": "a019504f11d87aed"
     },
     {
       "id": "278",
@@ -736,6 +861,37 @@
       "contentHash": "ee492833bbd27cd2"
     },
     {
+      "id": "271",
+      "slug": "htet-2026-admit-card-prt-tgt-pgt-download",
+      "title": "HTET 2026 Admit Card (PRT/TGT/PGT) — Final Exam Day Today 27 Dec",
+      "summary": "Haryana TET (HTET) 2026 Admit Card OUT at bseh.org.in for Level 1 (PRT), Level 2 (TGT) & Level 3 (PGT). Exam on 26–27 Dec 2026. Download hall ticket.",
+      "primaryCategory": "admit-cards",
+      "categories": [
+        "admit-cards"
+      ],
+      "status": "Final Exam Day Today (27 Dec)",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
+      "badge": "🔴 Final Day Today",
+      "priority": true,
+      "publishedDate": "2026-12-20",
+      "updatedDate": "2026-12-27",
+      "organization": "Board of School Education Haryana (BSEH)",
+      "shortName": "BSEH Haryana",
+      "state": "Haryana",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/admit-card/htet-2026-admit-card-prt-tgt-pgt-download.html",
+      "relativeUrl": "posts/admit-card/htet-2026-admit-card-prt-tgt-pgt-download.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
+      "keywords": [
+        "HTET 2026 Admit Card",
+        "Haryana TET Hall Ticket 2026",
+        "HTET PRT TGT PGT 26 27 Dec",
+        "bseh.org.in"
+      ],
+      "contentHash": "0af2ed462c3b75ee"
+    },
+    {
       "id": "275",
       "slug": "cat-2026-final-answer-key-result-iim-indore",
       "title": "CAT 2026 Final Answer Key & Result Declared (23 Dec)",
@@ -765,37 +921,6 @@
         "iimcat.ac.in"
       ],
       "contentHash": "c6ae44e2c000f402"
-    },
-    {
-      "id": "271",
-      "slug": "htet-2026-admit-card-prt-tgt-pgt-download",
-      "title": "HTET 2026 Admit Card (PRT/TGT/PGT) — Exam LIVE Today 26–27 Dec",
-      "summary": "Haryana TET (HTET) 2026 Admit Card OUT at bseh.org.in for Level 1 (PRT), Level 2 (TGT) & Level 3 (PGT). Exam on 26–27 Dec 2026. Download hall ticket.",
-      "primaryCategory": "admit-cards",
-      "categories": [
-        "admit-cards"
-      ],
-      "status": "Exam LIVE Today (26–27 Dec)",
-      "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "🔴 Exam LIVE Today",
-      "priority": true,
-      "publishedDate": "2026-12-20",
-      "updatedDate": "2026-12-26",
-      "organization": "Board of School Education Haryana (BSEH)",
-      "shortName": "BSEH Haryana",
-      "state": "Haryana",
-      "sector": "Teaching",
-      "qualification": "B.Ed / TET",
-      "canonicalUrl": "https://biharresult.live/posts/admit-card/htet-2026-admit-card-prt-tgt-pgt-download.html",
-      "relativeUrl": "posts/admit-card/htet-2026-admit-card-prt-tgt-pgt-download.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
-      "keywords": [
-        "HTET 2026 Admit Card",
-        "Haryana TET Hall Ticket 2026",
-        "HTET PRT TGT PGT 26 27 Dec",
-        "bseh.org.in"
-      ],
-      "contentHash": "f159bdaa1bc8c4b0"
     },
     {
       "id": "274",
@@ -1237,20 +1362,52 @@
       "contentHash": "9ff71d4665b452d3"
     },
     {
+      "id": "194",
+      "slug": "ibps-clerk-mains-2026-exam-date-pattern-admit-card",
+      "title": "IBPS Clerk Mains Admit Card 2026 — Exam LIVE Today 27 Dec",
+      "summary": "IBPS Clerk Mains (CRP CSA-XVI) CBT is scheduled on 27 December 2026. Check admit card expected release date (mid-Dec), 160-question exam pattern &amp.",
+      "primaryCategory": "admit-cards",
+      "categories": [
+        "admit-cards"
+      ],
+      "status": "Mains Exam LIVE Today (27 Dec)",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
+      "badge": "🔴 Exam Today 27 Dec",
+      "priority": true,
+      "publishedDate": "2026-12-15",
+      "updatedDate": "2026-12-27",
+      "organization": "Institute of Banking Personnel Selection (IBPS)",
+      "shortName": "IBPS",
+      "state": "All India",
+      "sector": "Banking",
+      "qualification": "Graduate",
+      "canonicalUrl": "https://biharresult.live/posts/admit-card/ibps-clerk-mains-2026-exam-date-pattern-admit-card.html",
+      "relativeUrl": "posts/admit-card/ibps-clerk-mains-2026-exam-date-pattern-admit-card.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/ibps-clerk-mains-2026-banner.png",
+      "keywords": [
+        "IBPS Clerk Mains 2026",
+        "IBPS Clerk 27 December Exam",
+        "IBPS Clerk Mains Pattern",
+        "ibps.in",
+        "Admit Card"
+      ],
+      "contentHash": "fdfd535ef3b3cea4"
+    },
+    {
       "id": "156",
       "slug": "ibps-clerk-16th-2026",
-      "title": "IBPS Clerk XVI Mains Tomorrow (27 Dec) — 11,403 Posts",
+      "title": "IBPS Clerk XVI Mains Exam Today (27 Dec) — 11,403 Posts",
       "summary": "IBPS Clerk (CRP CSA-XVI) Prelims Result 2026 OUT on 15 Dec @ ibps.in for 11,403 vacancies. Check qualifying status & Mains exam (27 Dec) instructions.",
       "primaryCategory": "latest-results",
       "categories": [
         "latest-results"
       ],
-      "status": "Mains Exam Tomorrow (27 Dec)",
+      "status": "Mains Exam LIVE Today (27 Dec)",
       "lifecycleStatus": "RESULT_DECLARED",
-      "badge": "🔴 Mains Tomorrow 27 Dec",
+      "badge": "🔴 Exam LIVE Today",
       "priority": true,
       "publishedDate": "2026-12-15",
-      "updatedDate": "2026-12-26",
+      "updatedDate": "2026-12-27",
       "applicationDeadline": "2026-08-28",
       "organization": "Institute of Banking Personnel Selection (IBPS)",
       "shortName": "IBPS",
@@ -1266,7 +1423,7 @@
         "Result",
         "All India Exams"
       ],
-      "contentHash": "dfdf51dc7daec73a"
+      "contentHash": "4291406008f6e878"
     },
     {
       "id": "125",
@@ -1426,38 +1583,6 @@
       "contentHash": "1aaa9c7c281282ff"
     },
     {
-      "id": "194",
-      "slug": "ibps-clerk-mains-2026-exam-date-pattern-admit-card",
-      "title": "IBPS Clerk Mains Admit Card 2026 OUT — Exam 27 Dec",
-      "summary": "IBPS Clerk Mains (CRP CSA-XVI) CBT is scheduled on 27 December 2026. Check admit card expected release date (mid-Dec), 160-question exam pattern &amp.",
-      "primaryCategory": "admit-cards",
-      "categories": [
-        "admit-cards"
-      ],
-      "status": "Admit Card OUT (Exam 27 Dec)",
-      "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "🔴 Admit Card OUT • 27 Dec",
-      "priority": true,
-      "publishedDate": "2026-12-15",
-      "updatedDate": "2026-12-20",
-      "organization": "Institute of Banking Personnel Selection (IBPS)",
-      "shortName": "IBPS",
-      "state": "All India",
-      "sector": "Banking",
-      "qualification": "Graduate",
-      "canonicalUrl": "https://biharresult.live/posts/admit-card/ibps-clerk-mains-2026-exam-date-pattern-admit-card.html",
-      "relativeUrl": "posts/admit-card/ibps-clerk-mains-2026-exam-date-pattern-admit-card.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/ibps-clerk-mains-2026-banner.png",
-      "keywords": [
-        "IBPS Clerk Mains 2026",
-        "IBPS Clerk 27 December Exam",
-        "IBPS Clerk Mains Pattern",
-        "ibps.in",
-        "Admit Card"
-      ],
-      "contentHash": "bbf2617797e7d7b3"
-    },
-    {
       "id": "208",
       "slug": "csir-nml-technician-group-2-recruitment-2026",
       "title": "CSIR-NML Technician (28 Posts) — Apply 15 Dec–8 Jan",
@@ -1518,6 +1643,33 @@
         "sssc.uk.gov.in"
       ],
       "contentHash": "44cabf21e958e65b"
+    },
+    {
+      "id": "251",
+      "slug": "nta-csir-ugc-net-december-2026",
+      "title": "NTA CSIR UGC NET Dec 2026 Admit Card — Exam Day Today 27 Dec",
+      "summary": "NTA CSIR UGC NET December Admit Card 2026 – Out — Verified NTA (All India) Admit Card Released update with important dates, eligibility, selection process, an",
+      "primaryCategory": "admit-cards",
+      "categories": [
+        "admit-cards"
+      ],
+      "status": "Exam LIVE Today (27 Dec)",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
+      "badge": "Exam Today 27 Dec",
+      "priority": true,
+      "publishedDate": "2026-12-14",
+      "updatedDate": "2026-12-27",
+      "applicationDeadline": "2026-11-09",
+      "organization": "National Testing Agency (NTA)",
+      "shortName": "NTA CSIR NET",
+      "state": "All India",
+      "sector": "Central Govt",
+      "qualification": "Graduate",
+      "canonicalUrl": "https://biharresult.live/posts/admit-card/nta-csir-ugc-net-december-2026.html",
+      "relativeUrl": "posts/admit-card/nta-csir-ugc-net-december-2026.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
+      "keywords": [],
+      "contentHash": "a9e8614685884820"
     },
     {
       "id": "250",
@@ -1744,33 +1896,6 @@
         "Admit Card"
       ],
       "contentHash": "fb1cc8f6f92f003d"
-    },
-    {
-      "id": "251",
-      "slug": "nta-csir-ugc-net-december-2026",
-      "title": "NTA CSIR UGC NET Dec 2026 Admit Card — Exam 19–27 Dec",
-      "summary": "NTA CSIR UGC NET December Admit Card 2026 – Out — Verified NTA (All India) Admit Card Released update with important dates, eligibility, selection process, an",
-      "primaryCategory": "admit-cards",
-      "categories": [
-        "admit-cards"
-      ],
-      "status": "Exam Ongoing (19, 22, 27 Dec)",
-      "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "Exam Ongoing",
-      "priority": true,
-      "publishedDate": "2026-12-14",
-      "updatedDate": "2026-12-20",
-      "applicationDeadline": "2026-11-09",
-      "organization": "National Testing Agency (NTA)",
-      "shortName": "NTA CSIR NET",
-      "state": "All India",
-      "sector": "Central Govt",
-      "qualification": "Graduate",
-      "canonicalUrl": "https://biharresult.live/posts/admit-card/nta-csir-ugc-net-december-2026.html",
-      "relativeUrl": "posts/admit-card/nta-csir-ugc-net-december-2026.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
-      "keywords": [],
-      "contentHash": "9009f0116c891079"
     },
     {
       "id": "255",
@@ -2626,6 +2751,69 @@
       "contentHash": "bf1dd1f100f1b738"
     },
     {
+      "id": "220",
+      "slug": "indian-coast-guard-assistant-commandant-01-2028-batch",
+      "title": "Indian Coast Guard AC (170 Posts) — Last Date Today 27 Dec",
+      "summary": "Indian Coast Guard Assistant Commandant (01/2028 Batch) 170 posts online form open till 27 Dec 2026. Check eligibility, age, fee & direct apply link.",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "⚠️ LAST DATE TODAY (27 Dec • 170 Posts)",
+      "lifecycleStatus": "CLOSING_SOON",
+      "badge": "⚠️ LAST DATE TODAY",
+      "priority": true,
+      "publishedDate": "2026-12-08",
+      "updatedDate": "2026-12-27",
+      "applicationDeadline": "2026-12-27",
+      "organization": "Indian Coast Guard (Ministry of Defence)",
+      "shortName": "ICG",
+      "state": "All India",
+      "sector": "Defence",
+      "qualification": "ITI / Diploma / Engg",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/indian-coast-guard-assistant-commandant-01-2028-batch.html",
+      "relativeUrl": "posts/jobs/indian-coast-guard-assistant-commandant-01-2028-batch.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/icg-ac-01-2028-banner.png",
+      "keywords": [
+        "Indian Coast Guard Assistant Commandant 01/2028",
+        "ICG AC 170 Posts 2026",
+        "joinindiancoastguard.cdac.in",
+        "Latest Jobs"
+      ],
+      "contentHash": "6ba474c09f2087f5"
+    },
+    {
+      "id": "211",
+      "slug": "nhpc-trainee-engineer-gate-recruitment-2026",
+      "title": "NHPC Trainee Engineer (GATE) — Application Closed 26 Dec",
+      "summary": "NHPC Limited (Navratna PSU) Trainee Engineer & Trainee Officer Recruitment 2026 through GATE 2025/2026 (Civil, Electrical, Mechanical, E&C, IT).",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Application Closed (26 Dec)",
+      "lifecycleStatus": "ARCHIVED",
+      "badge": "Closed (26 Dec)",
+      "priority": false,
+      "publishedDate": "2026-12-08",
+      "updatedDate": "2026-12-27",
+      "organization": "NHPC Limited (Navratna PSU)",
+      "shortName": "NHPC",
+      "state": "All India",
+      "sector": "Engineering",
+      "qualification": "ITI / Diploma / Engg",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/nhpc-trainee-engineer-gate-recruitment-2026.html",
+      "relativeUrl": "posts/jobs/nhpc-trainee-engineer-gate-recruitment-2026.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/nhpc-trainee-engineer-2026-banner.png",
+      "keywords": [
+        "NHPC Trainee Engineer Recruitment 2026",
+        "NHPC GATE 2025 2026",
+        "nhpcindia.com",
+        "Latest Jobs"
+      ],
+      "contentHash": "0a826d01362df0b3"
+    },
+    {
       "id": "221",
       "slug": "bpsc-tre-4-exam-date-2027-syllabus-admit-card",
       "title": "BPSC TRE 4.0 Exam Date 2027 (33,320 Posts) & Syllabus",
@@ -2657,69 +2845,6 @@
         "bpsc.bihar.gov.in"
       ],
       "contentHash": "3b57f53c2c3b86bf"
-    },
-    {
-      "id": "220",
-      "slug": "indian-coast-guard-assistant-commandant-01-2028-batch",
-      "title": "Indian Coast Guard AC (170 Posts) — Last Date Tomorrow 27 Dec",
-      "summary": "Indian Coast Guard Assistant Commandant (01/2028 Batch) 170 posts online form open till 27 Dec 2026. Check eligibility, age, fee & direct apply link.",
-      "primaryCategory": "latest-jobs",
-      "categories": [
-        "latest-jobs"
-      ],
-      "status": "⚠️ LAST DATE TOMORROW (27 Dec • 170 Posts)",
-      "lifecycleStatus": "CLOSING_SOON",
-      "badge": "⚠️ Tomorrow 27 Dec",
-      "priority": true,
-      "publishedDate": "2026-12-08",
-      "updatedDate": "2026-12-26",
-      "applicationDeadline": "2026-12-27",
-      "organization": "Indian Coast Guard (Ministry of Defence)",
-      "shortName": "ICG",
-      "state": "All India",
-      "sector": "Defence",
-      "qualification": "ITI / Diploma / Engg",
-      "canonicalUrl": "https://biharresult.live/posts/jobs/indian-coast-guard-assistant-commandant-01-2028-batch.html",
-      "relativeUrl": "posts/jobs/indian-coast-guard-assistant-commandant-01-2028-batch.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/icg-ac-01-2028-banner.png",
-      "keywords": [
-        "Indian Coast Guard Assistant Commandant 01/2028",
-        "ICG AC 170 Posts 2026",
-        "joinindiancoastguard.cdac.in",
-        "Latest Jobs"
-      ],
-      "contentHash": "13cf1696fe6b86ef"
-    },
-    {
-      "id": "211",
-      "slug": "nhpc-trainee-engineer-gate-recruitment-2026",
-      "title": "NHPC Trainee Engineer (GATE) — Last Date Today 26 Dec",
-      "summary": "NHPC Limited (Navratna PSU) Trainee Engineer & Trainee Officer Recruitment 2026 through GATE 2025/2026 (Civil, Electrical, Mechanical, E&C, IT).",
-      "primaryCategory": "latest-jobs",
-      "categories": [
-        "latest-jobs"
-      ],
-      "status": "⚠️ LAST DATE TODAY (26 Dec)",
-      "lifecycleStatus": "ACTIVE",
-      "badge": "⚠️ LAST DATE TODAY",
-      "priority": true,
-      "publishedDate": "2026-12-08",
-      "updatedDate": "2026-12-26",
-      "organization": "NHPC Limited (Navratna PSU)",
-      "shortName": "NHPC",
-      "state": "All India",
-      "sector": "Engineering",
-      "qualification": "ITI / Diploma / Engg",
-      "canonicalUrl": "https://biharresult.live/posts/jobs/nhpc-trainee-engineer-gate-recruitment-2026.html",
-      "relativeUrl": "posts/jobs/nhpc-trainee-engineer-gate-recruitment-2026.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/nhpc-trainee-engineer-2026-banner.png",
-      "keywords": [
-        "NHPC Trainee Engineer Recruitment 2026",
-        "NHPC GATE 2025 2026",
-        "nhpcindia.com",
-        "Latest Jobs"
-      ],
-      "contentHash": "8e53c46937497613"
     },
     {
       "id": "180",
@@ -3469,18 +3594,18 @@
     {
       "id": "184",
       "slug": "cisf-asi-paramedical-staff-2026",
-      "title": "CISF ASI Paramedical Admit Card — CBE Exam Today 26 Dec",
+      "title": "CISF ASI Paramedical CBE Concluded (26 Dec) — Key Soon",
       "summary": "CISF ASI Paramedical Staff (Pharmacist, Lab & X-Ray Tech — 24 Posts) Admit Card OUT on 23 Dec for 26 Dec 2026 CBE at cisfrectt.cisf.gov.in.",
       "primaryCategory": "admit-cards",
       "categories": [
         "admit-cards"
       ],
-      "status": "CBE Exam LIVE Today (26 Dec)",
-      "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "🔴 Exam Today 26 Dec",
-      "priority": true,
+      "status": "Exam Concluded (26 Dec) • Answer Key Soon",
+      "lifecycleStatus": "ARCHIVED",
+      "badge": "Exam Held (26 Dec)",
+      "priority": false,
       "publishedDate": "2026-12-04",
-      "updatedDate": "2026-12-26",
+      "updatedDate": "2026-12-27",
       "organization": "Central Industrial Security Force (CISF)",
       "shortName": "CISF",
       "state": "All India",
@@ -3495,7 +3620,7 @@
         "CISF ASI Pharmacist Lab X-Ray Admit Card",
         "cisfrectt.cisf.gov.in"
       ],
-      "contentHash": "ef59cc6a2630a477"
+      "contentHash": "901d8de85c4a96c4"
     },
     {
       "id": "183",
@@ -4196,18 +4321,18 @@
     {
       "id": "127",
       "slug": "rrb-ntpc-inter-level-07-2026",
-      "title": "RRB NTPC 10+2 Inter Level City Slip OUT (25 Dec) — CBT 2–11 Jan",
+      "title": "RRB NTPC 10+2 Inter Level City Slip OUT — Admit Card 29 Dec",
       "summary": "RRB NTPC 10+2 Undergraduate (CEN 07/2026, 1,688 Posts) Exam City Slip OUT on 24–25 Dec for 2–11 Jan 2027 CBT-1. Admit Card 4 days before exam.",
       "primaryCategory": "admit-cards",
       "categories": [
         "admit-cards"
       ],
-      "status": "City Slip OUT (25 Dec) • CBT 2–11 Jan (1,688 Posts)",
+      "status": "City Slip OUT • Admit Card From 29 Dec (CBT 2–11 Jan)",
       "lifecycleStatus": "UPCOMING",
-      "badge": "🔴 City Slip OUT • 2–11 Jan",
+      "badge": "🔴 Admit Card 29 Dec",
       "priority": true,
       "publishedDate": "2026-12-01",
-      "updatedDate": "2026-12-26",
+      "updatedDate": "2026-12-27",
       "organization": "Railway Recruitment Boards (RRBs)",
       "shortName": "RRB Railway",
       "state": "All India",
@@ -4222,7 +4347,7 @@
         "RRB NTPC UG Exam 2 Jan 2027",
         "rrbpatna.gov.in"
       ],
-      "contentHash": "7816f1d33f328edd"
+      "contentHash": "ccbea4942234dc02"
     },
     {
       "id": "135",
@@ -4349,6 +4474,37 @@
       "contentHash": "e920126c06d5fb81"
     },
     {
+      "id": "112",
+      "slug": "jee-main-2027-session-1-exam-dates",
+      "title": "JEE Main 2027 Session 1 City Slip (30 Dec) — Exam 20–28 Jan",
+      "summary": "NTA JEE Main 2027 Session 1 registration closed on 26 November 2026. Check CBT exam window (late January 2027), shift timings, city slip updates.",
+      "primaryCategory": "admissions",
+      "categories": [
+        "admissions"
+      ],
+      "status": "City Slip 30 Dec (3 Days) • Admit 13 Jan • Exam 20–28 Jan",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "City Slip 30 Dec",
+      "priority": true,
+      "publishedDate": "2026-11-30",
+      "updatedDate": "2026-12-27",
+      "organization": "National Testing Agency (NTA)",
+      "shortName": "NTA JEE",
+      "state": "All India",
+      "sector": "Engineering",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/admission/jee-main-2027-session-1-exam-dates.html",
+      "relativeUrl": "posts/admission/jee-main-2027-session-1-exam-dates.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admission-1200x675.png",
+      "keywords": [
+        "JEE Main 2027 Session 1",
+        "NTA JEE Main 2027",
+        "jeemain.nta.nic.in",
+        "JEE Main Admit Card 2027"
+      ],
+      "contentHash": "a49644c003c534e6"
+    },
+    {
       "id": "159",
       "slug": "sav-bihar-class-6-2026",
       "title": "SAV Bihar Class 6 Pre Result 2027",
@@ -4446,37 +4602,6 @@
       "contentHash": "68bb59e09ef65a0e"
     },
     {
-      "id": "112",
-      "slug": "jee-main-2027-session-1-exam-dates",
-      "title": "JEE Main 2027 Session 1: Exam Window, Shift Timings & Admit Card",
-      "summary": "NTA JEE Main 2027 Session 1 registration closed on 26 November 2026. Check CBT exam window (late January 2027), shift timings, city slip updates.",
-      "primaryCategory": "admissions",
-      "categories": [
-        "admissions"
-      ],
-      "status": "Exam Jan 2027",
-      "lifecycleStatus": "ACTIVE",
-      "badge": "CBT in Late Jan 2027",
-      "priority": true,
-      "publishedDate": "2026-11-30",
-      "updatedDate": "2026-11-30",
-      "organization": "National Testing Agency (NTA)",
-      "shortName": "NTA JEE",
-      "state": "All India",
-      "sector": "Engineering",
-      "qualification": "B.Ed / TET",
-      "canonicalUrl": "https://biharresult.live/posts/admission/jee-main-2027-session-1-exam-dates.html",
-      "relativeUrl": "posts/admission/jee-main-2027-session-1-exam-dates.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admission-1200x675.png",
-      "keywords": [
-        "JEE Main 2027 Session 1",
-        "NTA JEE Main 2027",
-        "jeemain.nta.nic.in",
-        "JEE Main Admit Card 2027"
-      ],
-      "contentHash": "bdeb723a79826efe"
-    },
-    {
       "id": "148",
       "slug": "indian-army-agniveer-cee-2026",
       "title": "Indian Army Agniveer CEE Final Result 2026 – Out",
@@ -4549,12 +4674,12 @@
       "categories": [
         "latest-jobs"
       ],
-      "status": "⚠️ Last Date 31 Dec (5 Days Left • 935 Posts)",
+      "status": "⚠️ Fee 30 Dec / Last Date 31 Dec (935 Posts)",
       "lifecycleStatus": "CLOSING_SOON",
       "badge": "⚠️ Bihar BPSC • 31 Dec",
       "priority": true,
       "publishedDate": "2026-11-26",
-      "updatedDate": "2026-12-26",
+      "updatedDate": "2026-12-27",
       "applicationDeadline": "2026-12-31",
       "organization": "Bihar Public Service Commission",
       "shortName": "BPSC",
@@ -4570,7 +4695,7 @@
         "BPSC Advt 16/2026",
         "Apply from 1 December 2026"
       ],
-      "contentHash": "6d026775ac8fb25c"
+      "contentHash": "15aa4306b9924993"
     },
     {
       "id": "31",

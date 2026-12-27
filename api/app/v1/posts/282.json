@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "282",
   "slug": "bihar-board-12th-inter-exam-2027-timetable-practical-admit-card",
-  "title": "Bihar Board 12th Inter Practical Admit Card — Tomorrow 27 Dec",
+  "title": "Bihar Board 12th Inter Practical Admit Card OUT (27 Dec–9 Jan)",
   "articleTitle": "Bihar Board 12th Inter Exam 2027 — Timetable & Practical Admit",
   "summary": "Bihar Board 12th Inter Exam 2027 (Hindi+English): Practical Admit Card 27 Dec, Practical 11–21 Jan, Theory 1–12 Feb 2027, Subject Timetable & Model Paper.",
   "primaryCategory": "admit-cards",
@@ -16,12 +16,12 @@
     "BSEB",
     "Bihar"
   ],
-  "status": "Practical Admit Card Tomorrow (27 Dec–10 Jan)",
+  "status": "Practical Admit Card OUT TODAY (27 Dec–9 Jan)",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "🔴 Releases Tomorrow 27 Dec",
+  "badge": "🔴 OUT TODAY (27 Dec)",
   "priority": true,
   "publishedDate": "2026-12-22",
-  "updatedDate": "2026-12-26",
+  "updatedDate": "2026-12-27",
   "organization": "Bihar School Examination Board (BSEB), Patna",
   "shortName": "BSEB Bihar Board",
   "state": "Bihar",
@@ -103,7 +103,7 @@
           "bold": true
         },
         {
-          "text": " 22 Dec 2026 | "
+          "text": " 27 Dec 2026 | "
         },
         {
           "text": "Language:",
@@ -142,11 +142,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Important Notice / महत्वपूर्ण सूचना:",
+          "text": "🔴 RELEASED TODAY (27 Dec 2026):",
           "bold": true
         },
         {
-          "text": " BSEB Inter 2027 Practical & Final Admit Cards must be collected from your +2 School / College Principal with official school stamp and Principal signature (केवल मुहर और हस्ताक्षर वाला एडमिट कार्ड ही परीक्षा केंद्र पर मान्य होगा)।"
+          "text": " BSEB Inter Class 12th Practical Admit Card 2027 is NOW LIVE at intermediate.biharboardonline.com (Window: "
+        },
+        {
+          "text": "27 Dec 2026 – 09 Jan 2027",
+          "bold": true
+        },
+        {
+          "text": ")! Students must collect signed & stamped copies from their +2 School / College Principal before practical exams ("
+        },
+        {
+          "text": "11–21 Jan 2027",
+          "bold": true
+        },
+        {
+          "text": "). (बिहार बोर्ड 12वीं प्रैक्टिकल एडमिट कार्ड आज 27 दिसंबर को जारी — अपने स्कूल/कॉलेज से मुहर व हस्ताक्षर के साथ प्राप्त करें।)"
         }
       ]
     },
@@ -195,7 +209,7 @@
                 "href": "https://intermediate.biharboardonline.com/"
               },
               {
-                "text": " Practical Admit 27 Dec"
+                "text": " Practical Admit OUT (27 Dec–9 Jan)"
               }
             ]
           }
@@ -935,5 +949,5 @@
       ]
     }
   ],
-  "contentHash": "b9a5611070b8b6bf"
+  "contentHash": "b378b7fcae7af597"
 }

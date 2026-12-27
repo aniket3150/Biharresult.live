@@ -2,73 +2,99 @@
   "schemaVersion": 2,
   "id": "307",
   "slug": "mppsc-pre-2027",
-  "title": "MPPSC Pre 2027 Online Form – Start",
-  "articleTitle": "MPPSC Pre 2027 Online Form – Start",
-  "summary": "MPPSC Pre 2027 Online Form – Start — Verified MPESB (Madhya Pradesh) Application Started update with dates, eligibility and official links.",
+  "title": "MPPSC Pre 2027 (397 Posts: SSE & SFSE) — Apply 26 Dec–8 Jan",
+  "articleTitle": "MPPSC Pre 2027 (397 Posts: SSE & SFSE) — Apply 26 Dec–8 Jan",
+  "summary": "MPPSC State Service (361) & Forest Service (36) Prelims 2027 (397 Posts): Apply online 26 Dec–8 Jan at mppsc.mp.gov.in. Prelims Exam on 7 Feb 2027.",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
   ],
   "tags": [
     "Latest Jobs",
-    "MPESB",
+    "Jobs",
     "State Exams"
   ],
-  "status": "Applications Open",
+  "status": "Apply LIVE (26 Dec–8 Jan • 397 Posts)",
   "lifecycleStatus": "ACTIVE",
-  "badge": "Apply Online",
+  "badge": "🔴 Apply LIVE • 397 Posts",
   "priority": true,
   "publishedDate": "2026-12-26",
-  "updatedDate": "2026-12-26",
-  "applicationDeadline": "2027-01-08",
-  "organization": "Madhya Pradesh Employees Selection Board / MPPSC",
-  "shortName": "MPESB",
+  "updatedDate": "2026-12-27",
+  "organization": "Madhya Pradesh Public Service Commission (MPPSC)",
+  "shortName": "MPPSC",
   "state": "Madhya Pradesh",
-  "sector": "Board Exams",
-  "qualification": "Check Official Notice",
+  "sector": "Central Govt",
+  "qualification": "Graduate",
   "canonicalUrl": "https://biharresult.live/posts/jobs/mppsc-pre-2027.html",
   "relativeUrl": "posts/jobs/mppsc-pre-2027.html",
-  "officialWebsite": "http://mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
+  "officialWebsite": "https://mppsc.mp.gov.in/",
   "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
   "keywords": [
-    "MPPSC Pre 2027 Online Form – Start",
-    "MPESB 2027",
-    "Latest Jobs",
-    "Madhya Pradesh Govt Exams",
-    "Application Started"
+    "MPPSC Pre 2027 Online Form",
+    "MPPSC SSE SFSE 397 Posts",
+    "MPPSC Prelims 7 Feb 2027",
+    "mppsc.mp.gov.in"
   ],
   "sections": [
-    "Some Useful Important Links",
-    "Important Highlights",
-    "Important Dates",
-    "Application Fee",
-    "Age Limit (As on 01 January 2027)",
-    "Educational Qualification & Eligibility",
-    "Selection Process",
-    "Required Documents",
-    "How to Apply / Check Official Update",
-    "Important Instructions",
-    "Update History & Lifecycle Timeline",
-    "Frequently Asked Questions"
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
+    "Important Highlights (मुख्य जानकारी)",
+    "Important Dates (महत्वपूर्ण तिथियाँ)",
+    "Application Fee, Age Limit & Eligibility",
+    "How to Apply Online for MPPSC Pre 2027",
+    "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "Related Updates (अन्य महत्वपूर्ण अपडेट)"
   ],
   "quickActions": {
-    "applyUrl": "http://mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
-    "applyLabel": "Apply Online / Official Portal",
-    "officialUrl": "http://mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
-    "officialLabel": "Apply Online / Official Portal"
+    "applyUrl": "https://mppsc.mp.gov.in/",
+    "applyLabel": "Apply Online (MPPSC / MPOnline Portal)",
+    "officialUrl": "https://mponline.gov.in/",
+    "officialLabel": "MPOnline Direct Examination Portal"
   },
   "links": [
     {
-      "label": "Apply Online / Official Portal",
+      "label": "Apply Online (MPPSC / MPOnline Portal)",
       "action": "Click Here",
-      "url": "http://mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
+      "url": "https://mppsc.mp.gov.in/",
       "type": "apply",
+      "host": "mppsc.mp.gov.in"
+    },
+    {
+      "label": "MPOnline Direct Examination Portal",
+      "action": "Click Here",
+      "url": "https://mponline.gov.in/",
+      "type": "official",
       "host": "mponline.gov.in"
     },
     {
-      "label": "Check Latest Sarkari Result",
+      "label": "BPSC 72nd Prelims (1,187 Posts — Exam 17 Jan)",
       "action": "Click Here",
-      "url": "https://biharresult.live/latest-result.html",
+      "url": "https://biharresult.live/posts/jobs/bpsc-72nd-pre-recruitment-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "All State PCS & Govt Jobs 2026–27",
+      "action": "Click Here",
+      "url": "https://biharresult.live/state-exams.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSRTC Bus Conductor (4,087 Posts) — Apply 25 Dec–8 Jan",
+      "url": "https://biharresult.live/posts/jobs/upsrtc-bus-conductor-recruitment-2027-4087-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "UIIC Assistant Recruitment 2026 (400 Posts) — Apply Till 14 Jan",
+      "url": "https://biharresult.live/posts/jobs/uiic-assistant-recruitment-2026-400-posts-online-form.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC AEDO (935 Posts) — Last Date 31 Dec (4 Days Left)",
+      "url": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "RRC Western Railway Apprentice (6,473 Posts) — Apply Till 23 Jan",
+      "url": "https://biharresult.live/posts/jobs/rrc-wr-apprentice-2027.html",
       "type": "internal"
     }
   ],
@@ -88,15 +114,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-26"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "runs": [
-        {
-          "text": "Madhya Pradesh Employees Selection Board / MPPSC (MPESB) has released an official recruitment/examination update for MPPSC Pre 2027 Online Form – Start covering 397 Posts (Madhya Pradesh). Eligible candidates can review the verified highlights, important dates, eligibility criteria, selection process, and direct official links below. The reported closing date is 08 January 2027."
+          "text": " 27 December 2026"
         }
       ]
     },
@@ -112,7 +130,43 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Madhya Pradesh Employees Selection Board / MPPSC द्वारा MPPSC Pre 2027 Online Form – Start (Applications Open) के लिए आधिकारिक सूचना जारी की गई है। इच्छुक छात्र नीचे दी गई महत्वपूर्ण तिथियाँ, आवेदन शुल्क, आयु सीमा, शैक्षणिक योग्यता और ऑनलाइन आवेदन लिंक (mponline.gov.in) ध्यानपूर्वक जांच लें।"
+          "text": "मध्य प्रदेश लोक सेवा आयोग (MPPSC) ने "
+        },
+        {
+          "text": "राज्य सेवा परीक्षा (SSE — 361 पद: डिप्टी कलेक्टर, DSP, नायब तहसीलदार आदि) एवं वन सेवा परीक्षा (SFSE — 36 पद)",
+          "bold": true
+        },
+        {
+          "text": " के कुल "
+        },
+        {
+          "text": "397 पदों",
+          "bold": true
+        },
+        {
+          "text": " पर ऑनलाइन आवेदन "
+        },
+        {
+          "text": "26 दिसंबर 2026 से 8 जनवरी 2027 (रात 11:59 बजे)",
+          "bold": true
+        },
+        {
+          "text": " तक शुरू कर दिए हैं। प्रारंभिक परीक्षा "
+        },
+        {
+          "text": "रविवार, 7 फरवरी 2027",
+          "bold": true
+        },
+        {
+          "text": " को होगी।"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "The Madhya Pradesh Public Service Commission (MPPSC) has opened online registration for the State Service Examination (SSE 2027 — 361 posts) and State Forest Service Examination (SFSE 2027 — 36 posts), totaling 397 vacancies under Advt. Nos. 15/2026 & 16/2026. Online applications run from 26 December 2026 to 08 January 2027 (11:59 PM), with Prelims scheduled on Sunday, 07 February 2027."
         }
       ]
     },
@@ -120,15 +174,32 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Official Source Verified (http://mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx): Current stage is Application Started. Always confirm final deadlines, eligibility rules, and instructions directly on the official MPESB portal.",
+          "text": "🔴 APPLY LIVE (26 Dec 2026 – 08 Jan 2027):",
           "bold": true
+        },
+        {
+          "text": " MPPSC Pre 2027 (397 Posts — SSE 361 & SFSE 36) registration is open at mppsc.mp.gov.in / MPOnline! Admit Card releases "
+        },
+        {
+          "text": "28 January 2027",
+          "bold": true
+        },
+        {
+          "text": " and Prelims Exam is on "
+        },
+        {
+          "text": "07 February 2027",
+          "bold": true
+        },
+        {
+          "text": "."
         }
       ]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "Some Useful Important Links"
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
     },
     {
       "type": "table",
@@ -137,7 +208,7 @@
           {
             "runs": [
               {
-                "text": "Apply Online / Official Portal"
+                "text": "Apply Online (MPPSC / MPOnline Portal)"
               }
             ],
             "header": true
@@ -146,10 +217,10 @@
             "runs": [
               {
                 "text": "Click Here",
-                "href": "http://mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx"
+                "href": "https://mppsc.mp.gov.in/"
               },
               {
-                "text": " Apply Online"
+                "text": " 26 Dec – 08 Jan (11:59 PM)"
               }
             ]
           }
@@ -158,7 +229,7 @@
           {
             "runs": [
               {
-                "text": "Check Latest Sarkari Result"
+                "text": "MPOnline Direct Examination Portal"
               }
             ],
             "header": true
@@ -167,7 +238,49 @@
             "runs": [
               {
                 "text": "Click Here",
-                "href": "https://biharresult.live/latest-result.html"
+                "href": "https://mponline.gov.in/"
+              },
+              {
+                "text": " mponline.gov.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BPSC 72nd Prelims (1,187 Posts — Exam 17 Jan)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/jobs/bpsc-72nd-pre-recruitment-2026.html"
+              },
+              {
+                "text": " Bihar Special"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "All State PCS & Govt Jobs 2026–27"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/state-exams.html"
               }
             ]
           }
@@ -178,7 +291,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Highlights"
+      "text": "Important Highlights (मुख्य जानकारी)"
     },
     {
       "type": "table",
@@ -187,7 +300,7 @@
           {
             "runs": [
               {
-                "text": "Organization Name"
+                "text": "Conducting Commission"
               }
             ],
             "header": true
@@ -195,7 +308,7 @@
           {
             "runs": [
               {
-                "text": "Madhya Pradesh Employees Selection Board / MPPSC (MPESB)"
+                "text": "Madhya Pradesh Public Service Commission (MPPSC), Indore"
               }
             ]
           }
@@ -204,7 +317,7 @@
           {
             "runs": [
               {
-                "text": "Post / Examination Name"
+                "text": "Advertisement Numbers"
               }
             ],
             "header": true
@@ -212,58 +325,7 @@
           {
             "runs": [
               {
-                "text": "MPPSC Pre 2027 Online Form – Start"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Category"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Latest Jobs"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Current Status"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Applications Open"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Region / Coverage"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Madhya Pradesh"
+                "text": "Advt. No. 15/2026 (SSE) & Advt. No. 16/2026 (SFSE)"
               }
             ]
           }
@@ -280,7 +342,11 @@
           {
             "runs": [
               {
-                "text": "397 Posts"
+                "text": "397 Posts",
+                "bold": true
+              },
+              {
+                "text": " (SSE: 361 Posts | SFSE: 36 Posts)"
               }
             ]
           }
@@ -289,7 +355,7 @@
           {
             "runs": [
               {
-                "text": "Last Verified Date"
+                "text": "Apply Window"
               }
             ],
             "header": true
@@ -297,7 +363,8 @@
           {
             "runs": [
               {
-                "text": "2026-12-26"
+                "text": "26 December 2026 to 08 January 2027 (11:59 PM)",
+                "bold": true
               }
             ]
           }
@@ -306,7 +373,7 @@
           {
             "runs": [
               {
-                "text": "Official Website"
+                "text": "Prelims Exam Date"
               }
             ],
             "header": true
@@ -314,7 +381,29 @@
           {
             "runs": [
               {
-                "text": "http://mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx"
+                "text": "07 February 2027 (Sunday)",
+                "bold": true
+              },
+              {
+                "text": " — Two Shifts"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Admit Card Date"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "28 January 2027",
+                "bold": true
               }
             ]
           }
@@ -324,7 +413,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates"
+      "text": "Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -333,7 +422,7 @@
           {
             "runs": [
               {
-                "text": "Online Apply Start Date"
+                "text": "Notification Released"
               }
             ],
             "header": true
@@ -341,7 +430,7 @@
           {
             "runs": [
               {
-                "text": "26 December 2026"
+                "text": "24 December 2026"
               }
             ]
           }
@@ -350,7 +439,7 @@
           {
             "runs": [
               {
-                "text": "Online Apply Last Date"
+                "text": "Online Application Start Date"
               }
             ],
             "header": true
@@ -358,7 +447,8 @@
           {
             "runs": [
               {
-                "text": "08 January 2027"
+                "text": "26 December 2026",
+                "bold": true
               }
             ]
           }
@@ -367,7 +457,7 @@
           {
             "runs": [
               {
-                "text": "Last Date For Fee Payment"
+                "text": "Last Date Without Late Fee"
               }
             ],
             "header": true
@@ -375,7 +465,8 @@
           {
             "runs": [
               {
-                "text": "08 January 2027"
+                "text": "08 January 2027 (11:59 PM)",
+                "bold": true
               }
             ]
           }
@@ -384,7 +475,7 @@
           {
             "runs": [
               {
-                "text": "Last Date With Late Fee Payment"
+                "text": "Form Correction Window"
               }
             ],
             "header": true
@@ -392,7 +483,7 @@
           {
             "runs": [
               {
-                "text": "09 – 12 January 2027"
+                "text": "28 December 2026 to 13 January 2027"
               }
             ]
           }
@@ -401,7 +492,7 @@
           {
             "runs": [
               {
-                "text": "Correction Last Date"
+                "text": "Prelims Admit Card Release"
               }
             ],
             "header": true
@@ -409,7 +500,8 @@
           {
             "runs": [
               {
-                "text": "28 December 2026 – 13 January 2027"
+                "text": "28 January 2027",
+                "bold": true
               }
             ]
           }
@@ -418,7 +510,7 @@
           {
             "runs": [
               {
-                "text": "Exam Date"
+                "text": "Prelims Exam Date (Paper I &amp; II)"
               }
             ],
             "header": true
@@ -426,41 +518,11 @@
           {
             "runs": [
               {
-                "text": "07 February 2027"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
+                "text": "07 February 2027",
+                "bold": true
+              },
               {
-                "text": "Admit Card"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "28 January 2027"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Result Date"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Will Be Updated Here Soon"
+                "text": " (10:30–12:30 & 2:45–4:45)"
               }
             ]
           }
@@ -470,7 +532,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Application Fee"
+      "text": "Application Fee, Age Limit & Eligibility"
     },
     {
       "type": "table",
@@ -479,7 +541,7 @@
           {
             "runs": [
               {
-                "text": "For General, Other State"
+                "text": "General &amp; Other State Candidates"
               }
             ],
             "header": true
@@ -487,7 +549,11 @@
           {
             "runs": [
               {
-                "text": "₹ 500/-"
+                "text": "₹500/-",
+                "bold": true
+              },
+              {
+                "text": " (+ ₹40 Portal Fee)"
               }
             ]
           }
@@ -496,7 +562,7 @@
           {
             "runs": [
               {
-                "text": "For MP Reserve Category"
+                "text": "MP SC / ST / OBC / EWS / PwD"
               }
             ],
             "header": true
@@ -504,7 +570,11 @@
           {
             "runs": [
               {
-                "text": "₹ 250/-"
+                "text": "₹250/-",
+                "bold": true
+              },
+              {
+                "text": " (+ ₹40 Portal Fee)"
               }
             ]
           }
@@ -513,7 +583,7 @@
           {
             "runs": [
               {
-                "text": "For Portal Charge Extra"
+                "text": "Age Limit (as on 01 Jan 2027)"
               }
             ],
             "header": true
@@ -521,7 +591,18 @@
           {
             "runs": [
               {
-                "text": "₹ 40/-"
+                "text": "Uniformed Posts (DSP): "
+              },
+              {
+                "text": "21–33 Yrs",
+                "bold": true
+              },
+              {
+                "text": " | Non-Uniformed: "
+              },
+              {
+                "text": "21–40 Yrs",
+                "bold": true
               }
             ]
           }
@@ -530,7 +611,7 @@
           {
             "runs": [
               {
-                "text": "For Correction Charge"
+                "text": "SSE Qualification"
               }
             ],
             "header": true
@@ -538,7 +619,7 @@
           {
             "runs": [
               {
-                "text": "₹ 50/-"
+                "text": "Bachelor’s Degree in any stream (Final-year appearing students eligible)"
               }
             ]
           }
@@ -547,7 +628,7 @@
           {
             "runs": [
               {
-                "text": "Payment Mode"
+                "text": "SFSE Qualification"
               }
             ],
             "header": true
@@ -555,153 +636,7 @@
           {
             "runs": [
               {
-                "text": "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
-              }
-            ]
-          }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Age Limit (As on 01 January 2027)"
-    },
-    {
-      "type": "table",
-      "rows": [
-        [
-          {
-            "runs": [
-              {
-                "text": "SSE"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "For Uniformed Post"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Minimum Age"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "21 Years"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Maximum Age"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "33 Years"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "SSE"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "For Other Post"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Maximum Age"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "40 Years"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "SFSE"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "ACF"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "SFSE"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Forest Ranger"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Age Relaxation"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "As per official recruitment rules"
+                "text": "Bachelor’s Degree in Science, Engineering, or Technology"
               }
             ]
           }
@@ -711,70 +646,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Educational Qualification & Eligibility"
-    },
-    {
-      "type": "list",
-      "ordered": false,
-      "items": [
-        [
-          {
-            "text": "Verify post-wise educational qualification, minimum percentage, and reservation rules in the official MPESB notification."
-          }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Selection Process"
-    },
-    {
-      "type": "list",
-      "ordered": true,
-      "items": [
-        [
-          {
-            "text": "Pre Examination Mains Examination Interview"
-          }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Required Documents"
-    },
-    {
-      "type": "list",
-      "ordered": false,
-      "items": [
-        [
-          {
-            "text": "Recent passport-size colour photograph and scanned signature"
-          }
-        ],
-        [
-          {
-            "text": "Valid Photo ID proof (Aadhaar Card / PAN / Voter ID / Driving Licence)"
-          }
-        ],
-        [
-          {
-            "text": "Educational qualification certificates and mark sheets"
-          }
-        ],
-        [
-          {
-            "text": "Category, EWS, Domicile, or PwD certificate (if applicable)"
-          }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "How to Apply / Check Official Update"
+      "text": "How to Apply Online for MPPSC Pre 2027"
     },
     {
       "type": "table",
@@ -808,7 +680,14 @@
           {
             "runs": [
               {
-                "text": "Visit the official MPESB portal at http://mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx."
+                "text": "Read Advt. 15/2026 (SSE) and 16/2026 (SFSE) official PDFs on "
+              },
+              {
+                "text": "mppsc.mp.gov.in",
+                "bold": true
+              },
+              {
+                "text": "."
               }
             ]
           }
@@ -824,7 +703,7 @@
           {
             "runs": [
               {
-                "text": "Download and read the official notification PDF for MPPSC Pre 2027 Online Form – Start carefully before applying."
+                "text": "Click the Apply Online link redirecting to MPOnline examination portal."
               }
             ]
           }
@@ -840,7 +719,7 @@
           {
             "runs": [
               {
-                "text": "Complete online registration using an active mobile number and email address."
+                "text": "Fill personal, graduation, category, and post preference (SSE / SFSE / Both) details carefully."
               }
             ]
           }
@@ -856,7 +735,30 @@
           {
             "runs": [
               {
-                "text": "Fill in personal and educational details, upload required documents, pay the applicable fee, and save the confirmation printout."
+                "text": "Upload passport photograph and signature in prescribed format, then pay ₹500 / ₹250 + ₹40 portal fee online."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Submit before "
+              },
+              {
+                "text": "08 January 2027 (11:59 PM)",
+                "bold": true
+              },
+              {
+                "text": " and save the confirmation printout."
               }
             ]
           }
@@ -866,7 +768,51 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Instructions"
+      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "How many vacancies are released in MPPSC Pre 2027?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "MPPSC has announced 397 total posts: 361 for State Service Exam (SSE) and 36 for State Forest Service Exam (SFSE)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What is the MPPSC Prelims 2027 exam date?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "MPPSC Prelims 2027 will be held on Sunday, 07 February 2027 in two shifts (Paper-I: 10:30 AM–12:30 PM, Paper-II: 2:45 PM–4:45 PM)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Can Bihar or other state graduates apply for MPPSC Pre 2027?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Yes, graduates from any Indian state can apply under the General / Unreserved category (fee ₹500 + ₹40 portal charge) before 08 January 2027."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Related Updates (अन्य महत्वपूर्ण अपडेट)"
     },
     {
       "type": "list",
@@ -874,108 +820,55 @@
       "items": [
         [
           {
-            "text": "Always cross-check dates, vacancy breakups, and instructions against the official MPESB notification PDF at http://mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx."
+            "text": "UPSRTC Bus Conductor (4,087 Posts) — Apply 25 Dec–8 Jan",
+            "href": "https://biharresult.live/posts/jobs/upsrtc-bus-conductor-recruitment-2027-4087-posts.html"
           }
         ],
         [
           {
-            "text": "Submit forms or download documents well before the deadline to avoid last-minute server congestion."
+            "text": "UIIC Assistant Recruitment 2026 (400 Posts) — Apply Till 14 Jan",
+            "href": "https://biharresult.live/posts/jobs/uiic-assistant-recruitment-2026-400-posts-online-form.html"
           }
-        ]
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Update History & Lifecycle Timeline"
-    },
-    {
-      "type": "list",
-      "ordered": false,
-      "items": [
+        ],
         [
           {
-            "text": "2026-12-26 — Application Started:",
-            "bold": true
-          },
+            "text": "BPSC 72nd Prelims (1,187 Posts) — Exam 17 Jan 2027",
+            "href": "https://biharresult.live/posts/jobs/bpsc-72nd-pre-recruitment-2026.html"
+          }
+        ],
+        [
           {
-            "text": " Initial verified update published (Applications Open). ("
-          },
+            "text": "BPSC AEDO (935 Posts) — Last Date 31 Dec (4 Days Left)",
+            "href": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html"
+          }
+        ],
+        [
           {
-            "text": "Official Source",
-            "href": "http://mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx"
-          },
-          {
-            "text": ")"
+            "text": "RRC Western Railway Apprentice (6,473 Posts) — Apply Till 23 Jan",
+            "href": "https://biharresult.live/posts/jobs/rrc-wr-apprentice-2027.html"
           }
         ]
       ]
     },
     {
-      "type": "heading",
-      "level": 2,
-      "text": "Frequently Asked Questions"
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "What is the current status of MPPSC Pre 2027 Online Form – Start?"
-    },
-    {
       "type": "paragraph",
       "runs": [
         {
-          "text": "The current verified status is \"Applications Open\" as issued by Madhya Pradesh Employees Selection Board / MPPSC (MPESB). Check the Important Links table for official portal access."
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "Where can I check the official notification and direct links for MPESB?"
-    },
-    {
-      "type": "paragraph",
-      "runs": [
+          "text": "Disclaimer:",
+          "bold": true
+        },
         {
-          "text": "All official notifications, corrigendums, admit cards, and results are published directly on http://mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx."
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "How many total vacancies are announced in MPPSC Pre 2027 Online Form – Start?"
-    },
-    {
-      "type": "paragraph",
-      "runs": [
+          "text": " BiharResult.Live is an independent educational information portal and is not affiliated with any government agency. Always confirm final dates, eligibility, and official notices directly on "
+        },
         {
-          "text": "According to the verified recruitment update, there are 397 Posts. Check the official notification PDF for detailed category-wise posts."
-        }
-      ]
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "Is BiharResult.Live an official government website?"
-    },
-    {
-      "type": "paragraph",
-      "runs": [
+          "text": "https://mppsc.mp.gov.in/",
+          "href": "https://mppsc.mp.gov.in/"
+        },
         {
-          "text": "No. BiharResult.Live is an independent educational information portal. Always verify official notices and final deadlines at http://mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx."
-        }
-      ]
-    },
-    {
-      "type": "disclaimer",
-      "runs": [
-        {
-          "text": "BiharResult.Live is an independent informational platform. It is not affiliated with any government authority. Users should verify information through official government sources."
+          "text": "."
         }
       ]
     }
   ],
-  "contentHash": "03f8931bb71ce938"
+  "contentHash": "9d0615582162b909"
 }

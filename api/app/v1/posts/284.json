@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "284",
   "slug": "supreme-court-junior-court-attendant-2026",
-  "title": "Supreme Court JCA Admit Card — MCQ Exam Today 26 Dec",
+  "title": "Supreme Court JCA Objective Exam Held (26 Dec) — Key Soon",
   "articleTitle": "Supreme Court JCA Admit Card 2026 OUT — Exam 26 Dec",
   "summary": "Supreme Court of India (SCI) Junior Court Attendant (JCA) Admit Card 2026 OUT on 22 Dec for Objective Type MCQ Test on 26 Dec 2026 at sci.gov.in.",
   "primaryCategory": "admit-cards",
@@ -14,12 +14,12 @@
     "SCI",
     "Central Jobs"
   ],
-  "status": "MCQ Exam LIVE Today (26 Dec)",
-  "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "🔴 Exam Today 26 Dec",
-  "priority": true,
+  "status": "Exam Concluded (26 Dec) • Key Soon",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Exam Held (26 Dec)",
+  "priority": false,
   "publishedDate": "2026-12-22",
-  "updatedDate": "2026-12-26",
+  "updatedDate": "2026-12-27",
   "organization": "Supreme Court of India (SCI)",
   "shortName": "Supreme Court (SCI)",
   "state": "All India",
@@ -669,5 +669,5 @@
       ]
     }
   ],
-  "contentHash": "05c1dd1914570ab3"
+  "contentHash": "2f084ddd3d680f41"
 }

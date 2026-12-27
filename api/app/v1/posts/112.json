@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "112",
   "slug": "jee-main-2027-session-1-exam-dates",
-  "title": "JEE Main 2027 Session 1: Exam Window, Shift Timings & Admit Card",
+  "title": "JEE Main 2027 Session 1 City Slip (30 Dec) — Exam 20–28 Jan",
   "articleTitle": "JEE Main 2027 Session 1: Exam Window, Shift Timings & Admit Card",
   "summary": "NTA JEE Main 2027 Session 1 registration closed on 26 November 2026. Check CBT exam window (late January 2027), shift timings, city slip updates.",
   "primaryCategory": "admissions",
@@ -14,12 +14,12 @@
     "Entrance",
     "NTA"
   ],
-  "status": "Exam Jan 2027",
+  "status": "City Slip 30 Dec (3 Days) • Admit 13 Jan • Exam 20–28 Jan",
   "lifecycleStatus": "ACTIVE",
-  "badge": "CBT in Late Jan 2027",
+  "badge": "City Slip 30 Dec",
   "priority": true,
   "publishedDate": "2026-11-30",
-  "updatedDate": "2026-11-30",
+  "updatedDate": "2026-12-27",
   "organization": "National Testing Agency (NTA)",
   "shortName": "NTA JEE",
   "state": "All India",
@@ -562,5 +562,5 @@
       ]
     }
   ],
-  "contentHash": "bdeb723a79826efe"
+  "contentHash": "a49644c003c534e6"
 }
