@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T13:49:18.451Z",
+  "updatedAt": "2026-12-27T18:45:32.541Z",
   "items": [
     {
       "jobId": "job_mxis9dyd_47e055e5",
@@ -919,12 +919,80 @@
         "url": "https://bpssc.bihar.gov.in/"
       },
       "error": "fetch failed",
-      "attempts": 2,
+      "attempts": 3,
       "maxAttempts": 5,
       "status": "PENDING",
       "createdAt": "2026-12-27T12:41:58.253Z",
-      "lastAttemptAt": "2026-12-27T13:46:59.254Z",
-      "nextRetryAt": "2026-12-27T13:56:59.254Z"
+      "lastAttemptAt": "2026-12-27T18:44:14.963Z",
+      "nextRetryAt": "2026-12-27T19:04:14.963Z"
+    },
+    {
+      "jobId": "job_my675889_76860a0d",
+      "key": "source:bssc-notices",
+      "type": "SOURCE_FETCH",
+      "payload": {
+        "key": "source:bssc-notices",
+        "sourceId": "bssc-notices",
+        "url": "https://bssc.bihar.gov.in/NoticeBoard.htm"
+      },
+      "error": "fetch failed",
+      "attempts": 1,
+      "maxAttempts": 5,
+      "status": "PENDING",
+      "createdAt": "2026-12-27T18:43:27.849Z",
+      "lastAttemptAt": "2026-12-27T18:43:27.849Z",
+      "nextRetryAt": "2026-12-27T18:48:27.849Z"
+    },
+    {
+      "jobId": "job_my6761jq_37990426",
+      "key": "source:bseb-official",
+      "type": "SOURCE_FETCH",
+      "payload": {
+        "key": "source:bseb-official",
+        "sourceId": "bseb-official",
+        "url": "https://biharboardonline.bihar.gov.in/"
+      },
+      "error": "fetch failed",
+      "attempts": 1,
+      "maxAttempts": 5,
+      "status": "PENDING",
+      "createdAt": "2026-12-27T18:44:05.846Z",
+      "lastAttemptAt": "2026-12-27T18:44:05.846Z",
+      "nextRetryAt": "2026-12-27T18:49:05.846Z"
+    },
+    {
+      "jobId": "job_my67747m_7e50a457",
+      "key": "source:ssc-official",
+      "type": "SOURCE_FETCH",
+      "payload": {
+        "key": "source:ssc-official",
+        "sourceId": "ssc-official",
+        "url": "https://ssc.gov.in/"
+      },
+      "error": "fetch failed",
+      "attempts": 1,
+      "maxAttempts": 5,
+      "status": "PENDING",
+      "createdAt": "2026-12-27T18:44:55.954Z",
+      "lastAttemptAt": "2026-12-27T18:44:55.954Z",
+      "nextRetryAt": "2026-12-27T18:49:55.954Z"
+    },
+    {
+      "jobId": "job_my677wfw_5b3e466d",
+      "key": "source:rrb-cdg-official",
+      "type": "SOURCE_FETCH",
+      "payload": {
+        "key": "source:rrb-cdg-official",
+        "sourceId": "rrb-cdg-official",
+        "url": "https://www.rrbcdg.gov.in/"
+      },
+      "error": "fetch failed",
+      "attempts": 1,
+      "maxAttempts": 5,
+      "status": "PENDING",
+      "createdAt": "2026-12-27T18:45:32.540Z",
+      "lastAttemptAt": "2026-12-27T18:45:32.540Z",
+      "nextRetryAt": "2026-12-27T18:50:32.541Z"
     }
   ]
 }
