@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T06:22:24.228Z",
+  "updatedAt": "2026-12-27T12:43:31.863Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -7320,6 +7320,115 @@
       "conflicts": [],
       "reasons": [
         "Official portal returned HTTP 403"
+      ]
+    },
+    {
+      "verificationId": "ver_my5u8v5u_a7511634",
+      "verifiedAt": "2026-12-27T12:42:22.530Z",
+      "candidateTitle": "Rank Card of PGMAC[AYURVEDA/HOMEOPATH/UNANI]-2026 (Stray Vacancy Round-II)",
+      "sourceId": "bceceb-notices",
+      "sourceUrl": "https://bceceboard.bihar.gov.in/web_RankCard/PGAAC2026_MERIT_R5/PGAAC_MERIT.php",
+      "officialUrl": "https://bceceboard.bihar.gov.in/",
+      "authorityKey": "BCECEB",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_my5u8xqj_c946db8f",
+      "verifiedAt": "2026-12-27T12:42:25.868Z",
+      "candidateTitle": "NTA UGC NET JRF December Answer Key 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/nta-ugc-net-december-2026-2/",
+      "officialUrl": "https://examinationservices.nic.in/AdmitCardServicex27/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg=",
+      "authorityKey": "NTA",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_my5u8xsm_1b159566",
+      "verifiedAt": "2026-12-27T12:42:25.942Z",
+      "candidateTitle": "Indian Coast Guard AC 01/2028 Batch Online Form – Last Date Today",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/indian-coast-guard-01-2028-batch/",
+      "officialUrl": null,
+      "authorityKey": "ARMY",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official URL domain not on allowlist: https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/4101395562.pdf"
+      ]
+    },
+    {
+      "verificationId": "ver_my5uaavu_2aedc623",
+      "verifiedAt": "2026-12-27T12:43:29.562Z",
+      "candidateTitle": "UPSRTC Bus Conductor Online Form 2027 (4087 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my5uabun_b67ceb86",
+      "verifiedAt": "2026-12-27T12:43:30.815Z",
+      "candidateTitle": "United Insurance UIIC Assistant Online Form 2026 – Start",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/uiic-assistant-2027/",
+      "officialUrl": "https://ibpsreg.ibps.in/uiiclajul26/",
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ]
+    },
+    {
+      "verificationId": "ver_my5uabv2_b6d6d719",
+      "verifiedAt": "2026-12-27T12:43:30.830Z",
+      "candidateTitle": "UIICL Administrative Officers AO Mains Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/uiicl-ao-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ]
+    },
+    {
+      "verificationId": "ver_my5uacnr_58b3b454",
+      "verifiedAt": "2026-12-27T12:43:31.863Z",
+      "candidateTitle": "IBPS Clerk (CSA) 16th Mains Admit Card 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/ibps-clerk-16th-2026/",
+      "officialUrl": "https://www.ibps.in/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
       ]
     }
   ]

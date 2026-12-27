@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T12:30:16.264Z",
+  "updatedAt": "2026-12-27T12:42:25.873Z",
   "items": {
     "exam_mxiscpmm_8e3771fc": {
       "authorityKey": "NTA",
@@ -1360,6 +1360,45 @@
       ],
       "lastCheckedAt": "2026-12-26T12:30:16.264Z",
       "lastUpdatedAt": "2026-12-26T12:30:16.264Z"
+    },
+    "exam_my5u8xqp_ac12fcb1": {
+      "authorityKey": "NTA",
+      "department": "National Testing Agency (NTA)",
+      "examName": "NTA UGC NET JRF December Answer Key 2026 – Out",
+      "normalizedKey": "nta::jrf::net::nta::ugc::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Answer Key,NTA,Central Jobs",
+      "state": "All India",
+      "lifecycleStage": "ANSWER_KEY_RELEASED",
+      "status": "Answer Key Released",
+      "isComingSoon": false,
+      "postUrl": "posts/answer-key/nta-ugc-net-december-2026-2.html",
+      "postId": 313,
+      "slug": "nta-ugc-net-december-2026-2",
+      "officialUrls": [
+        "https://examinationservices.nic.in/AdmitCardServicex27/Admitcardview/Login?enc=LH/Iqy2lIvm6yfwjd7BOsFwajUDamFOqMZTiUcfMqmg=",
+        "https://examinationservices.nic.in/examsys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFV/yIzhTZHBze3wooSg9DjjOvzupXmjixBOc0vZyJQ9v",
+        "https://examinationservices.nic.in/ExamSys27/root/home.aspx?enc=Ei4cajBkK1gZSfgr53ImFV/yIzhTZHBze3wooSg9DjjOvzupXmjixBOc0vZyJQ9v",
+        "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/202612271409987623.pdf"
+      ],
+      "firstDetectedAt": "2026-12-27T12:42:11.206Z",
+      "officialReleaseAt": "2026-12-27",
+      "lastSourceUrl": "https://sarkariresult.com.cm/nta-ugc-net-december-2026-2/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_my5u8xqp_ac12fcb1",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "ANSWER_KEY_RELEASED",
+          "statusLabel": "Answer Key Released",
+          "timestamp": "2026-12-27T12:42:25.873Z",
+          "sourceUrl": "https://sarkariresult.com.cm/nta-ugc-net-december-2026-2/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-27T12:42:25.873Z",
+      "lastUpdatedAt": "2026-12-27T12:42:25.873Z"
     }
   }
 }

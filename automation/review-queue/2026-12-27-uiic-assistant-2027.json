@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-27T06:18:22.294Z",
+  "detectedAt": "2026-12-27T12:42:11.206Z",
   "candidate": {
     "sourceUrl": "https://sarkariresult.com.cm/uiic-assistant-2027/",
     "officialUrlHint": "https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/Uiic-assistant-notification-2026.pdf",
@@ -126,7 +126,7 @@
     "reliability": "secondary-discovery",
     "sourcePriority": 4,
     "authorityHint": null,
-    "detectedAt": "2026-12-27T06:18:22.294Z",
+    "detectedAt": "2026-12-27T12:42:11.206Z",
     "examYear": "2026",
     "lifecycleStage": "APPLICATION_STARTED",
     "isComingSoon": false,
@@ -159,7 +159,7 @@
       "applyUrl": "https://ibpsreg.ibps.in/uiiclajul26/"
     },
     "conflicts": [],
-    "verifiedAt": "2026-12-27T06:19:42.397Z",
+    "verifiedAt": "2026-12-27T12:43:30.815Z",
     "reasons": [
       "Discovered via secondary source without recognized authority directory match (routed for human review)"
     ]

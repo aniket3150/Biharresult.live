@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T12:30:16.268Z",
+  "updatedAt": "2026-12-27T12:42:25.879Z",
   "items": [
     {
       "pubId": "pub_mxiscpmn_9621650e",
@@ -484,6 +484,17 @@
       "examId": "exam_my4edg3s_1ebc7710",
       "previousStage": null,
       "newStage": "APPLICATION_STARTED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_my5u8xqv_16e5a4c8",
+      "timestamp": "2026-12-27T12:42:25.879Z",
+      "action": "CREATED",
+      "postUrl": "posts/answer-key/nta-ugc-net-december-2026-2.html",
+      "postId": 313,
+      "examId": "exam_my5u8xqp_ac12fcb1",
+      "previousStage": null,
+      "newStage": "ANSWER_KEY_RELEASED",
       "provider": "deterministic-template"
     }
   ]
