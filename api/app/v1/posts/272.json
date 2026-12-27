@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "272",
   "slug": "nta-cuet-pg-2027-online-form-exam-date-eligibility",
-  "title": "NTA CUET PG 2027 Advisory & Exam Date (March 2027)",
-  "articleTitle": "NTA CUET PG 2027 Advisory & Exam Date (March 2027)",
-  "summary": "NTA CUET PG 2027 Pre-Registration Advisory (Aadhaar/DigiLocker & EWS/OBC-NCL update) & tentative March 2027 exam dates at exams.nta.ac.in/CUET-PG.",
+  "title": "NTA CUET PG 2027 Online Form LIVE (21 Dec–11 Jan) — Exam 2 Mar",
+  "articleTitle": "NTA CUET PG 2027 Online Form LIVE (21 Dec–11 Jan) — Exam 2 Mar",
+  "summary": "NTA CUET PG 2027 Online Application Form is LIVE (21 Dec–11 Jan 2027, 11:50 PM) for 109 subjects. Check fee, late fee window, CBT dates @ nta.gov.in.",
   "primaryCategory": "admissions",
   "categories": [
     "admissions"
@@ -13,12 +13,12 @@
     "Admission",
     "Entrance Exams"
   ],
-  "status": "Upcoming • Advisory OUT (Exam Mar 2027)",
-  "lifecycleStatus": "UPCOMING",
-  "badge": "Upcoming • Exam Mar 2027",
+  "status": "Apply LIVE (Till 11 Jan • Exam 2 Mar)",
+  "lifecycleStatus": "ACTIVE",
+  "badge": "APPLY LIVE • 11 JAN",
   "priority": true,
   "publishedDate": "2026-12-20",
-  "updatedDate": "2026-12-20",
+  "updatedDate": "2026-12-27",
   "organization": "National Testing Agency (NTA)",
   "shortName": "NTA",
   "state": "All India",
@@ -26,32 +26,60 @@
   "qualification": "Post Graduate / Law",
   "canonicalUrl": "https://biharresult.live/posts/admission/nta-cuet-pg-2027-online-form-exam-date-eligibility.html",
   "relativeUrl": "posts/admission/nta-cuet-pg-2027-online-form-exam-date-eligibility.html",
-  "officialWebsite": "https://exams.nta.ac.in/CUET-PG/",
+  "officialWebsite": "https://nta.gov.in/exams/cuet-pg",
   "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admission-1200x675.png",
   "keywords": [
-    "NTA CUET PG 2027",
-    "CUET PG 2027 Online Form",
+    "NTA CUET PG 2027 Online Form",
+    "CUET PG 2027 Registration Last Date 11 Jan",
     "CUET PG March 2027 Exam Date",
-    "exams.nta.ac.in"
+    "nta.gov.in exams cuet-pg"
   ],
   "sections": [
     "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
-    "NTA CUET PG 2027 — Official Advisory & Tentative Schedule",
-    "Mandatory Pre-Registration Document Checklist (As per NTA Advisory)",
+    "Quick Highlights (मुख्य झलकियाँ)",
+    "NTA CUET PG 2027 — Official Important Dates (महत्वपूर्ण तिथियाँ)",
+    "Category-Wise Application Fee (आवेदन शुल्क)",
+    "Eligibility & Mandatory Document Checklist (पात्रता व दस्तावेज़)",
+    "How to Apply Online for NTA CUET PG 2027 (ऑनलाइन फॉर्म कैसे भरें)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
-    "officialUrl": "https://exams.nta.ac.in/CUET-PG/",
-    "officialLabel": "NTA CUET PG Official Portal & Public Notices"
+    "applyUrl": "https://nta.gov.in/exams/cuet-pg",
+    "applyLabel": "Apply Online — NTA CUET (PG) 2027 Official Portal",
+    "notificationUrl": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+    "notificationLabel": "Download NTA Official Public Notice PDF (21 Dec 2026)",
+    "officialUrl": "https://nta.gov.in/",
+    "officialLabel": "NTA Main Website"
   },
   "links": [
     {
-      "label": "NTA CUET PG Official Portal & Public Notices",
+      "label": "Apply Online — NTA CUET (PG) 2027 Official Portal",
       "action": "Click Here",
-      "url": "https://exams.nta.ac.in/CUET-PG/",
+      "url": "https://nta.gov.in/exams/cuet-pg",
+      "type": "apply",
+      "host": "nta.gov.in"
+    },
+    {
+      "label": "Download NTA Official Public Notice PDF (21 Dec 2026)",
+      "action": "Click Here",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+      "type": "notification",
+      "host": "nta.ac.in"
+    },
+    {
+      "label": "CUET (PG) 2027 Information Bulletin PDF",
+      "action": "Click Here",
+      "url": "https://nta.gov.in/uploads/Information_Bulletion_of_CUET_PG_2027_e9d18801d9.pdf",
+      "type": "notification",
+      "host": "nta.gov.in"
+    },
+    {
+      "label": "NTA Main Website",
+      "action": "Click Here",
+      "url": "https://nta.gov.in/",
       "type": "official",
-      "host": "exams.nta.ac.in"
+      "host": "nta.gov.in"
     },
     {
       "label": "NTA CUET UG Admission Guide",
@@ -102,7 +130,7 @@
           "bold": true
         },
         {
-          "text": " 20 December 2026"
+          "text": " 27 December 2026"
         }
       ]
     },
@@ -110,32 +138,32 @@
       "type": "notice",
       "runs": [
         {
-          "text": "🔔 NTA OFFICIAL PRE-REGISTRATION ADVISORY (Dec 2026):",
+          "text": "🔴 APPLICATION FORM LIVE (NTA Public Notice 21 Dec 2026):",
           "bold": true
         },
         {
           "text": " National Testing Agency (NTA) ने "
         },
         {
-          "text": "CUET PG 2027",
+          "text": "CUET (PG) 2027",
           "bold": true
         },
         {
-          "text": " के ऑनलाइन आवेदन शुरू होने से पहले आधिकारिक एडवाइजरी जारी कर दी है। सभी स्नातक छात्र अपना "
+          "text": " के लिए ऑनलाइन आवेदन व इन्फॉर्मेशन बुलेटिन जारी कर दिया है। छात्र "
         },
         {
-          "text": "Aadhaar Card (10वीं के अनुसार नाम/DOB), DigiLocker और Category Certificate (EWS/OBC-NCL/SC/ST/UDID)",
+          "text": "21 दिसंबर 2026 से 11 जनवरी 2027 (रात 11:50 बजे)",
           "bold": true
         },
         {
-          "text": " तैयार रखें — परीक्षा संभावित रूप से "
+          "text": " तक nta.gov.in/exams/cuet-pg पर ऑनलाइन फॉर्म भर सकते हैं (₹500 लेट फीस के साथ 12–15 जनवरी)। CBT परीक्षा "
         },
         {
-          "text": "मार्च 2027",
+          "text": "2 मार्च 2027",
           "bold": true
         },
         {
-          "text": " में होगी!"
+          "text": " से शुरू होगी!"
         }
       ]
     },
@@ -150,24 +178,31 @@
           "bold": true
         },
         {
-          "text": " has issued an official "
+          "text": " has officially launched the "
         },
         {
-          "text": "Pre-Registration Document Advisory",
+          "text": "Common University Entrance Test [CUET (PG) – 2027]",
           "bold": true
         },
         {
-          "text": " ahead of launching the "
+          "text": " online application form and Information Bulletin for postgraduate admissions (MA, MSc, MCom, MBA, MCA, LLB, MTech, etc.) across Central, State, Deemed, and participating Universities across India. Online registration is open from "
         },
         {
-          "text": "CUET PG 2027",
+          "text": "21 December 2026 to 11 January 2027 (up to 11:50 PM)",
           "bold": true
         },
         {
-          "text": " online application form for postgraduate admissions across Central, State, Deemed, and participating Universities in India. While the full information bulletin and online registration link are awaited shortly on exams.nta.ac.in/CUET-PG, the CBT exam window is tentatively scheduled for "
+          "text": " at nta.gov.in/exams/cuet-pg across "
         },
         {
-          "text": "March 2027",
+          "text": "109 subjects",
+          "bold": true
+        },
+        {
+          "text": ", with CBT examinations scheduled to begin from "
+        },
+        {
+          "text": "2 March 2027 onwards",
           "bold": true
         },
         {
@@ -187,34 +222,62 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "केंद्रीय एवं राज्य विश्वविद्यालयों (DU, BHU, JNU, पटना/बिहार व अन्य सहभागी विवि) में PG (MA, MSc, MCom, MBA, LLB आदि) प्रवेश के लिए "
+          "text": "केंद्रीय एवं राज्य विश्वविद्यालयों (DU, BHU, JNU, सेंट्रल यूनिवर्सिटी ऑफ साउथ बिहार व अन्य सहभागी विवि) में PG प्रवेश के लिए "
         },
         {
           "text": "NTA CUET PG 2027",
           "bold": true
         },
         {
-          "text": " का नोटिफिकेशन जल्द जारी होने वाला है। NTA ने पहले ही आधिकारिक एडवाइजरी जारी कर छात्रों को "
+          "text": " का ऑनलाइन आवेदन शुरू हो चुका है। सामान्य शुल्क के साथ अंतिम तिथि "
         },
         {
-          "text": "आधार कार्ड (10वीं के अनुसार नाम व जन्म तिथि), DigiLocker और वैध EWS/OBC-NCL/SC/ST/UDID प्रमाण-पत्र",
+          "text": "11 जनवरी 2027 (11:50 PM)",
           "bold": true
         },
         {
-          "text": " अपडेट रखने को कहा है। परीक्षा संभावित रूप से "
+          "text": ", ₹500 लेट फीस के साथ "
         },
         {
-          "text": "मार्च 2027",
+          "text": "12–15 जनवरी 2027",
           "bold": true
         },
         {
-          "text": " में होगी।"
+          "text": " और फॉर्म सुधार (Correction Window) "
+        },
+        {
+          "text": "16–18 जनवरी 2027",
+          "bold": true
+        },
+        {
+          "text": " है। सिटी स्लिप "
+        },
+        {
+          "text": "10 फरवरी",
+          "bold": true
+        },
+        {
+          "text": ", एडमिट कार्ड "
+        },
+        {
+          "text": "23 फरवरी",
+          "bold": true
+        },
+        {
+          "text": " तथा परीक्षा "
+        },
+        {
+          "text": "2 मार्च 2027",
+          "bold": true
+        },
+        {
+          "text": " से आयोजित होगी।"
         }
       ]
     },
     {
       "type": "badge",
-      "text": "🔔 UPCOMING FORM • Advisory Released • Exam March 2027"
+      "text": "✅ APPLY LIVE • 21 DEC – 11 JAN 2027 • EXAM 2 MAR"
     },
     {
       "type": "heading",
@@ -228,7 +291,7 @@
           {
             "runs": [
               {
-                "text": "NTA CUET PG Official Portal & Public Notices"
+                "text": "Apply Online — NTA CUET (PG) 2027 Official Portal"
               }
             ],
             "header": true
@@ -237,10 +300,70 @@
             "runs": [
               {
                 "text": "Click Here",
-                "href": "https://exams.nta.ac.in/CUET-PG/"
+                "href": "https://nta.gov.in/exams/cuet-pg"
               },
               {
-                "text": " Official NTA Portal"
+                "text": " Apply Till 11 Jan 2027"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Download NTA Official Public Notice PDF (21 Dec 2026)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf"
+              },
+              {
+                "text": " Official NTA PDF"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CUET (PG) 2027 Information Bulletin PDF"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://nta.gov.in/uploads/Information_Bulletion_of_CUET_PG_2027_e9d18801d9.pdf"
+              },
+              {
+                "text": " Full Rules & Fee"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "NTA Main Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://nta.gov.in/"
               }
             ]
           }
@@ -287,7 +410,60 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "NTA CUET PG 2027 — Official Advisory & Tentative Schedule"
+      "text": "Quick Highlights (मुख्य झलकियाँ)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Registration Window:",
+          "bold": true
+        },
+        {
+          "text": " 21 Dec 2026 – 11 Jan 2027 (11:50 PM)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Late Fee Window:",
+          "bold": true
+        },
+        {
+          "text": " 12–15 Jan 2027 (₹500 Late Fee)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "CBT Exam Start:",
+          "bold": true
+        },
+        {
+          "text": " 2 March 2027 Onwards (90 Min/Paper)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Subjects Offered:",
+          "bold": true
+        },
+        {
+          "text": " 109 PG Subjects (Max 4 Papers)"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "NTA CUET PG 2027 — Official Important Dates (महत्वपूर्ण तिथियाँ)"
     },
     {
       "type": "table",
@@ -296,7 +472,7 @@
           {
             "runs": [
               {
-                "text": "Conducting Agency"
+                "text": "Event (As per NTA Public Notice 21 Dec 2026)"
               }
             ],
             "header": true
@@ -304,63 +480,131 @@
           {
             "runs": [
               {
-                "text": "National Testing Agency (NTA)"
+                "text": "Official Date & Time"
               }
-            ]
+            ],
+            "header": true
           }
         ],
         [
           {
             "runs": [
               {
-                "text": "Pre-Registration Advisory"
+                "text": "Online Registration & Application Submission"
               }
-            ],
-            "header": true
+            ]
           },
           {
             "runs": [
               {
-                "text": "Issued mid-December 2026 (Keep Aadhaar / DigiLocker / Category Certificates updated)"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Online Form & Bulletin"
-              }
-            ],
-            "header": true
-          },
-          {
-            "runs": [
-              {
-                "text": "Expected shortly in late December 2026 (closing Jan 2027 — official dates awaited)"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "runs": [
-              {
-                "text": "Tentative Exam Window",
+                "text": "21 December 2026 to 11 January 2027 (up to 11:50 PM)",
                 "bold": true
               }
-            ],
-            "header": true
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Last Date for Regular Application Fee Payment"
+              }
+            ]
           },
           {
             "runs": [
               {
-                "text": "March 2027",
+                "text": "11 January 2027 (up to 11:50 PM)",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Online Application with Late Fee (₹500 Extra)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "12 to 15 January 2027 (up to 11:50 PM)",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Application Form Correction Window"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "16 to 18 January 2027 (up to 11:50 PM)",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Exam City Intimation Slip Release"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "10 February 2027",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "e-Admit Card Download"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "23 February 2027",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "CUET (PG) 2027 CBT Examination Dates",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "2 March 2027 onwards",
                 "bold": true
               },
               {
-                "text": " (Multiple CBT shifts across India)"
+                "text": " (90 minutes per paper)"
               }
             ]
           }
@@ -369,15 +613,14 @@
           {
             "runs": [
               {
-                "text": "Official Portal"
+                "text": "Official Website & NTA Helpline"
               }
-            ],
-            "header": true
+            ]
           },
           {
             "runs": [
               {
-                "text": "https://exams.nta.ac.in/CUET-PG/"
+                "text": "nta.gov.in/exams/cuet-pg | 011-40759000 / 011-69227700"
               }
             ]
           }
@@ -387,7 +630,189 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Mandatory Pre-Registration Document Checklist (As per NTA Advisory)"
+      "text": "Category-Wise Application Fee (आवेदन शुल्क)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Candidate Category"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Fee (Up to 2 Test Papers)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Fee Per Additional Paper"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "General (UR)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "₹1,400",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "₹700"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Gen-EWS / OBC-NCL (Central List)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "₹1,200",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "₹600"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "SC / ST / Third Gender",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "₹1,100",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "₹600"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "PwD / PwBD",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "₹1,000",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "₹600"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Centres Outside India",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "₹7,000",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "₹3,500"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Late Fee (12–15 January 2027)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "₹500 flat extra",
+                "bold": true
+              },
+              {
+                "text": " across categories (Payment via Credit/Debit Card, Net Banking, or UPI)"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Eligibility & Mandatory Document Checklist (पात्रता व दस्तावेज़)"
     },
     {
       "type": "list",
@@ -395,36 +820,195 @@
       "items": [
         [
           {
-            "text": "Aadhaar Card Verification:",
+            "text": "Educational Qualification:",
             "bold": true
           },
           {
-            "text": " Name and Date of Birth on Aadhaar must match your Class 10th marksheet exactly (for DigiLocker / JanParichay / e-Pramaan verification)."
+            "text": " Candidates who have passed a Bachelor's degree or equivalent, or are appearing in the final year of their Bachelor's degree in 2027, can apply (subject to specific university/programme eligibility rules in the Information Bulletin)."
           }
         ],
         [
           {
-            "text": "Valid Category Certificates:",
+            "text": "Age Limit:",
             "bold": true
           },
           {
-            "text": " Keep updated "
+            "text": " There is "
           },
           {
-            "text": "EWS, OBC-NCL, SC, or ST",
+            "text": "no age limit",
             "bold": true
           },
           {
-            "text": " certificates issued by the competent authority ready before form launch."
+            "text": " set by NTA for appearing in CUET (PG) 2027; however, individual university age criteria (if any) must be fulfilled."
           }
         ],
         [
           {
-            "text": "PwD / UDID Card:",
+            "text": "MeriPehchaan / APAAR / DigiLocker Verification:",
             "bold": true
           },
           {
-            "text": " Candidates claiming PwD reservation must keep a valid UDID / Disability certificate ready."
+            "text": " Name and Date of Birth on Aadhaar must match your Class 10th marksheet for smooth My NTA Profile & Re-KYC verification."
+          }
+        ],
+        [
+          {
+            "text": "Category & PwD Certificates:",
+            "bold": true
+          },
+          {
+            "text": " Keep valid "
+          },
+          {
+            "text": "EWS, OBC-NCL (Central List), SC, ST, or UDID / PwBD",
+            "bold": true
+          },
+          {
+            "text": " certificates ready. State-list OBC candidates not in the Central List must apply under General."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "How to Apply Online for NTA CUET PG 2027 (ऑनलाइन फॉर्म कैसे भरें)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Visit the official NTA CUET PG portal at "
+              },
+              {
+                "text": "https://nta.gov.in/exams/cuet-pg",
+                "bold": true
+              },
+              {
+                "text": " and read the Information Bulletin carefully."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Create your "
+              },
+              {
+                "text": "My NTA Profile",
+                "bold": true
+              },
+              {
+                "text": " using your own (or parents'/guardians') active mobile number and email ID."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Select the "
+              },
+              {
+                "text": "CUET (PG)",
+                "bold": true
+              },
+              {
+                "text": " tab and complete verification via "
+              },
+              {
+                "text": "MeriPehchaan / APAAR",
+                "bold": true
+              },
+              {
+                "text": " to generate your unique Application Number."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Choose up to 4 test papers (from 109 subjects), select preferred universities & exam cities, and upload photograph/signature/certificates."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 5"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Pay the application fee online via UPI / Net Banking / Card before "
+              },
+              {
+                "text": "11 January 2027 (11:50 PM)",
+                "bold": true
+              },
+              {
+                "text": " and save the Confirmation Page PDF (submit only ONE form)."
+              }
+            ]
           }
         ]
       ]
@@ -437,26 +1021,122 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "Has NTA started the CUET PG 2027 online application form yet?"
+      "text": "What is the last date to apply for NTA CUET PG 2027?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "NTA has issued the official pre-registration document advisory ahead of the form launch; the detailed information bulletin and apply link are expected shortly at exams.nta.ac.in/CUET-PG."
+          "text": "NTA CUET PG 2027 regular online registration and fee payment are open from "
+        },
+        {
+          "text": "21 December 2026 to 11 January 2027 (up to 11:50 PM)",
+          "bold": true
+        },
+        {
+          "text": " at nta.gov.in/exams/cuet-pg. A late window with ₹500 late fee runs from "
+        },
+        {
+          "text": "12 to 15 January 2027",
+          "bold": true
+        },
+        {
+          "text": "."
         }
       ]
     },
     {
       "type": "heading",
       "level": 3,
-      "text": "When is the NTA CUET PG 2027 exam tentatively scheduled?"
+      "text": "When will the NTA CUET PG 2027 examination be held?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "According to NTA's tentative schedule, CUET PG 2027 CBT exams are planned in March 2027."
+          "text": "According to NTA's official Public Notice dated 21 December 2026, CUET (PG) 2027 CBT exams will begin from "
+        },
+        {
+          "text": "2 March 2027 onwards",
+          "bold": true
+        },
+        {
+          "text": " (90 minutes per paper across 109 subjects). City slips release on "
+        },
+        {
+          "text": "10 February 2027",
+          "bold": true
+        },
+        {
+          "text": " and Admit Cards on "
+        },
+        {
+          "text": "23 February 2027",
+          "bold": true
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What is the application fee for CUET PG 2027?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "For up to two test papers in India, the fee is "
+        },
+        {
+          "text": "₹1,400",
+          "bold": true
+        },
+        {
+          "text": " (General), "
+        },
+        {
+          "text": "₹1,200",
+          "bold": true
+        },
+        {
+          "text": " (Gen-EWS / OBC-NCL), "
+        },
+        {
+          "text": "₹1,100",
+          "bold": true
+        },
+        {
+          "text": " (SC / ST / Third Gender), and "
+        },
+        {
+          "text": "₹1,000",
+          "bold": true
+        },
+        {
+          "text": " (PwD / PwBD). Each extra paper costs ₹700 (General) or ₹600 (reserved/PwD)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What are the CUET PG 2027 application correction dates?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Candidates can edit permitted particulars during the official NTA correction window from "
+        },
+        {
+          "text": "16 January to 18 January 2027 (up to 11:50 PM)",
+          "bold": true
+        },
+        {
+          "text": "."
         }
       ]
     },
@@ -510,5 +1190,5 @@
       ]
     }
   ],
-  "contentHash": "e45fca06a8829fba"
+  "contentHash": "58dbbae553272b39"
 }

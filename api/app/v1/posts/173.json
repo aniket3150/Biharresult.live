@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "173",
   "slug": "bihar-deled-joint-entrance-exam-2027-29-online-form",
-  "title": "Bihar D.El.Ed. 2027–29 Online Form — Closed (10 Dec)",
-  "articleTitle": "Bihar D.El.Ed. 2027–29 Online Form — Closed (10 Dec)",
-  "summary": "BSEB Bihar D.El.Ed. Joint Entrance Exam 2027 (Session 2027–29) online form is open from 1 to 10 December 2026.",
+  "title": "Bihar D.El.Ed. 2027–29 Online Form Extended — Apply Till 31 Dec",
+  "articleTitle": "Bihar D.El.Ed. 2027–29 Online Form Extended — Apply Till 31 Dec",
+  "summary": "BSEB Bihar D.El.Ed. Joint Entrance Exam 2027–29 online form deadline extended to 31 December 2026. Apply & pay fee at deledregistration.cbrt.co.in.",
   "primaryCategory": "admissions",
   "categories": [
     "admissions",
@@ -12,15 +12,17 @@
   ],
   "tags": [
     "Admission",
-    "Bihar Board"
+    "Bihar Board",
+    "Bihar",
+    "Entrance Exams"
   ],
-  "status": "Closed (10 Dec)",
-  "lifecycleStatus": "ARCHIVED",
-  "badge": "Closed • 10 Dec",
-  "priority": false,
+  "status": "Extended LIVE (Last Date 31 Dec)",
+  "lifecycleStatus": "CLOSING_SOON",
+  "badge": "⚠️ EXTENDED • 31 DEC",
+  "priority": true,
   "publishedDate": "2026-12-03",
-  "updatedDate": "2026-12-10",
-  "applicationDeadline": "2026-12-10",
+  "updatedDate": "2026-12-27",
+  "applicationDeadline": "2026-12-31",
   "organization": "Bihar School Examination Board (BSEB)",
   "shortName": "BSEB",
   "state": "Bihar",
@@ -31,11 +33,12 @@
   "officialWebsite": "https://deledregistration.cbrt.co.in/",
   "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admission-1200x675.png",
   "keywords": [
-    "Bihar DELED 2027-29 Online Form",
-    "BSEB Bihar DElEd Admission 2027",
+    "Bihar DELED 2027-29 Online Form Extended",
+    "BSEB Bihar DElEd Admission 2027 Last Date 31 Dec",
     "Bihar Board",
     "Bihar Result",
-    "Admission"
+    "Admission",
+    "deledregistration.cbrt.co.in"
   ],
   "sections": [
     "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
@@ -49,13 +52,13 @@
   ],
   "quickActions": {
     "applyUrl": "https://deledregistration.cbrt.co.in/",
-    "applyLabel": "Apply Online (BSEB D.El.Ed. 2027–29)",
+    "applyLabel": "Apply Online (BSEB D.El.Ed. 2027–29 Registration)",
     "officialUrl": "https://biharboardonline.com/",
     "officialLabel": "BSEB Official Website"
   },
   "links": [
     {
-      "label": "Apply Online (BSEB D.El.Ed. 2027–29)",
+      "label": "Apply Online (BSEB D.El.Ed. 2027–29 Registration)",
       "action": "Click Here",
       "url": "https://deledregistration.cbrt.co.in/",
       "type": "apply",
@@ -69,7 +72,13 @@
       "host": "biharboardonline.com"
     },
     {
-      "label": "Bihar Board Hub",
+      "label": "Bihar D.El.Ed. 2027 Syllabus & Exam Pattern Guide",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/admission/bihar-deled-2027-syllabus-exam-pattern-documents-guide.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Board Hub (BSEB 10th/12th & D.El.Ed.)",
       "action": "Click Here",
       "url": "https://biharresult.live/bihar-board.html",
       "type": "internal"
@@ -78,11 +87,6 @@
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
-      "type": "internal"
-    },
-    {
-      "label": "Bihar D.El.Ed. 2027 Syllabus, Exam Pattern, Qualifying Marks & Documents Guide",
-      "url": "https://biharresult.live/posts/admission/bihar-deled-2027-syllabus-exam-pattern-documents-guide.html",
       "type": "internal"
     },
     {
@@ -122,7 +126,7 @@
           "bold": true
         },
         {
-          "text": " 2026-12-10"
+          "text": " 27 December 2026"
         }
       ]
     },
@@ -138,21 +142,32 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Bihar School Examination Board (BSEB) से जुड़ी "
-        },
-        {
-          "text": "BSEB Bihar D.El.Ed. Admission Online Form 2027–29: Apply by 10 December 2026",
+          "text": "बिहार विद्यालय परीक्षा समिति (BSEB), पटना",
           "bold": true
         },
         {
-          "text": " की वर्तमान आधिकारिक स्थिति "
+          "text": " ने 2-वर्षीय "
         },
         {
-          "text": "Closed (10 Dec)",
+          "text": "Bihar D.El.Ed. संयुक्त प्रवेश परीक्षा 2027 (सत्र 2027–29)",
           "bold": true
         },
         {
-          "text": " है। छात्र इस पृष्ठ पर परीक्षा/भर्ती की पूर्व महत्वपूर्ण तिथियाँ, पात्रता, चयन प्रक्रिया और अगले चरण (आंसर की / रिजल्ट / कट-ऑफ) से जुड़े आधिकारिक अपडेट (deledregistration.cbrt.co.in) सरल भाषा में देख सकते हैं।"
+          "text": " के ऑनलाइन आवेदन और शुल्क भुगतान की अंतिम तिथि को 23 दिसंबर से बढ़ाकर अब "
+        },
+        {
+          "text": "31 दिसंबर 2026",
+          "bold": true
+        },
+        {
+          "text": " कर दिया है। जिन छात्रों ने अभी तक फॉर्म नहीं भरा है, वे आधिकारिक पोर्टल deledregistration.cbrt.co.in पर "
+        },
+        {
+          "text": "31 दिसंबर 2026",
+          "bold": true
+        },
+        {
+          "text": " तक पंजीकरण और शुल्क (₹960 / ₹760) जमा कर सकते हैं।"
         }
       ]
     },
@@ -160,25 +175,28 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "बिहार विद्यालय परीक्षा समिति (BSEB)",
+          "text": "The "
+        },
+        {
+          "text": "Bihar School Examination Board (BSEB)",
           "bold": true
         },
         {
-          "text": " ने 2-वर्षीय "
+          "text": " has officially extended the online registration and fee payment deadline for the 2-year "
         },
         {
-          "text": "Bihar D.El.Ed. Joint Entrance Exam 2027 (सत्र 2027–29)",
+          "text": "Bihar D.El.Ed. Joint Entrance Examination 2027 (Session 2027–29)",
           "bold": true
         },
         {
-          "text": " के लिए ऑनलाइन आवेदन शुरू कर दिए हैं। बिहार के सरकारी (DIET) एवं निजी प्रशिक्षण कॉलेजों में नामांकन के इच्छुक छात्र "
+          "text": " to "
         },
         {
-          "text": "10 दिसंबर 2026",
+          "text": "31 December 2026",
           "bold": true
         },
         {
-          "text": " तक ऑनलाइन फॉर्म भर सकते हैं।"
+          "text": ". Earlier extended from 10 Dec → 16 Dec → 23 December 2026, this fresh 8-day extension gives aspiring elementary teachers across Bihar additional time to submit their forms on deledregistration.cbrt.co.in. All other eligibility rules and instructions remain unchanged."
         }
       ]
     },
@@ -186,24 +204,31 @@
       "type": "notice",
       "runs": [
         {
-          "text": "⚠️ अंतिम तिथि आज (10 दिसंबर 2026 — Last Date TODAY):",
+          "text": "🔴 DATE EXTENDED TILL 31 DEC 2026:",
           "bold": true
         },
         {
-          "text": " ऑनलाइन पंजीकरण एवं शुल्क भुगतान की अंतिम तिथि "
+          "text": " BSEB ने "
         },
         {
-          "text": "10 दिसंबर 2026",
+          "text": "Bihar D.El.Ed. 2027–29",
           "bold": true
         },
         {
-          "text": " है। फॉर्म अंतिम रूप से सबमिट करने से पहले अपने 10वीं और 12वीं के विवरण अवश्य जाँच लें।"
+          "text": " फॉर्म भरने व फीस भुगतान की अंतिम तिथि बढ़ाकर "
+        },
+        {
+          "text": "31 दिसंबर 2026",
+          "bold": true
+        },
+        {
+          "text": " कर दी है। अंतिम दिन सर्वर ट्रैफिक से बचने के लिए समय से पहले deledregistration.cbrt.co.in पर आवेदन पूरा करें!"
         }
       ]
     },
     {
       "type": "badge",
-      "text": "⚠️ LAST DATE TODAY: 10 DEC 2026"
+      "text": "⚠️ EXTENDED LIVE • LAST DATE: 31 DEC 2026"
     },
     {
       "type": "heading",
@@ -217,7 +242,7 @@
           {
             "runs": [
               {
-                "text": "Apply Online (BSEB D.El.Ed. 2027–29)"
+                "text": "Apply Online (BSEB D.El.Ed. 2027–29 Registration)"
               }
             ],
             "header": true
@@ -229,7 +254,7 @@
                 "href": "https://deledregistration.cbrt.co.in/"
               },
               {
-                "text": " Last Date: 10 Dec 2026"
+                "text": " Extended Till 31 Dec 2026"
               }
             ]
           }
@@ -248,6 +273,9 @@
               {
                 "text": "Click Here",
                 "href": "https://biharboardonline.com/"
+              },
+              {
+                "text": " biharboardonline.com"
               }
             ]
           }
@@ -256,7 +284,25 @@
           {
             "runs": [
               {
-                "text": "Bihar Board Hub"
+                "text": "Bihar D.El.Ed. 2027 Syllabus & Exam Pattern Guide"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/admission/bihar-deled-2027-syllabus-exam-pattern-documents-guide.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Bihar Board Hub (BSEB 10th/12th & D.El.Ed.)"
               }
             ],
             "header": true
@@ -304,7 +350,7 @@
           "bold": true
         },
         {
-          "text": " ⚠️ Closes Tonight (10 Dec 2026)"
+          "text": " 🔴 Extended LIVE (Till 31 Dec 2026)"
         }
       ]
     },
@@ -336,7 +382,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "Apply Portal:",
+          "text": "Official Portal:",
           "bold": true
         },
         {
@@ -373,7 +419,7 @@
           {
             "runs": [
               {
-                "text": "Last Date to Apply Online"
+                "text": "Previous Deadlines (Earlier Extensions)"
               }
             ],
             "header": true
@@ -381,7 +427,25 @@
           {
             "runs": [
               {
-                "text": "10 December 2026",
+                "text": "10 Dec → 16 Dec → 23 December 2026"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Revised Last Date to Apply Online",
+                "bold": true
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "31 December 2026 (Extended)",
                 "bold": true
               }
             ]
@@ -391,7 +455,8 @@
           {
             "runs": [
               {
-                "text": "Last Date for Fee Payment"
+                "text": "Revised Last Date for Fee Payment",
+                "bold": true
               }
             ],
             "header": true
@@ -399,7 +464,7 @@
           {
             "runs": [
               {
-                "text": "10 December 2026",
+                "text": "31 December 2026",
                 "bold": true
               }
             ]
@@ -417,7 +482,7 @@
           {
             "runs": [
               {
-                "text": "To be notified by BSEB"
+                "text": "To be notified by BSEB on official portal"
               }
             ]
           }
@@ -478,7 +543,7 @@
           {
             "runs": [
               {
-                "text": "Online via Debit Card, Credit Card, or Net Banking"
+                "text": "Online via Debit Card, Credit Card, UPI, or Net Banking"
               }
             ]
           }
@@ -698,7 +763,14 @@
           {
             "runs": [
               {
-                "text": "Pay the application fee (₹960 or ₹760 as applicable) online and download the confirmation receipt for future reference."
+                "text": "Pay the application fee (₹960 or ₹760 as applicable) online before "
+              },
+              {
+                "text": "31 December 2026",
+                "bold": true
+              },
+              {
+                "text": " and download the confirmation receipt for future reference."
               }
             ]
           }
@@ -713,20 +785,20 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "What is the last date to apply for BSEB Bihar D.El.Ed. 2027–29?"
+      "text": "What is the revised extended last date to apply for BSEB Bihar D.El.Ed. 2027–29?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "Online applications and fee payment for the BSEB Bihar D.El.Ed. Joint Entrance Exam 2027 (Session 2027–29) are open from 1 December 2026 to "
+          "text": "BSEB has extended both online registration and examination fee payment for the Bihar D.El.Ed. Joint Entrance Exam 2027 (Session 2027–29) from 23 December to "
         },
         {
-          "text": "10 December 2026",
+          "text": "31 December 2026",
           "bold": true
         },
         {
-          "text": "."
+          "text": " at deledregistration.cbrt.co.in."
         }
       ]
     },
@@ -844,5 +916,5 @@
       ]
     }
   ],
-  "contentHash": "5fbf5304177a793e"
+  "contentHash": "47add60503782914"
 }
