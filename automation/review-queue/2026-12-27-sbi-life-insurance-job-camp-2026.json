@@ -1,0 +1,76 @@
+{
+  "detectedAt": "2026-12-27T13:49:31.415Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/sbi-life-insurance-job-camp-2026/",
+    "officialUrlHint": null,
+    "title": "SBI Life Insurance Job Camp 2026: Notification Out, 22 Posts, Eligibility, Salary, Selection Process & Interview Date",
+    "slug": "sbi-life-insurance-job-camp-2026",
+    "publishedDate": "2026-12-27",
+    "modifiedDate": "2026-12-27",
+    "excerpt": "SBI Life Insurance Job Camp 2026: एसबीआई लाइफ इंश्योरेंस जॉब कैम्प 2026 के तहत बिहार सरकार के युवा, रोजगार एवं कौशल विकास विभाग के अंतर्गत जिला नियोजनालय, जमुई द्वारा एक दिवसीय जॉब कैंप के आयोजन हेतु आधिकारिक सूचना जारी कर दी गई है। यह रोजगार शिविर नियोजन सहायता से संबंधित निःशक्त जनों (दिव्यांगजन) के लिए [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-27T13:49:31.415Z",
+    "examYear": "2026",
+    "lifecycleStage": "INTERVIEW_UPDATE",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs,Central Jobs,Interview",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/sbi-life-insurance-job-camp-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "SBI",
+      "name": "State Bank of India (SBI)",
+      "state": "All India",
+      "url": "https://sbi.co.in/web/careers",
+      "keywords": [
+        "sbi",
+        "sbi po",
+        "sbi clerk",
+        "sbi sco",
+        "sbi junior associates",
+        "sbi bank clerk",
+        "state bank of india"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-27T13:50:48.609Z",
+    "reasons": [
+      "Official portal unreachable (fetch failed)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (fetch failed)"
+  ]
+}

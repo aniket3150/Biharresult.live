@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T12:43:31.865Z",
+  "updatedAt": "2026-12-27T13:52:55.911Z",
   "items": [
     {
       "eventId": "evt_mxiscexb_26d390af",
@@ -14878,6 +14878,583 @@
             "sourceId": "sarkariresult-wp-api",
             "sourceName": "SarkariResult.com.cm Public WP Discovery API",
             "sourceUrl": "https://sarkariresult.com.cm/ibps-clerk-16th-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5wndfp_627594ae",
+      "firstDetectedAt": "2026-12-27T13:49:08.265Z",
+      "lastCheckedAt": "2026-12-27T13:49:38.629Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order).",
+      "sourceId": "uppsc-official",
+      "sourceUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal returned HTTP 404"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "uppsc-official",
+            "sourceName": "UPPSC Official Portal",
+            "sourceUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+            "sourcePriority": 1
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5wndg5_41e95bfe",
+      "firstDetectedAt": "2026-12-27T13:49:20.676Z",
+      "lastCheckedAt": "2026-12-27T13:49:38.645Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Indian Coast Guard AC 01/2028 Batch Online Form – Last Date Today",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/indian-coast-guard-01-2028-batch/",
+      "officialUrl": null,
+      "previousStatus": "⚠️ LAST DATE TODAY (27 Dec • 170 Posts)",
+      "newStatus": null,
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official URL domain not on allowlist: https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/4101395562.pdf"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/indian-coast-guard-01-2028-batch/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5woqjc_eff1037f",
+      "firstDetectedAt": "2026-12-27T13:49:20.676Z",
+      "lastCheckedAt": "2026-12-27T13:50:42.264Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UPSRTC Bus Conductor Online Form 2027 (4087 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
+      "officialUrl": null,
+      "previousStatus": "Apply LIVE (25 Dec–8 Jan • 4,087 Posts)",
+      "newStatus": null,
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5worh5_f31b0404",
+      "firstDetectedAt": "2026-12-27T13:49:20.676Z",
+      "lastCheckedAt": "2026-12-27T13:50:43.481Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "United Insurance UIIC Assistant Online Form 2026 – Start",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/uiic-assistant-2027/",
+      "officialUrl": "https://ibpsreg.ibps.in/uiiclajul26/",
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Discovered via secondary source without recognized authority directory match (routed for human review)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/uiic-assistant-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5worhh_52b3ca21",
+      "firstDetectedAt": "2026-12-27T13:49:20.676Z",
+      "lastCheckedAt": "2026-12-27T13:50:43.493Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UIICL Administrative Officers AO Mains Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/uiicl-ao-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "RESULT_DECLARED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/uiicl-ao-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5wos6l_756374ca",
+      "firstDetectedAt": "2026-12-27T13:49:20.676Z",
+      "lastCheckedAt": "2026-12-27T13:50:44.397Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "IBPS Clerk (CSA) 16th Mains Admit Card 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/ibps-clerk-16th-2026/",
+      "officialUrl": "https://www.ibps.in/",
+      "previousStatus": "Mains Exam LIVE Today (27 Dec)",
+      "newStatus": null,
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "ADMIT_CARD_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "sarkariresult-wp-api",
+            "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+            "sourceUrl": "https://sarkariresult.com.cm/ibps-clerk-16th-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5wovfn_a941dd49",
+      "firstDetectedAt": "2026-12-27T13:49:31.415Z",
+      "lastCheckedAt": "2026-12-27T13:50:48.611Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "SBI Life Insurance Job Camp 2026: Notification Out, 22 Posts, Eligibility, Salary, Selection Process & Interview Date",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/sbi-life-insurance-job-camp-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "INTERVIEW_UPDATE",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (fetch failed)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/sbi-life-insurance-job-camp-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5wovfw_5422b8a4",
+      "firstDetectedAt": "2026-12-27T13:49:31.415Z",
+      "lastCheckedAt": "2026-12-27T13:50:48.620Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "UIIC Assistant Recruitment 2026 (Apply Start): Notification Out for 400 Permanent Posts, Check Eligibility and Apply Online",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/uiic-assistant-recruitment-2026/",
+      "officialUrl": null,
+      "previousStatus": "Apply LIVE (26 Dec–14 Jan • 400 Posts)",
+      "newStatus": null,
+      "previousStage": "NOTIFICATION_RELEASED",
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/uiic-assistant-recruitment-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5wovg3_8ef837bf",
+      "firstDetectedAt": "2026-12-27T13:49:31.415Z",
+      "lastCheckedAt": "2026-12-27T13:50:48.627Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "LIC HFL Junior Assistant Recruitment 2026-27: Apply Online for 16 Posts, Check Eligibility, Age, Selection Process, Salary Details and Apply Process",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/lic-hfl-junior-assistant-recruitment-2026-27/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/lic-hfl-junior-assistant-recruitment-2026-27/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5wovgb_2d4a5120",
+      "firstDetectedAt": "2026-12-27T13:49:31.415Z",
+      "lastCheckedAt": "2026-12-27T13:50:48.635Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "OICL AO Recruitment 2026-27: Short Notification Out for 596 Administrative Officer Posts, Check Eligibility, Exam Dates and Apply Online",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/oicl-ao-recruitment-2026-27/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/oicl-ao-recruitment-2026-27/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5wovgi_73a8cd9b",
+      "firstDetectedAt": "2026-12-27T13:49:31.415Z",
+      "lastCheckedAt": "2026-12-27T13:50:48.642Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "SEBI Grade A Recruitment 2026-27: Notification Out for 184 Assistant Manager Vacancies, Check Eligibility, Age Limit, Salary, Selection Process & Application Fee",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/sebi-grade-a-recruitment-2026-27/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/sebi-grade-a-recruitment-2026-27/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5wovgq_244f8249",
+      "firstDetectedAt": "2026-12-27T13:49:31.415Z",
+      "lastCheckedAt": "2026-12-27T13:50:48.650Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Azim Premji Scholarship 2026-27 (Round 2): Apply Online from 10 January for ₹30,000 Per Year Scholarship for Girls, Check Eligibility, Documents & Last Date",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/azim-premji-scholarship-2026-27/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/azim-premji-scholarship-2026-27/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5wps6t_9bbfaa1a",
+      "firstDetectedAt": "2026-12-27T13:49:31.415Z",
+      "lastCheckedAt": "2026-12-27T13:51:31.061Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "RRC WR Apprentice Recruitment 2027: Apply Online Started for 6,473 Western Railway Apprentice Vacancies, Check Vacancy, Eligibility, Age Limit, Fee, Selection Process & Last Date",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/rrc-wr-apprentice-recruitment-2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/rrc-wr-apprentice-recruitment-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5wqowv_5633eca2",
+      "firstDetectedAt": "2026-12-27T13:49:31.415Z",
+      "lastCheckedAt": "2026-12-27T13:52:13.471Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Naval Dockyard Visakhapatnam Apprentice Recruitment 2027: Apply for 320 ITI Apprentice Vacancies, Check Eligibility, Stipend, Selection Process and How to Apply",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/naval-dockyard-visakhapatnam-apprentice-recruitment-2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/naval-dockyard-visakhapatnam-apprentice-recruitment-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5wqoxb_dcb6d97c",
+      "firstDetectedAt": "2026-12-27T13:49:31.415Z",
+      "lastCheckedAt": "2026-12-27T13:52:13.487Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "IIIT Kota Teaching and Non Teaching Recruitment 2026 (Apply Start): Notification Out for 55 Faculty and Non-Faculty Vacancies, Apply Online, Eligibility, Age Limit, Application Fee, Selection Process & Salary",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/iiit-kota-teaching-and-non-teaching-recruitment-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "APPLICATION_STARTED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/iiit-kota-teaching-and-non-teaching-recruitment-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5wrlnb_cfbb3bf3",
+      "firstDetectedAt": "2026-12-27T13:49:31.415Z",
+      "lastCheckedAt": "2026-12-27T13:52:55.895Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "RRB Group D Syllabus 2027 PDF Download – Exam Pattern & Subject Wise Details",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/rrb-group-d-syllabus-2027/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "Official portal unreachable (This operation was aborted)"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/rrb-group-d-syllabus-2027/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5wrlnj_58ca4994",
+      "firstDetectedAt": "2026-12-27T13:49:31.415Z",
+      "lastCheckedAt": "2026-12-27T13:52:55.903Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "Bihar Jila Court Paricharak Vacancy 2026: बिहार जिला कोर्ट में 10वीं पास के लिए परिचारक के 15 पदों पर भर्ती, आवेदन शुरू",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/bihar-jila-court-paricharak-vacancy-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/bihar-jila-court-paricharak-vacancy-2026/",
+            "sourcePriority": 4
+          }
+        ],
+        "conflicts": []
+      }
+    },
+    {
+      "eventId": "evt_my5wrlnr_3ab013e0",
+      "firstDetectedAt": "2026-12-27T13:49:31.415Z",
+      "lastCheckedAt": "2026-12-27T13:52:55.911Z",
+      "officialReleaseAt": null,
+      "examId": null,
+      "postUrl": null,
+      "title": "NABARD Grade A Recruitment 2026 Online Apply (Started) for 158 Posts: Check Notification, Eligibility, Age Limit, Fee, Salary & Last Date",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/nabard-grade-a-recruitment-2026/",
+      "officialUrl": null,
+      "previousStatus": null,
+      "newStatus": null,
+      "previousStage": null,
+      "newStage": "NOTIFICATION_RELEASED",
+      "verificationStatus": "UNVERIFIED",
+      "action": "QUEUED_REVIEW",
+      "changes": [
+        "No official Indian examination authority matched"
+      ],
+      "evidence": {
+        "mergedSources": [
+          {
+            "sourceId": "biharhelp-wp-api",
+            "sourceName": "BiharHelp.in WordPress Public API",
+            "sourceUrl": "https://biharhelp.in/nabard-grade-a-recruitment-2026/",
             "sourcePriority": 4
           }
         ],
