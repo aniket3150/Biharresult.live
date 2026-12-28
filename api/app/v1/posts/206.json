@@ -15,12 +15,12 @@
     "UGC NET",
     "Central Jobs"
   ],
-  "status": "Exam Concluded (21 Dec) • Key Soon",
+  "status": "Answer Key OUT (27 Dec) • Challenge Till 29 Dec",
   "lifecycleStatus": "ARCHIVED",
   "badge": "Exam Concluded",
   "priority": false,
   "publishedDate": "2026-12-13",
-  "updatedDate": "2026-12-22",
+  "updatedDate": "2026-12-28",
   "organization": "National Testing Agency (NTA)",
   "shortName": "NTA",
   "state": "All India",
@@ -924,5 +924,5 @@
       ]
     }
   ],
-  "contentHash": "e8b7365521a35a0d"
+  "contentHash": "b3720ac67bf177f2"
 }

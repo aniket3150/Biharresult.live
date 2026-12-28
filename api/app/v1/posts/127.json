@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "127",
   "slug": "rrb-ntpc-inter-level-07-2026",
-  "title": "RRB NTPC 10+2 Inter Level City Slip OUT — Admit Card 29 Dec",
+  "title": "RRB NTPC 10+2 Inter Level Admit Card Tomorrow (29 Dec) — CBT 2–11 Jan",
   "articleTitle": "RRB NTPC 10+2 Inter Level City Slip OUT (25 Dec) — CBT 2–11 Jan",
   "summary": "RRB NTPC 10+2 Undergraduate (CEN 07/2026, 1,688 Posts) Exam City Slip OUT on 24–25 Dec for 2–11 Jan 2027 CBT-1. Admit Card 4 days before exam.",
   "primaryCategory": "admit-cards",
@@ -15,12 +15,12 @@
     "Railway",
     "Central Jobs"
   ],
-  "status": "City Slip OUT • Admit Card From 29 Dec (CBT 2–11 Jan)",
-  "lifecycleStatus": "UPCOMING",
-  "badge": "🔴 Admit Card 29 Dec",
+  "status": "Admit Card Tomorrow 29 Dec • CBT 2–11 Jan",
+  "lifecycleStatus": "ADMIT_CARD_RELEASED",
+  "badge": "ADMIT TOMORROW • 29 DEC",
   "priority": true,
   "publishedDate": "2026-12-01",
-  "updatedDate": "2026-12-27",
+  "updatedDate": "2026-12-28",
   "organization": "Railway Recruitment Boards (RRBs)",
   "shortName": "RRB Railway",
   "state": "All India",
@@ -731,5 +731,5 @@
       ]
     }
   ],
-  "contentHash": "ccbea4942234dc02"
+  "contentHash": "3da645cb5a1bae17"
 }

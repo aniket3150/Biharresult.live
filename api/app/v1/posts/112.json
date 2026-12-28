@@ -14,12 +14,12 @@
     "Entrance",
     "NTA"
   ],
-  "status": "City Slip 30 Dec (3 Days) • Admit 13 Jan • Exam 20–28 Jan",
+  "status": "City Slip 30 Dec (2 Days) • Admit 13 Jan • Exam 20–28 Jan",
   "lifecycleStatus": "ACTIVE",
   "badge": "City Slip 30 Dec",
   "priority": true,
   "publishedDate": "2026-11-30",
-  "updatedDate": "2026-12-27",
+  "updatedDate": "2026-12-28",
   "organization": "National Testing Agency (NTA)",
   "shortName": "NTA JEE",
   "state": "All India",
@@ -562,5 +562,5 @@
       ]
     }
   ],
-  "contentHash": "a49644c003c534e6"
+  "contentHash": "a6c04fb61470c251"
 }

@@ -5,13 +5,13 @@
       "id": "latest-jobs",
       "name": "Latest Jobs",
       "topic": "latest_jobs",
-      "postCount": 62
+      "postCount": 64
     },
     {
       "id": "latest-results",
       "name": "Latest Results",
       "topic": "latest_results",
-      "postCount": 33
+      "postCount": 35
     },
     {
       "id": "admit-cards",
@@ -29,7 +29,7 @@
       "id": "admissions",
       "name": "Admissions",
       "topic": "admissions",
-      "postCount": 14
+      "postCount": 15
     },
     {
       "id": "university",
