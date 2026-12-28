@@ -198,11 +198,12 @@
   function scheduleOneSignal() {
     if (oneSignalScheduled) return;
     oneSignalScheduled = true;
-
-    // Never interrupt initial mobile/desktop reading; only initialize softly after real engagement
+    // Only load OneSignal SDK for browsers that have explicitly granted push permission
+    // (eliminates intrusive popups and headless/restricted-browser PushManager DOMExceptions)
+    if (typeof Notification === "undefined" || Notification.permission !== "granted") {
+      return;
+    }
     const activate = () => {
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("click", onClick);
       window.setTimeout(() => {
         if (typeof window.requestIdleCallback === "function") {
           window.requestIdleCallback(loadOneSignal, { timeout: 4000 });
@@ -211,18 +212,11 @@
         loadOneSignal();
       }, 2000);
     };
-    const onScroll = () => {
-      if (window.scrollY > 420) activate();
-    };
-    const onClick = () => {
-      if (Notification && Notification.permission === "granted") activate();
-    };
-    if (typeof Notification !== "undefined" && Notification.permission === "granted") {
+    if (document.readyState === "complete") {
+      activate();
+    } else {
       window.addEventListener("load", activate, { once: true, passive: true });
-      return;
     }
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("click", onClick, { passive: true });
   }
 
   // Bind lightweight click/search listeners immediately; defer 182KB gtag.js until after load/idle or first user interaction (0ms LCP/TBT impact)
