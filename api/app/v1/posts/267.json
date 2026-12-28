@@ -4,7 +4,7 @@
   "slug": "upsc-civil-services-cse-ias-ifos-2027-upcoming-notification-exam-date",
   "title": "UPSC CSE (IAS) & IFoS 2027 — Notify 12 Jan, Exam 22 May",
   "articleTitle": "UPSC CSE (IAS) & IFoS 2027 — Notify 12 Jan, Exam 22 May",
-  "summary": "UPSC CSE (IAS) & IFoS 2027 — Notify 12 Jan, Exam 22 May — ऑनलाइन आवेदन, अंतिम तिथि, योग्यता व डायरेक्ट लिंक यहाँ देखें | BiharResult.Live",
+  "summary": "UPSC CSE (IAS) & IFoS 2027: UPSC (All India) भर्ती — Upcoming • Notify 12 Jan 2027! पात्रता, आयु सीमा, फीस और ऑनलाइन फॉर्म लिंक (upsc.gov.in) यहाँ देखें।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -42,6 +42,7 @@
     "UPSC CSE (IAS) & IFoS 2027 — Official Calendar Schedule",
     "Standard Eligibility, Exam Stages & Pre-Application OTR Checklist",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "How to Apply Online (आवेदन कैसे करें — Step-by-Step)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -610,6 +611,98 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "How to Apply Online (आवेदन कैसे करें — Step-by-Step)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "आधिकारिक वेबसाइट upsc.gov.in पर जाएँ और इस भर्ती / प्रवेश के ऑफिशियल नोटिफिकेशन PDF को ध्यान से पढ़ें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "ऑनलाइन रजिस्ट्रेशन (OTR / New Registration) पूरा करें और अपनी शैक्षणिक योग्यता, श्रेणी व व्यक्तिगत विवरण सही-सही दर्ज करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "निर्धारित आकार में पासपोर्ट फोटो, हस्ताक्षर एवं जरूरी प्रमाण-पत्र अपलोड करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "निर्धारित आवेदन शुल्क (यदि लागू हो) का ऑनलाइन भुगतान कर अंतिम तिथि से पहले फॉर्म सबमिट करें और प्रिंटआउट सुरक्षित रखें।"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -657,5 +750,5 @@
       ]
     }
   ],
-  "contentHash": "9beadcf4a577a908"
+  "contentHash": "f55bd1e8291c75a8"
 }

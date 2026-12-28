@@ -4,7 +4,7 @@
   "slug": "up-police-constable-recruitment-2026-2954-posts",
   "title": "UP Police Constable (2,954 Posts) — Apply 11 Dec–10 Jan",
   "articleTitle": "UP Police Constable (2,954 Posts) — Apply 11 Dec–10 Jan",
-  "summary": "UP Police Constable (2,954 Posts) — Apply 11 Dec–10 Jan — ऑनलाइन आवेदन, अंतिम तिथि, योग्यता व डायरेक्ट लिंक यहाँ देखें | BiharResult.Live",
+  "summary": "UP Police Constable 2,954 Posts (UPPRPB) ऑनलाइन फॉर्म लाइव! अंतिम तिथि 10 Jan 2027 — 12वीं योग्यता, फिजिकल हाइट/दौड़ और uppbpb.gov.in अप्लाई लिंक देखें।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -78,6 +78,21 @@
       "label": "Check All Latest Govt Jobs",
       "action": "Click Here",
       "url": "https://biharresult.live/latest-jobs.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSSSC Lower PCS Mains Exam Date OUT (1,784 Posts — 7 Mar)",
+      "url": "https://biharresult.live/posts/admit-card/upsssc-lower-pcs-mains-exam-date-2026-1784-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSRTC Bus Conductor 4,087 Posts 2027 — Apply Till 8 Jan",
+      "url": "https://biharresult.live/posts/jobs/upsrtc-bus-conductor-recruitment-2027-4087-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "SSC GD Constable PET/PST Result 2026 OUT — 47,295 for DME/DV",
+      "url": "https://biharresult.live/posts/results/ssc-gd-constable-2026-pet-pst-result-dme-dv-shortlist.html",
       "type": "internal"
     },
     {
@@ -772,6 +787,24 @@
       "items": [
         [
           {
+            "text": "UPSSSC Lower PCS Mains Exam Date OUT (1,784 Posts — 7 Mar)",
+            "href": "https://biharresult.live/posts/admit-card/upsssc-lower-pcs-mains-exam-date-2026-1784-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "UPSRTC Bus Conductor 4,087 Posts 2027 — Apply Till 8 Jan",
+            "href": "https://biharresult.live/posts/jobs/upsrtc-bus-conductor-recruitment-2027-4087-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "SSC GD Constable PET/PST Result 2026 OUT — 47,295 for DME/DV",
+            "href": "https://biharresult.live/posts/results/ssc-gd-constable-2026-pet-pst-result-dme-dv-shortlist.html"
+          }
+        ],
+        [
+          {
             "text": "UP Police Sub Inspector (SI) Recruitment 2026 Online Form: 1,668 Posts, Apply From 5 Dec",
             "href": "https://biharresult.live/posts/jobs/up-police-si-recruitment-2026-online-form.html"
           }
@@ -815,5 +848,5 @@
       ]
     }
   ],
-  "contentHash": "2fc6569edcf1575a"
+  "contentHash": "d16ec19365d09a31"
 }

@@ -4,7 +4,7 @@
   "slug": "cat-2026-final-answer-key-result-iim-indore",
   "title": "CAT 2026 Final Answer Key & Result Declared (23 Dec)",
   "articleTitle": "CAT 2026 Final Answer Key OUT (18 Dec) & Result Tracker",
-  "summary": "CAT 2026 Final Answer Key & Result Declared (23 Dec) — आंसर की PDF, ऑब्जेक्शन लिंक और कट-ऑफ अपडेट यहाँ देखें | BiharResult.Live",
+  "summary": "CAT 2026 Final Answer Key &: IIM CAT ऑफिशियल आंसर की PDF, रिस्पॉन्स शीट और ऑब्जेक्शन प्रक्रिया (iimcat.ac.in) की सटीक जानकारी हिंदी-इंग्लिश में देखें।",
   "primaryCategory": "answer-keys",
   "categories": [
     "answer-keys"
@@ -67,7 +67,7 @@
       "type": "internal"
     },
     {
-      "label": "Download CAT 2026 Result & Scorecard PDF Here →",
+      "label": "CAT 2026 Result & Scorecard OUT (IIM Indore) — डायरेक्ट डाउनलोड पेज खोलें →",
       "url": "https://biharresult.live/posts/results/cat-2026-result-scorecard-declared-iim-indore.html",
       "type": "internal"
     },
@@ -98,6 +98,23 @@
     }
   ],
   "blocks": [
+    {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "📌 ताज़ा लाइव अपडेट (28 Dec 2026):",
+          "bold": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "CAT 2026 Result & Scorecard OUT (IIM Indore) — डायरेक्ट डाउनलोड पेज खोलें →",
+          "bold": true,
+          "href": "https://biharresult.live/posts/results/cat-2026-result-scorecard-declared-iim-indore.html"
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "runs": [
@@ -481,5 +498,5 @@
       ]
     }
   ],
-  "contentHash": "8890b0990db5cbae"
+  "contentHash": "811acf8eb7064298"
 }

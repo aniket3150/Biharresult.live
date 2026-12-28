@@ -4,7 +4,7 @@
   "slug": "bssc-2nd-inter-level-combined-exam-2026",
   "title": "BSSC 2nd Inter Level (26,426 Posts) — Exam Date Tracker",
   "articleTitle": "BSSC 2nd Inter Level (26,426 Posts) — Exam Date Tracker",
-  "summary": "BSSC 2nd Inter Level (26,426 Posts) — Exam Date Tracker — एडमिट कार्ड डाउनलोड लिंक, एग्जाम डेट और गाइडलाइंस यहाँ देखें | BiharResult.Live",
+  "summary": "BSSC 2nd Inter Level Exam कब होगा? 26,426 बिहार इंटर स्तरीय पदों की Prelims Exam Date, Admit Card अपडेट, सिलेबस और bssc.bihar.gov.in नोटिस यहाँ देखें।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs",
@@ -40,6 +40,7 @@
     "BSSC Advt 02/23A"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Highlights",
     "Important Dates (महत्वपूर्ण तिथियाँ)",
     "Post Details",
@@ -54,11 +55,37 @@
   ],
   "quickActions": {
     "notificationUrl": "https://bssc.bihar.gov.in/NoticeBoard.htm",
-    "notificationLabel": "BSSC Official Notice Board",
-    "officialUrl": "https://bssc.bihar.gov.in/",
-    "officialLabel": "BSSC Homepage"
+    "notificationLabel": "BSSC Official Notice Board (Exam Date & Admit Card)",
+    "officialUrl": "https://www.onlinebssc.com/",
+    "officialLabel": "BSSC Online Candidate Portal"
   },
   "links": [
+    {
+      "label": "BSSC Official Notice Board (Exam Date & Admit Card)",
+      "action": "Click Here",
+      "url": "https://bssc.bihar.gov.in/NoticeBoard.htm",
+      "type": "notification",
+      "host": "bssc.bihar.gov.in"
+    },
+    {
+      "label": "BSSC Online Candidate Portal",
+      "action": "Click Here",
+      "url": "https://www.onlinebssc.com/",
+      "type": "official",
+      "host": "www.onlinebssc.com"
+    },
+    {
+      "label": "BPSC 72nd Prelims 2027 (Exam 17 Jan)",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/jobs/bpsc-72nd-pre-recruitment-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "Bihar Special All Live Updates Hub",
+      "action": "Click Here",
+      "url": "https://biharresult.live/bihar-updates.html",
+      "type": "internal"
+    },
     {
       "label": "BSSC Homepage",
       "url": "https://bssc.bihar.gov.in/",
@@ -69,22 +96,6 @@
       "label": "Bihar STET 2025 Result",
       "url": "https://biharresult.live/posts/results/bihar-stet-result-2026.html",
       "type": "internal"
-    },
-    {
-      "label": "BSSC SSO/BSO Not Eligible List 2026",
-      "url": "https://biharresult.live/bihar-updates.html",
-      "type": "internal"
-    },
-    {
-      "label": "BPSC 72nd CCE 2026",
-      "url": "https://biharresult.live/posts/jobs/bpsc-72nd-pre-recruitment-2026.html",
-      "type": "internal"
-    },
-    {
-      "label": "BSSC Official Notice Board",
-      "url": "https://bssc.bihar.gov.in/NoticeBoard.htm",
-      "type": "notification",
-      "host": "bssc.bihar.gov.in"
     },
     {
       "label": "BPSC Agriculture Department Recruitment 2026 (147 Posts, Advt. 17–21/2026) — Apply LIVE (15 Dec – 12 Jan)",
@@ -213,6 +224,101 @@
           "text": ") जारी किया गया है। अंतिम तिथि 16 February 2026 (extended deadline, now closed) है। सरकारी नौकरी की तैयारी कर रहे छात्र नीचे दी गई शैक्षणिक योग्यता, आयु सीमा, आवेदन शुल्क, चयन प्रक्रिया और ऑनलाइन आवेदन लिंक (bssc.bihar.gov.in) ध्यान से पढ़कर समय से पहले फॉर्म भरें।"
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "BSSC Official Notice Board (Exam Date & Admit Card)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bssc.bihar.gov.in/NoticeBoard.htm"
+              },
+              {
+                "text": " 26,426 Revised Posts"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BSSC Online Candidate Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://www.onlinebssc.com/"
+              },
+              {
+                "text": " onlinebssc.com"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BPSC 72nd Prelims 2027 (Exam 17 Jan)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/jobs/bpsc-72nd-pre-recruitment-2026.html"
+              },
+              {
+                "text": " 1,187 Posts"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Bihar Special All Live Updates Hub"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/bihar-updates.html"
+              },
+              {
+                "text": " All Bihar Exams"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "paragraph",
@@ -981,5 +1087,5 @@
       ]
     }
   ],
-  "contentHash": "db53700546aac97f"
+  "contentHash": "5cd182a57f730f7c"
 }

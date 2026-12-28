@@ -4,7 +4,7 @@
   "slug": "bihar-deled-2027-syllabus-exam-pattern-documents-guide",
   "title": "Bihar D.El.Ed. 2027 Syllabus, Pattern & Documents Guide",
   "articleTitle": "Bihar D.El.Ed. 2027 Syllabus, Pattern & Documents Guide",
-  "summary": "Bihar D.El.Ed. 2027 Syllabus, Pattern & Documents Guide — एडमिशन डेट्स, योग्यता, फीस और ऑनलाइन अप्लाई लिंक यहाँ देखें | BiharResult.Live",
+  "summary": "Bihar D.El.Ed. 2027: BSEB (बिहार) एडमिशन फॉर्म, काउंसलिंग शेड्यूल, पात्रता व फीस विवरण (deledregistration.cbrt.co.in) — पूरा गाइड BiharResult.Live पर।",
   "primaryCategory": "admissions",
   "categories": [
     "admissions",
@@ -43,6 +43,7 @@
     "Subject-Wise Syllabus (Class 10 / Matric Standard)",
     "Documents Required for Bihar D.El.Ed. 2027 Form & Counselling",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "How to Apply Online (आवेदन कैसे करें — Step-by-Step)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -767,6 +768,98 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "How to Apply Online (आवेदन कैसे करें — Step-by-Step)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "आधिकारिक वेबसाइट deledregistration.cbrt.co.in पर जाएँ और इस भर्ती / प्रवेश के ऑफिशियल नोटिफिकेशन PDF को ध्यान से पढ़ें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "ऑनलाइन रजिस्ट्रेशन (OTR / New Registration) पूरा करें और अपनी शैक्षणिक योग्यता, श्रेणी व व्यक्तिगत विवरण सही-सही दर्ज करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "निर्धारित आकार में पासपोर्ट फोटो, हस्ताक्षर एवं जरूरी प्रमाण-पत्र अपलोड करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "निर्धारित आवेदन शुल्क (यदि लागू हो) का ऑनलाइन भुगतान कर अंतिम तिथि से पहले फॉर्म सबमिट करें और प्रिंटआउट सुरक्षित रखें।"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -818,5 +911,5 @@
       ]
     }
   ],
-  "contentHash": "bca945ee9e057b14"
+  "contentHash": "e2d0771e4f5aa550"
 }

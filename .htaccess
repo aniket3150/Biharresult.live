@@ -60,7 +60,7 @@ LimitRequestBody 1048576
     Header set Cache-Control "public, max-age=2592000, immutable"
   </FilesMatch>
   <FilesMatch "^(posts-data|latest-updates-manual)\.js$">
-    Header set Cache-Control "public, max-age=86400, stale-while-revalidate=604800"
+    Header set Cache-Control "public, max-age=2592000, immutable"
   </FilesMatch>
   <FilesMatch "^(main|analytics)\.js$">
     Header set Cache-Control "public, max-age=2592000, immutable"

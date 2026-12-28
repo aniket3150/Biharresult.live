@@ -4,7 +4,7 @@
   "slug": "bpsc-72nd-pre-recruitment-2026",
   "title": "BPSC 72nd Prelims (1,187 Posts) — Exam 17 Jan 2027 (Bihar)",
   "articleTitle": "BPSC 72nd Prelims (1,187 Posts) — Exam 17 Jan 2027",
-  "summary": "BPSC 72nd Prelims (1,187 Posts) — Exam 17 Jan 2027 (Bihar) — एडमिट कार्ड डाउनलोड लिंक, एग्जाम डेट और गाइडलाइंस यहाँ देखें | BiharResult.Live",
+  "summary": "BPSC 72nd CCE Prelims Exam कब है? 1,187 संशोधित पदों की परीक्षा 17 January 2027 को है — एडमिट कार्ड डेट, सिलेबस और bpsc.bihar.gov.in नोटिस यहाँ देखें।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs",
@@ -39,6 +39,7 @@
     "Bihar Latest Jobs 2026"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Current Status",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
     "Official Links",
@@ -48,20 +49,42 @@
   "quickActions": {
     "notificationUrl": "https://bpsc.bihar.gov.in/exam-calendar/",
     "notificationLabel": "BPSC 20 November 2026 exam calendar",
-    "officialUrl": "https://bpsc.bihar.gov.in/exam-calendar/",
-    "officialLabel": "BPSC 20 November 2026 exam calendar"
+    "downloadUrl": "https://bpsconline.bihar.gov.in/",
+    "downloadLabel": "BPSC 72nd Prelims Admit Card / Candidate Login",
+    "officialUrl": "https://bpsc.bihar.gov.in/",
+    "officialLabel": "BPSC Official Website & Exam Notices"
   },
   "links": [
+    {
+      "label": "BPSC 72nd Prelims Admit Card / Candidate Login",
+      "action": "Click Here",
+      "url": "https://bpsconline.bihar.gov.in/",
+      "type": "download",
+      "host": "bpsconline.bihar.gov.in"
+    },
+    {
+      "label": "BPSC Official Website & Exam Notices",
+      "action": "Click Here",
+      "url": "https://bpsc.bihar.gov.in/",
+      "type": "official",
+      "host": "bpsc.bihar.gov.in"
+    },
+    {
+      "label": "BPSC AEDO 935 Posts Apply Online (Last Date 31 Dec)",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "BPSC TRE 4.0 Exam Date 2027 & Syllabus (33,320 Posts)",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html",
+      "type": "internal"
+    },
     {
       "label": "BPSC 20 November 2026 exam calendar",
       "url": "https://bpsc.bihar.gov.in/exam-calendar/",
       "type": "notification",
-      "host": "bpsc.bihar.gov.in"
-    },
-    {
-      "label": "BPSC notices and advertisements",
-      "url": "https://bpsc.bihar.gov.in/",
-      "type": "other",
       "host": "bpsc.bihar.gov.in"
     },
     {
@@ -95,13 +118,13 @@
       "type": "internal"
     },
     {
-      "label": "BPSC Agriculture Department Recruitment 2026 (147 Posts, Advt. 17–21/2026) — Apply LIVE (15 Dec – 12 Jan)",
-      "url": "https://biharresult.live/posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
+      "label": "MPPSC Pre 2027 (397 Posts: SSE & SFSE) — Apply Till 8 Jan",
+      "url": "https://biharresult.live/posts/jobs/mppsc-pre-2027.html",
       "type": "internal"
     },
     {
-      "label": "BPSC AEDO Recruitment 2026 (935 Posts, Advt. 16/2026) — Apply LIVE Till 31 Dec @ onlinebpsc.bihar.gov.in",
-      "url": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html",
+      "label": "BPSC Agriculture Department Recruitment 2026 (147 Posts, Advt. 17–21/2026) — Apply LIVE (15 Dec – 12 Jan)",
+      "url": "https://biharresult.live/posts/jobs/bpsc-agriculture-department-recruitment-2026.html",
       "type": "internal"
     },
     {
@@ -252,6 +275,101 @@
           "bold": true
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "BPSC 72nd Prelims Admit Card / Candidate Login"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bpsconline.bihar.gov.in/"
+              },
+              {
+                "text": " Exam 17 Jan 2027 • 1,187 Posts"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BPSC Official Website & Exam Notices"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://bpsc.bihar.gov.in/"
+              },
+              {
+                "text": " bpsc.bihar.gov.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BPSC AEDO 935 Posts Apply Online (Last Date 31 Dec)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html"
+              },
+              {
+                "text": " Apply LIVE"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "BPSC TRE 4.0 Exam Date 2027 & Syllabus (33,320 Posts)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html"
+              },
+              {
+                "text": " Teacher Exam Tracker"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -598,6 +716,12 @@
       "items": [
         [
           {
+            "text": "MPPSC Pre 2027 (397 Posts: SSE & SFSE) — Apply Till 8 Jan",
+            "href": "https://biharresult.live/posts/jobs/mppsc-pre-2027.html"
+          }
+        ],
+        [
+          {
             "text": "BPSC Agriculture Department Recruitment 2026 (147 Posts, Advt. 17–21/2026) — Apply LIVE (15 Dec – 12 Jan)",
             "href": "https://biharresult.live/posts/jobs/bpsc-agriculture-department-recruitment-2026.html"
           }
@@ -637,5 +761,5 @@
       ]
     }
   ],
-  "contentHash": "999280afc4fa2b36"
+  "contentHash": "724c5b184eeb050c"
 }

@@ -4,7 +4,7 @@
   "slug": "bpsc-district-arts-culture-officer-recruitment-2026",
   "title": "BPSC District Arts & Culture Officer — Apply LIVE (23 Dec–22 Jan)",
   "articleTitle": "BPSC District Arts & Culture Officer — Apply 23 Dec–22 Jan",
-  "summary": "BPSC District Arts & Culture Officer — Apply LIVE (23 Dec–22 Jan) — ऑनलाइन आवेदन, अंतिम तिथि, योग्यता व डायरेक्ट लिंक यहाँ देखें | BiharResult.Live",
+  "summary": "BPSC District Arts & Culture Officer (Advt. 26/2026, सैलरी ₹35,400–₹1,12,400): ऑनलाइन फॉर्म 23 Dec से 22 Jan 2027 तक — योग्यता व अप्लाई लिंक यहाँ देखें।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -41,6 +41,7 @@
     "Important Dates & Fee Details (महत्वपूर्ण तिथियाँ एवं शुल्क)",
     "Eligibility Criteria & Age Limit (पात्रता एवं आयु सीमा — 01 Aug 2026 को)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "How to Apply Online (आवेदन कैसे करें — Step-by-Step)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -632,6 +633,98 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "How to Apply Online (आवेदन कैसे करें — Step-by-Step)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "आधिकारिक वेबसाइट bpsc.bihar.gov.in पर जाएँ और इस भर्ती / प्रवेश के ऑफिशियल नोटिफिकेशन PDF को ध्यान से पढ़ें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "ऑनलाइन रजिस्ट्रेशन (OTR / New Registration) पूरा करें और अपनी शैक्षणिक योग्यता, श्रेणी व व्यक्तिगत विवरण सही-सही दर्ज करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "निर्धारित आकार में पासपोर्ट फोटो, हस्ताक्षर एवं जरूरी प्रमाण-पत्र अपलोड करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "निर्धारित आवेदन शुल्क (यदि लागू हो) का ऑनलाइन भुगतान कर अंतिम तिथि से पहले फॉर्म सबमिट करें और प्रिंटआउट सुरक्षित रखें।"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -683,5 +776,5 @@
       ]
     }
   ],
-  "contentHash": "d7d1c14e59326a08"
+  "contentHash": "8b6fbc6786a04d24"
 }

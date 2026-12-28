@@ -4,7 +4,7 @@
   "slug": "bihar-stet-2026-answer-key-objection-window",
   "title": "Bihar STET 2026 Answer Key (Closed 12 Dec) & Final Key",
   "articleTitle": "Bihar STET 2026 Answer Key (Closed 12 Dec) & Final Key",
-  "summary": "Bihar STET 2026 Answer Key (Closed 12 Dec) & Final Key — आंसर की PDF, ऑब्जेक्शन लिंक और कट-ऑफ अपडेट यहाँ देखें | BiharResult.Live",
+  "summary": "Bihar STET 2026 Answer Key: आपत्ति विंडो 12 Dec को बंद हो चुकी है। अब Final Answer Key, Z-Score Normalization नियम और 75/60 Passing Marks यहाँ समझें।",
   "primaryCategory": "answer-keys",
   "categories": [
     "answer-keys",
@@ -98,6 +98,11 @@
       "label": "CTET December 2026 Answer Key & Result Guide",
       "action": "Click Here",
       "url": "https://biharresult.live/posts/results/ctet-december-2026-answer-key-result-qualifying-marks.html",
+      "type": "internal"
+    },
+    {
+      "label": "HTET Dec 2026 Draft Answer Key (Last Date: 30 Dec)",
+      "url": "https://biharresult.live/posts/answer-key/htet-2026-draft-answer-key-objection-prt-tgt-pgt.html",
       "type": "internal"
     },
     {
@@ -1174,6 +1179,12 @@
       "items": [
         [
           {
+            "text": "HTET Dec 2026 Draft Answer Key (Last Date: 30 Dec)",
+            "href": "https://biharresult.live/posts/answer-key/htet-2026-draft-answer-key-objection-prt-tgt-pgt.html"
+          }
+        ],
+        [
+          {
             "text": "BSSC Stenographer / Steno Typist Grade-III Answer Key 2026 OUT (Advt. 07/25) — ⚠️ Objection Closes 18 Dec (2 Days Left)",
             "href": "https://biharresult.live/posts/answer-key/bssc-stenographer-answer-key-2026-advt-07-25.html"
           }
@@ -1217,5 +1228,5 @@
       ]
     }
   ],
-  "contentHash": "c6924d763fc71f59"
+  "contentHash": "5c39a98381c7da3f"
 }

@@ -4,7 +4,7 @@
   "slug": "bpsc-tre-4-recruitment-2026-notification",
   "title": "BPSC TRE 4.0 Recruitment (33,320 Posts) — Exam Jan 2027+",
   "articleTitle": "BPSC TRE 4.0 Recruitment (33,320 Posts) — Exam Jan 2027+",
-  "summary": "BPSC TRE 4.0 Recruitment (33,320 Posts) — Exam Jan 2027+ — ऑनलाइन आवेदन, अंतिम तिथि, योग्यता व डायरेक्ट लिंक यहाँ देखें | BiharResult.Live",
+  "summary": "BPSC TRE 4.0 बिहार शिक्षक भर्ती (33,320 पद, Advt. 15/2026): योग्यता, PRT/TGT/PGT वैकेंसी विवरण, आयु सीमा और आगामी 2027 परीक्षा अपडेट यहाँ पढ़ें।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -64,7 +64,7 @@
       "host": "bpsc.bihar.gov.in"
     },
     {
-      "label": "BPSC TRE 4.0 Exam Date 2027 & Syllabus Guide",
+      "label": "BPSC TRE 4.0 Exam Date 2027 (कब आएगा?), 150-MCQ Syllabus & Admit Card Tracker देखें →",
       "url": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html",
       "type": "internal"
     },
@@ -116,6 +116,23 @@
     }
   ],
   "blocks": [
+    {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "📌 ताज़ा लाइव अपडेट (28 Dec 2026):",
+          "bold": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "BPSC TRE 4.0 Exam Date 2027 (कब आएगा?), 150-MCQ Syllabus & Admit Card Tracker देखें →",
+          "bold": true,
+          "href": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html"
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "runs": [
@@ -1219,5 +1236,5 @@
       ]
     }
   ],
-  "contentHash": "eb13882b890d2ee7"
+  "contentHash": "c9d53296d11befab"
 }

@@ -4,7 +4,7 @@
   "slug": "rrc-er-eastern-railway-apprentice-recruitment-2026-3304-posts",
   "title": "RRC ER Railway Apprentice (3,304 Posts) — Apply LIVE (22 Dec–21 Jan)",
   "articleTitle": "RRC ER Railway Apprentice (3,304 Posts) — Apply LIVE (22 Dec–21 Jan)",
-  "summary": "RRC ER Railway Apprentice (3,304 Posts) — Apply LIVE (22 Dec–21 Jan) — ऑनलाइन आवेदन, अंतिम तिथि, योग्यता व डायरेक्ट लिंक यहाँ देखें | BiharResult.Live",
+  "summary": "RRC Eastern Railway 3,304 Apprentice (जमालपुर बिहार 667 पद): बिना लिखित परीक्षा 10वीं+ITI मेरिट चयन! आवेदन 21 Jan 2027 तक (SC/ST/महिला ₹0 फीस) — अप्लाई करें।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -71,6 +71,16 @@
       "label": "Bihar Special Hub (Jamalpur & Bihar Jobs)",
       "action": "Click Here",
       "url": "https://biharresult.live/bihar-updates.html",
+      "type": "internal"
+    },
+    {
+      "label": "Naval Dockyard Visakhapatnam Apprentice 2027 (320 ITI Posts)",
+      "url": "https://biharresult.live/posts/jobs/naval-dockyard-visakhapatnam-apprentice-recruitment-2027-320-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "RRC Western Railway Apprentice 2027 (6,473 Posts, No Exam)",
+      "url": "https://biharresult.live/posts/jobs/rrc-wr-apprentice-2027.html",
       "type": "internal"
     },
     {
@@ -874,6 +884,18 @@
       "items": [
         [
           {
+            "text": "Naval Dockyard Visakhapatnam Apprentice 2027 (320 ITI Posts)",
+            "href": "https://biharresult.live/posts/jobs/naval-dockyard-visakhapatnam-apprentice-recruitment-2027-320-posts.html"
+          }
+        ],
+        [
+          {
+            "text": "RRC Western Railway Apprentice 2027 (6,473 Posts, No Exam)",
+            "href": "https://biharresult.live/posts/jobs/rrc-wr-apprentice-2027.html"
+          }
+        ],
+        [
+          {
             "text": "Bank of Maharashtra Generalist Officer (Scale-II) Recruitment 2026 (500 Posts) — Apply LIVE Today (16–31 Dec)",
             "href": "https://biharresult.live/posts/jobs/bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts.html"
           }
@@ -913,5 +935,5 @@
       ]
     }
   ],
-  "contentHash": "2755186047d19bf6"
+  "contentHash": "8d13358a67d1b4cb"
 }

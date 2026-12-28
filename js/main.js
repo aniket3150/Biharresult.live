@@ -409,9 +409,13 @@ function renderCategoryLists() {
             : (isFeatured ? "status-badge status-featured-live" : `status-badge ${statusClass(post.status)}`);
           const badgeStyle = isUrgent ? ' style="background:#dc2626;color:#ffffff;border:1px solid #b91c1c;font-weight:700;"' : "";
           const rawBadge = String(post.badge || post.status || "").replace(/^[🔴⚠️🔥★\s]+/, "").trim();
-          const shortBadge = rawBadge.length > 26 ? rawBadge.split(/[•—|]/)[0].trim().slice(0, 26) : rawBadge;
+          const stateClean = String(post.state || "").trim();
+          const dedupedBadge = stateClean && rawBadge.toLowerCase().startsWith(stateClean.toLowerCase() + " ")
+            ? rawBadge.slice(stateClean.length).replace(/^[\s•—-]+/, "").trim()
+            : rawBadge;
+          const shortBadge = dedupedBadge.length > 26 ? dedupedBadge.split(/[•—|]/)[0].trim().slice(0, 26) : dedupedBadge;
           const status = shortBadge ? `<span class="${badgeClass}"${badgeStyle}>${escapeHtml(shortBadge)}</span>` : "";
-          const stateTag = post.state ? `<span class="state-pill">${escapeHtml(post.state)}</span>` : "";
+          const stateTag = stateClean ? `<span class="state-pill">${escapeHtml(stateClean)}</span>` : "";
           const hotPrefix = isFeatured ? "★ " : (!isUrgent && Number(post.trendingRank || 0) >= 98 && !isClosedStatus(post.status) ? "🔥 " : "");
           return `
             <li${liClass}>
@@ -726,22 +730,30 @@ function setupArticleEnhancements() {
     if (!article.querySelector(".post-quick-nav")) {
       const shortPillLabel = (txt) => {
         const s = txt.trim();
-        if (/important links|useful/i.test(s)) return "⚡ Direct Links";
-        if (/highlight|overview|summary/i.test(s)) return "📌 Overview";
-        if (/important dates|schedule|timetable/i.test(s)) return "📅 Dates";
-        if (/fee|age/i.test(s)) return "💰 Fee & Age";
-        if (/vacancy|eligibility|salary|post/i.test(s)) return "📋 Vacancy";
-        if (/selection|pattern|syllabus/i.test(s)) return "📚 Pattern";
-        if (/how to|apply|download|check/i.test(s)) return "📝 Steps";
+        if (/important links|useful|official links/i.test(s)) return "⚡ Direct Links";
+        if (/vacancy|breakdown|post details/i.test(s)) return "📋 Vacancy";
+        if (/important dates|schedule|timetable|routine|time table|timeline/i.test(s)) return "📅 Dates & Schedule";
+        if (/fee|age|pay|salary/i.test(s)) return "💰 Fee, Age & Pay";
+        if (/qualifying|passing|cut[- ]?off|normalization|marking/i.test(s)) return "🎯 Passing Marks";
+        if (/selection|pattern|syllabus/i.test(s)) return "📚 Pattern & Syllabus";
+        if (/how to|apply|download|check|steps/i.test(s)) return "📝 How to Apply";
+        if (/guideline|instruction|document|hall/i.test(s)) return "✅ Guidelines";
         if (/faq|question/i.test(s)) return "❓ FAQs";
-        return s.length > 18 ? s.slice(0, 17).trim() + "…" : s;
+        if (/related/i.test(s)) return "🔗 Related";
+        if (/highlight|overview|summary|status|eligibility/i.test(s)) return "📌 Overview";
+        return s.length > 16 ? s.slice(0, 15).trim() + "…" : s;
       };
+      const seenPillLabels = new Set();
       const pillHtml = headings
-        .slice(0, 8)
         .map((h) => {
-          const isLinks = /important links|useful/i.test(h.textContent);
-          return `<a class="qnav-pill${isLinks ? " qnav-pill-primary" : ""}" href="#${escapeHtml(h.id)}">${escapeHtml(shortPillLabel(h.textContent))}</a>`;
+          const lbl = shortPillLabel(h.textContent);
+          if (seenPillLabels.has(lbl)) return "";
+          seenPillLabels.add(lbl);
+          const isLinks = /important links|useful|official links/i.test(h.textContent);
+          return `<a class="qnav-pill${isLinks ? " qnav-pill-primary" : ""}" href="#${escapeHtml(h.id)}">${escapeHtml(lbl)}</a>`;
         })
+        .filter(Boolean)
+        .slice(0, 7)
         .join("");
       const qnav = document.createElement("nav");
       qnav.className = "post-quick-nav";
@@ -857,8 +869,14 @@ function setupArticleEnhancements() {
     const existingOfficialAnchors = Array.from(article.querySelectorAll('a[href^="http"]')).filter(
       (a) => !a.href.includes("biharresult.live") && !a.href.includes("t.me/") && !a.href.includes("whatsapp.com/")
     );
-    const primaryHref = (existingOfficialAnchors[0] && existingOfficialAnchors[0].href) || officialUrl;
-    const secondaryHref = (existingOfficialAnchors[1] && existingOfficialAnchors[1].href) || officialUrl;
+    const portalAnchor =
+      existingOfficialAnchors.find((a) => !/\.pdf(?:[?#]|$)/i.test(a.href) && /apply|portal|login|online|register|admit|result|scorecard/i.test(`${a.textContent} ${a.href}`)) ||
+      existingOfficialAnchors.find((a) => !/\.pdf(?:[?#]|$)/i.test(a.href));
+    const noticeAnchor =
+      existingOfficialAnchors.find((a) => /\.pdf(?:[?#]|$)/i.test(a.href) || /notice|advt|notification|schedule|pdf/i.test(a.textContent)) ||
+      existingOfficialAnchors[1];
+    const primaryHref = (portalAnchor && portalAnchor.href) || officialUrl;
+    const secondaryHref = (noticeAnchor && noticeAnchor.href) || officialUrl;
 
     const section = document.createElement("section");
     section.className = "important-links-section";

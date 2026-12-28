@@ -4,7 +4,7 @@
   "slug": "upsc-epfo-apfc-2026-exam-schedule-admit-card",
   "title": "UPSC EPFO APFC Exam Held — Provisional Answer Key OUT",
   "articleTitle": "UPSC EPFO APFC / EO-AO Exam Held (20 Dec) — Result Soon",
-  "summary": "UPSC EPFO APFC Exam Held — Provisional Answer Key OUT — एडमिट कार्ड डाउनलोड लिंक, एग्जाम डेट और गाइडलाइंस यहाँ देखें | BiharResult.Live",
+  "summary": "UPSC EPFO APFC Exam Held: UPSC EPFO (All India) का हॉल टिकट, एग्जाम सिटी स्लिप, परीक्षा पैटर्न और डाउनलोड लिंक (upsc.gov.in) यहाँ से प्राप्त करें।",
   "primaryCategory": "admit-cards",
   "categories": [
     "admit-cards"
@@ -66,7 +66,7 @@
       "host": "www.upsc.gov.in"
     },
     {
-      "label": "Check Direct Answer Key PDF & QPRep Link Here →",
+      "label": "UPSC EPFO APFC Provisional Answer Key 2026 & Result Status पेज देखें →",
       "url": "https://biharresult.live/posts/answer-key/upsc-epfo-apfc-provisional-answer-key-2026-objection.html",
       "type": "internal"
     },
@@ -97,6 +97,23 @@
     }
   ],
   "blocks": [
+    {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "📌 ताज़ा लाइव अपडेट (28 Dec 2026):",
+          "bold": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "UPSC EPFO APFC Provisional Answer Key 2026 & Result Status पेज देखें →",
+          "bold": true,
+          "href": "https://biharresult.live/posts/answer-key/upsc-epfo-apfc-provisional-answer-key-2026-objection.html"
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "runs": [
@@ -625,5 +642,5 @@
       ]
     }
   ],
-  "contentHash": "883df3175c844caa"
+  "contentHash": "dc30f304ba5f23b6"
 }

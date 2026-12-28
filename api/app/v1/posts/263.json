@@ -4,7 +4,7 @@
   "slug": "upsssc-pet-2026-final-answer-key-pdf",
   "title": "UPSSSC PET 2026 Final Answer Key OUT (All 6 Shifts)",
   "articleTitle": "UPSSSC PET 2026 Final Answer Key OUT (All 6 Shifts)",
-  "summary": "UPSSSC PET 2026 Final Answer Key OUT (All 6 Shifts) — आंसर की PDF, ऑब्जेक्शन लिंक और कट-ऑफ अपडेट यहाँ देखें | BiharResult.Live",
+  "summary": "UPSSSC PET 2026 Final Answer: UPSSSC ऑफिशियल आंसर की PDF, रिस्पॉन्स शीट और ऑब्जेक्शन प्रक्रिया (upsssc.gov.in) की सटीक जानकारी हिंदी-इंग्लिश में देखें।",
   "primaryCategory": "answer-keys",
   "categories": [
     "answer-keys"
@@ -65,6 +65,11 @@
       "label": "All State Exams Hub (UP / Bihar / Rajasthan)",
       "action": "Click Here",
       "url": "https://biharresult.live/state-exams.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSSSC Lower PCS Mains Exam Date OUT (1,784 Posts — 7 Mar)",
+      "url": "https://biharresult.live/posts/admit-card/upsssc-lower-pcs-mains-exam-date-2026-1784-posts.html",
       "type": "internal"
     },
     {
@@ -613,6 +618,12 @@
       "items": [
         [
           {
+            "text": "UPSSSC Lower PCS Mains Exam Date OUT (1,784 Posts — 7 Mar)",
+            "href": "https://biharresult.live/posts/admit-card/upsssc-lower-pcs-mains-exam-date-2026-1784-posts.html"
+          }
+        ],
+        [
+          {
             "text": "SSC CPO SI & CAPF Paper-I Answer Key 2026 OUT (15 Dec) — ⚠️ Objection Last Date 18 Dec (6 PM) @ ssc.gov.in",
             "href": "https://biharresult.live/posts/answer-key/ssc-cpo-si-capf-paper-1-answer-key-2026.html"
           }
@@ -652,5 +663,5 @@
       ]
     }
   ],
-  "contentHash": "36741a6e22ef1a08"
+  "contentHash": "17c5ba3998de570d"
 }

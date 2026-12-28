@@ -161,21 +161,37 @@
 
   function loadOneSignal() {
     if (window.__brOneSignalLoaded) return;
-    if (!("serviceWorker" in navigator) || window.top !== window.self) return;
+    if (
+      !window.isSecureContext ||
+      !("serviceWorker" in navigator) ||
+      !("PushManager" in window) ||
+      typeof Notification === "undefined" ||
+      Notification.permission === "denied" ||
+      window.top !== window.self
+    ) {
+      return;
+    }
     window.__brOneSignalLoaded = true;
     window.OneSignalDeferred = window.OneSignalDeferred || [];
     window.OneSignalDeferred.push(async function (OneSignal) {
       try {
         await OneSignal.init({
-          appId: "16d3d680-0464-4f0f-8c78-aadd487c6370"
+          appId: "16d3d680-0464-4f0f-8c78-aadd487c6370",
+          allowLocalhostAsSecureOrigin: false,
+          promptOptions: {
+            slidedown: {
+              prompts: []
+            }
+          }
         });
       } catch (_) {
-        // Ignore browser notification / SW restrictions gracefully
+        // Ignore browser push/permission restrictions gracefully
       }
     });
     const osScript = document.createElement("script");
     osScript.defer = true;
     osScript.src = "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";
+    osScript.onerror = function () {};
     document.head.appendChild(osScript);
   }
 
@@ -183,21 +199,30 @@
     if (oneSignalScheduled) return;
     oneSignalScheduled = true;
 
-    const runner = () => {
+    // Never interrupt initial mobile/desktop reading; only initialize softly after real engagement
+    const activate = () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("click", onClick);
       window.setTimeout(() => {
         if (typeof window.requestIdleCallback === "function") {
-          window.requestIdleCallback(loadOneSignal, { timeout: 3000 });
+          window.requestIdleCallback(loadOneSignal, { timeout: 4000 });
           return;
         }
         loadOneSignal();
-      }, 3000);
+      }, 2000);
     };
-
-    if (document.readyState === "complete") {
-      runner();
+    const onScroll = () => {
+      if (window.scrollY > 420) activate();
+    };
+    const onClick = () => {
+      if (Notification && Notification.permission === "granted") activate();
+    };
+    if (typeof Notification !== "undefined" && Notification.permission === "granted") {
+      window.addEventListener("load", activate, { once: true, passive: true });
       return;
     }
-    window.addEventListener("load", runner, { once: true, passive: true });
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("click", onClick, { passive: true });
   }
 
   // Bind lightweight click/search listeners immediately; defer 182KB gtag.js until after load/idle or first user interaction (0ms LCP/TBT impact)

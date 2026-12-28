@@ -4,7 +4,7 @@
   "slug": "htet-2026-admit-card-prt-tgt-pgt-download",
   "title": "HTET 2026 Exam Held (26–27 Dec) — Draft Answer Key OUT",
   "articleTitle": "HTET 2026 Admit Card OUT (PRT/TGT/PGT) — Exam 26–27 Dec",
-  "summary": "HTET 2026 Exam Held (26–27 Dec) — Draft Answer Key OUT — एडमिट कार्ड डाउनलोड लिंक, एग्जाम डेट और गाइडलाइंस यहाँ देखें | BiharResult.Live",
+  "summary": "HTET 2026 Exam Held: BSEH Haryana (Haryana) का स्टेटस \"Exam Concluded (27 Dec) • Dr\" है — पिछली तिथियाँ, कट-ऑफ व अगला चरण (bseh.org.in) यहाँ चेक करें।",
   "primaryCategory": "admit-cards",
   "categories": [
     "admit-cards"
@@ -68,6 +68,11 @@
       "type": "internal"
     },
     {
+      "label": "HTET Dec 2026 Draft Answer Key OUT — ऑब्जेक्शन की अंतिम तिथि 30 Dec देखें →",
+      "url": "https://biharresult.live/posts/answer-key/htet-2026-draft-answer-key-objection-prt-tgt-pgt.html",
+      "type": "internal"
+    },
+    {
       "label": "UPESSC UP TGT 2026 (17,735 Posts) Admit Card OUT — Exam 23–24 Dec",
       "url": "https://biharresult.live/posts/admit-card/upessc-up-tgt-2026.html",
       "type": "internal"
@@ -89,6 +94,23 @@
     }
   ],
   "blocks": [
+    {
+      "type": "notice",
+      "runs": [
+        {
+          "text": "📌 ताज़ा लाइव अपडेट (28 Dec 2026):",
+          "bold": true
+        },
+        {
+          "text": " "
+        },
+        {
+          "text": "HTET Dec 2026 Draft Answer Key OUT — ऑब्जेक्शन की अंतिम तिथि 30 Dec देखें →",
+          "bold": true,
+          "href": "https://biharresult.live/posts/answer-key/htet-2026-draft-answer-key-objection-prt-tgt-pgt.html"
+        }
+      ]
+    },
     {
       "type": "paragraph",
       "runs": [
@@ -610,5 +632,5 @@
       ]
     }
   ],
-  "contentHash": "d87dfbf3615a61c3"
+  "contentHash": "6fcb97db36e7f6cb"
 }

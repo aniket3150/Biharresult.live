@@ -4,7 +4,7 @@
   "slug": "ssc-chsl-tier-1-admit-card-2026",
   "title": "SSC CHSL Tier-1 Admit Card 2,536 Posts (Ends: 31 Dec)",
   "articleTitle": "SSC CHSL Tier-1 Admit Card OUT (2,536) — Exam 3–31 Dec",
-  "summary": "SSC CHSL Tier-1 Admit Card 2,536 Posts (Ends: 31 Dec) — एडमिट कार्ड डाउनलोड लिंक, एग्जाम डेट और गाइडलाइंस यहाँ देखें | BiharResult.Live",
+  "summary": "SSC CHSL Tier-1 (2,536 पद) परीक्षा 31 Dec को खत्म हो रही है! Central Region (Bihar/UP) एडमिट कार्ड, शिफ्ट टाइमिंग और ssc.gov.in लॉगिन लिंक यहाँ देखें।",
   "primaryCategory": "admit-cards",
   "categories": [
     "admit-cards"
@@ -66,6 +66,16 @@
       "label": "All Latest Central Govt Admit Cards",
       "action": "Click Here",
       "url": "https://biharresult.live/admit-card.html",
+      "type": "internal"
+    },
+    {
+      "label": "SSC GD Constable PET/PST Result 2026 OUT — 47,295 for DME/DV",
+      "url": "https://biharresult.live/posts/results/ssc-gd-constable-2026-pet-pst-result-dme-dv-shortlist.html",
+      "type": "internal"
+    },
+    {
+      "label": "SSC Stenographer Grade C & D Result 2026 OUT — 24,410 Pass",
+      "url": "https://biharresult.live/posts/results/ssc-stenographer-grade-c-d-2026-result-cutoff-skill-test.html",
       "type": "internal"
     },
     {
@@ -608,6 +618,18 @@
       "items": [
         [
           {
+            "text": "SSC GD Constable PET/PST Result 2026 OUT — 47,295 for DME/DV",
+            "href": "https://biharresult.live/posts/results/ssc-gd-constable-2026-pet-pst-result-dme-dv-shortlist.html"
+          }
+        ],
+        [
+          {
+            "text": "SSC Stenographer Grade C & D Result 2026 OUT — 24,410 Pass",
+            "href": "https://biharresult.live/posts/results/ssc-stenographer-grade-c-d-2026-result-cutoff-skill-test.html"
+          }
+        ],
+        [
+          {
             "text": "IBPS RRB PO (Officer Scale-I) Mains & Scale-II/III Admit Card 2026 OUT (15 Dec) — Exam 20 Dec @ ibps.in",
             "href": "https://biharresult.live/posts/admit-card/ibps-rrb-po-scale-1-2-3-mains-admit-card-2026.html"
           }
@@ -651,5 +673,5 @@
       ]
     }
   ],
-  "contentHash": "a258b7b83c65c992"
+  "contentHash": "5fb931ddbb122646"
 }

@@ -4,7 +4,7 @@
   "slug": "up-police-si-recruitment-2026-online-form",
   "title": "UP Police SI Recruitment (1,668 Posts) — Apply 5 Dec–4 Jan",
   "articleTitle": "UP Police SI Recruitment (1,668 Posts) — Apply 5 Dec–4 Jan",
-  "summary": "UP Police SI Recruitment (1,668 Posts) — Apply 5 Dec–4 Jan — ऑनलाइन आवेदन, अंतिम तिथि, योग्यता व डायरेक्ट लिंक यहाँ देखें | BiharResult.Live",
+  "summary": "UP Police SI Recruitment (1,668 Posts) — Apply: UPPRPB (UP) भर्ती — Apply Online! पात्रता, आयु सीमा, फीस और ऑनलाइन फॉर्म लिंक (uppbpb.gov.in) यहाँ देखें।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -41,6 +41,7 @@
     "Vacancy Breakdown — रिक्तियों का विवरण (Total: 1,668 Posts)",
     "Eligibility Criteria (पात्रता मानदंड) & Selection Process (चयन प्रक्रिया)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "How to Apply Online (आवेदन कैसे करें — Step-by-Step)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -73,6 +74,11 @@
       "label": "Check Latest Sarkari Result",
       "action": "Click Here",
       "url": "https://biharresult.live/latest-result.html",
+      "type": "internal"
+    },
+    {
+      "label": "UPSRTC Bus Conductor 4,087 Posts 2027 — Apply Till 8 Jan",
+      "url": "https://biharresult.live/posts/jobs/upsrtc-bus-conductor-recruitment-2027-4087-posts.html",
       "type": "internal"
     },
     {
@@ -686,12 +692,110 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "How to Apply Online (आवेदन कैसे करें — Step-by-Step)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "आधिकारिक वेबसाइट uppbpb.gov.in पर जाएँ और इस भर्ती / प्रवेश के ऑफिशियल नोटिफिकेशन PDF को ध्यान से पढ़ें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "ऑनलाइन रजिस्ट्रेशन (OTR / New Registration) पूरा करें और अपनी शैक्षणिक योग्यता, श्रेणी व व्यक्तिगत विवरण सही-सही दर्ज करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "निर्धारित आकार में पासपोर्ट फोटो, हस्ताक्षर एवं जरूरी प्रमाण-पत्र अपलोड करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "निर्धारित आवेदन शुल्क (यदि लागू हो) का ऑनलाइन भुगतान कर अंतिम तिथि से पहले फॉर्म सबमिट करें और प्रिंटआउट सुरक्षित रखें।"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
       "type": "list",
       "ordered": false,
       "items": [
+        [
+          {
+            "text": "UPSRTC Bus Conductor 4,087 Posts 2027 — Apply Till 8 Jan",
+            "href": "https://biharresult.live/posts/jobs/upsrtc-bus-conductor-recruitment-2027-4087-posts.html"
+          }
+        ],
         [
           {
             "text": "UP Police Constable Recruitment 2026–27 Notification Out (2,954 Posts) — Apply 11 Dec–10 Jan",
@@ -737,5 +841,5 @@
       ]
     }
   ],
-  "contentHash": "bcdcd2e87110850f"
+  "contentHash": "93f27b265ebb9cf7"
 }

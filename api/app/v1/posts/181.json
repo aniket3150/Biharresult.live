@@ -4,7 +4,7 @@
   "slug": "up-tet-2026-syllabus-exam-pattern-qualifying-marks",
   "title": "UP TET 2026 Syllabus, Exam Pattern & Passing Marks",
   "articleTitle": "UP TET 2026 Syllabus, Exam Pattern & Passing Marks",
-  "summary": "UP TET 2026 Syllabus, Exam Pattern & Passing Marks — ऑनलाइन आवेदन, अंतिम तिथि, योग्यता व डायरेक्ट लिंक यहाँ देखें | BiharResult.Live",
+  "summary": "UP TET 2026 Syllabus, Exam Pattern & Passing: UPTET (UP) भर्ती — Syllabus Guide! पात्रता, आयु सीमा, फीस और ऑनलाइन फॉर्म लिंक (updeled.gov.in) यहाँ देखें।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -41,6 +41,7 @@
     "UPTET Paper 2 Exam Pattern (Classes 6 to 8 — Upper Primary Level)",
     "Qualifying Marks & Certificate Validity",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
+    "How to Apply Online (आवेदन कैसे करें — Step-by-Step)",
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
@@ -766,6 +767,98 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "How to Apply Online (आवेदन कैसे करें — Step-by-Step)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Step"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Action / Instructions"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 1"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "आधिकारिक वेबसाइट updeled.gov.in पर जाएँ और इस भर्ती / प्रवेश के ऑफिशियल नोटिफिकेशन PDF को ध्यान से पढ़ें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 2"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "ऑनलाइन रजिस्ट्रेशन (OTR / New Registration) पूरा करें और अपनी शैक्षणिक योग्यता, श्रेणी व व्यक्तिगत विवरण सही-सही दर्ज करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 3"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "निर्धारित आकार में पासपोर्ट फोटो, हस्ताक्षर एवं जरूरी प्रमाण-पत्र अपलोड करें।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Step 4"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "निर्धारित आवेदन शुल्क (यदि लागू हो) का ऑनलाइन भुगतान कर अंतिम तिथि से पहले फॉर्म सबमिट करें और प्रिंटआउट सुरक्षित रखें।"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
     },
     {
@@ -817,5 +910,5 @@
       ]
     }
   ],
-  "contentHash": "e62945e2fd63ef21"
+  "contentHash": "3e7e69ef80591635"
 }

@@ -4,7 +4,7 @@
   "slug": "nta-ugc-net-december-2026-2",
   "title": "NTA UGC NET Dec 2026 Answer Key (Last Date: 29 Dec)",
   "articleTitle": "NTA UGC NET Dec 2026 Answer Key OUT — Challenge Till 29 Dec",
-  "summary": "NTA UGC NET Dec 2026 Answer Key (Last Date: 29 Dec) — आंसर की PDF, ऑब्जेक्शन लिंक और कट-ऑफ अपडेट यहाँ देखें | BiharResult.Live",
+  "summary": "NTA UGC NET Dec 2026 Answer Key & Response Sheet जारी! ₹200/प्रश्न ऑब्जेक्शन की अंतिम तिथि कल 29 Dec है — ugcnet.nta.nic.in डाउनलोड लिंक यहाँ देखें।",
   "primaryCategory": "answer-keys",
   "categories": [
     "answer-keys"
@@ -91,6 +91,16 @@
       "label": "All Latest Answer Keys 2026–27",
       "action": "Click Here",
       "url": "https://biharresult.live/answer-key.html",
+      "type": "internal"
+    },
+    {
+      "label": "MPESB Primary & Secondary Teachers (MSPSTET) Answer Key 2026",
+      "url": "https://biharresult.live/posts/answer-key/mpesb-primary-and-secondary-teachers-mspstet-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "HTET Dec 2026 Draft Answer Key (Last Date: 30 Dec)",
+      "url": "https://biharresult.live/posts/answer-key/htet-2026-draft-answer-key-objection-prt-tgt-pgt.html",
       "type": "internal"
     },
     {
@@ -1092,6 +1102,18 @@
       "items": [
         [
           {
+            "text": "MPESB Primary & Secondary Teachers (MSPSTET) Answer Key 2026",
+            "href": "https://biharresult.live/posts/answer-key/mpesb-primary-and-secondary-teachers-mspstet-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "HTET Dec 2026 Draft Answer Key (Last Date: 30 Dec)",
+            "href": "https://biharresult.live/posts/answer-key/htet-2026-draft-answer-key-objection-prt-tgt-pgt.html"
+          }
+        ],
+        [
+          {
             "text": "NTA UGC NET Dec 2026 — Exam Schedule & Admit Card Archive",
             "href": "https://biharresult.live/posts/admit-card/nta-ugc-net-december-2026-admit-card.html"
           }
@@ -1142,5 +1164,5 @@
       ]
     }
   ],
-  "contentHash": "784e27bf00a7e9b3"
+  "contentHash": "fb7a691362034f74"
 }
