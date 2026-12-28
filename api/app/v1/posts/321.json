@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "321",
   "slug": "isro-ursc-technician-driver-admit-card-2026-61-posts",
-  "title": "⚠️ EXAM 31 DEC (3 Days): ISRO URSC Technician & Driver Admit Card",
+  "title": "ISRO URSC Technician & Driver Admit Card (Exam: 31 Dec)",
   "articleTitle": "ISRO URSC Technician & Driver Admit Card OUT — Exam 31 Dec",
   "summary": "ISRO U R Rao Satellite Centre (URSC:04:2026, 61 Posts: Technician-B, HVD-A, LVD-A, SCD-A) CBT Admit Card OUT for 31 Dec 2026 exam at isro.gov.in.",
   "primaryCategory": "admit-cards",
@@ -16,7 +16,7 @@
   ],
   "status": "⚠️ LAST 3 DAYS: CBT Exam on 31 Dec — Download Hall Ticket",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "⚠️ EXAM 31 DEC (3d)",
+  "badge": "Exam: 31 Dec",
   "priority": true,
   "publishedDate": "2026-12-28",
   "updatedDate": "2026-12-28",
@@ -650,5 +650,5 @@
       ]
     }
   ],
-  "contentHash": "d43525ba27accd2d"
+  "contentHash": "3fb282b4435e9714"
 }

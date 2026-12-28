@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "320",
   "slug": "htet-2026-draft-answer-key-objection-prt-tgt-pgt",
-  "title": "⚠️ LAST DATE 30 DEC (2 Days): HTET Dec 2026 Draft Answer Key",
+  "title": "HTET Dec 2026 Draft Answer Key (Last Date: 30 Dec)",
   "articleTitle": "HTET Dec 2026 Draft Answer Key OUT — Objection Till 30 Dec",
   "summary": "BSEH Haryana released HTET December 2026 Draft Answer Key (Level 1 PRT, Level 2 TGT, Level 3 PGT) at bseh.org.in. Raise online objections 28–30 Dec (5 PM).",
   "primaryCategory": "answer-keys",
@@ -15,7 +15,7 @@
   ],
   "status": "⚠️ LAST DATE 30 DEC (5:00 PM) — Raise Objection Now",
   "lifecycleStatus": "ANSWER_KEY_RELEASED",
-  "badge": "⚠️ LAST DATE 30 DEC (2d)",
+  "badge": "Last Date: 30 Dec",
   "priority": true,
   "publishedDate": "2026-12-28",
   "updatedDate": "2026-12-28",
@@ -683,5 +683,5 @@
       ]
     }
   ],
-  "contentHash": "b767a612b83bcd7c"
+  "contentHash": "4884fe71ab2f8bd8"
 }
