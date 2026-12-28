@@ -76,7 +76,9 @@ function getSortedPosts() {
   const keyed = data.map((item) => ({
     item,
     closed: isClosedStatus(item.status) ? 1 : 0,
+    urgent: item.urgent && !isClosedStatus(item.status) ? 1 : 0,
     trendingRank: Number(item.trendingRank || 0),
+    featured: item.featured && !isClosedStatus(item.status) ? 1 : 0,
     pinned: item.pinned ? 1 : 0,
     updated: parseDate(item.lastUpdated || item.date),
     published: parseDate(item.date),
@@ -84,7 +86,9 @@ function getSortedPosts() {
   }));
   keyed.sort((a, b) => {
     if (a.closed !== b.closed) return a.closed - b.closed;
+    if (b.urgent !== a.urgent) return b.urgent - a.urgent;
     if (b.trendingRank !== a.trendingRank) return b.trendingRank - a.trendingRank;
+    if (b.featured !== a.featured) return b.featured - a.featured;
     if (b.pinned !== a.pinned) return b.pinned - a.pinned;
     if (b.updated !== a.updated) return b.updated - a.updated;
     if (b.published !== a.published) return b.published - a.published;
@@ -167,10 +171,13 @@ function findPostByUrl(url) {
 }
 
 function isUrgentLastDate(post) {
-  if (!post) return false;
-  if (post.urgent) return true;
-  const text = `${post.title || ""} ${post.badge || ""} ${post.status || ""}`;
-  return /last\s*date|⚠️|अंतिम\s*तिथि/i.test(text);
+  if (!post || isClosedStatus(post.status)) return false;
+  return Boolean(post.urgent);
+}
+
+function isFeaturedHighlight(post) {
+  if (!post || isClosedStatus(post.status) || isUrgentLastDate(post)) return false;
+  return Boolean(post.featured) || Number(post.trendingRank || 0) >= 110;
 }
 
 function renderRichUpdateItem(post, showDetailLink = true, showDescription = false) {
@@ -178,19 +185,22 @@ function renderRichUpdateItem(post, showDetailLink = true, showDescription = fal
   const title = escapeHtml(post.title);
   const badgeText = post.badge || post.status || "";
   const isUrgent = isUrgentLastDate(post);
-  const liClass = isUrgent ? ' class="urgent-last-date"' : "";
-  const titleClass = isUrgent ? "update-item-title urgent-last-date-link" : "update-item-title";
+  const isFeatured = isFeaturedHighlight(post);
+  const liClass = isUrgent ? ' class="urgent-last-date"' : (isFeatured ? ' class="featured-highlight"' : "");
+  const titleClass = isUrgent ? "update-item-title urgent-last-date-link" : (isFeatured ? "update-item-title featured-highlight-link" : "update-item-title");
   const titleStyle = isUrgent ? ' style="color:#dc2626;font-weight:700;"' : "";
   const urgentStyle = isUrgent
     ? ' style="background:#dc2626;color:#ffffff;border:1px solid #b91c1c;font-weight:700;"'
     : "";
-  const badgeClass = isUrgent ? `status-badge status-urgent-last-date` : `status-badge ${statusClass(post.status)}`;
+  const badgeClass = isUrgent ? `status-badge status-urgent-last-date` : (isFeatured ? `status-badge status-featured-live` : `status-badge ${statusClass(post.status)}`);
   const status = badgeText
     ? `<span class="${badgeClass}"${urgentStyle}>${escapeHtml(badgeText)}</span>`
     : "";
-  const trendingPill = !isUrgent && Number(post.trendingRank || 0) >= 90 && !isClosedStatus(post.status)
-    ? `<span class="trending-pill">🔥 Trending</span>`
-    : "";
+  const trendingPill = isFeatured
+    ? `<span class="trending-pill featured-pill">★ Highlighted</span>`
+    : (!isUrgent && Number(post.trendingRank || 0) >= 95 && !isClosedStatus(post.status)
+      ? `<span class="trending-pill">🔥 Trending</span>`
+      : "");
   const org = post.shortName || post.organization ? `<span>${escapeHtml(post.shortName || post.organization)}</span>` : "";
   const updated = escapeHtml(formatUpdateValue(post.lastUpdated || post.updated || post.date));
   const detailLink = showDetailLink ? `<a class="update-detail-link" href="${href}">View Details &rarr;</a>` : "";
@@ -389,15 +399,20 @@ function renderCategoryLists() {
         .map((post) => {
           const href = escapeHtml(resolveSiteUrl(post.url));
           const isUrgent = isUrgentLastDate(post);
-          const liClass = isUrgent ? ' class="urgent-last-date"' : "";
-          const linkAttrs = isUrgent ? ' class="urgent-last-date-link" style="color:#dc2626;font-weight:700;"' : "";
-          const badgeClass = isUrgent ? "status-badge status-urgent-last-date" : `status-badge ${statusClass(post.status)}`;
+          const isFeatured = isFeaturedHighlight(post);
+          const liClass = isUrgent ? ' class="urgent-last-date"' : (isFeatured ? ' class="featured-highlight"' : "");
+          const linkAttrs = isUrgent
+            ? ' class="urgent-last-date-link" style="color:#dc2626;font-weight:700;"'
+            : (isFeatured ? ' class="featured-highlight-link"' : "");
+          const badgeClass = isUrgent
+            ? "status-badge status-urgent-last-date"
+            : (isFeatured ? "status-badge status-featured-live" : `status-badge ${statusClass(post.status)}`);
           const badgeStyle = isUrgent ? ' style="background:#dc2626;color:#ffffff;border:1px solid #b91c1c;font-weight:700;"' : "";
-          const rawBadge = String(post.badge || post.status || "").replace(/^[🔴⚠️🔥\s]+/, "").trim();
+          const rawBadge = String(post.badge || post.status || "").replace(/^[🔴⚠️🔥★\s]+/, "").trim();
           const shortBadge = rawBadge.length > 26 ? rawBadge.split(/[•—|]/)[0].trim().slice(0, 26) : rawBadge;
           const status = shortBadge ? `<span class="${badgeClass}"${badgeStyle}>${escapeHtml(shortBadge)}</span>` : "";
           const stateTag = post.state ? `<span class="state-pill">${escapeHtml(post.state)}</span>` : "";
-          const hotPrefix = !isUrgent && Number(post.trendingRank || 0) >= 95 && !isClosedStatus(post.status) ? "🔥 " : "";
+          const hotPrefix = isFeatured ? "★ " : (!isUrgent && Number(post.trendingRank || 0) >= 98 && !isClosedStatus(post.status) ? "🔥 " : "");
           return `
             <li${liClass}>
               <a href="${href}"${linkAttrs}>${hotPrefix}${escapeHtml(post.title)}</a>

@@ -29,6 +29,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
+import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { runSiteQa } from "../automation/lib/qa.mjs";
 
@@ -148,9 +149,15 @@ function getSortedPosts(posts) {
     const ac = isClosedStatus(a.status) ? 1 : 0;
     const bc = isClosedStatus(b.status) ? 1 : 0;
     if (ac !== bc) return ac - bc;
+    const buUrg = b.urgent ? 1 : 0;
+    const auUrg = a.urgent ? 1 : 0;
+    if (buUrg !== auUrg) return buUrg - auUrg;
     const bt = Number(b.trendingRank || 0);
     const at = Number(a.trendingRank || 0);
     if (bt !== at) return bt - at;
+    const bf = b.featured ? 1 : 0;
+    const af = a.featured ? 1 : 0;
+    if (bf !== af) return bf - af;
     const bp = b.pinned ? 1 : 0;
     const ap = a.pinned ? 1 : 0;
     if (bp !== ap) return bp - ap;
@@ -263,7 +270,7 @@ function createPostFromInput(input, posts, assetVersion, dataVersion) {
     {
       "@type": "NewsArticle",
       inLanguage: "en-IN",
-      headline: input.title,
+      headline: String(input.title || "").slice(0, 105),
       description: desc,
       image: { "@type": "ImageObject", url: `https://biharresult.live/assets/banners/${bannerPng}`, width: 1200, height: 675 },
       author: { "@type": "Organization", name: "BiharResult.Live", url: "https://biharresult.live/about.html" },
@@ -322,15 +329,13 @@ function createPostFromInput(input, posts, assetVersion, dataVersion) {
       }
     };
     if (input.salaryMin) {
+      const valObj = input.salaryMax
+        ? { "@type": "QuantitativeValue", minValue: Number(input.salaryMin), maxValue: Number(input.salaryMax), unitText: "MONTH" }
+        : { "@type": "QuantitativeValue", value: Number(input.salaryMin), unitText: "MONTH" };
       jp.baseSalary = {
         "@type": "MonetaryAmount",
         currency: "INR",
-        value: {
-          "@type": "QuantitativeValue",
-          minValue: Number(input.salaryMin),
-          ...(input.salaryMax ? { maxValue: Number(input.salaryMax) } : {}),
-          unitText: "MONTH"
-        }
+        value: valObj
       };
     }
     graph.splice(1, 0, jp);
@@ -491,7 +496,7 @@ function createPostFromInput(input, posts, assetVersion, dataVersion) {
   console.log(`[publish-post] Created ${relUrl} (id=${nextId}, rank-safe Bihar-priority=${isBihar})`);
 }
 
-function syncItemListJsonLd(html, topItems) {
+function syncItemListJsonLd(html, topItems, todayLabel) {
   return html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, (full, jsonText) => {
     try {
       const parsed = JSON.parse(jsonText);
@@ -500,6 +505,9 @@ function syncItemListJsonLd(html, topItems) {
       let changed = false;
       for (const node of graph) {
         if (node && node["@type"] === "ItemList" && Array.isArray(node.itemListElement)) {
+          if (todayLabel && typeof node.name === "string" && /\(\d{1,2}\s+[A-Za-z]+\s+\d{4}\)/.test(node.name)) {
+            node.name = node.name.replace(/\(\d{1,2}\s+[A-Za-z]+\s+\d{4}\)/, `(${todayLabel})`);
+          }
           node.itemListElement = topItems.slice(0, 10).map((p, idx) => ({
             "@type": "ListItem",
             position: idx + 1,
@@ -554,7 +562,10 @@ function syncHubsAndFeeds(posts, { dataVersion, bumpAssets, assetVersion }) {
     if (hubCfg) {
       const hubTop = sorted.filter((p) => matchesHub(p, hubCfg)).slice(0, 10);
       if (hubTop.length) {
-        html = syncItemListJsonLd(html, hubTop);
+        const dtObj = new Date(`${today}T09:00:00+05:30`);
+        const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+        const todayLabel = `${dtObj.getUTCDate()} ${months[dtObj.getUTCMonth()]} ${dtObj.getUTCFullYear()}`;
+        html = syncItemListJsonLd(html, hubTop, todayLabel);
       }
     }
 
@@ -661,14 +672,19 @@ function syncHubsAndFeeds(posts, { dataVersion, bumpAssets, assetVersion }) {
     "    <language>en-in</language>",
     `    <lastBuildDate>${rfc822Date(today)}</lastBuildDate>`,
     '    <atom:link href="https://biharresult.live/rss.xml" rel="self" type="application/rss+xml" />',
+    '    <image><url>https://biharresult.live/assets/banners/discover-default-1200x675.png</url><title>BiharResult.Live</title><link>https://biharresult.live/</link></image>',
     ...sorted.slice(0, 40).map((p) => {
       const loc = `https://biharresult.live/${p.url}`;
       const banner = p.url.includes("/results/")
         ? "https://biharresult.live/assets/banners/discover-results-1200x675.png"
+        : p.url.includes("/answer-key/")
+        ? "https://biharresult.live/assets/banners/discover-answer-key-1200x675.png"
         : p.url.includes("/admit-card/")
         ? "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png"
         : "https://biharresult.live/assets/banners/discover-jobs-1200x675.png";
-      return `    <item>\n      <title>${escXml(p.title)}</title>\n      <link>${escXml(loc)}</link>\n      <guid isPermaLink="true">${escXml(loc)}</guid>\n      <pubDate>${rfc822Date(p.lastUpdated || p.date)}</pubDate>\n      <category>${escXml(p.category || "Updates")}</category>\n      <description>${escXml(p.description || p.title)}</description>\n      <media:content url="${banner}" medium="image" type="image/png" width="1200" height="675" />\n    </item>`;
+      const localBanner = path.join(ROOT, banner.replace("https://biharresult.live/", ""));
+      const byteLen = fs.existsSync(localBanner) ? fs.statSync(localBanner).size : 140000;
+      return `    <item>\n      <title>${escXml(p.title)}</title>\n      <link>${escXml(loc)}</link>\n      <guid isPermaLink="true">${escXml(loc)}</guid>\n      <pubDate>${rfc822Date(p.lastUpdated || p.date)}</pubDate>\n      <category>${escXml(p.category || "Updates")}</category>\n      <description>${escXml(p.description || p.title)}</description>\n      <enclosure url="${banner}" length="${byteLen}" type="image/png" />\n      <media:content url="${banner}" medium="image" type="image/png" width="1200" height="675" />\n    </item>`;
     }),
     "  </channel>",
     "</rss>"
@@ -708,6 +724,7 @@ function syncHubsAndFeeds(posts, { dataVersion, bumpAssets, assetVersion }) {
 const args = process.argv.slice(2);
 const syncOnly = args.includes("--sync-only");
 const bumpAssets = args.includes("--bump-assets");
+const skipAppFeed = args.includes("--skip-app-feed");
 const inputArg = args.find((a) => a.startsWith("--input="));
 const verArg = args.find((a) => a.startsWith("--version="));
 const dataVerArg = args.find((a) => a.startsWith("--data-version="));
@@ -721,6 +738,15 @@ if (inputArg && !syncOnly) {
   createPostFromInput(inputJson, posts, assetVersion, dataVersion);
 }
 syncHubsAndFeeds(posts, { dataVersion, bumpAssets, assetVersion });
+
+const appFeedBuilder = path.join(ROOT, "automation", "build-app-feed.mjs");
+if (!skipAppFeed && fs.existsSync(appFeedBuilder)) {
+  try {
+    execFileSync(process.execPath, [appFeedBuilder], { cwd: ROOT, stdio: "inherit" });
+  } catch (err) {
+    console.warn(`[publish-post] Android app feed sync warning: ${err.message}`);
+  }
+}
 
 const qa = runSiteQa(ROOT);
 console.log("[publish-post] QA SUMMARY:", JSON.stringify({ ok: qa.ok, htmlCount: qa.htmlCount, postsCount: qa.postsCount, sitemapUrlCount: qa.sitemapUrlCount, errors: qa.errors.length, warnings: qa.warningsCount }));

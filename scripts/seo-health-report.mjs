@@ -128,6 +128,7 @@ const report = [
   `| Missing Image \`width\`/\`height\` (CLS Guard) | ${new Set(missingImgDims).size} | ${missingImgDims.length === 0 ? "PASS" : "WARN"} |`,
   `| Posts Missing WebP \`<picture>\` Hero | ${missingWebpHero.length} | ${missingWebpHero.length === 0 ? "PASS" : "WARN"} |`,
   `| Posts Missing Article/Breadcrumb JSON-LD | ${missingSchema.length} | ${missingSchema.length === 0 ? "PASS" : "FAIL"} |`,
+  `| GSC Schema Guard (JobPosting & Headline ≤110) | ${qa.errors.filter((e) => /JobPosting|Article\/NewsArticle|Crawl-trap/i.test(e)).length} errors, ${qa.warnings.filter((w) => /Expired JobPosting/i.test(w)).length} expired | ${qa.errors.filter((e) => /JobPosting|Article\/NewsArticle|Crawl-trap/i.test(e)).length === 0 && qa.warnings.filter((w) => /Expired JobPosting/i.test(w)).length === 0 ? "PASS" : "FAIL"} |`,
   `| Sitemap URLs (\`sitemap.xml\`) | ${qa.sitemapUrlCount} URLs | PASS |`,
   ``
 ];

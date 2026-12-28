@@ -117,10 +117,54 @@ export function runSiteQa(repoRootOverride) {
     }
 
     for (const m of raw.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)) {
+      let parsed;
       try {
-        JSON.parse(m[1]);
+        parsed = JSON.parse(m[1]);
       } catch (err) {
         errors.push(`Invalid JSON-LD in ${rel}: ${err.message}`);
+        continue;
+      }
+      const nodes = [];
+      const collect = (o) => {
+        if (!o || typeof o !== "object") return;
+        if (Array.isArray(o)) { o.forEach(collect); return; }
+        if (o["@graph"]) collect(o["@graph"]);
+        if (o["@type"]) nodes.push(o);
+      };
+      collect(parsed);
+      const todayIso = new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().slice(0, 10);
+      for (const n of nodes) {
+        const types = Array.isArray(n["@type"]) ? n["@type"] : [n["@type"]];
+        if (types.includes("JobPosting")) {
+          if (n.baseSalary && n.baseSalary.value && typeof n.baseSalary.value === "object") {
+            const v = n.baseSalary.value;
+            const hasMin = v.minValue !== undefined && v.minValue !== null;
+            const hasMax = v.maxValue !== undefined && v.maxValue !== null;
+            if (hasMin && !hasMax) {
+              errors.push(`JobPosting baseSalary.value has minValue without maxValue in ${rel}`);
+            }
+            if (hasMax && !hasMin) {
+              errors.push(`JobPosting baseSalary.value has maxValue without minValue in ${rel}`);
+            }
+          }
+          if (n.validThrough && /^\d{4}-\d{2}-\d{2}/.test(String(n.validThrough)) && String(n.validThrough).slice(0, 10) < todayIso) {
+            warnings.push(`Expired JobPosting schema (validThrough=${n.validThrough}) in ${rel}`);
+          }
+        }
+        if (types.includes("Article") || types.includes("NewsArticle")) {
+          if (!n.image) {
+            errors.push(`Article/NewsArticle schema missing image in ${rel}`);
+          }
+          if (typeof n.headline === "string" && n.headline.length > 110) {
+            errors.push(`Article/NewsArticle headline > 110 chars (${n.headline.length}) in ${rel}`);
+          }
+        }
+      }
+    }
+
+    for (const m of raw.matchAll(/<a\b[^>]*href="([^"]*search\.html\?[^"]*)"[^>]*>/gi)) {
+      if (!/\brel="[^"]*\bnofollow\b/i.test(m[0])) {
+        errors.push(`Crawl-trap search query link missing rel="nofollow" in ${rel} -> ${m[1]}`);
       }
     }
 

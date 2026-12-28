@@ -3077,10 +3077,10 @@ a.urgent-last-date-link:hover {
 
 .ticker-content {
   display: inline-block;
-  padding-left: 4%;
+  padding-left: 0.45rem;
   will-change: transform;
   backface-visibility: hidden;
-  animation: brTickerScroll 34s linear infinite;
+  animation: brTickerScroll 38s linear 1.8s infinite;
 }
 
 .ticker-content.is-seamless {
@@ -3089,7 +3089,8 @@ a.urgent-last-date-link:hover {
 
 .ticker-track-seg {
   display: inline-block;
-  padding-right: 3rem;
+  padding-left: 0.35rem;
+  padding-right: 3.5rem;
 }
 
 .announcement-ticker:hover .ticker-content,
@@ -3281,6 +3282,63 @@ a.urgent-last-date-link:hover {
   border: 1px solid #fecaca;
   border-left: 4px solid #dc2626 !important;
   box-shadow: 0 1px 4px rgba(220, 38, 38, 0.09);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+
+/* Tier 2: Super Highlighted / Breaking LIVE & Top Bihar Cards (Directly below Red Deadlines) */
+.updates-list li.featured-highlight,
+.category-panel-list li.featured-highlight {
+  background: linear-gradient(90deg, #eff6ff 0%, #f8fbff 100%);
+  border: 1px solid #bfdbfe;
+  border-left: 4px solid #1d4ed8 !important;
+  border-radius: 6px;
+  padding: 0.5rem 0.62rem !important;
+  margin-bottom: 0.32rem;
+  box-shadow: 0 1px 4px rgba(29, 78, 216, 0.08);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+
+.updates-list li.featured-highlight:hover,
+.category-panel-list li.featured-highlight:hover {
+  background: linear-gradient(90deg, #dbeafe 0%, #eff6ff 100%);
+  box-shadow: 0 3px 10px rgba(29, 78, 216, 0.14);
+}
+
+.featured-highlight > a,
+.featured-highlight .update-item-title,
+a.featured-highlight-link {
+  color: #1e3a8a !important;
+  font-weight: 700 !important;
+}
+
+.featured-highlight > a::before,
+.featured-highlight .update-item-title::before {
+  content: none !important;
+}
+
+.status-badge.status-featured-live {
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%) !important;
+  color: #ffffff !important;
+  border: 1px solid #1e3a8a !important;
+  font-weight: 700 !important;
+  box-shadow: 0 1px 4px rgba(29, 78, 216, 0.22);
+}
+
+.trending-pill.featured-pill {
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+  font-weight: 700;
+}
+
+@media (max-width: 767px) {
+  .updates-list li.featured-highlight,
+  .category-panel-list li.featured-highlight {
+    padding: 0.26rem 0.34rem !important;
+    border-left: 3px solid #1d4ed8 !important;
+    margin-bottom: 0.2rem !important;
+    border-radius: 5px;
+  }
 }
 
 /* Bold Colored Header Bars on Top Homepage Boxes (Latest Updates & Latest Result) */

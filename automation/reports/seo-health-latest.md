@@ -1,6 +1,6 @@
 # BiharResult.Live — Continuous Technical SEO & Quality Health Report
 
-**Generated:** 2026-12-28 19:56 IST
+**Generated:** 2026-12-28 20:23 IST
 
 ## Summary Scorecard
 | Check | Result | Status |
@@ -16,4 +16,5 @@
 | Missing Image `width`/`height` (CLS Guard) | 0 | PASS |
 | Posts Missing WebP `<picture>` Hero | 0 | PASS |
 | Posts Missing Article/Breadcrumb JSON-LD | 0 | PASS |
+| GSC Schema Guard (JobPosting & Headline ≤110) | 0 errors, 0 expired | PASS |
 | Sitemap URLs (`sitemap.xml`) | 219 URLs | PASS |

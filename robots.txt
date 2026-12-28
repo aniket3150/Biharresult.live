@@ -13,9 +13,6 @@ Disallow: /private/
 Disallow: /automation/
 Disallow: /scripts/
 Disallow: /cdn-cgi/
-Disallow: /search
-Disallow: /search.html
-Disallow: /*?q=
 Disallow: /*?state=
 Disallow: /*?*utm_
 Disallow: /*?*fbclid=
@@ -29,9 +26,6 @@ Disallow: /private/
 Disallow: /automation/
 Disallow: /scripts/
 Disallow: /cdn-cgi/
-Disallow: /search
-Disallow: /search.html
-Disallow: /*?q=
 Disallow: /*?state=
 Disallow: /*?*utm_
 Disallow: /*?*fbclid=
