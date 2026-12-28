@@ -1,0 +1,176 @@
+{
+  "detectedAt": "2026-12-28T07:13:27.416Z",
+  "candidate": {
+    "sourceUrl": "https://sarkariresult.com.cm/rrb-group-d-2027/",
+    "officialUrlHint": "https://rrb.indianrailways.gov.in/",
+    "title": "Railway RRB Group D Online Form 2027 (35,600 Posts)",
+    "slug": "rrb-group-d-2027",
+    "publishedDate": "2026-12-28",
+    "modifiedDate": "2026-12-28",
+    "excerpt": "Railway RRB Group D Online Form 2027 (35,600 Posts) — discovered via SarkariResult.com.cm Public WP Discovery API (pending official verification)",
+    "advtNo": "10/2026",
+    "wpCategories": [
+      5,
+      7
+    ],
+    "extractedFacts": {
+      "importantDates": [
+        [
+          "Online Apply Start Date",
+          "05 January 2027 Tentative"
+        ],
+        [
+          "Online Apply Last Date",
+          "03 February 2027 Tentative"
+        ],
+        [
+          "Last Date For Fee Payment",
+          "03 February 2027 Tentative"
+        ],
+        [
+          "Admit Card",
+          "Before Exam"
+        ],
+        [
+          "Result Date",
+          "Will Be Updated Here Soon"
+        ]
+      ],
+      "applicationFee": [
+        [
+          "For General, OBC,",
+          "₹ 500/- Tentative"
+        ],
+        [
+          "For SC/ ST/ EBC / Female / Transgender",
+          "₹ 250/- Tentative"
+        ],
+        [
+          "For General, OBC,",
+          "₹ 400/-"
+        ],
+        [
+          "For SC/ ST/ EBC / Female / Transgender",
+          "₹ 250/-"
+        ],
+        [
+          "Payment Mode",
+          "Debit Card, Credit Card, Internet Banking, IMPS, Cash Card / Mobile Wallet"
+        ]
+      ],
+      "ageLimit": [
+        [
+          "Minimum Age",
+          "18 Years Tentative"
+        ],
+        [
+          "Maximum Age",
+          "33 Years Tentative"
+        ],
+        [
+          "Age Relaxation",
+          "As per official recruitment rules"
+        ]
+      ],
+      "ageAsOn": "01 January 2027",
+      "totalVacancies": "35,600 Posts",
+      "vacancyDetails": [],
+      "eligibility": [],
+      "selectionProcess": [
+        "Computer Based Test (CBT-1) Physical Efficiency Test Document Verification Medical Examination"
+      ],
+      "officialLinks": {
+        "applyUrl": null,
+        "notificationPdfUrl": null,
+        "admitCardUrl": null,
+        "resultUrl": null,
+        "answerKeyUrl": null,
+        "officialWebsiteUrl": "https://rrb.indianrailways.gov.in/",
+        "allCandidates": [
+          {
+            "label": "RRB Group D Official Website",
+            "url": "https://rrb.indianrailways.gov.in/",
+            "isPdf": false
+          },
+          {
+            "label": "Railway Recruitment Boards (RRB)",
+            "url": "https://indianrailways.gov.in/",
+            "isPdf": false
+          }
+        ]
+      },
+      "advtNo": "10/2026"
+    },
+    "sourceId": "sarkariresult-wp-api",
+    "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-28T07:13:27.416Z",
+    "examYear": "2027",
+    "lifecycleStage": "APPLICATION_STARTED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs,Central Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "sarkariresult-wp-api",
+        "sourceName": "SarkariResult.com.cm Public WP Discovery API",
+        "sourceUrl": "https://sarkariresult.com.cm/rrb-group-d-2027/",
+        "sourcePriority": 4
+      },
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/rrb-group-d-recruitment-2027/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "RRB",
+      "name": "Railway Recruitment Boards / Cells (RRB / RRC)",
+      "state": "All India",
+      "url": "https://www.rrbcdg.gov.in/",
+      "keywords": [
+        "rrb",
+        "rrc",
+        "railway",
+        "ntpc",
+        "alp",
+        "rpf",
+        "group d",
+        "paramedical",
+        "station master",
+        "railway apprentice",
+        "technician",
+        "cen"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-28T07:18:26.513Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)"
+  ]
+}

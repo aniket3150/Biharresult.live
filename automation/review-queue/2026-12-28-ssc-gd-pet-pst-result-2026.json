@@ -1,0 +1,78 @@
+{
+  "detectedAt": "2026-12-28T07:13:40.139Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/ssc-gd-pet-pst-result-2026/",
+    "officialUrlHint": null,
+    "title": "SSC GD PET PST Result 2026 (Out): 47,295 Candidates Shortlisted for DME/DV, Check Roll Number List, Bihar Cut Off & Medical Update",
+    "slug": "ssc-gd-pet-pst-result-2026",
+    "publishedDate": "2026-12-28",
+    "modifiedDate": "2026-12-28",
+    "excerpt": "SSC GD PET PST Result 2026: अगर आपने भी SSC GD का फिजिकल (PET / PST) दिया था और अपने रिजल्ट का इंतजार कर रहे थे, तो आपका रिजल्ट आ गया है। आपको बता दें कि Staff Selection Commission (SSC) ने 24 दिसंबर 2026 को SSC GD PET / PST का रिजल्ट अपनी वेबसाइट पर [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-28T07:13:40.139Z",
+    "examYear": "2026",
+    "lifecycleStage": "CUTOFF_MARKS",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "results",
+    "category": "Result",
+    "breadcrumbName": "Latest Result",
+    "breadcrumbUrl": "latest-result.html",
+    "categoryString": "Result,Bihar,Cut-off Marks",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/ssc-gd-pet-pst-result-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "SSC",
+      "name": "Staff Selection Commission (SSC)",
+      "state": "All India",
+      "url": "https://ssc.gov.in/",
+      "keywords": [
+        "ssc",
+        "ssc cgl",
+        "ssc chsl",
+        "ssc mts",
+        "ssc gd",
+        "ssc cpo",
+        "ssc je",
+        "ssc stenographer",
+        "selection post"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-28T07:20:39.081Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)"
+    ]
+  },
+  "classification": "UPDATE_EXISTING",
+  "existingPostUrl": "posts/results/ssc-gd-constable-2026-pet-pst-result-dme-dv-shortlist.html",
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)"
+  ]
+}

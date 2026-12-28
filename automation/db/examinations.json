@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T12:42:25.873Z",
+  "updatedAt": "2026-12-28T07:17:44.044Z",
   "items": {
     "exam_mxiscpmm_8e3771fc": {
       "authorityKey": "NTA",
@@ -1399,6 +1399,44 @@
       ],
       "lastCheckedAt": "2026-12-27T12:42:25.873Z",
       "lastUpdatedAt": "2026-12-27T12:42:25.873Z"
+    },
+    "exam_my6y384s_60441116": {
+      "authorityKey": "MPESB",
+      "department": "Madhya Pradesh Employees Selection Board / MPPSC",
+      "examName": "MPESB Primary and Secondary Teachers MSPSTET Answer Key 2026",
+      "normalizedKey": "mpesb::mpesb::mspstet::primary::secondary::teachers::2026",
+      "year": "2026",
+      "advtNo": null,
+      "category": "Answer Key,MPESB,State Exams",
+      "state": "Madhya Pradesh",
+      "lifecycleStage": "ANSWER_KEY_RELEASED",
+      "status": "Answer Key Released",
+      "isComingSoon": false,
+      "postUrl": "posts/answer-key/mpesb-primary-and-secondary-teachers-mspstet-2026.html",
+      "postId": 318,
+      "slug": "mpesb-primary-and-secondary-teachers-mspstet-2026",
+      "officialUrls": [
+        "https://chayan.mponline.gov.in/PORTAL/Services/PMSTET/AdmitCard/AdmitCard.aspx",
+        "https://chayan.mponline.gov.in/PORTAL/Services/PMSTET/objection/ObjEntryForm.aspx",
+        "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx"
+      ],
+      "firstDetectedAt": "2026-12-28T07:13:27.416Z",
+      "officialReleaseAt": "2026-12-28",
+      "lastSourceUrl": "https://sarkariresult.com.cm/mpesb-primary-and-secondary-teachers-mspstet-2026/",
+      "stageNote": "Published verified official post",
+      "examId": "exam_my6y384s_60441116",
+      "stageHistory": [
+        {
+          "fromStage": null,
+          "toStage": "ANSWER_KEY_RELEASED",
+          "statusLabel": "Answer Key Released",
+          "timestamp": "2026-12-28T07:17:44.044Z",
+          "sourceUrl": "https://sarkariresult.com.cm/mpesb-primary-and-secondary-teachers-mspstet-2026/",
+          "note": "Published verified official post"
+        }
+      ],
+      "lastCheckedAt": "2026-12-28T07:17:44.044Z",
+      "lastUpdatedAt": "2026-12-28T07:17:44.044Z"
     }
   }
 }

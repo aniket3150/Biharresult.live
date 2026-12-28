@@ -1,0 +1,78 @@
+{
+  "detectedAt": "2026-12-28T07:13:40.139Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/indian-navy-ssc-officer-recruitment-2027/",
+    "officialUrlHint": null,
+    "title": "Indian Navy SSC Officer Recruitment 2027: Notification Out for 270 Posts, Check Eligibility, Age Limit, Selection Process & Apply Online",
+    "slug": "indian-navy-ssc-officer-recruitment-2027",
+    "publishedDate": "2026-12-28",
+    "modifiedDate": "2026-12-28",
+    "excerpt": "Indian Navy SSC Officer Recruitment 2027: अगर आप भी इंजीनियरिंग, MBA, MCA या लॉ की पढ़ाई के बाद भारतीय नौसेना में ऑफिसर बनना चाहते हैं, तो आपके लिए एक अच्छी खबर आ गई है। आपको बता दें कि Indian Navy ने January 2028 (ST 28) कोर्स के लिए Short Service Commission (SSC) Officer के 270 [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-28T07:13:40.139Z",
+    "examYear": "2027",
+    "lifecycleStage": "APPLICATION_STARTED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "jobs",
+    "category": "Latest Jobs",
+    "breadcrumbName": "Latest Jobs",
+    "breadcrumbUrl": "latest-jobs.html",
+    "categoryString": "Latest Jobs,Central Jobs",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/indian-navy-ssc-officer-recruitment-2027/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "SSC",
+      "name": "Staff Selection Commission (SSC)",
+      "state": "All India",
+      "url": "https://ssc.gov.in/",
+      "keywords": [
+        "ssc",
+        "ssc cgl",
+        "ssc chsl",
+        "ssc mts",
+        "ssc gd",
+        "ssc cpo",
+        "ssc je",
+        "ssc stenographer",
+        "selection post"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-28T07:19:56.665Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)"
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T04:54:00.017Z",
+  "updatedAt": "2026-12-28T07:23:10.221Z",
   "items": [
     {
       "verificationId": "ver_mxiscexb_ff34eb08",
@@ -8276,6 +8276,343 @@
       "reasons": [
         "No official Indian examination authority matched",
         "Result claim from secondary source lacks verified official result URL or official PDF"
+      ]
+    },
+    {
+      "verificationId": "ver_my6xy3k1_16fcb50a",
+      "verifiedAt": "2026-12-28T07:13:44.833Z",
+      "candidateTitle": "Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order).",
+      "sourceId": "uppsc-official",
+      "sourceUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
+      "officialUrl": null,
+      "authorityKey": "UPPSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 1,
+      "httpStatus": 404,
+      "conflicts": [],
+      "reasons": [
+        "Official portal returned HTTP 404"
+      ]
+    },
+    {
+      "verificationId": "ver_my6xzy6o_0eb07a8d",
+      "verifiedAt": "2026-12-28T07:15:11.184Z",
+      "candidateTitle": "Railway RRB Technician Gr-I Result / Score Card 2026 – Out",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rrb-technician-2026/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ]
+    },
+    {
+      "verificationId": "ver_my6y27zk_07cdfe91",
+      "verifiedAt": "2026-12-28T07:16:57.201Z",
+      "candidateTitle": "RRB NTPC Graduate Level Final Result 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-2026/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)",
+        "Result claim from secondary source lacks verified official result URL or official PDF"
+      ]
+    },
+    {
+      "verificationId": "ver_my6y384j_4feb6992",
+      "verifiedAt": "2026-12-28T07:17:44.035Z",
+      "candidateTitle": "MPESB Primary and Secondary Teachers MSPSTET Answer Key 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/mpesb-primary-and-secondary-teachers-mspstet-2026/",
+      "officialUrl": "https://chayan.mponline.gov.in/PORTAL/Services/PMSTET/AdmitCard/AdmitCard.aspx",
+      "authorityKey": "MPESB",
+      "verificationStatus": "VERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": []
+    },
+    {
+      "verificationId": "ver_my6y44wh_dd254afc",
+      "verifiedAt": "2026-12-28T07:18:26.513Z",
+      "candidateTitle": "Railway RRB Group D Online Form 2027 (35,600 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/rrb-group-d-2027/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my6y459c_db581145",
+      "verifiedAt": "2026-12-28T07:18:26.976Z",
+      "candidateTitle": "UPSC Principal, Vice Principal Admit Card 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsc-principal-2026/",
+      "officialUrl": null,
+      "authorityKey": "UPSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 403,
+      "conflicts": [],
+      "reasons": [
+        "Official portal returned HTTP 403"
+      ]
+    },
+    {
+      "verificationId": "ver_my6y459y_558feeca",
+      "verifiedAt": "2026-12-28T07:18:26.998Z",
+      "candidateTitle": "Allahabad HC Private Secretary Gr-I Stage-II Exam City Details 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/allahabad-hc-private-secretary-gr-i-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my6y5205_0fdf2323",
+      "verifiedAt": "2026-12-28T07:19:09.413Z",
+      "candidateTitle": "UPSSSC Inter (12th) Level Exam Date 2026",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsssc-inter-12th-level-2026/",
+      "officialUrl": null,
+      "authorityKey": "UPSSSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my6y520h_5fedcb4c",
+      "verifiedAt": "2026-12-28T07:19:09.425Z",
+      "candidateTitle": "UPSRTC Bus Conductor Online Form 2027 (4087 Posts)",
+      "sourceId": "sarkariresult-wp-api",
+      "sourceUrl": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my6y5211_9e862414",
+      "verifiedAt": "2026-12-28T07:19:09.445Z",
+      "candidateTitle": "UPSRTC Bus Conductor Recruitment 2027 (Apply Start): Apply Online for 4,087 Posts, Region Wise Vacancy, Eligibility, Age Limit, Fee & Payment",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/upsrtc-bus-conductor-recruitment-2027/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my6y533z_a12c4108",
+      "verifiedAt": "2026-12-28T07:19:10.847Z",
+      "candidateTitle": "UGC NET Answer Key 2026 (Out): Download December Exam Response Sheet, Calculate Marks & Raise Challenge Till 29 December",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/ugc-net-answer-key-2026/",
+      "officialUrl": "https://nta.ac.in/",
+      "authorityKey": "NTA",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ]
+    },
+    {
+      "verificationId": "ver_my6y55ql_3c8559fe",
+      "verifiedAt": "2026-12-28T07:19:14.253Z",
+      "candidateTitle": "IBPS Clerk Score Card 2026 (Out): Download CRP CSA-XVI Prelims Marks, Direct Link, Login Details & Mains Update",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/ibps-clerk-score-card-2026/",
+      "officialUrl": "https://www.ibps.in/",
+      "authorityKey": "IBPS",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Result claim from secondary source lacks verified official result URL or official PDF",
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ]
+    },
+    {
+      "verificationId": "ver_my6y62gp_6a6d220c",
+      "verifiedAt": "2026-12-28T07:19:56.665Z",
+      "candidateTitle": "Indian Navy SSC Officer Recruitment 2027: Notification Out for 270 Posts, Check Eligibility, Age Limit, Selection Process & Apply Online",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/indian-navy-ssc-officer-recruitment-2027/",
+      "officialUrl": null,
+      "authorityKey": "SSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my6y6z6x_a84827f3",
+      "verifiedAt": "2026-12-28T07:20:39.081Z",
+      "candidateTitle": "SSC GD PET PST Result 2026 (Out): 47,295 Candidates Shortlisted for DME/DV, Check Roll Number List, Bihar Cut Off & Medical Update",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/ssc-gd-pet-pst-result-2026/",
+      "officialUrl": null,
+      "authorityKey": "SSC",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my6y7vx1_e3c51fa9",
+      "verifiedAt": "2026-12-28T07:21:21.493Z",
+      "candidateTitle": "RRB JE Result 2026 (Out): Check CBT 1 Zone Wise Result PDF, Cut Off Marks, Score Card Link & CBT 2 Exam Date for 4,487 Posts",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/rrb-je-result-2026/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my6y7vxd_6ab9554b",
+      "verifiedAt": "2026-12-28T07:21:21.506Z",
+      "candidateTitle": "UIIC Assistant Recruitment 2026 (Apply Start): Notification Out for 400 Permanent Posts, Check Eligibility and Apply Online",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/uiic-assistant-recruitment-2026/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my6y8sng_d8c6bd4f",
+      "verifiedAt": "2026-12-28T07:22:03.916Z",
+      "candidateTitle": "RRC WR Apprentice Recruitment 2027: Apply Online Started for 6,473 Western Railway Apprentice Vacancies, Check Vacancy, Eligibility, Age Limit, Fee, Selection Process & Last Date",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/rrc-wr-apprentice-recruitment-2027/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
+      ]
+    },
+    {
+      "verificationId": "ver_my6y8u60_59e3b4b8",
+      "verifiedAt": "2026-12-28T07:22:05.880Z",
+      "candidateTitle": "UP Police Constable Recruitment 2026-27 (Apply Start): Apply Online for 2954 Civil Police & Special Security Force Vacancies, Check 12th Pass Eligibility, Age Limit, Physical Standards, Exam Pattern, Salary & Last Date",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/up-police-constable-recruitment-2026-27/",
+      "officialUrl": "https://uppbpb.gov.in/",
+      "authorityKey": "UPPBPB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 200,
+      "conflicts": [],
+      "reasons": [
+        "Secondary discovery item lacks verified official notification/portal deep link"
+      ]
+    },
+    {
+      "verificationId": "ver_my6y9b2v_870011a1",
+      "verifiedAt": "2026-12-28T07:22:27.799Z",
+      "candidateTitle": "Bihar DElEd Entrance Exam 2027-29 (Last Date Extended): Notification Out, Apply Dates, Eligibility, Exam Pattern, Apply Online",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/bihar-deled-entrance-exam-2027-29/",
+      "officialUrl": null,
+      "authorityKey": "BSEB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (fetch failed)"
+      ]
+    },
+    {
+      "verificationId": "ver_my6y9b36_78e859a9",
+      "verifiedAt": "2026-12-28T07:22:27.810Z",
+      "candidateTitle": "OICL AO Recruitment 2026-27: Short Notification Out for 596 Administrative Officer Posts, Check Eligibility, Exam Dates and Apply Online",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/oicl-ao-recruitment-2026-27/",
+      "officialUrl": null,
+      "authorityKey": null,
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "No official Indian examination authority matched"
+      ]
+    },
+    {
+      "verificationId": "ver_my6ya7t9_ac17f1d9",
+      "verifiedAt": "2026-12-28T07:23:10.221Z",
+      "candidateTitle": "CRPF Paramedical Staff Recruitment 2027: Notification Out for 502 Group B & C Vacancies, Apply Online, Check Eligibility, Physical Standards & Selection Process",
+      "sourceId": "biharhelp-wp-api",
+      "sourceUrl": "https://biharhelp.in/crpf-paramedical-staff-recruitment-2027/",
+      "officialUrl": null,
+      "authorityKey": "RRB",
+      "verificationStatus": "UNVERIFIED",
+      "sourcePriority": 4,
+      "httpStatus": 0,
+      "conflicts": [],
+      "reasons": [
+        "Official portal unreachable (This operation was aborted)"
       ]
     }
   ]

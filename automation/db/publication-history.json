@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T12:42:25.879Z",
+  "updatedAt": "2026-12-28T07:17:44.049Z",
   "items": [
     {
       "pubId": "pub_mxiscpmn_9621650e",
@@ -493,6 +493,17 @@
       "postUrl": "posts/answer-key/nta-ugc-net-december-2026-2.html",
       "postId": 313,
       "examId": "exam_my5u8xqp_ac12fcb1",
+      "previousStage": null,
+      "newStage": "ANSWER_KEY_RELEASED",
+      "provider": "deterministic-template"
+    },
+    {
+      "pubId": "pub_my6y384x_41f01cd0",
+      "timestamp": "2026-12-28T07:17:44.049Z",
+      "action": "CREATED",
+      "postUrl": "posts/answer-key/mpesb-primary-and-secondary-teachers-mspstet-2026.html",
+      "postId": 318,
+      "examId": "exam_my6y384s_60441116",
       "previousStage": null,
       "newStage": "ANSWER_KEY_RELEASED",
       "provider": "deterministic-template"

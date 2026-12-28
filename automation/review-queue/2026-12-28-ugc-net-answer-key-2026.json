@@ -1,0 +1,82 @@
+{
+  "detectedAt": "2026-12-28T07:13:40.139Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/ugc-net-answer-key-2026/",
+    "officialUrlHint": null,
+    "title": "UGC NET Answer Key 2026 (Out): Download December Exam Response Sheet, Calculate Marks & Raise Challenge Till 29 December",
+    "slug": "ugc-net-answer-key-2026",
+    "publishedDate": "2026-12-28",
+    "modifiedDate": "2026-12-28",
+    "excerpt": "UGC NET Answer Key 2026: अगर आपने भी दिसंबर 2026 में UGC NET की परीक्षा दी थी और अपनी Answer Key आने का इंतजार कर रहे थे, तो आपके लिए एक अच्छी खबर आ गई है। आपको बता दें कि National Testing Agency (NTA) ने 27 दिसंबर 2026 को सभी 87 विषयों की Provisional Answer [...]",
+    "advtNo": null,
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-28T07:13:40.139Z",
+    "examYear": "2026",
+    "lifecycleStage": "ANSWER_KEY_RELEASED",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "answer-key",
+    "category": "Answer Key",
+    "breadcrumbName": "Answer Key",
+    "breadcrumbUrl": "answer-key.html",
+    "categoryString": "Answer Key",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/ugc-net-answer-key-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 200,
+    "officialPortalReachable": true,
+    "authority": {
+      "key": "NTA",
+      "name": "National Testing Agency (NTA)",
+      "state": "All India",
+      "url": "https://nta.ac.in/",
+      "keywords": [
+        "nta",
+        "swayam",
+        "neet",
+        "jee main",
+        "cuet",
+        "ugc net",
+        "csir net",
+        "cmat",
+        "aissee",
+        "niftee",
+        "ncet"
+      ]
+    },
+    "officialUrl": "https://nta.ac.in/",
+    "verifiedLinks": {
+      "officialWebsiteUrl": "https://nta.ac.in/"
+    },
+    "conflicts": [],
+    "verifiedAt": "2026-12-28T07:19:10.847Z",
+    "reasons": [
+      "Secondary discovery item lacks verified official notification/portal deep link"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Secondary discovery item lacks verified official notification/portal deep link"
+  ]
+}

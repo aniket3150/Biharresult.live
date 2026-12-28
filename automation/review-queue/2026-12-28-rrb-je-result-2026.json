@@ -1,0 +1,81 @@
+{
+  "detectedAt": "2026-12-28T07:13:40.139Z",
+  "candidate": {
+    "sourceUrl": "https://biharhelp.in/rrb-je-result-2026/",
+    "officialUrlHint": null,
+    "title": "RRB JE Result 2026 (Out): Check CBT 1 Zone Wise Result PDF, Cut Off Marks, Score Card Link & CBT 2 Exam Date for 4,487 Posts",
+    "slug": "rrb-je-result-2026",
+    "publishedDate": "2026-12-28",
+    "modifiedDate": "2026-12-28",
+    "excerpt": "RRB JE Result 2026: अगर आपने भी RRB JE की CBT 1 परीक्षा दी थी और अपने रिजल्ट का इंतजार कर रहे थे, तो आपका यह इंतजार अब खत्म हो गया है। आपको बता दें कि रेलवे भर्ती बोर्ड (RRB) ने 21 दिसंबर 2026 से CEN 04/2026 का रिजल्ट जारी करना शुरू किया था और [...]",
+    "advtNo": "04/2026",
+    "extractedFacts": null,
+    "documentChange": null,
+    "credibleEvidence": null,
+    "sourceId": "biharhelp-wp-api",
+    "sourceName": "BiharHelp.in WordPress Public API",
+    "reliability": "secondary-discovery",
+    "sourcePriority": 4,
+    "authorityHint": null,
+    "detectedAt": "2026-12-28T07:13:40.139Z",
+    "examYear": "2026",
+    "lifecycleStage": "CUTOFF_MARKS",
+    "isComingSoon": false,
+    "isCorrection": false,
+    "folder": "results",
+    "category": "Result",
+    "breadcrumbName": "Latest Result",
+    "breadcrumbUrl": "latest-result.html",
+    "categoryString": "Result,Central Jobs,Exam Date,Cut-off Marks",
+    "mergedSources": [
+      {
+        "sourceId": "biharhelp-wp-api",
+        "sourceName": "BiharHelp.in WordPress Public API",
+        "sourceUrl": "https://biharhelp.in/rrb-je-result-2026/",
+        "sourcePriority": 4
+      }
+    ],
+    "sourceConflicts": []
+  },
+  "verification": {
+    "verified": false,
+    "isComingSoon": false,
+    "verificationStatus": "UNVERIFIED",
+    "sourcePriority": 4,
+    "httpStatus": 0,
+    "officialPortalReachable": false,
+    "authority": {
+      "key": "RRB",
+      "name": "Railway Recruitment Boards / Cells (RRB / RRC)",
+      "state": "All India",
+      "url": "https://www.rrbcdg.gov.in/",
+      "keywords": [
+        "rrb",
+        "rrc",
+        "railway",
+        "ntpc",
+        "alp",
+        "rpf",
+        "group d",
+        "paramedical",
+        "station master",
+        "railway apprentice",
+        "technician",
+        "cen"
+      ]
+    },
+    "officialUrl": null,
+    "verifiedLinks": {},
+    "conflicts": [],
+    "verifiedAt": "2026-12-28T07:21:21.493Z",
+    "reasons": [
+      "Official portal unreachable (This operation was aborted)"
+    ]
+  },
+  "classification": "NEW",
+  "existingPostUrl": null,
+  "decision": "NEEDS_REVIEW",
+  "reasons": [
+    "Official portal unreachable (This operation was aborted)"
+  ]
+}
