@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "194",
   "slug": "ibps-clerk-mains-2026-exam-date-pattern-admit-card",
-  "title": "IBPS Clerk Mains 2026 — Exam Held (27 Dec) • Result Next",
+  "title": "IBPS Clerk Mains Exam Held (27 Dec) — Provisional Allotment Next",
   "articleTitle": "IBPS Clerk Mains Admit Card 2026 OUT — Exam 27 Dec",
   "summary": "IBPS Clerk Mains (CRP CSA-XVI) CBT is scheduled on 27 December 2026. Check admit card expected release date (mid-Dec), 160-question exam pattern &amp.",
   "primaryCategory": "admit-cards",
@@ -13,10 +13,10 @@
     "Admit Card",
     "Banking"
   ],
-  "status": "Exam Held (27 Dec) • Result Awaited",
-  "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "EXAM HELD • 27 DEC",
-  "priority": true,
+  "status": "Mains Exam Concluded (27 Dec)",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Exam Held (27 Dec)",
+  "priority": false,
   "publishedDate": "2026-12-15",
   "updatedDate": "2026-12-28",
   "organization": "Institute of Banking Personnel Selection (IBPS)",
@@ -818,5 +818,5 @@
       ]
     }
   ],
-  "contentHash": "4443e070239fe065"
+  "contentHash": "bb39ea5b6589c52b"
 }

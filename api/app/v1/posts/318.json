@@ -328,7 +328,7 @@
           {
             "runs": [
               {
-                "text": "Total Vacancies"
+                "text": "Exam Scope"
               }
             ],
             "header": true
@@ -336,7 +336,7 @@
           {
             "runs": [
               {
-                "text": "Not Available"
+                "text": "Primary & Secondary Teacher Eligibility Test (MSPSTET)"
               }
             ]
           }
@@ -928,5 +928,5 @@
       ]
     }
   ],
-  "contentHash": "254f7923206f300d"
+  "contentHash": "5466c00cebdcf684"
 }

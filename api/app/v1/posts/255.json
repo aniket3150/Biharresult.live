@@ -15,12 +15,12 @@
     "PSU",
     "Central Jobs"
   ],
-  "status": "Admit Card OUT (Exam 31 Dec)",
+  "status": "Admit Card OUT • Exam in 3 Days (31 Dec)",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "327 Posts • Exam 31 Dec",
+  "badge": "⚠️ Exam 31 Dec (3d)",
   "priority": true,
   "publishedDate": "2026-12-14",
-  "updatedDate": "2026-12-14",
+  "updatedDate": "2026-12-28",
   "applicationDeadline": "2026-11-15",
   "organization": "Central Warehousing Corporation (CWC) / IBPS",
   "shortName": "CWC / IBPS",
@@ -1218,5 +1218,5 @@
       ]
     }
   ],
-  "contentHash": "6cafc334fdb89404"
+  "contentHash": "79517457b4af7ef6"
 }

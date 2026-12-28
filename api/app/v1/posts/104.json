@@ -14,12 +14,12 @@
     "BPSC",
     "Bihar Jobs"
   ],
-  "status": "⚠️ Fee 30 Dec / Last Date 31 Dec (935 Posts)",
+  "status": "⚠️ Fee 30 Dec (2 Days) / Form 31 Dec • 935 Posts",
   "lifecycleStatus": "CLOSING_SOON",
-  "badge": "⚠️ Bihar BPSC • 31 Dec",
+  "badge": "⚠️ Bihar BPSC • Fee 30 Dec",
   "priority": true,
   "publishedDate": "2026-11-26",
-  "updatedDate": "2026-12-27",
+  "updatedDate": "2026-12-28",
   "applicationDeadline": "2026-12-31",
   "organization": "Bihar Public Service Commission",
   "shortName": "BPSC",
@@ -1043,5 +1043,5 @@
       ]
     }
   ],
-  "contentHash": "15aa4306b9924993"
+  "contentHash": "793204be56dbed95"
 }

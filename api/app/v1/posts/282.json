@@ -16,12 +16,12 @@
     "BSEB",
     "Bihar"
   ],
-  "status": "Practical Admit Card OUT TODAY (27 Dec–9 Jan)",
+  "status": "Practical Admit Card LIVE (27 Dec–9 Jan) • School Collect",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "🔴 OUT TODAY (27 Dec)",
+  "badge": "🔴 Bihar 12th LIVE Now",
   "priority": true,
   "publishedDate": "2026-12-22",
-  "updatedDate": "2026-12-27",
+  "updatedDate": "2026-12-28",
   "organization": "Bihar School Examination Board (BSEB), Patna",
   "shortName": "BSEB Bihar Board",
   "state": "Bihar",
@@ -949,5 +949,5 @@
       ]
     }
   ],
-  "contentHash": "b378b7fcae7af597"
+  "contentHash": "2280e8b3fb22f8d4"
 }
