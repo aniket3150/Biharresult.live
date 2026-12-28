@@ -748,11 +748,11 @@ function setupArticleEnhancements() {
       qnav.setAttribute("aria-label", "Quick jump to post sections");
       qnav.innerHTML = pillHtml;
       const metaP = article.querySelector("p:first-of-type");
-      if (metaP && metaP.nextSibling) {
-        article.insertBefore(qnav, metaP.nextSibling);
+      if (metaP && metaP.parentNode) {
+        metaP.parentNode.insertBefore(qnav, metaP.nextSibling);
       } else {
         const h1Node = article.querySelector("h1");
-        if (h1Node && h1Node.nextSibling) article.insertBefore(qnav, h1Node.nextSibling);
+        if (h1Node && h1Node.parentNode) h1Node.parentNode.insertBefore(qnav, h1Node.nextSibling);
       }
     }
 
@@ -816,8 +816,8 @@ function setupArticleEnhancements() {
       </div>
     `;
     const disclaimer = article.querySelector(".disclaimer-box");
-    if (disclaimer) {
-      article.insertBefore(strip, disclaimer);
+    if (disclaimer && disclaimer.parentNode) {
+      disclaimer.parentNode.insertBefore(strip, disclaimer);
     } else {
       article.appendChild(strip);
     }
@@ -896,11 +896,11 @@ function setupArticleEnhancements() {
       article.querySelector(".notice-box") ||
       article.querySelector(".hindi-summary-box") ||
       article.querySelector(".discover-hero");
-    if (anchorBefore && anchorBefore.nextSibling) {
-      article.insertBefore(section, anchorBefore.nextSibling);
+    if (anchorBefore && anchorBefore.parentNode) {
+      anchorBefore.parentNode.insertBefore(section, anchorBefore.nextSibling);
     } else {
       const disclaimer = article.querySelector(".disclaimer-box");
-      if (disclaimer) article.insertBefore(section, disclaimer);
+      if (disclaimer && disclaimer.parentNode) disclaimer.parentNode.insertBefore(section, disclaimer);
       else article.appendChild(section);
     }
   }
@@ -1172,7 +1172,7 @@ function setupArticleAgeCalculator(article, currentPost) {
     insertAfter.parentNode.insertBefore(card, insertAfter.nextSibling);
   } else {
     const imp = article.querySelector(".important-links-section") || article.querySelector(".disclaimer-box");
-    if (imp) article.insertBefore(card, imp);
+    if (imp && imp.parentNode) imp.parentNode.insertBefore(card, imp);
     else article.appendChild(card);
   }
 

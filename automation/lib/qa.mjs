@@ -115,6 +115,9 @@ export function runSiteQa(repoRootOverride) {
     if (secretRegex.test(raw)) {
       errors.push(`Potential secret/API key exposed in public HTML file: ${rel}`);
     }
+    if (/<(?:meta|link|title|head|body)\b[^>]*>>/i.test(raw)) {
+      errors.push(`Malformed double-angle-bracket HTML tag (>>) detected in ${rel}`);
+    }
 
     for (const m of raw.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)) {
       let parsed;
