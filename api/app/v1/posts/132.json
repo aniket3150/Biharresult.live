@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "132",
   "slug": "national-scholarship-portal-nsp-2026-27-otr-registration",
-  "title": "NSP Scholarship 2026–27 (OTR) — Last Date 31 Dec",
+  "title": "⚠️ LAST DATE 31 DEC (3 Days): NSP Scholarship 2026–27 (OTR Apply)",
   "articleTitle": "NSP Scholarship 2026–27 (OTR) — Last Date 31 Dec",
   "summary": "Apply for Central Sector, Pre-Matric, Post-Matric, UGC & AICTE scholarships on scholarships.gov.in with One-Time Registration (OTR), eligibility &amp.",
   "primaryCategory": "scholarships",
@@ -13,12 +13,12 @@
     "Scholarships",
     "NSP"
   ],
-  "status": "⚠️ Last Date 31 Dec (Central Schemes)",
+  "status": "⚠️ LAST DATE WARNING: 31 Dec 2026 (Central Schemes)",
   "lifecycleStatus": "ACTIVE",
-  "badge": "⚠️ Last Date: 31 Dec",
+  "badge": "⚠️ LAST DATE 31 DEC (3d)",
   "priority": true,
   "publishedDate": "2026-12-02",
-  "updatedDate": "2026-12-20",
+  "updatedDate": "2026-12-28",
   "organization": "National Scholarship Portal (Ministry of Electronics & IT, Govt. of India)",
   "shortName": "NSP",
   "state": "All India",
@@ -774,5 +774,5 @@
       ]
     }
   ],
-  "contentHash": "3cf8503d614986cc"
+  "contentHash": "e8c982f58cfec24c"
 }

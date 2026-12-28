@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "215",
   "slug": "cci-cotton-corporation-of-india-scorecard-result-2026",
-  "title": "CCI Result & Scorecard 2026 OUT — Download Till 31 Dec",
+  "title": "⚠️ LAST DATE 31 DEC: CCI Result & Scorecard Download Closes Soon",
   "articleTitle": "CCI Result & Scorecard 2026 OUT — Download Till 31 Dec",
   "summary": "Cotton Corporation of India (CCI) Advt. No. DR/CCI/2026 individual CBT Scorecard & Marks PDF active at cotcorp.org.in until 31 December 2026 for Management.",
   "primaryCategory": "latest-results",
@@ -14,12 +14,12 @@
     "PSU",
     "CCI"
   ],
-  "status": "Scorecard Out",
-  "lifecycleStatus": "RESULT_DECLARED",
-  "badge": "Download Till 31 Dec",
+  "status": "⚠️ LAST DATE WARNING: Download Scorecard Till 31 Dec",
+  "lifecycleStatus": "UPCOMING",
+  "badge": "⚠️ LAST DATE 31 DEC",
   "priority": true,
   "publishedDate": "2026-12-08",
-  "updatedDate": "2026-12-08",
+  "updatedDate": "2026-12-28",
   "organization": "Cotton Corporation of India (CCI)",
   "shortName": "CCI",
   "state": "All India",
@@ -564,5 +564,5 @@
       ]
     }
   ],
-  "contentHash": "e593ccadae2c6210"
+  "contentHash": "6bbe4aeb6b266248"
 }
