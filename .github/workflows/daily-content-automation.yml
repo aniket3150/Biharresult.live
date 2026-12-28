@@ -1,9 +1,8 @@
 name: Daily Content Automation & Hostinger Deploy
 
 on:
-  schedule:
-    # Full all-tier monitoring sweep every 6 hours (staggered cleanly from realtime monitor)
-    - cron: "30 */6 * * *"
+  # Scheduled cron disabled per owner instruction ("update only on owner command").
+  # Trigger manually via workflow_dispatch whenever desired.
   workflow_dispatch:
     inputs:
       dry_run:

@@ -1,9 +1,8 @@
 name: Real-Time Government Exam Monitor
 
 on:
-  schedule:
-    # Continuous high-priority monitoring every 2 hours (clean staggered cadence)
-    - cron: "0 */2 * * *"
+  # Scheduled cron disabled per owner instruction ("update only on owner command").
+  # Trigger manually via workflow_dispatch whenever desired.
   workflow_dispatch:
     inputs:
       tier:
