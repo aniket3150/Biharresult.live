@@ -2,12 +2,13 @@
   "schemaVersion": 2,
   "id": "322",
   "slug": "rrb-group-d-level-1-cen-10-2026-recruitment-35600-posts",
-  "title": "RRB Group D 35,600 Posts (10th Pass) — Form 5 Jan–3 Feb",
-  "articleTitle": "RRB Group D Level-1 Recruitment 2027 (CEN 10/2026 — 35,600 Posts)",
-  "summary": "खुशखबरी! Railway RRB Group D (CEN 10/2026) की 35,600 पदों पर बंपर भर्ती आ गई — 10वीं पास 5 Jan से 3 Feb तक भरें, सैलरी ₹18,000+ व rrbapply.gov.in लिंक।",
+  "title": "RRB Group D 35,600 Posts (CEN 10/2026) — Form 5 Jan, Syllabus & PET",
+  "articleTitle": "RRB Group D Vacancy 2027 (CEN 10/2026 — 35,600 Posts): Apply 5 Jan, Syllabus, Exam Pattern & PET",
+  "summary": "RRB Group D 2027 (35,600 पद, CEN 10/2026) भर्ती! 10वीं पास फॉर्म 5 Jan से 3 Feb तक — सैलरी ₹18,000+, CBT सिलेबस, दौड़ (PET) व rrbapply.gov.in लिंक।",
   "primaryCategory": "latest-jobs",
   "categories": [
-    "latest-jobs"
+    "latest-jobs",
+    "syllabus"
   ],
   "tags": [
     "Latest Jobs",
@@ -15,14 +16,15 @@
     "Railway",
     "RRB",
     "Central Jobs",
-    "All India Jobs"
+    "All India Jobs",
+    "Syllabus"
   ],
-  "status": "Short Notice OUT (28 Dec) • Apply 5 Jan–3 Feb",
+  "status": "Short Notice OUT • Apply 5 Jan–3 Feb (Syllabus & PET)",
   "lifecycleStatus": "ACTIVE",
   "badge": "35,600 Posts • 5 Jan Se",
   "priority": true,
   "publishedDate": "2026-12-28",
-  "updatedDate": "2026-12-28",
+  "updatedDate": "2026-12-29",
   "applicationDeadline": "2027-02-03",
   "organization": "Railway Recruitment Boards (RRB)",
   "shortName": "RRB Railway",
@@ -34,27 +36,38 @@
   "officialWebsite": "https://www.rrbapply.gov.in/",
   "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
   "keywords": [
+    "RRB Group D Vacancy 2027",
     "RRB Group D Recruitment 2027",
     "CEN 10/2026",
-    "Railway Group D 35600 Vacancy",
+    "Railway Group D 35600 Posts",
+    "RRB Group D Syllabus 2027",
+    "RRB Group D Exam Pattern",
+    "RRB Group D PET Running Time",
+    "RRB Patna Group D 2027",
     "10th Pass Railway Job",
     "rrbapply.gov.in"
   ],
   "sections": [
     "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
-    "Important Dates (कब से कब तक फॉर्म भरेगा — पूरा शेड्यूल)",
-    "Application Fee & Refund (कितनी फीस लगेगी और कितना वापस मिलेगा?)",
-    "Vacancy, Qualification, Age Limit & Salary (पद, योग्यता, उम्र और सैलरी)",
-    "Selection Process & Physical Test (चयन प्रक्रिया और दौड़-धूप का हिसाब)",
-    "How to Apply Online (फॉर्म कैसे भरें — आसान स्टेप-बाय-स्टेप)",
-    "Frequently Asked Questions (अक्सर पूछे जाने वाले सवाल)",
+    "1. RRB Group D 2027 Important Dates (कब से कब तक फॉर्म भरेगा?)",
+    "2. Post-Wise Vacancy Breakdown — 35,600 Posts Across 15 Categories",
+    "3. Eligibility, Age Limit & Age Relaxation (योग्यता और उम्र सीमा)",
+    "4. Application Fee & CBT-1 Fee Refund (फीस और रिफंड नियम)",
+    "5. RRB Group D Selection Process & CBT Exam Pattern (परीक्षा पैटर्न)",
+    "6. Complete RRB Group D Syllabus 2027 (पूरा विषय-वार सिलेबस)",
+    "7. RRB Group D Physical Efficiency Test (PET — पुरुष व महिला दौड़ मानक)",
+    "8. RRB Group D Level-1 Salary & Allowances (कितनी सैलरी मिलेगी?)",
+    "9. Bihar & Nearby Regional RRB Official Portals (बिहार व आस-पास के ज़ोन लिंक)",
+    "10. Documents Needed Before Applying (फॉर्म भरने से पहले ये कागज़ तैयार रखें)",
+    "11. How to Apply Online for RRB Group D 2027 (आवेदन करने का आसान तरीका)",
+    "Frequently Asked Questions (RRB Group D 2027 — अक्सर पूछे जाने वाले सवाल)",
     "Related Railway & Govt Job Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
     "applyUrl": "https://www.rrbapply.gov.in/",
     "applyLabel": "Apply Online (RRB Common Application Portal)",
     "officialUrl": "https://rrb.indianrailways.gov.in/",
-    "officialLabel": "RRB Official Regional Websites Hub (Detailed CEN 10/2026)"
+    "officialLabel": "RRB Official Central Hub (Detailed CEN 10/2026 PDF)"
   },
   "links": [
     {
@@ -65,22 +78,52 @@
       "host": "www.rrbapply.gov.in"
     },
     {
-      "label": "RRB Official Regional Websites Hub (Detailed CEN 10/2026)",
+      "label": "RRB Official Central Hub (Detailed CEN 10/2026 PDF)",
       "action": "Click Here",
       "url": "https://rrb.indianrailways.gov.in/",
       "type": "official",
       "host": "rrb.indianrailways.gov.in"
     },
     {
-      "label": "RRB Patna Official Portal (Bihar Candidates)",
+      "label": "RRB Patna Official Website (Bihar Candidates)",
       "action": "Click Here",
       "url": "https://www.rrbpatna.gov.in/",
       "type": "official",
       "host": "www.rrbpatna.gov.in"
     },
     {
-      "label": "Check RRB Technician Grade 1 Signal Result OUT (28 Dec)",
+      "label": "RRB Muzaffarpur Official Website (North Bihar)",
       "action": "Click Here",
+      "url": "https://www.rrbmuzaffarpur.gov.in/",
+      "type": "official",
+      "host": "www.rrbmuzaffarpur.gov.in"
+    },
+    {
+      "label": "RRB ALP CBT-1 Result 2026 OUT (14,627 Posts — 29 Dec)",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/results/rrb-alp-cen-01-2026-cbt-1-result-scorecard-cutoff.html",
+      "type": "internal"
+    },
+    {
+      "label": "RRB NTPC 10+2 Inter Admit Card OUT (29 Dec)",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/admit-card/rrb-ntpc-inter-level-07-2026.html",
+      "type": "internal"
+    },
+    {
+      "label": "rrbranchi.gov.in",
+      "url": "https://www.rrbranchi.gov.in/",
+      "type": "other",
+      "host": "www.rrbranchi.gov.in"
+    },
+    {
+      "label": "rrbald.gov.in",
+      "url": "https://www.rrbald.gov.in/",
+      "type": "other",
+      "host": "www.rrbald.gov.in"
+    },
+    {
+      "label": "RRB Technician Grade 1 Signal & Grade 3 Result OUT (CEN 02/2026)",
       "url": "https://biharresult.live/posts/results/rrb-technician-grade-1-signal-cen-02-2026-result-scorecard.html",
       "type": "internal"
     },
@@ -100,13 +143,8 @@
       "type": "internal"
     },
     {
-      "label": "BPSC AEDO 935 Posts, Bihar (Last Date: 31 Dec) — Fee 30 Dec",
+      "label": "BPSC AEDO 935 Posts, Bihar (Last Date: 31 Dec) — Fee Tomorrow 30 Dec",
       "url": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html",
-      "type": "internal"
-    },
-    {
-      "label": "RRB NTPC 10+2 Inter Level — Admit Card Tomorrow (29 Dec)",
-      "url": "https://biharresult.live/posts/admit-card/rrb-ntpc-inter-level-07-2026.html",
       "type": "internal"
     }
   ],
@@ -126,14 +164,14 @@
           "bold": true
         },
         {
-          "text": " 28 December 2026 | "
+          "text": " 29 December 2026 | "
         },
         {
-          "text": "Authority:",
+          "text": "Board:",
           "bold": true
         },
         {
-          "text": " Railway Recruitment Boards (RRBs)"
+          "text": " Railway Recruitment Boards (RRBs), Indian Railways"
         }
       ]
     },
@@ -141,7 +179,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "🚂 भाई-बहनों के लिए सबसे बड़ी खुशखबरी (सीधी-सादी हिंदी में पूरी बात):"
+          "text": "🚂 भाई-बहनों के लिए सबसे बड़ी खुशखबरी (आसान देसी हिंदी में पूरी जानकारी):"
         }
       ]
     },
@@ -149,35 +187,28 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "दोस्तों, जो भी छात्र रेलवे की सरकारी नौकरी का इंतज़ार कर रहे थे, उनके लिए साल खत्म होते-होते बंपर तोहफ़ा आ गया है! "
+          "text": "दोस्तों, रेलवे सरकारी नौकरी का इंतज़ार कर रहे छात्रों के लिए साल की सबसे बड़ी बंपर भर्ती आ गई है! "
         },
         {
-          "text": "Railway Recruitment Board (RRB)",
+          "text": "Railway Recruitment Boards (RRBs)",
           "bold": true
         },
         {
-          "text": " ने आज "
-        },
-        {
-          "text": "28 दिसंबर 2026",
-          "bold": true
-        },
-        {
-          "text": " को "
+          "text": " ने "
         },
         {
           "text": "RRB Group D Level-1 (CEN 10/2026)",
           "bold": true
         },
         {
-          "text": " के पूरे "
+          "text": " के लगभग "
         },
         {
-          "text": "35,600 पदों",
+          "text": "35,600 पदों (कुल 15 श्रेणियाँ)",
           "bold": true
         },
         {
-          "text": " का शॉर्ट नोटिस जारी कर दिया है। अगर आप सिर्फ "
+          "text": " का ऑफिशियल शॉर्ट नोटिस जारी कर दिया है। अगर आप सिर्फ "
         },
         {
           "text": "10वीं (मैट्रिक) पास",
@@ -187,18 +218,18 @@
           "text": " हैं या "
         },
         {
-          "text": "ITI",
+          "text": "ITI / NAC",
           "bold": true
         },
         {
-          "text": " किए हुए हैं, तो एकदम कमर कस लीजिए — "
+          "text": " किए हैं, तो पूरी तैयारी शुरू कर दीजिए — "
         },
         {
-          "text": "ऑनलाइन फॉर्म 5 जनवरी 2027 से स्टार्ट हो जाएगा और 3 फरवरी 2027 तक भरा जाएगा!",
+          "text": "डिटेल्ड नोटिफिकेशन 4 जनवरी 2027 को आएगा और ऑनलाइन फॉर्म 5 जनवरी से 3 फरवरी 2027 (रात 11:59 बजे) तक rrbapply.gov.in पर भरे जाएंगे!",
           "bold": true
         },
         {
-          "text": " मज़े की बात ये है कि CBT-1 परीक्षा देने पर आपकी लगभग पूरी फीस वापस बैंक खाते में आ जाती है। नीचे डेट, फीस, उम्र, सैलरी, दौड़ (PET) और ऑफिशियल लिंक सब एक जगह साफ-साफ पढ़ लें।"
+          "text": " अच्छी बात यह है कि CBT-1 परीक्षा में बैठने पर आपकी लगभग पूरी फीस वापस बैंक खाते में आ जाती है। नीचे तारीख, 15 पोस्ट ब्रेकअप, उम्र छूट, CBT परीक्षा पैटर्न, पूरा सिलेबस, पुरुष-महिला दौड़ (PET), सैलरी और RRB पटना/सभी ज़ोन के डायरेक्ट लिंक एक ही पेज पर पढ़ लें।"
         }
       ]
     },
@@ -206,25 +237,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "📌 याद रख लो (Important Notice):",
+          "text": "📌 सबसे ज़रूरी बात याद रख लो (Quick Alert):",
           "bold": true
         },
         {
-          "text": " RRB Group D (CEN 10/2026) का Detailed Notification "
+          "text": " RRB Group D (CEN 10/2026 — 35,600 Posts) का विस्तृत विज्ञापन "
         },
         {
           "text": "4 जनवरी 2027",
           "bold": true
         },
         {
-          "text": " को आएगा और "
+          "text": " को और "
         },
         {
-          "text": "Apply Online लिंक 5 जनवरी 2027 से 3 फरवरी 2027 (रात 11:59 बजे)",
+          "text": "Apply Online लिंक 5 जनवरी से 3 फरवरी 2027",
           "bold": true
         },
         {
-          "text": " तक rrbapply.gov.in पर चालू रहेगा। अभी से अपना 10वीं का सर्टिफिकेट, आधार कार्ड, फोटो और जाति/आय प्रमाण-पत्र तैयार रख लें!"
+          "text": " तक rrbapply.gov.in पर चालू रहेगा। Quick Jump: Dates • 15 Posts • Age & Eligibility • CBT Pattern • Syllabus • Male/Female PET • Salary • Bihar/RRB Zones"
         }
       ]
     },
@@ -261,7 +292,7 @@
           {
             "runs": [
               {
-                "text": "RRB Official Regional Websites Hub (Detailed CEN 10/2026)"
+                "text": "RRB Official Central Hub (Detailed CEN 10/2026 PDF)"
               }
             ],
             "header": true
@@ -282,7 +313,7 @@
           {
             "runs": [
               {
-                "text": "RRB Patna Official Portal (Bihar Candidates)"
+                "text": "RRB Patna Official Website (Bihar Candidates)"
               }
             ],
             "header": true
@@ -303,7 +334,7 @@
           {
             "runs": [
               {
-                "text": "Check RRB Technician Grade 1 Signal Result OUT (28 Dec)"
+                "text": "RRB Muzaffarpur Official Website (North Bihar)"
               }
             ],
             "header": true
@@ -312,10 +343,52 @@
             "runs": [
               {
                 "text": "Click Here",
-                "href": "https://biharresult.live/posts/results/rrb-technician-grade-1-signal-cen-02-2026-result-scorecard.html"
+                "href": "https://www.rrbmuzaffarpur.gov.in/"
               },
               {
-                "text": " Patna Cut-Off & Score"
+                "text": " rrbmuzaffarpur.gov.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "RRB ALP CBT-1 Result 2026 OUT (14,627 Posts — 29 Dec)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/rrb-alp-cen-01-2026-cbt-1-result-scorecard-cutoff.html"
+              },
+              {
+                "text": " NEW Result Today"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "RRB NTPC 10+2 Inter Admit Card OUT (29 Dec)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/admit-card/rrb-ntpc-inter-level-07-2026.html"
+              },
+              {
+                "text": " LIVE Today"
               }
             ]
           }
@@ -326,7 +399,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Important Dates (कब से कब तक फॉर्म भरेगा — पूरा शेड्यूल)"
+      "text": "1. RRB Group D 2027 Important Dates (कब से कब तक फॉर्म भरेगा?)"
     },
     {
       "type": "table",
@@ -353,7 +426,7 @@
           {
             "runs": [
               {
-                "text": "Short Notice Released (शॉर्ट नोटिस जारी)"
+                "text": "Short Indicative Notice Released (शॉर्ट नोटिस जारी)"
               }
             ]
           },
@@ -370,7 +443,7 @@
           {
             "runs": [
               {
-                "text": "Detailed CEN 10/2026 Notification PDF"
+                "text": "Detailed CEN 10/2026 Notification PDF Release"
               }
             ]
           },
@@ -387,7 +460,7 @@
           {
             "runs": [
               {
-                "text": "Online Form Start Date (आवेदन शुरू)",
+                "text": "Online Application Start Date (आवेदन शुरू)",
                 "bold": true
               }
             ]
@@ -430,7 +503,7 @@
           {
             "runs": [
               {
-                "text": "Will be announced on rrb.indianrailways.gov.in"
+                "text": "Will be notified on rrb.indianrailways.gov.in"
               }
             ]
           }
@@ -440,7 +513,373 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Application Fee & Refund (कितनी फीस लगेगी और कितना वापस मिलेगा?)"
+      "text": "2. Post-Wise Vacancy Breakdown — 35,600 Posts Across 15 Categories"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "भारतीय रेलवे के CEN 10/2026 के तहत कुल लगभग "
+        },
+        {
+          "text": "35,600 Level-1 (Group D)",
+          "bold": true
+        },
+        {
+          "text": " पद 15 विभागों/श्रेणियों में बाँटे गए हैं (सटीक ज़ोन-वार रिक्तियाँ 4 जनवरी के विस्तृत PDF में जारी होंगी):"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "प्रमुख पद का नाम (Major Level-1 Post Category)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "अनुमानित पद (Indicative Vacancies)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "विभाग (Department)"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Track Maintainer Grade-IV",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "~14,000 Posts",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Engineering (Civil / Track)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Pointsman-B",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "~12,000 Posts",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Traffic / Operations"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Assistant (S&T — Signal & Telecom)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "~3,000 Posts",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Signal & Telecommunication"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Assistant (C&W — Carriage & Wagon)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "~1,300 Posts",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Mechanical"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Assistant Workshop",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "~1,300 Posts",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Mechanical / Workshop"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Other Level-1 Categories (10 Remaining Posts)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "~4,000 Posts",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Electrical, TRD, Loco Shed, Bridge, Engineering & General"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "कुल भर्ती (Total RRB Group D CEN 10/2026)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "~35,600 Posts",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "All Participating Railway Zones"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3. Eligibility, Age Limit & Age Relaxation (योग्यता और उम्र सीमा)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "शैक्षणिक योग्यता (Qualification)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "10वीं पास (Matriculation)",
+                "bold": true
+              },
+              {
+                "text": " किसी भी मान्यता प्राप्त बोर्ड से "
+              },
+              {
+                "text": "अथवा ITI (NCVT / SCVT)",
+                "bold": true
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "अथवा National Apprenticeship Certificate (NAC — NCVT)",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "आयु सीमा गणना तिथि (Cut-Off Date)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "01 January 2027",
+                "bold": true
+              },
+              {
+                "text": " (आधिकारिक विस्तृत नोटिफिकेशन के अनुसार)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "General (UR) / EWS Age Limit"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "18 से 33 वर्ष",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "OBC (Non-Creamy Layer) Age Limit"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "18 से 36 वर्ष",
+                "bold": true
+              },
+              {
+                "text": " (+3 वर्ष की छूट)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "SC / ST Age Limit"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "18 से 38 वर्ष",
+                "bold": true
+              },
+              {
+                "text": " (+5 वर्ष की छूट)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "PwBD / Ex-Servicemen / Widows"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "भारत सरकार एवं रेलवे बोर्ड के नियमानुसार अतिरिक्त आयु छूट लागू"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4. Application Fee & CBT-1 Fee Refund (फीस और रिफंड नियम)"
     },
     {
       "type": "table",
@@ -457,7 +896,7 @@
           {
             "runs": [
               {
-                "text": "आवेदन शुल्क (Fee)"
+                "text": "ऑनलाइन फीस (Fee)"
               }
             ],
             "header": true
@@ -465,7 +904,7 @@
           {
             "runs": [
               {
-                "text": "CBT-1 देने पर रिफंड (Refund)"
+                "text": "CBT-1 देने पर रिफंड (Bank Refund)"
               }
             ],
             "header": true
@@ -504,7 +943,7 @@
           {
             "runs": [
               {
-                "text": "SC / ST / महिला (Female) / EBC / PwBD / Ex-Servicemen",
+                "text": "SC / ST / महिला (Female) / EBC / PwBD / Transgender / Ex-SM",
                 "bold": true
               }
             ]
@@ -534,7 +973,43 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Vacancy, Qualification, Age Limit & Salary (पद, योग्यता, उम्र और सैलरी)"
+      "text": "5. RRB Group D Selection Process & CBT Exam Pattern (परीक्षा पैटर्न)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "चयन कुल 4 चरणों में होता है: "
+        },
+        {
+          "text": "(1) Computer-Based Test (CBT) → (2) Physical Efficiency Test (PET) → (3) Document Verification (DV) → (4) Medical Test",
+          "bold": true
+        },
+        {
+          "text": "। CBT परीक्षा में कुल "
+        },
+        {
+          "text": "100 ऑब्जेक्टिव प्रश्न (100 अंक)",
+          "bold": true
+        },
+        {
+          "text": " के लिए "
+        },
+        {
+          "text": "90 मिनट",
+          "bold": true
+        },
+        {
+          "text": " (PwBD स्क्राइब के लिए 120 मिनट) मिलते हैं और हर गलत उत्तर पर "
+        },
+        {
+          "text": "1/3 अंक की नेगेटिव मार्किंग",
+          "bold": true
+        },
+        {
+          "text": " होती है:"
+        }
+      ]
     },
     {
       "type": "table",
@@ -543,7 +1018,7 @@
           {
             "runs": [
               {
-                "text": "कुल पद (Total Vacancies)"
+                "text": "विषय (Subject / Section)"
               }
             ],
             "header": true
@@ -551,11 +1026,40 @@
           {
             "runs": [
               {
-                "text": "लगभग 35,600 पद (Level-1)",
-                "bold": true
-              },
+                "text": "प्रश्नों की संख्या (Questions)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
               {
-                "text": " — कुल 15 श्रेणियाँ (Track Maintainer Grade-IV, Pointsman-B, Assistant Electrical, Engineering, S&T, Workshop आदि)"
+                "text": "अधिकतम अंक (Marks)"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "General Science (सामान्य विज्ञान — 10वीं स्तर)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "25"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "25"
               }
             ]
           }
@@ -564,23 +1068,22 @@
           {
             "runs": [
               {
-                "text": "योग्यता (Qualification)"
+                "text": "Mathematics (गणित)",
+                "bold": true
               }
-            ],
-            "header": true
+            ]
           },
           {
             "runs": [
               {
-                "text": "10वीं पास (Matriculation)",
-                "bold": true
-              },
+                "text": "25"
+              }
+            ]
+          },
+          {
+            "runs": [
               {
-                "text": " किसी भी मान्यता प्राप्त बोर्ड से "
-              },
-              {
-                "text": "अथवा ITI / NAC (NCVT)",
-                "bold": true
+                "text": "25"
               }
             ]
           }
@@ -589,19 +1092,22 @@
           {
             "runs": [
               {
-                "text": "आयु सीमा (Age as on 01 Jan 2027)"
+                "text": "General Intelligence & Reasoning (तर्कशक्ति)",
+                "bold": true
               }
-            ],
-            "header": true
+            ]
           },
           {
             "runs": [
               {
-                "text": "18 से 33 वर्ष",
-                "bold": true
-              },
+                "text": "30"
+              }
+            ]
+          },
+          {
+            "runs": [
               {
-                "text": " (SC/ST/OBC/PwBD को सरकारी नियमानुसार अतिरिक्त आयु छूट)"
+                "text": "30"
               }
             ]
           }
@@ -610,19 +1116,48 @@
           {
             "runs": [
               {
-                "text": "सैलरी (7th CPC Level-1)"
+                "text": "General Awareness & Current Affairs (सामान्य ज्ञान व करंट अफेयर्स)",
+                "bold": true
               }
-            ],
-            "header": true
+            ]
           },
           {
             "runs": [
               {
-                "text": "Initial Basic Pay ₹18,000/माह",
-                "bold": true
-              },
+                "text": "20"
+              }
+            ]
+          },
+          {
+            "runs": [
               {
-                "text": " + DA, HRA, Transport व रेलवे के सभी भत्ते (लगभग ₹28,000–₹32,000+ ग्रॉस शुरुआत में)"
+                "text": "20"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "कुल योग (Total — Duration: 90 Minutes | -1/3 Negative Marking)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "100 Questions",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "100 Marks",
+                "bold": true
               }
             ]
           }
@@ -632,7 +1167,484 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Selection Process & Physical Test (चयन प्रक्रिया और दौड़-धूप का हिसाब)"
+      "text": "6. Complete RRB Group D Syllabus 2027 (पूरा विषय-वार सिलेबस)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "विषय (Subject)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "प्रमुख टॉपिक्स (Official Topic-Wise Syllabus)"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "General Science (25 Marks)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "10वीं (CBSE / State Board) स्तर की "
+              },
+              {
+                "text": "Physics (भौतिकी), Chemistry (रसायन विज्ञान) और Life Sciences (जीव विज्ञान)",
+                "bold": true
+              },
+              {
+                "text": " — NCERT Class 9th & 10th सबसे महत्वपूर्ण।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Mathematics (25 Marks)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Number System, BODMAS, Decimals, Fractions, LCM & HCF, Ratio & Proportion, Percentages, Mensuration, Time & Work, Time & Distance, SI & CI, Profit & Loss, Algebra, Geometry, Trigonometry, Elementary Statistics, Square Root, Age Calculations, Calendar & Clock, Pipes & Cistern।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Reasoning (30 Marks)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Analogies, Alphabetical & Number Series, Coding-Decoding, Mathematical Operations, Blood Relationships, Syllogism, Jumbling, Venn Diagram, Data Interpretation & Sufficiency, Conclusions & Decision Making, Similarities & Differences, Analytical Reasoning, Classification, Directions, Statement-Arguments & Assumptions।"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "General Awareness (20 Marks)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Current Affairs (Science & Technology, Sports, Culture, Personalities, Economics, Politics, Awards, Railway & National Schemes) एवं Static GK।"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "7. RRB Group D Physical Efficiency Test (PET — पुरुष व महिला दौड़ मानक)"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "CBT परीक्षा पास करने वाले उम्मीदवारों को "
+        },
+        {
+          "text": "PET (केवल क्वालीफाइंग — इसके अंक मेरिट में नहीं जुड़ते)",
+          "bold": true
+        },
+        {
+          "text": " के लिए बुलाया जाता है। "
+        },
+        {
+          "text": "PwBD और Ex-Servicemen को PET से छूट मिलती है:",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "श्रेणी (Candidate)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "वज़न उठाकर चलना (Weight Carry — 1 Chance)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "1,000 मीटर दौड़ (Running — 1 Chance)"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "पुरुष (Male Candidates)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "35 किग्रा वज़न",
+                "bold": true
+              },
+              {
+                "text": " उठाकर "
+              },
+              {
+                "text": "2 मिनट में 100 मीटर",
+                "bold": true
+              },
+              {
+                "text": " (बिना नीचे रखे)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "1,000 मीटर (1 किमी)",
+                "bold": true
+              },
+              {
+                "text": " — "
+              },
+              {
+                "text": "4 मिनट 15 सेकंड",
+                "bold": true
+              },
+              {
+                "text": " में"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "महिला (Female Candidates)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "20 किग्रा वज़न",
+                "bold": true
+              },
+              {
+                "text": " उठाकर "
+              },
+              {
+                "text": "2 मिनट में 100 मीटर",
+                "bold": true
+              },
+              {
+                "text": " (बिना नीचे रखे)"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "1,000 मीटर (1 किमी)",
+                "bold": true
+              },
+              {
+                "text": " — "
+              },
+              {
+                "text": "5 मिनट 40 सेकंड",
+                "bold": true
+              },
+              {
+                "text": " में"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "8. RRB Group D Level-1 Salary & Allowances (कितनी सैलरी मिलेगी?)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Pay Matrix Level"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "7th CPC Pay Level-1",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Initial Basic Pay (मूल वेतन)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "₹18,000 / माह",
+                "bold": true
+              },
+              {
+                "text": " (सालाना इंक्रीमेंट सहित)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "भत्ते एवं सुविधाएँ (Allowances)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "महंगाई भत्ता (DA), मकान किराया भत्ता (HRA — X/Y/Z सिटी के अनुसार), Transport Allowance (TA), Night Duty Allowance (NDA), Track Maintainer Risk Allowance, फ्री रेलवे पास व रेलवे अस्पताल की मेडिकल सुविधा।"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "9. Bihar & Nearby Regional RRB Official Portals (बिहार व आस-पास के ज़ोन लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "RRB Region / Zone"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Official Website"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Use For"
+              }
+            ],
+            "header": true
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Common Online Apply Portal (All India)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "rrbapply.gov.in",
+                "href": "https://www.rrbapply.gov.in/"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Registration & Form Fill (5 Jan–3 Feb)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "RRB Patna (Bihar — ECR)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "rrbpatna.gov.in",
+                "href": "https://www.rrbpatna.gov.in/"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Patna / East Central Railway Notices"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "RRB Muzaffarpur (North Bihar)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "rrbmuzaffarpur.gov.in",
+                "href": "https://www.rrbmuzaffarpur.gov.in/"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Muzaffarpur Zone Updates"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "RRB Ranchi (Jharkhand / Bihar Border)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "rrbranchi.gov.in",
+                "href": "https://www.rrbranchi.gov.in/"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "Ranchi Zone Vacancies & Results"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "RRB Prayagraj & Gorakhpur (UP / Border)",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "rrbald.gov.in",
+                "href": "https://www.rrbald.gov.in/"
+              }
+            ]
+          },
+          {
+            "runs": [
+              {
+                "text": "NCR / NER Zone Notifications"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "10. Documents Needed Before Applying (फॉर्म भरने से पहले ये कागज़ तैयार रखें)"
     },
     {
       "type": "list",
@@ -640,50 +1652,47 @@
       "items": [
         [
           {
-            "text": "चरण 1 — Computer-Based Test (CBT):",
+            "text": "10वीं (मैट्रिक) मार्कशीट और सर्टिफिकेट",
             "bold": true
           },
           {
-            "text": " इसमें Mathematics, General Intelligence & Reasoning, General Science और General Awareness / Current Affairs से ऑब्जेक्टिव प्रश्न पूछे जाते हैं।"
+            "text": " (एवं ITI/NAC सर्टिफिकेट यदि लागू हो)।"
           }
         ],
         [
           {
-            "text": "चरण 2 — Physical Efficiency Test (PET — क्वालीफाइंग):",
+            "text": "आधार कार्ड",
             "bold": true
           },
           {
-            "text": " "
-          },
-          {
-            "text": "पुरुष (Male):",
-            "bold": true
-          },
-          {
-            "text": " 35 किलो वज़न उठाकर 2 मिनट में 100 मीटर चलना (बिना नीचे रखे) + "
-          },
-          {
-            "text": "4 मिनट 15 सेकंड में 1,000 मीटर की दौड़",
-            "bold": true
-          },
-          {
-            "text": "। "
-          },
-          {
-            "text": "महिला (Female):",
-            "bold": true
-          },
-          {
-            "text": " 20 किलो वज़न उठाकर 2 मिनट में 100 मीटर चलना + निर्धारित समय में 1,000 मीटर की दौड़ (फाइनल मानक 4 जनवरी के डिटेल्ड PDF में चेक करें)।"
+            "text": " (E-Verification के लिए मोबाइल नंबर लिंक होना अच्छा रहता है)।"
           }
         ],
         [
           {
-            "text": "चरण 3 — Document Verification (DV) एवं Medical Test:",
+            "text": "ताज़ा रंगीन पासपोर्ट फोटो (सफेद बैकग्राउंड)",
             "bold": true
           },
           {
-            "text": " फाइनल मेरिट के बाद डॉक्यूमेंट चेक और रेलवे मेडिकल जांच होगी।"
+            "text": " और साफ हस्ताक्षर।"
+          }
+        ],
+        [
+          {
+            "text": "जाति प्रमाण-पत्र (SC/ST/OBC-NCL), EWS या EBC सर्टिफिकेट",
+            "bold": true
+          },
+          {
+            "text": " (फीस व उम्र छूट के लिए)।"
+          }
+        ],
+        [
+          {
+            "text": "अपना बैंक अकाउंट नंबर और IFSC कोड",
+            "bold": true
+          },
+          {
+            "text": " (CBT-1 देने के बाद ₹400/₹250 फीस रिफंड इसी खाते में आएगा!)।"
           }
         ]
       ]
@@ -691,7 +1700,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "How to Apply Online (फॉर्म कैसे भरें — आसान स्टेप-बाय-स्टेप)"
+      "text": "11. How to Apply Online for RRB Group D 2027 (आवेदन करने का आसान तरीका)"
     },
     {
       "type": "table",
@@ -708,7 +1717,7 @@
           {
             "runs": [
               {
-                "text": "Action / Instructions"
+                "text": "Action / Instructions (स्टेप-बाय-स्टेप गाइड)"
               }
             ],
             "header": true
@@ -725,7 +1734,7 @@
           {
             "runs": [
               {
-                "text": "4 जनवरी 2027 को Detailed CEN 10/2026 PDF डाउनलोड करके अपना पसंदीदा RRB ज़ोन (जैसे RRB Patna / Muzaffarpur / Ranchi) और पोस्ट प्रेफरेंस चुन लें।"
+                "text": "4 जनवरी 2027 को Detailed CEN 10/2026 PDF डाउनलोड करके अपना पसंदीदा RRB ज़ोन (जैसे RRB Patna / Muzaffarpur / Ranchi / Prayagraj) और पोस्ट प्रेफरेंस तय कर लें।"
               }
             ]
           }
@@ -741,7 +1750,7 @@
           {
             "runs": [
               {
-                "text": "5 जनवरी 2027 से https://www.rrbapply.gov.in/ पर जाकर \"Create an Account\" से नया रजिस्ट्रेशन करें (अगर पहले RRB पोर्टल पर अकाउंट बना है तो सीधे लॉगिन करें)।"
+                "text": "5 जनवरी 2027 से https://www.rrbapply.gov.in/ खोलें और \"Create an Account\" से नया रजिस्ट्रेशन करें (यदि 2025/2026 में RRB अकाउंट बना चुके हैं तो सीधे लॉगिन करें)।"
               }
             ]
           }
@@ -757,7 +1766,7 @@
           {
             "runs": [
               {
-                "text": "अपनी 10वीं / ITI की जानकारी, आधार विवरण, फोटो और सिग्नेचर साफ-साफ अपलोड करें और पोस्ट प्राथमिकता (Post Preference) ध्यान से भरें।"
+                "text": "10वीं / ITI की जानकारी, आधार वेरिफिकेशन, फोटो, सिग्नेचर और सही बैंक अकाउंट (फीस रिफंड के लिए) भरें तथा पोस्ट प्राथमिकता ध्यान से चुनें।"
               }
             ]
           }
@@ -773,7 +1782,14 @@
           {
             "runs": [
               {
-                "text": "ऑनलाइन फीस (UPI / Net Banking / Card) जमा करके 3 फरवरी 2027 से पहले फॉर्म फाइनल सबमिट करें और प्रिंटआउट संभाल कर रख लें।"
+                "text": "ऑनलाइन फीस (UPI / Net Banking / Card) जमा करके "
+              },
+              {
+                "text": "3 फरवरी 2027 (रात 11:59 बजे)",
+                "bold": true
+              },
+              {
+                "text": " से पहले फाइनल सबमिट करें और प्रिंटआउट सुरक्षित रख लें।"
               }
             ]
           }
@@ -783,21 +1799,28 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Frequently Asked Questions (अक्सर पूछे जाने वाले सवाल)"
+      "text": "Frequently Asked Questions (RRB Group D 2027 — अक्सर पूछे जाने वाले सवाल)"
     },
     {
       "type": "heading",
       "level": 3,
-      "text": "RRB Group D 2027 (35,600 Posts) का ऑनलाइन फॉर्म कब से शुरू होगा?"
+      "text": "RRB Group D 2027 (35,600 Posts, CEN 10/2026) का ऑनलाइन फॉर्म कब से शुरू होगा?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "शॉर्ट नोटिस 28 दिसंबर 2026 को आ गया है। डिटेल्ड नोटिफिकेशन 4 जनवरी 2027 को आएगा और ऑनलाइन फॉर्म "
+          "text": "शॉर्ट नोटिस 28 दिसंबर 2026 को जारी हो गया है। विस्तृत नोटिफिकेशन "
         },
         {
-          "text": "5 जनवरी से 3 फरवरी 2027",
+          "text": "4 जनवरी 2027",
+          "bold": true
+        },
+        {
+          "text": " को आएगा और ऑनलाइन फॉर्म "
+        },
+        {
+          "text": "5 जनवरी से 3 फरवरी 2027 (रात 11:59 बजे)",
           "bold": true
         },
         {
@@ -808,13 +1831,101 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "क्या सिर्फ 10वीं पास छात्र बिना ITI के RRB Group D फॉर्म भर सकते हैं?"
+      "text": "क्या सिर्फ 10वीं पास छात्र बिना ITI के RRB Group D 2027 का फॉर्म भर सकते हैं?"
     },
     {
       "type": "paragraph",
       "runs": [
         {
-          "text": "जी हाँ! किसी भी मान्यता प्राप्त बोर्ड से 10वीं (मैट्रिक) पास छात्र भी आवेदन कर सकते हैं (साथ ही ITI / NAC वाले भी पात्र हैं)।"
+          "text": "जी हाँ! किसी भी मान्यता प्राप्त बोर्ड से "
+        },
+        {
+          "text": "10वीं (मैट्रिक) पास",
+          "bold": true
+        },
+        {
+          "text": " छात्र बिना ITI के भी फॉर्म भर सकते हैं। साथ ही NCVT/SCVT से ITI या NAC वाले उम्मीदवार भी आवेदन कर सकते हैं।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "RRB Group D 2027 में आयु सीमा (Age Limit) और छूट कितनी है?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "UR/EWS के लिए "
+        },
+        {
+          "text": "18 से 33 वर्ष",
+          "bold": true
+        },
+        {
+          "text": ", OBC-NCL के लिए "
+        },
+        {
+          "text": "3 वर्ष की छूट (36 वर्ष तक)",
+          "bold": true
+        },
+        {
+          "text": " और SC/ST के लिए "
+        },
+        {
+          "text": "5 वर्ष की छूट (38 वर्ष तक)",
+          "bold": true
+        },
+        {
+          "text": " मिलती है।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "RRB Group D CBT Exam Pattern और Negative Marking क्या है?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "CBT परीक्षा में 90 मिनट में 100 प्रश्न (100 अंक) पूछे जाते हैं — General Science (25), Maths (25), Reasoning (30), GA & Current Affairs (20) — और हर गलत जवाब पर "
+        },
+        {
+          "text": "1/3 अंक",
+          "bold": true
+        },
+        {
+          "text": " कटते हैं।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "RRB Group D PET (फिजिकल टेस्ट) में पुरुष व महिलाओं की दौड़ कितनी होती है?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "पुरुषों के लिए 35 किग्रा वज़न 2 मिनट में 100 मीटर + 1 किमी दौड़ "
+        },
+        {
+          "text": "4 मिनट 15 सेकंड",
+          "bold": true
+        },
+        {
+          "text": " में; महिलाओं के लिए 20 किग्रा वज़न 2 मिनट में 100 मीटर + 1 किमी दौड़ "
+        },
+        {
+          "text": "5 मिनट 40 सेकंड",
+          "bold": true
+        },
+        {
+          "text": " में पूरी करनी होती है।"
         }
       ]
     },
@@ -827,7 +1938,34 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "हाँ, CBT-1 परीक्षा देने के बाद Gen/OBC/EWS को ₹500 में से ₹400 और SC/ST/महिला/EBC को पूरा ₹250 (बैंक चार्ज काटकर) आपके दिए गए बैंक खाते में रिफंड हो जाता है।"
+          "text": "हाँ, CBT-1 परीक्षा देने के बाद Gen/OBC/EWS को ₹500 में से "
+        },
+        {
+          "text": "₹400",
+          "bold": true
+        },
+        {
+          "text": " और SC/ST/महिला/EBC को पूरा "
+        },
+        {
+          "text": "₹250",
+          "bold": true
+        },
+        {
+          "text": " (बैंक चार्ज काटकर) आपके बैंक खाते में रिफंड हो जाता है।"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "बिहार के छात्र RRB Group D 2027 के लिए कौन-सा ज़ोन पोर्टल देखें?"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "फॉर्म पूरे भारत के लिए rrbapply.gov.in पर भरा जाएगा, जबकि ज़ोन-वार नोटिस के लिए बिहार के छात्र rrbpatna.gov.in, rrbmuzaffarpur.gov.in और rrbranchi.gov.in देख सकते हैं।"
         }
       ]
     },
@@ -842,7 +1980,19 @@
       "items": [
         [
           {
-            "text": "RRB Technician Grade 1 Signal Result & Patna Cut-Off OUT (28 Dec)",
+            "text": "RRB ALP CBT-1 Result 2026 OUT (29 Dec) — 14,627 Posts (CEN 01/2026)",
+            "href": "https://biharresult.live/posts/results/rrb-alp-cen-01-2026-cbt-1-result-scorecard-cutoff.html"
+          }
+        ],
+        [
+          {
+            "text": "RRB NTPC 10+2 Inter Level Admit Card OUT Today (29 Dec) — CBT 2–11 Jan",
+            "href": "https://biharresult.live/posts/admit-card/rrb-ntpc-inter-level-07-2026.html"
+          }
+        ],
+        [
+          {
+            "text": "RRB Technician Grade 1 Signal & Grade 3 Result OUT (CEN 02/2026)",
             "href": "https://biharresult.live/posts/results/rrb-technician-grade-1-signal-cen-02-2026-result-scorecard.html"
           }
         ],
@@ -866,14 +2016,8 @@
         ],
         [
           {
-            "text": "BPSC AEDO 935 Posts, Bihar (Last Date: 31 Dec) — Fee 30 Dec",
+            "text": "BPSC AEDO 935 Posts, Bihar (Last Date: 31 Dec) — Fee Tomorrow 30 Dec",
             "href": "https://biharresult.live/posts/jobs/bpsc-aedo-recruitment-2026.html"
-          }
-        ],
-        [
-          {
-            "text": "RRB NTPC 10+2 Inter Level — Admit Card Tomorrow (29 Dec)",
-            "href": "https://biharresult.live/posts/admit-card/rrb-ntpc-inter-level-07-2026.html"
           }
         ]
       ]
@@ -886,10 +2030,10 @@
           "bold": true
         },
         {
-          "text": " BiharResult.Live एक स्वतंत्र शिक्षा पोर्टल है और भारतीय रेलवे या RRB से संबद्ध नहीं है। अंतिम तिथियाँ, ज़ोन-वार रिक्तियाँ व शर्तें हमेशा 4 जनवरी 2027 को जारी होने वाले Detailed CEN 10/2026 PDF तथा rrbapply.gov.in से सत्यापित करें।"
+          "text": " BiharResult.Live एक स्वतंत्र शिक्षा पोर्टल है और भारतीय रेलवे या RRB से संबद्ध नहीं है। अंतिम तिथियाँ, ज़ोन-वार रिक्तियाँ व सटीक शर्तें हमेशा 4 जनवरी 2027 को जारी होने वाले Detailed CEN 10/2026 PDF तथा rrbapply.gov.in से सत्यापित करें।"
         }
       ]
     }
   ],
-  "contentHash": "6352bba913ed8ac1"
+  "contentHash": "4ce2785435e7baab"
 }

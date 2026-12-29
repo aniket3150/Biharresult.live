@@ -1,12 +1,12 @@
 # BiharResult.Live — Continuous Technical SEO & Quality Health Report
 
-**Generated:** 2026-12-29 10:13 IST
+**Generated:** 2026-12-29 18:37 IST
 
 ## Summary Scorecard
 | Check | Result | Status |
 |---|---|---|
 | Core QA Gate (`qa.mjs`) | 0 errors, 0 warnings | PASS |
-| Total Public HTML Pages | 234 pages (198 indexed posts) | PASS |
+| Total Public HTML Pages | 236 pages (200 indexed posts) | PASS |
 | Duplicate Titles / Meta Descriptions | 0 / 0 | PASS |
 | Overlong Meta Descriptions (>160 chars) | 0 | PASS |
 | Thin Posts (<300 words) | 0 | PASS |
@@ -17,4 +17,4 @@
 | Posts Missing WebP `<picture>` Hero | 0 | PASS |
 | Posts Missing Article/Breadcrumb JSON-LD | 0 | PASS |
 | GSC Schema Guard (JobPosting & Headline ≤110) | 0 errors, 0 expired | PASS |
-| Sitemap URLs (`sitemap.xml`) | 223 URLs | PASS |
+| Sitemap URLs (`sitemap.xml`) | 225 URLs | PASS |

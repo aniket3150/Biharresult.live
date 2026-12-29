@@ -78,6 +78,18 @@
       "type": "internal"
     },
     {
+      "label": "🚂 NEW: RRB Group D 35,600 Posts (Form 5 Jan–3 Feb • Syllabus & PET)",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/jobs/rrb-group-d-level-1-cen-10-2026-recruitment-35600-posts.html",
+      "type": "internal"
+    },
+    {
+      "label": "RRB ALP CBT-1 Result 2026 OUT (29 Dec • 14,627 Posts)",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/results/rrb-alp-cen-01-2026-cbt-1-result-scorecard-cutoff.html",
+      "type": "internal"
+    },
+    {
       "label": "RRC Western Railway Apprentice (6,473 Posts) — Apply 24 Dec–23 Jan",
       "url": "https://biharresult.live/posts/jobs/rrc-wr-apprentice-2027.html",
       "type": "internal"
@@ -287,6 +299,45 @@
               {
                 "text": "Click Here",
                 "href": "https://biharresult.live/posts/results/rrb-je-cen-04-2026-cbt-1-result-scorecard-cutoff.html"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "🚂 NEW: RRB Group D 35,600 Posts (Form 5 Jan–3 Feb • Syllabus & PET)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/jobs/rrb-group-d-level-1-cen-10-2026-recruitment-35600-posts.html"
+              },
+              {
+                "text": " 10th Pass • Apply 5 Jan"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "RRB ALP CBT-1 Result 2026 OUT (29 Dec • 14,627 Posts)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/results/rrb-alp-cen-01-2026-cbt-1-result-scorecard-cutoff.html"
               }
             ]
           }
@@ -736,5 +787,5 @@
       ]
     }
   ],
-  "contentHash": "3b17016388bbffe7"
+  "contentHash": "4ce40bf697e3f474"
 }
