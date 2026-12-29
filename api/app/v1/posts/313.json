@@ -13,12 +13,12 @@
     "Answer Key",
     "Central Jobs"
   ],
-  "status": "⚠️ LAST DATE TOMORROW (29 Dec) — Challenge Key Now",
+  "status": "🔴 LAST DATE TODAY (29 Dec) — Challenge Key Now",
   "lifecycleStatus": "ANSWER_KEY_RELEASED",
-  "badge": "Last Date: 29 Dec",
+  "badge": "TODAY Last: 29 Dec",
   "priority": true,
   "publishedDate": "2026-12-27",
-  "updatedDate": "2026-12-28",
+  "updatedDate": "2026-12-29",
   "organization": "National Testing Agency (NTA)",
   "shortName": "NTA",
   "state": "All India",
@@ -1164,5 +1164,5 @@
       ]
     }
   ],
-  "contentHash": "fb7a691362034f74"
+  "contentHash": "62730da284b8da15"
 }

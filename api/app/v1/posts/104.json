@@ -14,12 +14,12 @@
     "BPSC",
     "Bihar Jobs"
   ],
-  "status": "⚠️ LAST DATE WARNING: Fee 30 Dec (2d) / Form 31 Dec",
+  "status": "🔴 Fee Tomorrow (30 Dec) • Form Last Date 31 Dec",
   "lifecycleStatus": "CLOSING_SOON",
-  "badge": "Fee 30 Dec • Last 31 Dec",
+  "badge": "Fee Tomorrow 30 Dec",
   "priority": true,
   "publishedDate": "2026-11-26",
-  "updatedDate": "2026-12-28",
+  "updatedDate": "2026-12-29",
   "applicationDeadline": "2026-12-31",
   "organization": "Bihar Public Service Commission",
   "shortName": "BPSC",
@@ -1032,5 +1032,5 @@
       ]
     }
   ],
-  "contentHash": "49d1e9e44b56e061"
+  "contentHash": "1a09e76f23d14821"
 }

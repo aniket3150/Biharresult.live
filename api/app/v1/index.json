@@ -1,8 +1,102 @@
 {
   "schemaVersion": 2,
   "siteUrl": "https://biharresult.live",
-  "postCount": 196,
+  "postCount": 198,
   "posts": [
+    {
+      "id": "325",
+      "slug": "upessc-up-principal-headmaster-exam-city-slip-2026-2647-posts",
+      "title": "UPESSC Principal & Headmaster Exam City Slip OUT (2,647 Posts) — Exam 7 Jan",
+      "summary": "UPESSC Principal (1,475) व Headmaster (1,172) Exam City Slip जारी! परीक्षा 7 Jan व एडमिट कार्ड 4 Jan 2027 को — upessc.up.gov.in से जिला चेक करें।",
+      "primaryCategory": "admit-cards",
+      "categories": [
+        "admit-cards"
+      ],
+      "status": "City Slip OUT (28–29 Dec) • Admit Card 4 Jan",
+      "lifecycleStatus": "UPCOMING",
+      "badge": "City Slip OUT • 7 Jan",
+      "priority": true,
+      "publishedDate": "2026-12-29",
+      "updatedDate": "2026-12-29",
+      "organization": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
+      "shortName": "UPESSC UP",
+      "state": "Uttar Pradesh",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/admit-card/upessc-up-principal-headmaster-exam-city-slip-2026-2647-posts.html",
+      "relativeUrl": "posts/admit-card/upessc-up-principal-headmaster-exam-city-slip-2026-2647-posts.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
+      "keywords": [
+        "UPESSC Principal Exam City Slip 2026",
+        "UPESSC Headmaster 2647 Posts",
+        "UPESSC Exam 7 Jan 2027",
+        "upessc.up.gov.in"
+      ],
+      "contentHash": "63bb6a083d10e206"
+    },
+    {
+      "id": "324",
+      "slug": "bsf-hc-ministerial-asi-steno-1526-posts-cbt-result-2026",
+      "title": "BSF HC Ministerial & ASI Steno Result 2026 OUT — 1,526 Posts (4,534 Pass)",
+      "summary": "बड़ी खबर! BSF ASI Steno & HC Ministerial (1,526 पद) CBT रिजल्ट जारी — 4,534 छात्र स्किल टेस्ट के लिए पास! अभी rectt.bsf.gov.in पर रोल नंबर PDF चेक करें।",
+      "primaryCategory": "latest-results",
+      "categories": [
+        "latest-results"
+      ],
+      "status": "Result OUT (28–29 Dec) • 4,534 Shortlisted",
+      "lifecycleStatus": "RESULT_DECLARED",
+      "badge": "Result OUT • 1,526",
+      "priority": true,
+      "publishedDate": "2026-12-29",
+      "updatedDate": "2026-12-29",
+      "organization": "Border Security Force (BSF)",
+      "shortName": "BSF / CAPF",
+      "state": "All India",
+      "sector": "Defence",
+      "qualification": "Medical / Nursing",
+      "canonicalUrl": "https://biharresult.live/posts/results/bsf-hc-ministerial-asi-steno-1526-posts-cbt-result-2026.html",
+      "relativeUrl": "posts/results/bsf-hc-ministerial-asi-steno-1526-posts-cbt-result-2026.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-results-1200x675.png",
+      "keywords": [
+        "BSF HC Ministerial Result 2026",
+        "BSF ASI Steno Result 2026",
+        "BSF 1526 Posts Result PDF",
+        "rectt.bsf.gov.in"
+      ],
+      "contentHash": "60a13d5c37d8e7f5"
+    },
+    {
+      "id": "320",
+      "slug": "htet-2026-draft-answer-key-objection-prt-tgt-pgt",
+      "title": "HTET Dec 2026 Draft Answer Key (Last Date: 30 Dec)",
+      "summary": "HTET Dec 2026 Draft Answer Key (Level 1, 2, 3) BSEH ने जारी की! ₹1,000/प्रश्न ऑब्जेक्शन 30 Dec (5 PM) तक — bseh.org.in PDF डाउनलोड लिंक यहाँ देखें।",
+      "primaryCategory": "answer-keys",
+      "categories": [
+        "answer-keys"
+      ],
+      "status": "🔴 LAST DATE TOMORROW (30 Dec, 5 PM) — Raise Objection",
+      "lifecycleStatus": "ANSWER_KEY_RELEASED",
+      "badge": "Tomorrow: 30 Dec",
+      "priority": true,
+      "publishedDate": "2026-12-28",
+      "updatedDate": "2026-12-29",
+      "applicationDeadline": "2026-12-30",
+      "organization": "Board of School Education Haryana (BSEH)",
+      "shortName": "BSEH Haryana",
+      "state": "Haryana",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/answer-key/htet-2026-draft-answer-key-objection-prt-tgt-pgt.html",
+      "relativeUrl": "posts/answer-key/htet-2026-draft-answer-key-objection-prt-tgt-pgt.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-answer-key-1200x675.png",
+      "keywords": [
+        "HTET 2026 Answer Key PDF",
+        "HTET Dec 2026 Draft Answer Key PRT TGT PGT",
+        "HTET Objection 30 Dec 2026",
+        "bseh.org.in"
+      ],
+      "contentHash": "ee654ab8e4260cf6"
+    },
     {
       "id": "323",
       "slug": "crpf-paramedical-staff-recruitment-2027-502-posts",
@@ -98,38 +192,6 @@
         "isro.gov.in careers"
       ],
       "contentHash": "19f6d45224f8c2a8"
-    },
-    {
-      "id": "320",
-      "slug": "htet-2026-draft-answer-key-objection-prt-tgt-pgt",
-      "title": "HTET Dec 2026 Draft Answer Key (Last Date: 30 Dec)",
-      "summary": "HTET Dec 2026 Draft Answer Key (Level 1, 2, 3) BSEH ने जारी की! ₹1,000/प्रश्न ऑब्जेक्शन 30 Dec (5 PM) तक — bseh.org.in PDF डाउनलोड लिंक यहाँ देखें।",
-      "primaryCategory": "answer-keys",
-      "categories": [
-        "answer-keys"
-      ],
-      "status": "⚠️ LAST DATE 30 DEC (5:00 PM) — Raise Objection Now",
-      "lifecycleStatus": "ANSWER_KEY_RELEASED",
-      "badge": "Last Date: 30 Dec",
-      "priority": true,
-      "publishedDate": "2026-12-28",
-      "updatedDate": "2026-12-28",
-      "applicationDeadline": "2026-12-30",
-      "organization": "Board of School Education Haryana (BSEH)",
-      "shortName": "BSEH Haryana",
-      "state": "Haryana",
-      "sector": "Teaching",
-      "qualification": "B.Ed / TET",
-      "canonicalUrl": "https://biharresult.live/posts/answer-key/htet-2026-draft-answer-key-objection-prt-tgt-pgt.html",
-      "relativeUrl": "posts/answer-key/htet-2026-draft-answer-key-objection-prt-tgt-pgt.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-answer-key-1200x675.png",
-      "keywords": [
-        "HTET 2026 Answer Key PDF",
-        "HTET Dec 2026 Draft Answer Key PRT TGT PGT",
-        "HTET Objection 30 Dec 2026",
-        "bseh.org.in"
-      ],
-      "contentHash": "01fa3b557665be67"
     },
     {
       "id": "319",
@@ -331,12 +393,12 @@
       "categories": [
         "answer-keys"
       ],
-      "status": "⚠️ LAST DATE TOMORROW (29 Dec) — Challenge Key Now",
+      "status": "🔴 LAST DATE TODAY (29 Dec) — Challenge Key Now",
       "lifecycleStatus": "ANSWER_KEY_RELEASED",
-      "badge": "Last Date: 29 Dec",
+      "badge": "TODAY Last: 29 Dec",
       "priority": true,
       "publishedDate": "2026-12-27",
-      "updatedDate": "2026-12-28",
+      "updatedDate": "2026-12-29",
       "organization": "National Testing Agency (NTA)",
       "shortName": "NTA",
       "state": "All India",
@@ -351,7 +413,7 @@
         "ugcnet.nta.nic.in",
         "UGC NET Challenge 29 Dec"
       ],
-      "contentHash": "fb7a691362034f74"
+      "contentHash": "62730da284b8da15"
     },
     {
       "id": "312",
@@ -388,18 +450,18 @@
     {
       "id": "310",
       "slug": "oicl-ao-scale-1-recruitment-2026-596-posts",
-      "title": "OICL AO Scale-I (596 Posts) — Apply Opens Tomorrow 29 Dec",
-      "summary": "OICL AO Scale-I (596 पद) ऑनलाइन फॉर्म कल 29 Dec से 12 Jan तक! ₹82,485+ Revised सैलरी, ग्रेजुएशन योग्यता और orientalinsurance.org.in अप्लाई लिंक देखें।",
+      "title": "OICL AO Scale-I (596 Posts) — Apply LIVE Today (29 Dec–12 Jan)",
+      "summary": "OICL AO Scale-I (596 पद) का ऑनलाइन फॉर्म आज 29 Dec से शुरू हो गया! लास्ट डेट 12 Jan 2027, सैलरी ₹82,485+ — orientalinsurance.org.in लिंक देखें।",
       "primaryCategory": "latest-jobs",
       "categories": [
         "latest-jobs"
       ],
-      "status": "Opens Tomorrow 29 Dec (6:30 PM) – 12 Jan • 596 Posts",
+      "status": "🟢 Apply LIVE Today (29 Dec–12 Jan) • 596 Posts",
       "lifecycleStatus": "ACTIVE",
-      "badge": "Opens Tomorrow 29 Dec",
+      "badge": "Apply LIVE • 12 Jan",
       "priority": true,
       "publishedDate": "2026-12-26",
-      "updatedDate": "2026-12-28",
+      "updatedDate": "2026-12-29",
       "applicationDeadline": "2027-01-12",
       "organization": "The Oriental Insurance Company Limited (OICL)",
       "shortName": "OICL Insurance",
@@ -415,7 +477,7 @@
         "OICL AO Exam Date 25 Jan 2027",
         "orientalinsurance.org.in"
       ],
-      "contentHash": "aad1353efbb7e7aa"
+      "contentHash": "0e9ad5d35d6611d0"
     },
     {
       "id": "311",
@@ -1156,12 +1218,12 @@
       "categories": [
         "latest-jobs"
       ],
-      "status": "⚠️ LAST DATE WARNING: 31 Dec 2026 (3 Days Left)",
+      "status": "⚠️ LAST 2 DAYS: Apply Till 31 Dec 2026",
       "lifecycleStatus": "CLOSING_SOON",
       "badge": "Last Date: 31 Dec",
       "priority": true,
       "publishedDate": "2026-12-21",
-      "updatedDate": "2026-12-28",
+      "updatedDate": "2026-12-29",
       "applicationDeadline": "2026-12-31",
       "organization": "Bihar Industrial Area Development Authority (BIADA), Govt. of Bihar",
       "shortName": "BIADA Bihar",
@@ -1177,7 +1239,7 @@
         "BIADA Manager Vacancy Bihar",
         "biada1.bihar.gov.in"
       ],
-      "contentHash": "42559162e07086dc"
+      "contentHash": "8d90d84c5b4473bf"
     },
     {
       "id": "276",
@@ -1188,12 +1250,12 @@
       "categories": [
         "latest-jobs"
       ],
-      "status": "⚠️ LAST DATE WARNING: 31 Dec 2026 (3 Days Left)",
+      "status": "⚠️ LAST 2 DAYS: Form Closes 31 Dec (5 PM)",
       "lifecycleStatus": "CLOSING_SOON",
       "badge": "Last Date: 31 Dec",
       "priority": true,
       "publishedDate": "2026-12-21",
-      "updatedDate": "2026-12-28",
+      "updatedDate": "2026-12-29",
       "applicationDeadline": "2026-12-31",
       "organization": "Bihar State Educational Infrastructure Development Corporation Ltd. (BSEIDC)",
       "shortName": "BSEIDC Bihar",
@@ -1209,7 +1271,7 @@
         "Bihar Civil Engineer Vacancy 2026",
         "bseidc.bihar.gov.in"
       ],
-      "contentHash": "0e4435a74cb3aed2"
+      "contentHash": "502d23ad90c4bb04"
     },
     {
       "id": "278",
@@ -4143,12 +4205,12 @@
         "admissions",
         "bihar-board"
       ],
-      "status": "⚠️ LAST DATE WARNING: Extended Window Closes 31 Dec",
+      "status": "⚠️ LAST 2 DAYS: Extended Form Closes 31 Dec",
       "lifecycleStatus": "CLOSING_SOON",
       "badge": "Last Date: 31 Dec",
       "priority": true,
       "publishedDate": "2026-12-03",
-      "updatedDate": "2026-12-28",
+      "updatedDate": "2026-12-29",
       "applicationDeadline": "2026-12-31",
       "organization": "Bihar School Examination Board (BSEB)",
       "shortName": "BSEB",
@@ -4166,7 +4228,7 @@
         "Admission",
         "deledregistration.cbrt.co.in"
       ],
-      "contentHash": "ff51be6ede52d0a7"
+      "contentHash": "1997b9b042e3b8be"
     },
     {
       "id": "176",
@@ -4704,18 +4766,18 @@
     {
       "id": "127",
       "slug": "rrb-ntpc-inter-level-07-2026",
-      "title": "RRB NTPC 10+2 Inter Level — Admit Card Tomorrow (29 Dec)",
-      "summary": "RRB NTPC 10+2 Inter Level (CEN 07/2026) City Slip जारी, Admit Card कल 29 Dec से! 2–11 Jan 2027 CBT-1 परीक्षा के लिए हॉल टिकट डाउनलोड लिंक यहाँ देखें।",
+      "title": "RRB NTPC 10+2 Inter Level Admit Card OUT (29 Dec) — CBT 2–11 Jan",
+      "summary": "खुशखबरी! RRB NTPC 10+2 Inter Level (CEN 07/2026) एडमिट कार्ड आज 29 Dec को जारी हो गया! 2–11 Jan CBT-1 के लिए अभी rrbpatna.gov.in से डाउनलोड करें।",
       "primaryCategory": "admit-cards",
       "categories": [
         "admit-cards"
       ],
-      "status": "Admit Card Releases Tomorrow (29 Dec) • CBT 2–11 Jan",
+      "status": "🟢 Admit Card OUT Today (29 Dec) • CBT 2–11 Jan",
       "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "Admit Card Tomorrow",
+      "badge": "Admit Card OUT Today",
       "priority": true,
       "publishedDate": "2026-12-01",
-      "updatedDate": "2026-12-28",
+      "updatedDate": "2026-12-29",
       "organization": "Railway Recruitment Boards (RRBs)",
       "shortName": "RRB Railway",
       "state": "All India",
@@ -4730,7 +4792,7 @@
         "RRB NTPC UG Exam 2 Jan 2027",
         "rrbpatna.gov.in"
       ],
-      "contentHash": "6453e86f9a4e37e0"
+      "contentHash": "3b17016388bbffe7"
     },
     {
       "id": "135",
@@ -4859,18 +4921,18 @@
     {
       "id": "112",
       "slug": "jee-main-2027-session-1-exam-dates",
-      "title": "JEE Main 2027 Session 1 City Slip (30 Dec) — Exam 20–28 Jan",
+      "title": "JEE Main 2027 Session 1 City Slip (Tomorrow 30 Dec) — Exam 20–28 Jan",
       "summary": "JEE Main 2027 Session 1: NTA JEE (All India) एडमिशन फॉर्म, काउंसलिंग शेड्यूल, पात्रता व फीस विवरण (jeemain.nta.nic.in) — पूरा गाइड BiharResult.Live पर।",
       "primaryCategory": "admissions",
       "categories": [
         "admissions"
       ],
-      "status": "City Slip in 2 Days (30 Dec) • Admit 13 Jan • Exam 20–28 Jan",
-      "lifecycleStatus": "ACTIVE",
-      "badge": "City Slip • 30 Dec",
+      "status": "City Slip Expected Tomorrow (30 Dec) • Exam 20–28 Jan",
+      "lifecycleStatus": "UPCOMING",
+      "badge": "City Slip Tomorrow",
       "priority": true,
       "publishedDate": "2026-11-30",
-      "updatedDate": "2026-12-28",
+      "updatedDate": "2026-12-29",
       "organization": "National Testing Agency (NTA)",
       "shortName": "NTA JEE",
       "state": "All India",
@@ -4885,7 +4947,7 @@
         "jeemain.nta.nic.in",
         "JEE Main Admit Card 2027"
       ],
-      "contentHash": "647dbdd9a0f1869b"
+      "contentHash": "8a6dd0c0f3c687dc"
     },
     {
       "id": "159",
@@ -5057,12 +5119,12 @@
       "categories": [
         "latest-jobs"
       ],
-      "status": "⚠️ LAST DATE WARNING: Fee 30 Dec (2d) / Form 31 Dec",
+      "status": "🔴 Fee Tomorrow (30 Dec) • Form Last Date 31 Dec",
       "lifecycleStatus": "CLOSING_SOON",
-      "badge": "Fee 30 Dec • Last 31 Dec",
+      "badge": "Fee Tomorrow 30 Dec",
       "priority": true,
       "publishedDate": "2026-11-26",
-      "updatedDate": "2026-12-28",
+      "updatedDate": "2026-12-29",
       "applicationDeadline": "2026-12-31",
       "organization": "Bihar Public Service Commission",
       "shortName": "BPSC",
@@ -5078,7 +5140,7 @@
         "BPSC Advt 16/2026",
         "Apply from 1 December 2026"
       ],
-      "contentHash": "49d1e9e44b56e061"
+      "contentHash": "1a09e76f23d14821"
     },
     {
       "id": "31",
@@ -5350,7 +5412,7 @@
       "badge": "33,320 Posts • TRE 4.0",
       "priority": false,
       "publishedDate": "2026-09-22",
-      "updatedDate": "2026-12-08",
+      "updatedDate": "2026-12-29",
       "applicationDeadline": "2026-11-03",
       "organization": "Bihar Public Service Commission",
       "shortName": "BPSC",
@@ -5366,7 +5428,7 @@
         "BPSC Advertisement 15/2026",
         "TRE 4.0 vacancy"
       ],
-      "contentHash": "c9d53296d11befab"
+      "contentHash": "8ab4e961a6d4588b"
     },
     {
       "id": "29",

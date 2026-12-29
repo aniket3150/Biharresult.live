@@ -13,12 +13,12 @@
     "Answer Key",
     "State Exams"
   ],
-  "status": "⚠️ LAST DATE 30 DEC (5:00 PM) — Raise Objection Now",
+  "status": "🔴 LAST DATE TOMORROW (30 Dec, 5 PM) — Raise Objection",
   "lifecycleStatus": "ANSWER_KEY_RELEASED",
-  "badge": "Last Date: 30 Dec",
+  "badge": "Tomorrow: 30 Dec",
   "priority": true,
   "publishedDate": "2026-12-28",
-  "updatedDate": "2026-12-28",
+  "updatedDate": "2026-12-29",
   "applicationDeadline": "2026-12-30",
   "organization": "Board of School Education Haryana (BSEH)",
   "shortName": "BSEH Haryana",
@@ -683,5 +683,5 @@
       ]
     }
   ],
-  "contentHash": "01fa3b557665be67"
+  "contentHash": "ee654ab8e4260cf6"
 }
