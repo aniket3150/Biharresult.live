@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "326",
   "slug": "rrb-alp-cen-01-2026-cbt-1-result-scorecard-cutoff",
-  "title": "RRB ALP CBT-1 Result & Scorecard LIVE (30 Dec) — 14,627 Posts (CEN 01/2026)",
+  "title": "RRB ALP CBT-1 Result & Scorecard LIVE — 14,627 Posts (CBT-2: 2–3 Feb)",
   "articleTitle": "RRB ALP CBT-1 Result 2026 OUT (29 Dec) — CEN 01/2026 (14,627 Posts) Zone-Wise Merit PDF & Cut-Off",
   "summary": "खुशखबरी! RRB ALP (CEN 01/2026 — 14,627 पद) CBT-1 रिजल्ट आज 29 Dec को जारी! RRB Patna/Chandigarh कट-ऑफ PDF व स्कोरकार्ड यहाँ से चेक करें।",
   "primaryCategory": "latest-results",
@@ -17,9 +17,9 @@
     "Central Jobs",
     "Bihar"
   ],
-  "status": "🟢 Scorecard Link Active Today (30 Dec • 15 Days) • 14,627 Posts",
+  "status": "🟢 Scorecard LIVE (30 Dec) • CBT-2 on 2–3 Feb 2027",
   "lifecycleStatus": "RESULT_DECLARED",
-  "badge": "Scorecard LIVE Today",
+  "badge": "Scorecard LIVE • CBT-2 Feb",
   "priority": true,
   "publishedDate": "2026-12-29",
   "updatedDate": "2026-12-30",
@@ -170,7 +170,7 @@
       "type": "notice",
       "runs": [
         {
-          "text": "🎯 SCORECARD LINK LIVE TODAY (30 Dec 2026 — 15-Day Window):",
+          "text": "🎯 SCORECARD LINK LIVE (30 Dec 2026 — 15-Day Window) & CBT-2 DATE OUT:",
           "bold": true
         },
         {
@@ -188,10 +188,10 @@
           "bold": true
         },
         {
-          "text": " are active now on regional RRB websites! Next Stage: "
+          "text": " are active now! Shortlisted candidates appear for "
         },
         {
-          "text": "CBT-2 Exam",
+          "text": "CBT-2 on 2–3 February 2027",
           "bold": true
         },
         {
@@ -434,6 +434,27 @@
           {
             "runs": [
               {
+                "text": "CBT-2 Exam Dates"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "02 & 03 February 2027",
+                "bold": true
+              },
+              {
+                "text": " (For CBT-1 Shortlisted Candidates)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
                 "text": "Next Selection Stage"
               }
             ],
@@ -442,7 +463,7 @@
           {
             "runs": [
               {
-                "text": "CBT-2 Exam → CBAT (Psycho Test) → DV & Medical",
+                "text": "CBT-2 (2–3 Feb 2027) → CBAT (Psycho Test) → DV & Medical",
                 "bold": true
               }
             ]
@@ -722,5 +743,5 @@
       ]
     }
   ],
-  "contentHash": "499ee9425ee9ea26"
+  "contentHash": "2e96091217d742cc"
 }

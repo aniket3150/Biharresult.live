@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "256",
   "slug": "bssc-stenographer-answer-key-2026-advt-07-25",
-  "title": "BSSC Stenographer Answer Key (07/25) — Closed 18 Dec",
-  "articleTitle": "BSSC Stenographer Answer Key (07/25) — Closed 18 Dec",
-  "summary": "BSSC Stenographer Answer: BSSC Bihar (बिहार) का स्टेटस Objection Closed (18 Dec) है — पिछली तिथियाँ, कट-ऑफ व अगला चरण (bssc.bihar.gov.in) यहाँ चेक करें।",
+  "title": "BSSC Stenographer Revised Answer Key 2026 OUT (Advt. 07/25, Bihar)",
+  "articleTitle": "BSSC Stenographer Revised Answer Key 2026 OUT (Advt. 07/25) — Check Score",
+  "summary": "बड़ी खबर! BSSC Stenographer / Steno Typist Grade-III (Advt. 07/25) की Revised Answer Key जारी! अभी bssc.bihar.gov.in पर रोल नंबर व DOB से चेक करें।",
   "primaryCategory": "answer-keys",
   "categories": [
     "answer-keys"
@@ -15,12 +15,12 @@
     "Bihar",
     "State Exams"
   ],
-  "status": "Objection Closed (18 Dec)",
-  "lifecycleStatus": "ARCHIVED",
-  "badge": "Objection Closed • Result Soon",
-  "priority": false,
+  "status": "🟢 Revised Answer Key OUT (29–30 Dec) @ bssc.bihar.gov.in",
+  "lifecycleStatus": "ANSWER_KEY_RELEASED",
+  "badge": "Bihar • Revised Key OUT",
+  "priority": true,
   "publishedDate": "2026-12-15",
-  "updatedDate": "2026-12-20",
+  "updatedDate": "2026-12-30",
   "organization": "Bihar Staff Selection Commission (BSSC)",
   "shortName": "BSSC Bihar",
   "state": "Bihar",
@@ -46,13 +46,13 @@
   ],
   "quickActions": {
     "notificationUrl": "https://bssc.bihar.gov.in/NoticeBoard.htm",
-    "notificationLabel": "BSSC Official Notice Board & Objection Portal",
+    "notificationLabel": "BSSC Official Notice Board & Revised Answer Key Link",
     "officialUrl": "https://bssc.bihar.gov.in/",
     "officialLabel": "BSSC Bihar Official Website"
   },
   "links": [
     {
-      "label": "BSSC Official Notice Board & Objection Portal",
+      "label": "BSSC Official Notice Board & Revised Answer Key Link",
       "action": "Click Here",
       "url": "https://bssc.bihar.gov.in/NoticeBoard.htm",
       "type": "notification",
@@ -119,7 +119,7 @@
           "bold": true
         },
         {
-          "text": " 15 December 2026"
+          "text": " 30 December 2026"
         }
       ]
     },
@@ -127,7 +127,7 @@
       "type": "notice",
       "runs": [
         {
-          "text": "⚠️ ACTIVE OBJECTION WINDOW (14–18 DECEMBER 2026):",
+          "text": "🟢 REVISED ANSWER KEY OUT (29–30 DECEMBER 2026):",
           "bold": true
         },
         {
@@ -138,21 +138,14 @@
           "bold": true
         },
         {
-          "text": " की 1 दिसंबर 2026 CBT परीक्षा की प्रोविजनल आंसर की व रिस्पॉन्स शीट जारी कर दी है। अभ्यर्थी "
+          "text": " की "
         },
         {
-          "text": "18 दिसंबर 2026",
+          "text": "संशोधित उत्तर कुंजी (Revised / Updated Answer Key)",
           "bold": true
         },
         {
-          "text": " तक bssc.bihar.gov.in पर "
-        },
-        {
-          "text": "₹50 प्रति प्रश्न",
-          "bold": true
-        },
-        {
-          "text": " शुल्क के साथ ऑनलाइन आपत्ति दर्ज कर सकते हैं।"
+          "text": " ऑफिशियल Notice Board (bssc.bihar.gov.in) पर जारी कर दी है! अब अपना फाइनल स्कोर चेक कर लें — अगला चरण स्किल / स्टेनोग्राफी टेस्ट व रिजल्ट होगा।"
         }
       ]
     },
@@ -167,33 +160,26 @@
           "bold": true
         },
         {
-          "text": " has officially published the "
+          "text": " has released the "
         },
         {
-          "text": "Provisional Answer Key, Question Paper, and Candidate Response Sheet",
+          "text": "Revised Answer Key & Candidate Response Sheet",
           "bold": true
         },
         {
-          "text": " for the "
+          "text": " (Notice dated 29 December 2026) for the "
         },
         {
-          "text": "Stenographer / Steno Typist Grade-III Computer-Based Test (Advt. No. 07/25)",
+          "text": "Stenographer / Steno Typist Grade-III CBT (Advt. No. 07/25)",
           "bold": true
         },
         {
-          "text": " conducted on "
-        },
-        {
-          "text": "01 December 2026",
-          "bold": true
-        },
-        {
-          "text": ". Candidates who appeared in the exam can immediately log in on "
+          "text": " held on 01 December 2026. Candidates can log in on "
         },
         {
           "text": "bssc.bihar.gov.in",
           "bold": true,
-          "href": "https://bssc.bihar.gov.in/"
+          "href": "https://bssc.bihar.gov.in/NoticeBoard.htm"
         },
         {
           "text": " using their "
@@ -206,18 +192,11 @@
           "text": " and "
         },
         {
-          "text": "Date of Birth (DDMMYYYY)",
+          "text": "Date of Birth",
           "bold": true
         },
         {
-          "text": " to calculate their expected score and submit online objections before "
-        },
-        {
-          "text": "18 December 2026",
-          "bold": true
-        },
-        {
-          "text": "."
+          "text": " to verify revised answers."
         }
       ]
     },
@@ -225,7 +204,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+          "text": "📌 आसान देसी हिंदी में पूरी अपडेट (BSSC Steno 07/25 Revised Key):"
         }
       ]
     },
@@ -233,38 +212,31 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "हिंदी सारांश (BSSC Stenographer Answer Key 2026):",
+          "text": "बिहार BSSC के छात्रों के लिए बड़ा अपडेट!",
           "bold": true
         },
         {
-          "text": " 1 दिसंबर 2026 को आयोजित BSSC आशुटंकक (Stenographer / Steno Typist Grade-III — Advt. 07/25) CBT परीक्षा के अभ्यर्थियों के लिए उत्तर कुंजी और व्यक्तिगत रिस्पॉन्स शीट "
+          "text": " 1 दिसंबर 2026 को हुई "
         },
         {
-          "text": "14 दिसंबर 2026",
+          "text": "BSSC आशुटंकक (Stenographer / Steno Typist Grade-III — Advt. 07/25)",
           "bold": true
         },
         {
-          "text": " को लाइव हो गई है। किसी प्रश्न के उत्तर में त्रुटि होने पर प्रामाणिक साक्ष्य (NCERT / मानक पुस्तक) के साथ "
+          "text": " परीक्षा पर 14–18 दिसंबर को मिली आपत्तियों की जांच के बाद आयोग ने "
         },
         {
-          "text": "₹50 प्रति प्रश्न",
+          "text": "Revised / Updated Answer Key (Notice 29-12-2026)",
           "bold": true
         },
         {
-          "text": " शुल्क जमा करके "
-        },
-        {
-          "text": "18 दिसंबर 2026",
-          "bold": true
-        },
-        {
-          "text": " तक आपत्ति दर्ज की जा सकती है।"
+          "text": " जारी कर दी है! नीचे दिए गए लिंक से Roll Number और DOB डालकर तुरंत अपना फाइनल नंबर मिला लो!"
         }
       ]
     },
     {
       "type": "badge",
-      "text": "⚠️ Objection Open: 14–18 Dec 2026"
+      "text": "🟢 Revised Answer Key OUT (29–30 Dec)"
     },
     {
       "type": "heading",
@@ -278,7 +250,7 @@
           {
             "runs": [
               {
-                "text": "BSSC Official Notice Board & Objection Portal"
+                "text": "BSSC Official Notice Board & Revised Answer Key Link"
               }
             ],
             "header": true
@@ -290,7 +262,7 @@
                 "href": "https://bssc.bihar.gov.in/NoticeBoard.htm"
               },
               {
-                "text": " ⚠️ Open 14–18 Dec"
+                "text": " 🟢 Notice 29–30 Dec • LIVE"
               }
             ]
           }
@@ -855,5 +827,5 @@
       ]
     }
   ],
-  "contentHash": "205922c475f6dcba"
+  "contentHash": "a2090fb47d2c0ff3"
 }

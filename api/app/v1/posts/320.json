@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "320",
   "slug": "htet-2026-draft-answer-key-objection-prt-tgt-pgt",
-  "title": "HTET Dec 2026 Draft Answer Key (Last Date TODAY: 30 Dec)",
+  "title": "HTET Dec 2026 Draft Answer Key (Closed 30 Dec) — Final Key Next",
   "articleTitle": "HTET Dec 2026 Draft Answer Key OUT — Objection Till 30 Dec",
   "summary": "HTET Dec 2026 Draft Answer Key (Level 1, 2, 3) BSEH ने जारी की! ₹1,000/प्रश्न ऑब्जेक्शन 30 Dec (5 PM) तक — bseh.org.in PDF डाउनलोड लिंक यहाँ देखें।",
   "primaryCategory": "answer-keys",
@@ -13,10 +13,10 @@
     "Answer Key",
     "State Exams"
   ],
-  "status": "🔴 LAST DATE TODAY (30 Dec, 5 PM) — Raise Objection Now",
-  "lifecycleStatus": "ANSWER_KEY_RELEASED",
-  "badge": "TODAY Last: 30 Dec",
-  "priority": true,
+  "status": "Objection Closed (30 Dec, 5 PM) • Final Key & Result Next",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Closed 30 Dec • Result Next",
+  "priority": false,
   "publishedDate": "2026-12-28",
   "updatedDate": "2026-12-30",
   "applicationDeadline": "2026-12-30",
@@ -683,5 +683,5 @@
       ]
     }
   ],
-  "contentHash": "1c56de87661735d9"
+  "contentHash": "b96c16ee0ed5d50a"
 }
