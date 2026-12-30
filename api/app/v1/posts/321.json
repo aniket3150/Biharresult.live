@@ -14,12 +14,12 @@
     "ISRO",
     "Central Jobs"
   ],
-  "status": "⚠️ LAST 3 DAYS: CBT Exam on 31 Dec — Download Hall Ticket",
+  "status": "Exam Tomorrow (31 Dec) — Download Hall Ticket",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Exam: 31 Dec",
+  "badge": "Exam Tomorrow: 31 Dec",
   "priority": true,
   "publishedDate": "2026-12-28",
-  "updatedDate": "2026-12-28",
+  "updatedDate": "2026-12-30",
   "organization": "Indian Space Research Organisation (ISRO — URSC Bengaluru)",
   "shortName": "ISRO URSC",
   "state": "All India",
@@ -650,5 +650,5 @@
       ]
     }
   ],
-  "contentHash": "19f6d45224f8c2a8"
+  "contentHash": "36b2ad08bc33c914"
 }

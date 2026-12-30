@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "326",
   "slug": "rrb-alp-cen-01-2026-cbt-1-result-scorecard-cutoff",
-  "title": "RRB ALP CBT-1 Result 2026 OUT (29 Dec) — 14,627 Posts (CEN 01/2026)",
+  "title": "RRB ALP CBT-1 Result & Scorecard LIVE (30 Dec) — 14,627 Posts (CEN 01/2026)",
   "articleTitle": "RRB ALP CBT-1 Result 2026 OUT (29 Dec) — CEN 01/2026 (14,627 Posts) Zone-Wise Merit PDF & Cut-Off",
   "summary": "खुशखबरी! RRB ALP (CEN 01/2026 — 14,627 पद) CBT-1 रिजल्ट आज 29 Dec को जारी! RRB Patna/Chandigarh कट-ऑफ PDF व स्कोरकार्ड यहाँ से चेक करें।",
   "primaryCategory": "latest-results",
@@ -17,12 +17,12 @@
     "Central Jobs",
     "Bihar"
   ],
-  "status": "🟢 CBT-1 Result OUT Today (29 Dec) • 14,627 Posts",
+  "status": "🟢 Scorecard Link Active Today (30 Dec • 15 Days) • 14,627 Posts",
   "lifecycleStatus": "RESULT_DECLARED",
-  "badge": "Result OUT • 14,627",
+  "badge": "Scorecard LIVE Today",
   "priority": true,
   "publishedDate": "2026-12-29",
-  "updatedDate": "2026-12-29",
+  "updatedDate": "2026-12-30",
   "organization": "Railway Recruitment Boards (RRB)",
   "shortName": "RRB Railway",
   "state": "All India",
@@ -170,25 +170,32 @@
       "type": "notice",
       "runs": [
         {
-          "text": "🎯 RRB ALP CBT-1 RESULT LIVE (29 Dec 2026):",
+          "text": "🎯 SCORECARD LINK LIVE TODAY (30 Dec 2026 — 15-Day Window):",
           "bold": true
         },
         {
-          "text": " Zone-wise CBT-1 Merit List PDFs, Cut-Off Marks & Scorecards for "
+          "text": " Zone-wise CBT-1 Merit List PDFs, Cut-Off Marks & "
         },
         {
-          "text": "CEN 01/2026 (14,627 Revised Vacancies)",
+          "text": "Individual Scorecards",
           "bold": true
         },
         {
-          "text": " are rolling out on regional RRB websites. Next Stage: "
+          "text": " for "
+        },
+        {
+          "text": "RRB ALP CEN 01/2026 (14,627 Revised Vacancies)",
+          "bold": true
+        },
+        {
+          "text": " are active now on regional RRB websites! Next Stage: "
         },
         {
           "text": "CBT-2 Exam",
           "bold": true
         },
         {
-          "text": "!"
+          "text": "."
         }
       ]
     },
@@ -715,5 +722,5 @@
       ]
     }
   ],
-  "contentHash": "61db09d2936a9dd4"
+  "contentHash": "499ee9425ee9ea26"
 }

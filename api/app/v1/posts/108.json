@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "108",
   "slug": "bpsc-tre-4-recruitment-2026-notification",
-  "title": "BPSC TRE 4.0 Recruitment (33,320 Posts) — Exam Jan 2027+",
-  "articleTitle": "BPSC TRE 4.0 Recruitment (33,320 Posts) — Exam Jan 2027+",
-  "summary": "BPSC TRE 4.0 बिहार शिक्षक भर्ती (33,320 पद, Advt. 15/2026): योग्यता, PRT/TGT/PGT वैकेंसी विवरण, आयु सीमा और आगामी 2027 परीक्षा अपडेट यहाँ पढ़ें।",
+  "title": "BPSC TRE 4.0 (33,320 Posts) — Exam Date OUT (24–27 April 2027)",
+  "articleTitle": "BPSC TRE 4.0 Recruitment (33,320 Posts) — Exam Date OUT (24–27 April 2027)",
+  "summary": "BPSC TRE 4.0 (33,320 पद, Advt. 15/2026) की परीक्षा तारीख 24–27 April 2027 घोषित! रिजल्ट 30 July 2027, योग्यता व PRT/TGT/PGT वैकेंसी यहाँ पढ़ें।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -14,12 +14,12 @@
     "BPSC",
     "Bihar Jobs"
   ],
-  "status": "Exam Date Awaited",
+  "status": "🔥 Exam Date OUT (24–27 Apr 2027) • Result 30 Jul",
   "lifecycleStatus": "CLOSED",
-  "badge": "33,320 Posts • TRE 4.0",
+  "badge": "Exam: 24–27 Apr 2027",
   "priority": false,
   "publishedDate": "2026-09-22",
-  "updatedDate": "2026-12-29",
+  "updatedDate": "2026-12-30",
   "applicationDeadline": "2026-11-03",
   "organization": "Bihar Public Service Commission",
   "shortName": "BPSC",
@@ -64,7 +64,7 @@
       "host": "bpsc.bihar.gov.in"
     },
     {
-      "label": "BPSC TRE 4.0 Exam Date 2027 (कब आएगा?), 150-MCQ Syllabus & Admit Card Tracker देखें →",
+      "label": "पूरा 150-MCQ Syllabus & Exam Date गाइड देखें →",
       "url": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html",
       "type": "internal"
     },
@@ -120,14 +120,28 @@
       "type": "notice",
       "runs": [
         {
-          "text": "📌 ताज़ा लाइव अपडेट (28 Dec 2026):",
+          "text": "🔥 ताज़ा लाइव अपडेट (30 Dec 2026):",
           "bold": true
         },
         {
-          "text": " "
+          "text": " BPSC कैलेंडर में TRE 4.0 की परीक्षा "
         },
         {
-          "text": "BPSC TRE 4.0 Exam Date 2027 (कब आएगा?), 150-MCQ Syllabus & Admit Card Tracker देखें →",
+          "text": "24–27 अप्रैल 2027",
+          "bold": true
+        },
+        {
+          "text": " व रिजल्ट "
+        },
+        {
+          "text": "30 जुलाई 2027",
+          "bold": true
+        },
+        {
+          "text": " घोषित! "
+        },
+        {
+          "text": "पूरा 150-MCQ Syllabus & Exam Date गाइड देखें →",
           "bold": true,
           "href": "https://biharresult.live/posts/admit-card/bpsc-tre-4-exam-date-2027-syllabus-admit-card.html"
         }
@@ -148,7 +162,7 @@
           "bold": true
         },
         {
-          "text": " 08 December 2026"
+          "text": " 30 December 2026"
         }
       ]
     },
@@ -449,7 +463,7 @@
           {
             "runs": [
               {
-                "text": "Exam Date"
+                "text": "Written Exam Date (Official Calendar)"
               }
             ],
             "header": true
@@ -457,7 +471,26 @@
           {
             "runs": [
               {
-                "text": "To be announced on bpsc.bihar.gov.in"
+                "text": "24 April – 27 April 2027",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Tentative Result Date"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "30 July 2027",
+                "bold": true
               }
             ]
           }
@@ -1236,5 +1269,5 @@
       ]
     }
   ],
-  "contentHash": "8ab4e961a6d4588b"
+  "contentHash": "30cc99b7d228ea67"
 }

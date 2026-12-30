@@ -14,12 +14,12 @@
     "SSC",
     "Central Exams"
   ],
-  "status": "⚠️ Exam Ends 31 Dec — Download Tier-1 Hall Ticket",
+  "status": "🔴 Exam Ends Tomorrow (31 Dec) — Download Admit Card",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Ends: 31 Dec",
+  "badge": "Ends Tomorrow: 31 Dec",
   "priority": true,
   "publishedDate": "2026-12-09",
-  "updatedDate": "2026-12-28",
+  "updatedDate": "2026-12-30",
   "organization": "Staff Selection Commission (SSC)",
   "shortName": "SSC",
   "state": "All India",
@@ -673,5 +673,5 @@
       ]
     }
   ],
-  "contentHash": "5fb931ddbb122646"
+  "contentHash": "003bfdbc36bce584"
 }

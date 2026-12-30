@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "127",
   "slug": "rrb-ntpc-inter-level-07-2026",
-  "title": "RRB NTPC 10+2 Inter Level Admit Card OUT (29 Dec) — CBT 2–11 Jan",
+  "title": "RRB NTPC 10+2 Inter Level Admit Card OUT — CBT 2–11 Jan",
   "articleTitle": "RRB NTPC 10+2 Inter Level Admit Card 2026 OUT (29 Dec) — CBT 2–11 Jan 2027",
   "summary": "खुशखबरी! RRB NTPC 10+2 Inter Level (CEN 07/2026) एडमिट कार्ड आज 29 Dec को जारी हो गया! 2–11 Jan CBT-1 के लिए अभी rrbpatna.gov.in से डाउनलोड करें।",
   "primaryCategory": "admit-cards",
@@ -15,12 +15,12 @@
     "Railway",
     "Central Jobs"
   ],
-  "status": "🟢 Admit Card OUT Today (29 Dec) • CBT 2–11 Jan",
+  "status": "🟢 Admit Card LIVE • CBT Starts 2 Jan 2027",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Admit Card OUT Today",
+  "badge": "Admit Card LIVE",
   "priority": true,
   "publishedDate": "2026-12-01",
-  "updatedDate": "2026-12-29",
+  "updatedDate": "2026-12-30",
   "organization": "Railway Recruitment Boards (RRBs)",
   "shortName": "RRB Railway",
   "state": "All India",
@@ -787,5 +787,5 @@
       ]
     }
   ],
-  "contentHash": "4ce40bf697e3f474"
+  "contentHash": "4a08b846efd2e1e7"
 }

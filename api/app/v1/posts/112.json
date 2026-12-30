@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "112",
   "slug": "jee-main-2027-session-1-exam-dates",
-  "title": "JEE Main 2027 Session 1 City Slip (Tomorrow 30 Dec) — Exam 20–28 Jan",
-  "articleTitle": "JEE Main 2027 Session 1: Exam Window, Shift Timings & Admit Card",
-  "summary": "JEE Main 2027 Session 1: NTA JEE (All India) एडमिशन फॉर्म, काउंसलिंग शेड्यूल, पात्रता व फीस विवरण (jeemain.nta.nic.in) — पूरा गाइड BiharResult.Live पर।",
+  "title": "JEE Main 2027 Session 1 City Slip (30 Dec) — Exam 20–28 Jan",
+  "articleTitle": "JEE Main 2027 Session 1: City Slip (30 Dec), Exam 20–28 Jan & Admit Card (13 Jan)",
+  "summary": "JEE Main 2027 Session 1 Exam City Slip आज 30 Dec को जारी! परीक्षा 20–28 Jan व एडमिट कार्ड 13 Jan को — jeemain.nta.nic.in डाउनलोड लिंक देखें।",
   "primaryCategory": "admissions",
   "categories": [
     "admissions"
@@ -14,12 +14,12 @@
     "Entrance",
     "NTA"
   ],
-  "status": "City Slip Expected Tomorrow (30 Dec) • Exam 20–28 Jan",
-  "lifecycleStatus": "UPCOMING",
-  "badge": "City Slip Tomorrow",
+  "status": "🎫 City Slip Scheduled Today (30 Dec) • Admit Card 13 Jan",
+  "lifecycleStatus": "ACTIVE",
+  "badge": "City Slip: 30 Dec",
   "priority": true,
   "publishedDate": "2026-11-30",
-  "updatedDate": "2026-12-29",
+  "updatedDate": "2026-12-30",
   "organization": "National Testing Agency (NTA)",
   "shortName": "NTA JEE",
   "state": "All India",
@@ -36,6 +36,7 @@
     "JEE Main Admit Card 2027"
   ],
   "sections": [
+    "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)",
     "Important Dates & Shift Timings",
     "How to Check City Slip & Admit Card (When Released)",
     "Frequently Asked Questions (अक्सर पूछे जाने वाले प्रश्न)",
@@ -44,21 +45,31 @@
     "Related Verified Updates (संबंधित महत्वपूर्ण अपडेट्स)"
   ],
   "quickActions": {
-    "officialUrl": "https://jeemain.nta.nic.in/",
-    "officialLabel": "NTA JEE Main Official Portal (jeemain.nta.nic.in)"
+    "downloadUrl": "https://jeemain.nta.nic.in/",
+    "downloadLabel": "Download JEE Main 2027 City Intimation Slip (30 Dec)",
+    "officialUrl": "https://nta.ac.in/",
+    "officialLabel": "NTA Official Exam Notices Portal"
   },
   "links": [
     {
-      "label": "NTA JEE Main Official Portal (jeemain.nta.nic.in)",
+      "label": "Download JEE Main 2027 City Intimation Slip (30 Dec)",
+      "action": "Click Here",
       "url": "https://jeemain.nta.nic.in/",
-      "type": "official",
+      "type": "download",
       "host": "jeemain.nta.nic.in"
     },
     {
-      "label": "National Testing Agency (nta.ac.in)",
+      "label": "NTA Official Exam Notices Portal",
+      "action": "Click Here",
       "url": "https://nta.ac.in/",
-      "type": "other",
+      "type": "official",
       "host": "nta.ac.in"
+    },
+    {
+      "label": "Bihar D.El.Ed. 2027–29 Form (Last Date Tomorrow 31 Dec)",
+      "action": "Click Here",
+      "url": "https://biharresult.live/posts/admission/bihar-deled-joint-entrance-exam-2027-29-online-form.html",
+      "type": "internal"
     },
     {
       "label": "NTA NEET UG 2027 Application Form, Eligibility, Age Limit, 720-Mark Exam Pattern & Syllabus",
@@ -102,7 +113,7 @@
           "bold": true
         },
         {
-          "text": " 30 November 2026"
+          "text": " 30 December 2026"
         }
       ]
     },
@@ -110,7 +121,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "📌 सरल हिंदी विवरण (छात्रों के लिए मुख्य जानकारी):"
+          "text": "📌 आसान हिंदी अपडेट (JEE Main 2027 Session 1 City Slip):"
         }
       ]
     },
@@ -118,21 +129,42 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "National Testing Agency (NTA) के अंतर्गत "
+          "text": "नेशनल टेस्टिंग एजेंसी (NTA) द्वारा "
         },
         {
-          "text": "JEE Main 2027 Session 1: Exam Window, Shift Timings & Admit Card Guide",
+          "text": "JEE Main 2027 Session 1",
           "bold": true
         },
         {
-          "text": " ("
+          "text": " की "
         },
         {
-          "text": "Exam Jan 2027",
+          "text": "Advance Exam City Intimation Slip आज 30 दिसंबर 2026",
           "bold": true
         },
         {
-          "text": ") में प्रवेश/काउंसलिंग लेने वाले छात्रों के लिए यह संपूर्ण गाइड है। विद्यार्थी नीचे दी गई पात्रता शर्तें, परीक्षा पैटर्न, आवश्यक दस्तावेज़ और आधिकारिक वेबसाइट लिंक (jeemain.nta.nic.in) पढ़कर समय से आवेदन या चॉइस फिलिंग पूरा करें।"
+          "text": " को जारी होने जा रही है! लिखित CBT परीक्षा "
+        },
+        {
+          "text": "20, 21, 22, 23, 24 और 28 जनवरी 2027",
+          "bold": true
+        },
+        {
+          "text": " को होगी और फाइनल एडमिट कार्ड "
+        },
+        {
+          "text": "13 जनवरी 2027",
+          "bold": true
+        },
+        {
+          "text": " को "
+        },
+        {
+          "text": "jeemain.nta.nic.in",
+          "bold": true
+        },
+        {
+          "text": " पर जारी होगा। (Session 2 का ऑनलाइन फॉर्म 5 जनवरी से 3 फरवरी 2027 तक भरा जाएगा।)"
         }
       ]
     },
@@ -140,7 +172,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "The National Testing Agency (NTA) conducts the Joint Entrance Examination (Main) 2027 for admission to B.E./B.Tech, B.Arch, and B.Planning programmes at NITs, IIITs, and CFTIs, as well as eligibility for JEE Advanced. Session 1 online registration has concluded, and candidates are now preparing for the January 2027 Computer-Based Test (CBT)."
+          "text": "The National Testing Agency (NTA) scheduled the JEE Main 2027 Session 1 Advance City Intimation Slip on 30 December 2026 at jeemain.nta.nic.in. CBT exams run on 20, 21, 22, 23, 24, and 28 January 2027, with final Admit Cards releasing on 13 January 2027."
         }
       ]
     },
@@ -148,20 +180,95 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Session 1 Registration Closed (26 November 2026).",
+          "text": "🎫 CITY SLIP UPDATE (30 Dec 2026):",
           "bold": true
         },
         {
-          "text": " Monitor "
+          "text": " Check your allotted exam city & exam date at "
         },
         {
           "text": "jeemain.nta.nic.in",
           "bold": true
         },
         {
-          "text": " for the Advance City Intimation Slip and Admit Card ahead of the January 2027 exam window."
+          "text": " using Application Number & DOB. Final Admit Card releases "
+        },
+        {
+          "text": "13 January 2027",
+          "bold": true
+        },
+        {
+          "text": " (Session 2 Apply: 5 Jan – 3 Feb 2027)."
         }
       ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Some Useful Important Links (महत्वपूर्ण आधिकारिक लिंक)"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          {
+            "runs": [
+              {
+                "text": "Download JEE Main 2027 City Intimation Slip (30 Dec)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://jeemain.nta.nic.in/"
+              },
+              {
+                "text": " jeemain.nta.nic.in"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "NTA Official Exam Notices Portal"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://nta.ac.in/"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Bihar D.El.Ed. 2027–29 Form (Last Date Tomorrow 31 Dec)"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "Click Here",
+                "href": "https://biharresult.live/posts/admission/bihar-deled-joint-entrance-exam-2027-29-online-form.html"
+              }
+            ]
+          }
+        ]
+      ],
+      "links": true
     },
     {
       "type": "heading",
@@ -209,7 +316,7 @@
           {
             "runs": [
               {
-                "text": "Session 1 Exam Window"
+                "text": "Advance City Intimation Slip"
               }
             ],
             "header": true
@@ -217,7 +324,68 @@
           {
             "runs": [
               {
-                "text": "Late January 2027 (paper/shift-wise dates per NTA schedule)"
+                "text": "30 December 2026",
+                "bold": true
+              },
+              {
+                "text": " (jeemain.nta.nic.in)"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Final Admit Card Release"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "13 January 2027",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Session 1 CBT Exam Dates"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "20, 21, 22, 23, 24 & 28 January 2027",
+                "bold": true
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "runs": [
+              {
+                "text": "Session 2 Online Form Window"
+              }
+            ],
+            "header": true
+          },
+          {
+            "runs": [
+              {
+                "text": "05 January – 03 February 2027",
+                "bold": true
+              },
+              {
+                "text": " (Exam: 2–7 April 2027)"
               }
             ]
           }
@@ -562,5 +730,5 @@
       ]
     }
   ],
-  "contentHash": "8a6dd0c0f3c687dc"
+  "contentHash": "2019d490a214e547"
 }

@@ -13,12 +13,12 @@
     "Admit Card",
     "RRB"
   ],
-  "status": "⚠️ CBT-1 LIVE (Ends 31 Dec) — Download Call Letter",
+  "status": "🔴 CBT-1 Ends Tomorrow (31 Dec) — Download Hall Ticket",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Ends: 31 Dec",
+  "badge": "Ends Tomorrow: 31 Dec",
   "priority": true,
   "publishedDate": "2026-12-14",
-  "updatedDate": "2026-12-28",
+  "updatedDate": "2026-12-30",
   "applicationDeadline": "2026-11-08",
   "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
   "shortName": "RRB",
@@ -1170,5 +1170,5 @@
       ]
     }
   ],
-  "contentHash": "0d1904a7df37e235"
+  "contentHash": "c37d285367f25d6a"
 }

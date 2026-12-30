@@ -15,12 +15,12 @@
     "Bihar",
     "State Exams"
   ],
-  "status": "⚠️ LAST 2 DAYS: Apply Till 31 Dec 2026",
+  "status": "⚠️ LAST DATE TOMORROW (31 Dec) — Apply Now",
   "lifecycleStatus": "CLOSING_SOON",
-  "badge": "Last Date: 31 Dec",
+  "badge": "Tomorrow: 31 Dec",
   "priority": true,
   "publishedDate": "2026-12-21",
-  "updatedDate": "2026-12-29",
+  "updatedDate": "2026-12-30",
   "applicationDeadline": "2026-12-31",
   "organization": "Bihar Industrial Area Development Authority (BIADA), Govt. of Bihar",
   "shortName": "BIADA Bihar",
@@ -618,5 +618,5 @@
       ]
     }
   ],
-  "contentHash": "8d90d84c5b4473bf"
+  "contentHash": "5d2f2f53c9e555ad"
 }

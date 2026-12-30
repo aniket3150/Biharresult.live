@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "313",
   "slug": "nta-ugc-net-december-2026-2",
-  "title": "NTA UGC NET Dec 2026 Answer Key (Last Date: 29 Dec)",
+  "title": "NTA UGC NET Dec 2026 Answer Key (Closed 29 Dec) — Result Next",
   "articleTitle": "NTA UGC NET Dec 2026 Answer Key OUT — Challenge Till 29 Dec",
   "summary": "NTA UGC NET Dec 2026 Answer Key & Response Sheet जारी! ₹200/प्रश्न ऑब्जेक्शन की अंतिम तिथि कल 29 Dec है — ugcnet.nta.nic.in डाउनलोड लिंक यहाँ देखें।",
   "primaryCategory": "answer-keys",
@@ -13,12 +13,12 @@
     "Answer Key",
     "Central Jobs"
   ],
-  "status": "🔴 LAST DATE TODAY (29 Dec) — Challenge Key Now",
-  "lifecycleStatus": "ANSWER_KEY_RELEASED",
-  "badge": "TODAY Last: 29 Dec",
-  "priority": true,
+  "status": "Objection Closed (29 Dec) • Final Key & Result Awaited",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Closed 29 Dec • Result Next",
+  "priority": false,
   "publishedDate": "2026-12-27",
-  "updatedDate": "2026-12-29",
+  "updatedDate": "2026-12-30",
   "organization": "National Testing Agency (NTA)",
   "shortName": "NTA",
   "state": "All India",
@@ -1164,5 +1164,5 @@
       ]
     }
   ],
-  "contentHash": "62730da284b8da15"
+  "contentHash": "ac181ef1097f26cc"
 }

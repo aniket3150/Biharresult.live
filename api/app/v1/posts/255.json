@@ -15,12 +15,12 @@
     "PSU",
     "Central Jobs"
   ],
-  "status": "⚠️ LAST 3 DAYS: CBT Exam on 31 Dec — Download Hall Ticket",
+  "status": "Exam Tomorrow (31 Dec) — Download Hall Ticket",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "Exam: 31 Dec",
+  "badge": "Exam Tomorrow: 31 Dec",
   "priority": true,
   "publishedDate": "2026-12-14",
-  "updatedDate": "2026-12-28",
+  "updatedDate": "2026-12-30",
   "applicationDeadline": "2026-11-15",
   "organization": "Central Warehousing Corporation (CWC) / IBPS",
   "shortName": "CWC / IBPS",
@@ -1218,5 +1218,5 @@
       ]
     }
   ],
-  "contentHash": "5ae447b470d7ebef"
+  "contentHash": "2805196d14a2de49"
 }

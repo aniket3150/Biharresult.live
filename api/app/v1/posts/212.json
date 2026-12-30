@@ -15,12 +15,12 @@
     "Police",
     "State Exams"
   ],
-  "status": "⚠️ LAST DATE WARNING: 30 Dec 2026 (2 Days Left)",
+  "status": "🔴 LAST DATE TODAY (30 Dec 2026) — 1,694 Posts",
   "lifecycleStatus": "ACTIVE",
-  "badge": "Last Date: 30 Dec",
+  "badge": "TODAY: 30 Dec",
   "priority": true,
   "publishedDate": "2026-12-08",
-  "updatedDate": "2026-12-28",
+  "updatedDate": "2026-12-30",
   "organization": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
   "shortName": "UKSSSC Police",
   "state": "Uttarakhand",
@@ -656,5 +656,5 @@
       ]
     }
   ],
-  "contentHash": "71a554db2d1d6eb7"
+  "contentHash": "3f181dd77a002632"
 }

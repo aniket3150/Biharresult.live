@@ -16,12 +16,12 @@
     "Bihar",
     "Entrance Exams"
   ],
-  "status": "⚠️ LAST 2 DAYS: Extended Form Closes 31 Dec",
+  "status": "🔴 LAST DATE TOMORROW (31 Dec) — Extended Form Closes",
   "lifecycleStatus": "CLOSING_SOON",
-  "badge": "Last Date: 31 Dec",
+  "badge": "Tomorrow: 31 Dec",
   "priority": true,
   "publishedDate": "2026-12-03",
-  "updatedDate": "2026-12-29",
+  "updatedDate": "2026-12-30",
   "applicationDeadline": "2026-12-31",
   "organization": "Bihar School Examination Board (BSEB)",
   "shortName": "BSEB",
@@ -916,5 +916,5 @@
       ]
     }
   ],
-  "contentHash": "1997b9b042e3b8be"
+  "contentHash": "b60ca9f48e67d627"
 }
