@@ -510,7 +510,7 @@
           {
             "runs": [
               {
-                "text": "Prelims Exam Date (Paper I &amp; II)"
+                "text": "Prelims Exam Date (Paper I & II)"
               }
             ],
             "header": true
@@ -541,7 +541,7 @@
           {
             "runs": [
               {
-                "text": "General &amp; Other State Candidates"
+                "text": "General & Other State Candidates"
               }
             ],
             "header": true
@@ -870,5 +870,5 @@
       ]
     }
   ],
-  "contentHash": "19b0f71167995b1c"
+  "contentHash": "b0181e9baaf66581"
 }

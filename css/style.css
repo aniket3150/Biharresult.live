@@ -4083,9 +4083,12 @@ html {
   }
 
   .post-quick-nav {
-    padding: 0.32rem 0.6rem;
-    margin: 0.2rem -0.6rem 0.55rem;
-    gap: 0.28rem;
+    position: static;
+    padding: 0.28rem 0.6rem;
+    margin: 0.18rem -0.6rem 0.5rem;
+    gap: 0.24rem;
+    background: #f8fafc;
+    backdrop-filter: none;
   }
 
   .qnav-pill {
