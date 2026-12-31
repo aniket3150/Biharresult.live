@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "276",
   "slug": "bihar-bseidc-ae-je-civil-recruitment-2026-264-posts",
-  "title": "Bihar BSEIDC AE & JE Civil 264 Posts (Last Date: TODAY 31 Dec)",
+  "title": "Bihar BSEIDC AE & JE Civil 264 Posts — Form Closed 31 Dec (Merit Next)",
   "articleTitle": "Bihar BSEIDC AE & JE Civil (264 Posts) — Apply 21–31 Dec",
-  "summary": "Bihar BSEIDC 264 Posts (AE/JE Civil, Advt. 04/2026): लास्ट डेट 31 Dec (5 PM)! सैलरी ₹50k–₹65k, B.Tech/Diploma योग्यता और bseidc.bihar.gov.in लिंक देखें।",
+  "summary": "Bihar BSEIDC 264 Posts (AE ₹42,000 / JE ₹24,500) फॉर्म 31 Dec (5 PM) को बंद! अब मेरिट लिस्ट, DV व चयन अपडेट bseidc.bihar.gov.in पर देखें।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -15,10 +15,10 @@
     "Bihar",
     "State Exams"
   ],
-  "status": "🔴 Last Date TODAY 31 Dec (5:00 PM) • 264 Civil Posts",
-  "lifecycleStatus": "CLOSING_SOON",
-  "badge": "🔴 TODAY: 31 Dec (5 PM)",
-  "priority": true,
+  "status": "Form Closed 31 Dec (5 PM) • Merit List & DV Next",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Closed 31 Dec • Merit Next",
+  "priority": false,
   "publishedDate": "2026-12-21",
   "updatedDate": "2026-12-31",
   "applicationDeadline": "2026-12-31",
@@ -619,5 +619,5 @@
       ]
     }
   ],
-  "contentHash": "0e92a94a484529f2"
+  "contentHash": "f7f22ca2d919caaa"
 }
