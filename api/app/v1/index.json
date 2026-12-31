@@ -1,8 +1,104 @@
 {
   "schemaVersion": 2,
   "siteUrl": "https://biharresult.live",
-  "postCount": 203,
+  "postCount": 206,
   "posts": [
+    {
+      "id": "333",
+      "slug": "upsssc-pet-2026-result-scorecard-percentile-download",
+      "title": "UPSSSC PET 2026 Result & Scorecard OUT (30 Dec) — 24.44 Lakh Candidates",
+      "summary": "UPSSSC PET 2026 Result & Scorecard (30 Dec) जारी! 24.44 लाख छात्र upsssc.gov.in पर रजिस्ट्रेशन नंबर से परसेंटाइल व 3 साल वैलिड स्कोरकार्ड चेक करें।",
+      "primaryCategory": "latest-results",
+      "categories": [
+        "latest-results"
+      ],
+      "status": "🎯 PET Result & Percentile Scorecard LIVE (30 Dec • 3 Yr Valid)",
+      "lifecycleStatus": "RESULT_DECLARED",
+      "badge": "PET Result OUT • 3 Yr Valid",
+      "priority": true,
+      "publishedDate": "2026-12-31",
+      "updatedDate": "2026-12-31",
+      "organization": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+      "shortName": "UPSSSC PET",
+      "state": "Uttar Pradesh",
+      "sector": "State Govt",
+      "qualification": "Medical / Nursing",
+      "canonicalUrl": "https://biharresult.live/posts/results/upsssc-pet-2026-result-scorecard-percentile-download.html",
+      "relativeUrl": "posts/results/upsssc-pet-2026-result-scorecard-percentile-download.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-results-1200x675.png",
+      "keywords": [
+        "UPSSSC PET 2026 Result OUT",
+        "UPSSSC PET Scorecard 2026 Download",
+        "UPSSSC PET Percentile 2026",
+        "Advt 16-Exam/2026",
+        "upsssc.gov.in"
+      ],
+      "contentHash": "243c7cdc31493c13"
+    },
+    {
+      "id": "332",
+      "slug": "dsssb-recruitment-2027-advt-07-2026-1994-posts-nursing-officer",
+      "title": "DSSSB 1,994 Posts Recruitment 2027 (Nursing Officer, Librarian & Teaching) — Form 7 Jan",
+      "summary": "DSSSB Recruitment 2027 (Advt. 07/2026): 1,994 पद (1,355 Nursing Officer, Librarian, Teacher) का फॉर्म 7 Jan–5 Feb तक! फीस ₹100 (महिला ₹0), पूरी डिटेल।",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "🏛️ Notification OUT (30 Dec) • Apply 7 Jan–5 Feb • Women/SC/ST ₹0",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "1,994 Posts • 7 Jan Se",
+      "priority": true,
+      "publishedDate": "2026-12-31",
+      "updatedDate": "2026-12-31",
+      "organization": "Delhi Subordinate Services Selection Board (DSSSB)",
+      "shortName": "DSSSB Delhi",
+      "state": "Delhi",
+      "sector": "Teaching",
+      "qualification": "Medical / Nursing",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/dsssb-recruitment-2027-advt-07-2026-1994-posts-nursing-officer.html",
+      "relativeUrl": "posts/jobs/dsssb-recruitment-2027-advt-07-2026-1994-posts-nursing-officer.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
+      "keywords": [
+        "DSSSB Recruitment 2027 Advt 07/2026",
+        "DSSSB Nursing Officer 1355 Posts",
+        "DSSSB 1994 Posts Apply Online",
+        "dsssbonline.nic.in",
+        "Delhi Govt Jobs 2027"
+      ],
+      "contentHash": "0e1fc14695c91c3f"
+    },
+    {
+      "id": "331",
+      "slug": "upessc-up-tgt-2026-answer-key-objection-extended-17735-posts",
+      "title": "UPESSC UP TGT 17,735 Posts Answer Key OUT (Objection Extended: 5 Jan)",
+      "summary": "UPESSC UP TGT 2026 (17,735 पद) Answer Key जारी व आपत्ति डेट 5 Jan 2027 तक बढ़ी! ₹100/सवाल फीस व upessc.up.gov.in डायरेक्ट लिंक यहाँ से चेक करें।",
+      "primaryCategory": "answer-keys",
+      "categories": [
+        "answer-keys"
+      ],
+      "status": "📝 Answer Key LIVE • Objection Extended Till 5 Jan (₹100/Q)",
+      "lifecycleStatus": "ANSWER_KEY_RELEASED",
+      "badge": "Objection Till: 5 Jan",
+      "priority": true,
+      "publishedDate": "2026-12-31",
+      "updatedDate": "2026-12-31",
+      "applicationDeadline": "2027-01-05",
+      "organization": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
+      "shortName": "UPESSC TGT",
+      "state": "Uttar Pradesh",
+      "sector": "Teaching",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/answer-key/upessc-up-tgt-2026-answer-key-objection-extended-17735-posts.html",
+      "relativeUrl": "posts/answer-key/upessc-up-tgt-2026-answer-key-objection-extended-17735-posts.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-answer-key-1200x675.png",
+      "keywords": [
+        "UPESSC UP TGT Answer Key 2026",
+        "UP TGT 17735 Posts Objection 5 Jan 2027",
+        "Advt 07/2026 UPESSC",
+        "upessc.up.gov.in"
+      ],
+      "contentHash": "f6bb7b778f1cd4dc"
+    },
     {
       "id": "330",
       "slug": "ukpsc-junior-engineer-je-recruitment-2026-289-posts",
@@ -12,7 +108,7 @@
       "categories": [
         "latest-jobs"
       ],
-      "status": "🟢 Apply LIVE Today (30 Dec–19 Jan) • 289 Posts",
+      "status": "🟢 Apply LIVE (30 Dec–19 Jan) • 289 JE Posts",
       "lifecycleStatus": "ACTIVE",
       "badge": "289 JE • 30 Dec Se",
       "priority": false,
@@ -32,12 +128,12 @@
         "Diploma Engineering Job 2027",
         "psc.uk.gov.in"
       ],
-      "contentHash": "2dcea53cc0e993a8"
+      "contentHash": "c36ae9a09e1512de"
     },
     {
       "id": "329",
       "slug": "rrb-technician-grade-3-cen-02-2026-result-scorecard-dv-list",
-      "title": "RRB Technician Grade 3 Result & Scorecard OUT (30 Dec — Till 13 Jan)",
+      "title": "RRB Technician Grade 3 Result & Scorecard OUT (Till 13 Jan)",
       "summary": "बड़ी खुशखबरी! RRB Technician Grade 3 (CEN 02/2026) रिजल्ट व स्कोरकार्ड आज 30 Dec (6 PM) को जारी! 13 Jan तक rrbpatna.gov.in पर नंबर व DV लिस्ट चेक करें।",
       "primaryCategory": "latest-results",
       "categories": [
@@ -64,7 +160,7 @@
         "rrbpatna.gov.in",
         "rrbcdg.gov.in"
       ],
-      "contentHash": "285cbe1d1990565c"
+      "contentHash": "112b196238a6d529"
     },
     {
       "id": "328",
@@ -226,6 +322,69 @@
       "contentHash": "60a13d5c37d8e7f5"
     },
     {
+      "id": "323",
+      "slug": "crpf-paramedical-staff-recruitment-2027-502-posts",
+      "title": "CRPF Paramedical Staff 502 Posts — Form Opens Tomorrow (1–30 Jan)",
+      "summary": "CRPF Paramedical Staff 502 पदों की भर्ती आ गई! 10वीं/12वीं/GNM वाले 1–30 Jan 2027 तक फॉर्म भरें — SC/ST व महिलाओं की फीस ₹0, rect.crpf.gov.in लिंक देखें।",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "🛡️ Form Opens Tomorrow 1 Jan (1–30 Jan) • ₹0 SC/ST/Female",
+      "lifecycleStatus": "ACTIVE",
+      "badge": "Opens Tomorrow: 1 Jan",
+      "priority": true,
+      "publishedDate": "2026-12-28",
+      "updatedDate": "2026-12-31",
+      "applicationDeadline": "2027-01-30",
+      "organization": "Central Reserve Police Force (CRPF)",
+      "shortName": "CRPF",
+      "state": "All India",
+      "sector": "Defence",
+      "qualification": "Medical / Nursing",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/crpf-paramedical-staff-recruitment-2027-502-posts.html",
+      "relativeUrl": "posts/jobs/crpf-paramedical-staff-recruitment-2027-502-posts.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
+      "keywords": [
+        "CRPF Paramedical Staff 2027",
+        "CRPF 502 Posts",
+        "CRPF Staff Nurse Constable Vacancy",
+        "rect.crpf.gov.in"
+      ],
+      "contentHash": "33fd68373b3d5929"
+    },
+    {
+      "id": "321",
+      "slug": "isro-ursc-technician-driver-admit-card-2026-61-posts",
+      "title": "ISRO URSC Technician & Driver Admit Card (Exam: TODAY 31 Dec)",
+      "summary": "ISRO URSC Technician-B व Driver (61 Posts) Admit Card 28 Dec को जारी! CBT परीक्षा 31 Dec 2026 को है — ursc.gov.in डायरेक्ट डाउनलोड लिंक और पैटर्न देखें।",
+      "primaryCategory": "admit-cards",
+      "categories": [
+        "admit-cards"
+      ],
+      "status": "🔴 Exam TODAY (31 Dec 2026) • Download Hall Ticket",
+      "lifecycleStatus": "ADMIT_CARD_RELEASED",
+      "badge": "Exam TODAY: 31 Dec",
+      "priority": true,
+      "publishedDate": "2026-12-28",
+      "updatedDate": "2026-12-31",
+      "organization": "Indian Space Research Organisation (ISRO — URSC Bengaluru)",
+      "shortName": "ISRO URSC",
+      "state": "All India",
+      "sector": "Central Govt",
+      "qualification": "12th Pass",
+      "canonicalUrl": "https://biharresult.live/posts/admit-card/isro-ursc-technician-driver-admit-card-2026-61-posts.html",
+      "relativeUrl": "posts/admit-card/isro-ursc-technician-driver-admit-card-2026-61-posts.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
+      "keywords": [
+        "ISRO URSC Admit Card 2026",
+        "ISRO URSC 04 2026 Technician Driver Hall Ticket",
+        "ISRO URSC CBT 31 Dec 2026",
+        "isro.gov.in careers"
+      ],
+      "contentHash": "cdd34b1451eaeaec"
+    },
+    {
       "id": "322",
       "slug": "rrb-group-d-level-1-cen-10-2026-recruitment-35600-posts",
       "title": "RRB Group D 35,600 Posts (CEN 10/2026) — Form 5 Jan, Syllabus & PET",
@@ -263,37 +422,6 @@
         "rrbapply.gov.in"
       ],
       "contentHash": "33bacf72c5c29833"
-    },
-    {
-      "id": "321",
-      "slug": "isro-ursc-technician-driver-admit-card-2026-61-posts",
-      "title": "ISRO URSC Technician & Driver Admit Card (Exam: 31 Dec)",
-      "summary": "ISRO URSC Technician-B व Driver (61 Posts) Admit Card 28 Dec को जारी! CBT परीक्षा 31 Dec 2026 को है — ursc.gov.in डायरेक्ट डाउनलोड लिंक और पैटर्न देखें।",
-      "primaryCategory": "admit-cards",
-      "categories": [
-        "admit-cards"
-      ],
-      "status": "Exam Tomorrow (31 Dec) — Download Hall Ticket",
-      "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "Exam Tomorrow: 31 Dec",
-      "priority": true,
-      "publishedDate": "2026-12-28",
-      "updatedDate": "2026-12-30",
-      "organization": "Indian Space Research Organisation (ISRO — URSC Bengaluru)",
-      "shortName": "ISRO URSC",
-      "state": "All India",
-      "sector": "Central Govt",
-      "qualification": "12th Pass",
-      "canonicalUrl": "https://biharresult.live/posts/admit-card/isro-ursc-technician-driver-admit-card-2026-61-posts.html",
-      "relativeUrl": "posts/admit-card/isro-ursc-technician-driver-admit-card-2026-61-posts.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-admit-card-1200x675.png",
-      "keywords": [
-        "ISRO URSC Admit Card 2026",
-        "ISRO URSC 04 2026 Technician Driver Hall Ticket",
-        "ISRO URSC CBT 31 Dec 2026",
-        "isro.gov.in careers"
-      ],
-      "contentHash": "36b2ad08bc33c914"
     },
     {
       "id": "320",
@@ -357,38 +485,6 @@
         "rrbpatna.gov.in"
       ],
       "contentHash": "47bfbfc6a045573d"
-    },
-    {
-      "id": "323",
-      "slug": "crpf-paramedical-staff-recruitment-2027-502-posts",
-      "title": "CRPF Paramedical Staff 502 Posts — Form 1–30 Jan (₹0 SC/ST/Female)",
-      "summary": "CRPF Paramedical Staff 502 पदों की भर्ती आ गई! 10वीं/12वीं/GNM वाले 1–30 Jan 2027 तक फॉर्म भरें — SC/ST व महिलाओं की फीस ₹0, rect.crpf.gov.in लिंक देखें।",
-      "primaryCategory": "latest-jobs",
-      "categories": [
-        "latest-jobs"
-      ],
-      "status": "Notification OUT • Apply 1–30 Jan 2027",
-      "lifecycleStatus": "ACTIVE",
-      "badge": "502 Posts • 1–30 Jan",
-      "priority": true,
-      "publishedDate": "2026-12-28",
-      "updatedDate": "2026-12-28",
-      "applicationDeadline": "2027-01-30",
-      "organization": "Central Reserve Police Force (CRPF)",
-      "shortName": "CRPF",
-      "state": "All India",
-      "sector": "Defence",
-      "qualification": "Medical / Nursing",
-      "canonicalUrl": "https://biharresult.live/posts/jobs/crpf-paramedical-staff-recruitment-2027-502-posts.html",
-      "relativeUrl": "posts/jobs/crpf-paramedical-staff-recruitment-2027-502-posts.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
-      "keywords": [
-        "CRPF Paramedical Staff 2027",
-        "CRPF 502 Posts",
-        "CRPF Staff Nurse Constable Vacancy",
-        "rect.crpf.gov.in"
-      ],
-      "contentHash": "fdad449c4f3ed9e3"
     },
     {
       "id": "318",
@@ -1182,6 +1278,38 @@
       "contentHash": "d462a28d065d1c34"
     },
     {
+      "id": "281",
+      "slug": "upsc-direct-recruitment-advt-15-2026-assistant-legislative-counsel",
+      "title": "UPSC Direct Recruitment Advt. 15/2026 (Last Date: Tomorrow 1 Jan)",
+      "summary": "UPSC Advt. 15/2026 Assistant Legislative Counsel (Pay Level-11, ₹67,700+): अंतिम तिथि 1 Jan 2027 (6 PM), फीस ₹25 — upsconline.nic.in ORA लिंक देखें।",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "⚠️ Last Date Tomorrow (1 Jan 2027)",
+      "lifecycleStatus": "CLOSING_SOON",
+      "badge": "Tomorrow: 1 Jan",
+      "priority": true,
+      "publishedDate": "2026-12-22",
+      "updatedDate": "2026-12-31",
+      "applicationDeadline": "2027-01-01",
+      "organization": "Union Public Service Commission (UPSC)",
+      "shortName": "UPSC",
+      "state": "All India",
+      "sector": "UPSC",
+      "qualification": "Post Graduate / Law",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/upsc-direct-recruitment-advt-15-2026-assistant-legislative-counsel.html",
+      "relativeUrl": "posts/jobs/upsc-direct-recruitment-advt-15-2026-assistant-legislative-counsel.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
+      "keywords": [
+        "UPSC Advt 15/2026",
+        "UPSC Assistant Legislative Counsel 2026",
+        "UPSC Direct Recruitment ORA 2026",
+        "upsconline.nic.in"
+      ],
+      "contentHash": "14a42c11ad1ee68a"
+    },
+    {
       "id": "282",
       "slug": "bihar-board-12th-inter-exam-2027-timetable-practical-admit-card",
       "title": "Bihar Board 12th Inter Practical Admit Card OUT (Till 9 Jan)",
@@ -1214,38 +1342,6 @@
         "intermediate.biharboardonline.com"
       ],
       "contentHash": "33feee4bf801de50"
-    },
-    {
-      "id": "281",
-      "slug": "upsc-direct-recruitment-advt-15-2026-assistant-legislative-counsel",
-      "title": "UPSC Direct Recruitment Advt. 15/2026 (Last Date: 1 Jan)",
-      "summary": "UPSC Advt. 15/2026 Assistant Legislative Counsel (Pay Level-11, ₹67,700+): अंतिम तिथि 1 Jan 2027 (6 PM), फीस ₹25 — upsconline.nic.in ORA लिंक देखें।",
-      "primaryCategory": "latest-jobs",
-      "categories": [
-        "latest-jobs"
-      ],
-      "status": "⚠️ LAST DATE WARNING: 01 Jan 2027 (4 Days Left)",
-      "lifecycleStatus": "CLOSING_SOON",
-      "badge": "Last Date: 1 Jan",
-      "priority": true,
-      "publishedDate": "2026-12-22",
-      "updatedDate": "2026-12-28",
-      "applicationDeadline": "2027-01-01",
-      "organization": "Union Public Service Commission (UPSC)",
-      "shortName": "UPSC",
-      "state": "All India",
-      "sector": "UPSC",
-      "qualification": "Post Graduate / Law",
-      "canonicalUrl": "https://biharresult.live/posts/jobs/upsc-direct-recruitment-advt-15-2026-assistant-legislative-counsel.html",
-      "relativeUrl": "posts/jobs/upsc-direct-recruitment-advt-15-2026-assistant-legislative-counsel.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/discover-jobs-1200x675.png",
-      "keywords": [
-        "UPSC Advt 15/2026",
-        "UPSC Assistant Legislative Counsel 2026",
-        "UPSC Direct Recruitment ORA 2026",
-        "upsconline.nic.in"
-      ],
-      "contentHash": "50d0c988a881d1d8"
     },
     {
       "id": "284",
@@ -1378,18 +1474,18 @@
     {
       "id": "277",
       "slug": "bihar-biada-area-officer-manager-recruitment-2026-92-posts",
-      "title": "Bihar BIADA Area Officer 92 Posts (Last Date: 31 Dec)",
+      "title": "Bihar BIADA Area Officer 92 Posts (Last Date: TODAY 31 Dec)",
       "summary": "Bihar BIADA 92 Posts (Area Officer/Manager): आवेदन की अंतिम तिथि 31 Dec 2026! सैलरी, इंटरव्यू चयन प्रक्रिया और biadabihar.in ऑनलाइन अप्लाई लिंक यहाँ देखें।",
       "primaryCategory": "latest-jobs",
       "categories": [
         "latest-jobs"
       ],
-      "status": "⚠️ LAST DATE TOMORROW (31 Dec) — Apply Now",
+      "status": "🔴 Apply Closes TODAY (31 Dec) • 92 Posts",
       "lifecycleStatus": "CLOSING_SOON",
-      "badge": "Tomorrow: 31 Dec",
+      "badge": "TODAY: 31 Dec",
       "priority": true,
       "publishedDate": "2026-12-21",
-      "updatedDate": "2026-12-30",
+      "updatedDate": "2026-12-31",
       "applicationDeadline": "2026-12-31",
       "organization": "Bihar Industrial Area Development Authority (BIADA), Govt. of Bihar",
       "shortName": "BIADA Bihar",
@@ -1405,23 +1501,23 @@
         "BIADA Manager Vacancy Bihar",
         "biada1.bihar.gov.in"
       ],
-      "contentHash": "5d2f2f53c9e555ad"
+      "contentHash": "914e977e6098e897"
     },
     {
       "id": "276",
       "slug": "bihar-bseidc-ae-je-civil-recruitment-2026-264-posts",
-      "title": "Bihar BSEIDC AE & JE Civil 264 Posts (Last Date: 31 Dec)",
+      "title": "Bihar BSEIDC AE & JE Civil 264 Posts (Last Date: TODAY 31 Dec)",
       "summary": "Bihar BSEIDC 264 Posts (AE/JE Civil, Advt. 04/2026): लास्ट डेट 31 Dec (5 PM)! सैलरी ₹50k–₹65k, B.Tech/Diploma योग्यता और bseidc.bihar.gov.in लिंक देखें।",
       "primaryCategory": "latest-jobs",
       "categories": [
         "latest-jobs"
       ],
-      "status": "🔴 LAST DATE TOMORROW (31 Dec, 5 PM) — Apply Now",
+      "status": "🔴 Last Date TODAY 31 Dec (5:00 PM) • 264 Civil Posts",
       "lifecycleStatus": "CLOSING_SOON",
-      "badge": "Tomorrow: 31 Dec",
+      "badge": "🔴 TODAY: 31 Dec (5 PM)",
       "priority": true,
       "publishedDate": "2026-12-21",
-      "updatedDate": "2026-12-30",
+      "updatedDate": "2026-12-31",
       "applicationDeadline": "2026-12-31",
       "organization": "Bihar State Educational Infrastructure Development Corporation Ltd. (BSEIDC)",
       "shortName": "BSEIDC Bihar",
@@ -1437,7 +1533,7 @@
         "Bihar Civil Engineer Vacancy 2026",
         "bseidc.bihar.gov.in"
       ],
-      "contentHash": "81a320327b0adf76"
+      "contentHash": "0e92a94a484529f2"
     },
     {
       "id": "278",
@@ -1847,18 +1943,18 @@
     {
       "id": "261",
       "slug": "bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts",
-      "title": "Bank of Maharashtra Scale-II 500 Posts (Last Date: 31 Dec)",
+      "title": "Bank of Maharashtra Scale-II 500 Posts (Last Date: TODAY 31 Dec)",
       "summary": "Bank of Maharashtra Generalist Officer Scale-II (500 पद): अंतिम तिथि 31 Dec 2026! Revised सैलरी ₹64,820–₹93,960, योग्यता और bankofmaharashtra.in लिंक देखें।",
       "primaryCategory": "latest-jobs",
       "categories": [
         "latest-jobs"
       ],
-      "status": "⚠️ LAST DATE WARNING: 31 Dec 2026 (3 Days Left)",
+      "status": "🔴 Apply Closes TODAY (31 Dec) • 500 Posts",
       "lifecycleStatus": "ACTIVE",
-      "badge": "Last Date: 31 Dec",
+      "badge": "TODAY: 31 Dec",
       "priority": true,
       "publishedDate": "2026-12-16",
-      "updatedDate": "2026-12-28",
+      "updatedDate": "2026-12-31",
       "organization": "Bank of Maharashtra (BOM)",
       "shortName": "Bank of Maharashtra",
       "state": "Maharashtra",
@@ -1873,7 +1969,7 @@
         "Bank of Maharashtra Generalist Officer",
         "bankofmaharashtra.bank.in"
       ],
-      "contentHash": "24f410f19e6ca55e"
+      "contentHash": "d79710b02d2e1464"
     },
     {
       "id": "260",
@@ -2257,18 +2353,18 @@
     {
       "id": "255",
       "slug": "cwc-assistant-manager-junior-executive-2026",
-      "title": "CWC Assistant Manager & JE Admit Card (Exam: 31 Dec)",
+      "title": "CWC Assistant Manager & JE Admit Card (Exam: TODAY 31 Dec)",
       "summary": "CWC Assistant Manager व Junior Executive Admit Card लाइव है! परीक्षा 31 Dec 2026 को है — ce.cwc.in/ibpsonline हॉल टिकट डाउनलोड और एग्जाम पैटर्न देखें।",
       "primaryCategory": "admit-cards",
       "categories": [
         "admit-cards"
       ],
-      "status": "Exam Tomorrow (31 Dec) — Download Hall Ticket",
+      "status": "🔴 Exam TODAY (31 Dec 2026) • Download Hall Ticket",
       "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "Exam Tomorrow: 31 Dec",
+      "badge": "Exam TODAY: 31 Dec",
       "priority": true,
       "publishedDate": "2026-12-14",
-      "updatedDate": "2026-12-30",
+      "updatedDate": "2026-12-31",
       "applicationDeadline": "2026-11-15",
       "organization": "Central Warehousing Corporation (CWC) / IBPS",
       "shortName": "CWC / IBPS",
@@ -2284,23 +2380,23 @@
         "ibpsreg.ibps.in/cwcaug26",
         "Admit Card"
       ],
-      "contentHash": "2805196d14a2de49"
+      "contentHash": "7b0c253755cc832b"
     },
     {
       "id": "126",
       "slug": "rrb-ntpc-graduate-level-06-2026",
-      "title": "RRB NTPC Graduate CBT-1 Admit Card (Ends: 31 Dec)",
+      "title": "RRB NTPC Graduate CBT-1 Admit Card (Last Exam Day: TODAY 31 Dec)",
       "summary": "RRB NTPC Graduate (CEN 06/2026) CBT-1 परीक्षा 31 Dec को समाप्त हो रही है! अपना E-Call Letter, Exam City Slip और रिपोर्टिंग निर्देश rrb.digialm.com से लें।",
       "primaryCategory": "admit-cards",
       "categories": [
         "admit-cards"
       ],
-      "status": "🔴 CBT-1 Ends Tomorrow (31 Dec) — Download Hall Ticket",
+      "status": "🔴 CBT-1 Final Exam Day TODAY (31 Dec) • Answer Key Next",
       "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "Ends Tomorrow: 31 Dec",
+      "badge": "🔴 Ends TODAY: 31 Dec",
       "priority": true,
       "publishedDate": "2026-12-14",
-      "updatedDate": "2026-12-30",
+      "updatedDate": "2026-12-31",
       "applicationDeadline": "2026-11-08",
       "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
       "shortName": "RRB",
@@ -2316,7 +2412,7 @@
         "Admit Card",
         "All India Exams"
       ],
-      "contentHash": "c37d285367f25d6a"
+      "contentHash": "550a6e608d9efe8c"
     },
     {
       "id": "251",
@@ -3238,18 +3334,18 @@
     {
       "id": "226",
       "slug": "ssc-chsl-tier-1-admit-card-2026",
-      "title": "SSC CHSL Tier-1 Admit Card 2,536 Posts (Ends: 31 Dec)",
+      "title": "SSC CHSL Tier-1 Admit Card 2,536 Posts (Last Exam Day: TODAY 31 Dec)",
       "summary": "SSC CHSL Tier-1 (2,536 पद) परीक्षा 31 Dec को खत्म हो रही है! Central Region (Bihar/UP) एडमिट कार्ड, शिफ्ट टाइमिंग और ssc.gov.in लॉगिन लिंक यहाँ देखें।",
       "primaryCategory": "admit-cards",
       "categories": [
         "admit-cards"
       ],
-      "status": "🔴 Exam Ends Tomorrow (31 Dec) — Download Admit Card",
+      "status": "🔴 Tier-1 Final Exam Day TODAY (31 Dec) • Answer Key Next",
       "lifecycleStatus": "ADMIT_CARD_RELEASED",
-      "badge": "Ends Tomorrow: 31 Dec",
+      "badge": "🔴 Ends TODAY: 31 Dec",
       "priority": true,
       "publishedDate": "2026-12-09",
-      "updatedDate": "2026-12-30",
+      "updatedDate": "2026-12-31",
       "organization": "Staff Selection Commission (SSC)",
       "shortName": "SSC",
       "state": "All India",
@@ -3264,7 +3360,7 @@
         "ssc.gov.in",
         "Admit Card"
       ],
-      "contentHash": "003bfdbc36bce584"
+      "contentHash": "b4a89d298813720d"
     },
     {
       "id": "223",
@@ -3361,6 +3457,63 @@
       "contentHash": "19aeaf3021e032c1"
     },
     {
+      "id": "215",
+      "slug": "cci-cotton-corporation-of-india-scorecard-result-2026",
+      "title": "CCI Result & Scorecard Download (Last Date: TODAY 31 Dec)",
+      "summary": "CCI Result & Scorecard: CCI रिजल्ट जारी/अपडेट! मेरिट लिस्ट PDF, स्कोरकार्ड, कट-ऑफ मार्क्स (cotcorp.org.in) और अगला चरण BiharResult.Live पर देखें।",
+      "primaryCategory": "latest-results",
+      "categories": [
+        "latest-results"
+      ],
+      "status": "🔴 Scorecard Download Closes TODAY (31 Dec)",
+      "lifecycleStatus": "RESULT_DECLARED",
+      "badge": "TODAY: 31 Dec",
+      "priority": true,
+      "publishedDate": "2026-12-08",
+      "updatedDate": "2026-12-31",
+      "organization": "Cotton Corporation of India (CCI)",
+      "shortName": "CCI",
+      "state": "All India",
+      "sector": "Central Govt",
+      "qualification": "B.Ed / TET",
+      "canonicalUrl": "https://biharresult.live/posts/results/cci-cotton-corporation-of-india-scorecard-result-2026.html",
+      "relativeUrl": "posts/results/cci-cotton-corporation-of-india-scorecard-result-2026.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/cci-scorecard-result-2026-banner.png",
+      "keywords": [
+        "CCI Result 2026",
+        "Cotton Corporation of India Scorecard",
+        "cotcorp.org.in",
+        "Result"
+      ],
+      "contentHash": "1bfa5cd2a1c6a0fd"
+    },
+    {
+      "id": "212",
+      "slug": "uksssc-constable-fireman-forest-guard-recruitment-2026",
+      "title": "UKSSSC Constable & Fireman 1,694 Posts (Closed 30 Dec • Correction 31 Dec–2 Jan)",
+      "summary": "UKSSSC Constable & Fireman (1,694 पद) आवेदन 30 Dec को बंद! अब 31 Dec–2 Jan तक फॉर्म करेक्शन विंडो व 4 April 2027 परीक्षा अपडेट sssc.uk.gov.in पर देखें।",
+      "primaryCategory": "latest-jobs",
+      "categories": [
+        "latest-jobs"
+      ],
+      "status": "Form Closed 30 Dec • Correction 31 Dec–2 Jan • Exam 4 Apr 2027",
+      "lifecycleStatus": "ARCHIVED",
+      "badge": "Correction: 31 Dec–2 Jan",
+      "priority": false,
+      "publishedDate": "2026-12-08",
+      "updatedDate": "2026-12-31",
+      "organization": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+      "shortName": "UKSSSC Police",
+      "state": "Uttarakhand",
+      "sector": "Police",
+      "qualification": "Graduate",
+      "canonicalUrl": "https://biharresult.live/posts/jobs/uksssc-constable-fireman-forest-guard-recruitment-2026.html",
+      "relativeUrl": "posts/jobs/uksssc-constable-fireman-forest-guard-recruitment-2026.html",
+      "thumbnailUrl": "https://biharresult.live/assets/banners/uksssc-constable-1694-2026-banner.png",
+      "keywords": [],
+      "contentHash": "8f0f63ee41779e56"
+    },
+    {
       "id": "221",
       "slug": "bpsc-tre-4-exam-date-2027-syllabus-admit-card",
       "title": "BPSC TRE 4.0 Exam Date OUT (24–27 April 2027) — 33,320 Posts & Syllabus",
@@ -3394,32 +3547,6 @@
       "contentHash": "e55d22545c57b9cb"
     },
     {
-      "id": "212",
-      "slug": "uksssc-constable-fireman-forest-guard-recruitment-2026",
-      "title": "UKSSSC Constable & Fireman 1,694 Posts (Last Date: 30 Dec)",
-      "summary": "UKSSSC Police Constable, Fireman व Forest Guard (1,694 पद): लास्ट डेट 30 Dec (2 दिन शेष)! 12वीं योग्यता, फिजिकल और sssc.uk.gov.in अप्लाई लिंक यहाँ देखें।",
-      "primaryCategory": "latest-jobs",
-      "categories": [
-        "latest-jobs"
-      ],
-      "status": "🔴 LAST DATE TODAY (30 Dec 2026) — 1,694 Posts",
-      "lifecycleStatus": "ACTIVE",
-      "badge": "TODAY: 30 Dec",
-      "priority": true,
-      "publishedDate": "2026-12-08",
-      "updatedDate": "2026-12-30",
-      "organization": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
-      "shortName": "UKSSSC Police",
-      "state": "Uttarakhand",
-      "sector": "Police",
-      "qualification": "Graduate",
-      "canonicalUrl": "https://biharresult.live/posts/jobs/uksssc-constable-fireman-forest-guard-recruitment-2026.html",
-      "relativeUrl": "posts/jobs/uksssc-constable-fireman-forest-guard-recruitment-2026.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/uksssc-constable-1694-2026-banner.png",
-      "keywords": [],
-      "contentHash": "3f181dd77a002632"
-    },
-    {
       "id": "220",
       "slug": "indian-coast-guard-assistant-commandant-01-2028-batch",
       "title": "Indian Coast Guard AC (170 Posts) — Closed 27 Dec",
@@ -3450,37 +3577,6 @@
         "Latest Jobs"
       ],
       "contentHash": "4518bd8c21ac95f8"
-    },
-    {
-      "id": "215",
-      "slug": "cci-cotton-corporation-of-india-scorecard-result-2026",
-      "title": "CCI Result & Scorecard Download (Last Date: 31 Dec)",
-      "summary": "CCI Result & Scorecard: CCI रिजल्ट जारी/अपडेट! मेरिट लिस्ट PDF, स्कोरकार्ड, कट-ऑफ मार्क्स (cotcorp.org.in) और अगला चरण BiharResult.Live पर देखें।",
-      "primaryCategory": "latest-results",
-      "categories": [
-        "latest-results"
-      ],
-      "status": "⚠️ LAST DATE WARNING: Download Scorecard Till 31 Dec",
-      "lifecycleStatus": "RESULT_DECLARED",
-      "badge": "Last Date: 31 Dec",
-      "priority": true,
-      "publishedDate": "2026-12-08",
-      "updatedDate": "2026-12-28",
-      "organization": "Cotton Corporation of India (CCI)",
-      "shortName": "CCI",
-      "state": "All India",
-      "sector": "Central Govt",
-      "qualification": "B.Ed / TET",
-      "canonicalUrl": "https://biharresult.live/posts/results/cci-cotton-corporation-of-india-scorecard-result-2026.html",
-      "relativeUrl": "posts/results/cci-cotton-corporation-of-india-scorecard-result-2026.html",
-      "thumbnailUrl": "https://biharresult.live/assets/banners/cci-scorecard-result-2026-banner.png",
-      "keywords": [
-        "CCI Result 2026",
-        "Cotton Corporation of India Scorecard",
-        "cotcorp.org.in",
-        "Result"
-      ],
-      "contentHash": "96e50b2b6817ebda"
     },
     {
       "id": "211",
@@ -3891,18 +3987,18 @@
     {
       "id": "192",
       "slug": "rrc-ncr-group-c-d-scouts-guides-recruitment-2026",
-      "title": "RRC NCR Scouts & Guides Recruitment (Last Date: 31 Dec)",
+      "title": "RRC NCR Scouts & Guides Recruitment (Last Date: TODAY 31 Dec)",
       "summary": "RRC NCR Scouts & Guides: RRC NCR (UP) भर्ती — LAST DATE WARNING: 31 Dec 2026 (! पात्रता, आयु सीमा, फीस और ऑनलाइन फॉर्म लिंक (rrcpryj.org) यहाँ देखें।",
       "primaryCategory": "latest-jobs",
       "categories": [
         "latest-jobs"
       ],
-      "status": "⚠️ LAST DATE WARNING: 31 Dec 2026 (3 Days Left)",
+      "status": "🔴 Apply Closes TODAY (31 Dec)",
       "lifecycleStatus": "ACTIVE",
-      "badge": "Last Date: 31 Dec",
+      "badge": "TODAY: 31 Dec",
       "priority": true,
       "publishedDate": "2026-12-05",
-      "updatedDate": "2026-12-28",
+      "updatedDate": "2026-12-31",
       "organization": "Railway Recruitment Cell (RRC), North Central Railway",
       "shortName": "RRC NCR",
       "state": "All India",
@@ -3917,7 +4013,7 @@
         "rrcpryj.org",
         "Latest Jobs"
       ],
-      "contentHash": "276a373c3e663a35"
+      "contentHash": "bdb612fe426c9455"
     },
     {
       "id": "187",
@@ -4364,19 +4460,19 @@
     {
       "id": "173",
       "slug": "bihar-deled-joint-entrance-exam-2027-29-online-form",
-      "title": "Bihar D.El.Ed. 2027–29 Extended Form (Last Date: 31 Dec)",
+      "title": "Bihar D.El.Ed. 2027–29 Extended Form (Last Date: TODAY 31 Dec)",
       "summary": "Bihar D.El.Ed. 2027–29 Admission: फॉर्म भरने की तारीख 31 Dec तक बढ़ी! 12वीं (50%) योग्यता, ₹960 फीस, एंट्रेंस सिलेबस और BSEB ऑनलाइन लिंक यहाँ देखें।",
       "primaryCategory": "admissions",
       "categories": [
         "admissions",
         "bihar-board"
       ],
-      "status": "🔴 LAST DATE TOMORROW (31 Dec) — Extended Form Closes",
+      "status": "🔴 Last Date TODAY (31 Dec) • Extended Apply Window",
       "lifecycleStatus": "CLOSING_SOON",
-      "badge": "Tomorrow: 31 Dec",
+      "badge": "🔴 TODAY: 31 Dec",
       "priority": true,
       "publishedDate": "2026-12-03",
-      "updatedDate": "2026-12-30",
+      "updatedDate": "2026-12-31",
       "applicationDeadline": "2026-12-31",
       "organization": "Bihar School Examination Board (BSEB)",
       "shortName": "BSEB",
@@ -4394,7 +4490,7 @@
         "Admission",
         "deledregistration.cbrt.co.in"
       ],
-      "contentHash": "b60ca9f48e67d627"
+      "contentHash": "2d1e93250f593def"
     },
     {
       "id": "176",
@@ -4457,18 +4553,18 @@
     {
       "id": "132",
       "slug": "national-scholarship-portal-nsp-2026-27-otr-registration",
-      "title": "NSP Scholarship 2026–27 OTR Apply (Last Date: 31 Dec)",
+      "title": "NSP Scholarship 2026–27 OTR Apply (Last Date: TODAY 31 Dec)",
       "summary": "National Scholarship Portal (NSP) 2026–27: छात्रवृत्ति OTR व ऑनलाइन फॉर्म की अंतिम तिथि 31 Dec 2026! पात्रता, दस्तावेज़ और scholarships.gov.in लिंक देखें।",
       "primaryCategory": "scholarships",
       "categories": [
         "scholarships"
       ],
-      "status": "⚠️ LAST DATE WARNING: 31 Dec 2026 (Central Schemes)",
+      "status": "🔴 Central Sector / Post Matric Apply Closes TODAY (31 Dec)",
       "lifecycleStatus": "ACTIVE",
-      "badge": "Last Date: 31 Dec",
+      "badge": "🔴 TODAY: 31 Dec",
       "priority": true,
       "publishedDate": "2026-12-02",
-      "updatedDate": "2026-12-28",
+      "updatedDate": "2026-12-31",
       "organization": "National Scholarship Portal (Ministry of Electronics & IT, Govt. of India)",
       "shortName": "NSP",
       "state": "All India",
@@ -4483,7 +4579,7 @@
         "scholarships.gov.in",
         "Central Sector Scholarship"
       ],
-      "contentHash": "9d890b11a515e2f7"
+      "contentHash": "5b9286553242aef2"
     },
     {
       "id": "133",
@@ -5279,18 +5375,18 @@
     {
       "id": "104",
       "slug": "bpsc-aedo-recruitment-2026",
-      "title": "BPSC AEDO 935 Posts, Bihar (Fee TODAY 30 Dec • Last 31 Dec)",
+      "title": "BPSC AEDO 935 Posts, Bihar (Form Last Date: TODAY 31 Dec)",
       "summary": "BPSC AEDO 935 Posts (Advt. 16/2026): आवेदन अंतिम तिथि 31 Dec (फीस 30 Dec)! सैलरी ₹29,200+, ग्रेजुएशन योग्यता और bpsconline.bihar.gov.in अप्लाई लिंक।",
       "primaryCategory": "latest-jobs",
       "categories": [
         "latest-jobs"
       ],
-      "status": "🔴 FEE LAST DATE TODAY (30 Dec) • Form Tomorrow 31 Dec",
+      "status": "🔴 Final Form Submission Closes TODAY (31 Dec) • Prelims 28 May",
       "lifecycleStatus": "CLOSING_SOON",
-      "badge": "Fee TODAY: 30 Dec",
+      "badge": "🔴 Form TODAY: 31 Dec",
       "priority": true,
       "publishedDate": "2026-11-26",
-      "updatedDate": "2026-12-30",
+      "updatedDate": "2026-12-31",
       "applicationDeadline": "2026-12-31",
       "organization": "Bihar Public Service Commission",
       "shortName": "BPSC",
@@ -5306,7 +5402,7 @@
         "BPSC Advt 16/2026",
         "Apply from 1 December 2026"
       ],
-      "contentHash": "6c0a06ec03248d5d"
+      "contentHash": "4fba3f35190f9363"
     },
     {
       "id": "31",

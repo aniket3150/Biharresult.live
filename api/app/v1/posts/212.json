@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "212",
   "slug": "uksssc-constable-fireman-forest-guard-recruitment-2026",
-  "title": "UKSSSC Constable & Fireman 1,694 Posts (Last Date: 30 Dec)",
+  "title": "UKSSSC Constable & Fireman 1,694 Posts (Closed 30 Dec • Correction 31 Dec–2 Jan)",
   "articleTitle": "UKSSSC Constable & Fireman (1,694 Posts) — Apply 8–30 Dec",
-  "summary": "UKSSSC Police Constable, Fireman व Forest Guard (1,694 पद): लास्ट डेट 30 Dec (2 दिन शेष)! 12वीं योग्यता, फिजिकल और sssc.uk.gov.in अप्लाई लिंक यहाँ देखें।",
+  "summary": "UKSSSC Constable & Fireman (1,694 पद) आवेदन 30 Dec को बंद! अब 31 Dec–2 Jan तक फॉर्म करेक्शन विंडो व 4 April 2027 परीक्षा अपडेट sssc.uk.gov.in पर देखें।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -15,12 +15,12 @@
     "Police",
     "State Exams"
   ],
-  "status": "🔴 LAST DATE TODAY (30 Dec 2026) — 1,694 Posts",
-  "lifecycleStatus": "ACTIVE",
-  "badge": "TODAY: 30 Dec",
-  "priority": true,
+  "status": "Form Closed 30 Dec • Correction 31 Dec–2 Jan • Exam 4 Apr 2027",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Correction: 31 Dec–2 Jan",
+  "priority": false,
   "publishedDate": "2026-12-08",
-  "updatedDate": "2026-12-30",
+  "updatedDate": "2026-12-31",
   "organization": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
   "shortName": "UKSSSC Police",
   "state": "Uttarakhand",
@@ -656,5 +656,5 @@
       ]
     }
   ],
-  "contentHash": "3f181dd77a002632"
+  "contentHash": "8f0f63ee41779e56"
 }
