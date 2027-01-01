@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "226",
   "slug": "ssc-chsl-tier-1-admit-card-2026",
-  "title": "SSC CHSL Tier-1 Admit Card 2,536 Posts (Last Exam Day: TODAY 31 Dec)",
+  "title": "SSC CHSL Tier-1 Held (Ended 31 Dec) — Answer Key & Result Next",
   "articleTitle": "SSC CHSL Tier-1 Admit Card OUT (2,536) — Exam 3–31 Dec",
   "summary": "SSC CHSL Tier-1 (2,536 पद) परीक्षा 31 Dec को खत्म हो रही है! Central Region (Bihar/UP) एडमिट कार्ड, शिफ्ट टाइमिंग और ssc.gov.in लॉगिन लिंक यहाँ देखें।",
   "primaryCategory": "admit-cards",
@@ -14,12 +14,12 @@
     "SSC",
     "Central Exams"
   ],
-  "status": "🔴 Tier-1 Final Exam Day TODAY (31 Dec) • Answer Key Next",
+  "status": "Tier-1 Exam Ended (31 Dec) • Answer Key & Result Next",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "🔴 Ends TODAY: 31 Dec",
+  "badge": "Exam Ended • Key Next",
   "priority": true,
   "publishedDate": "2026-12-09",
-  "updatedDate": "2026-12-31",
+  "updatedDate": "2027-01-01",
   "organization": "Staff Selection Commission (SSC)",
   "shortName": "SSC",
   "state": "All India",
@@ -673,5 +673,5 @@
       ]
     }
   ],
-  "contentHash": "b4a89d298813720d"
+  "contentHash": "6ce6aa661b39711f"
 }

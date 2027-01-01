@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "126",
   "slug": "rrb-ntpc-graduate-level-06-2026",
-  "title": "RRB NTPC Graduate CBT-1 Admit Card (Last Exam Day: TODAY 31 Dec)",
+  "title": "RRB NTPC Graduate CBT-1 Held (Ended 31 Dec) — Answer Key Next",
   "articleTitle": "RRB NTPC Graduate Admit Card 2026 OUT — Exam 23–31 Dec",
   "summary": "RRB NTPC Graduate (CEN 06/2026) CBT-1 परीक्षा 31 Dec को समाप्त हो रही है! अपना E-Call Letter, Exam City Slip और रिपोर्टिंग निर्देश rrb.digialm.com से लें।",
   "primaryCategory": "admit-cards",
@@ -13,12 +13,12 @@
     "Admit Card",
     "RRB"
   ],
-  "status": "🔴 CBT-1 Final Exam Day TODAY (31 Dec) • Answer Key Next",
+  "status": "CBT-1 Exam Ended (31 Dec) • Answer Key Next",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "🔴 Ends TODAY: 31 Dec",
+  "badge": "CBT Ended • Key Next",
   "priority": true,
   "publishedDate": "2026-12-14",
-  "updatedDate": "2026-12-31",
+  "updatedDate": "2027-01-01",
   "applicationDeadline": "2026-11-08",
   "organization": "Railway Recruitment Boards / Cells (RRB / RRC)",
   "shortName": "RRB",
@@ -1170,5 +1170,5 @@
       ]
     }
   ],
-  "contentHash": "550a6e608d9efe8c"
+  "contentHash": "d1015bcd168787cb"
 }

@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "192",
   "slug": "rrc-ncr-group-c-d-scouts-guides-recruitment-2026",
-  "title": "RRC NCR Scouts & Guides Recruitment (Last Date: TODAY 31 Dec)",
+  "title": "RRC NCR Scouts & Guides Recruitment (Closed 31 Dec)",
   "articleTitle": "RRC NCR Scouts & Guides Recruitment — Last Date 31 Dec",
-  "summary": "RRC NCR Scouts & Guides: RRC NCR (UP) भर्ती — LAST DATE WARNING: 31 Dec 2026 (! पात्रता, आयु सीमा, फीस और ऑनलाइन फॉर्म लिंक (rrcpryj.org) यहाँ देखें।",
+  "summary": "RRC NCR Prayagraj Group C & D Scouts & Guides भर्ती आवेदन 31 Dec को बंद! अब लिखित परीक्षा व स्काउटिंग स्किल टेस्ट अपडेट rrcpryj.org पर यहाँ देखें।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -13,12 +13,12 @@
     "Latest Jobs",
     "Railway"
   ],
-  "status": "🔴 Apply Closes TODAY (31 Dec)",
-  "lifecycleStatus": "ACTIVE",
-  "badge": "TODAY: 31 Dec",
-  "priority": true,
+  "status": "Form Closed 31 Dec • Written Exam Next",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Closed 31 Dec",
+  "priority": false,
   "publishedDate": "2026-12-05",
-  "updatedDate": "2026-12-31",
+  "updatedDate": "2027-01-01",
   "organization": "Railway Recruitment Cell (RRC), North Central Railway",
   "shortName": "RRC NCR",
   "state": "All India",
@@ -671,5 +671,5 @@
       ]
     }
   ],
-  "contentHash": "bdb612fe426c9455"
+  "contentHash": "74a566cb636fdcfe"
 }

@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "104",
   "slug": "bpsc-aedo-recruitment-2026",
-  "title": "BPSC AEDO 935 Posts, Bihar (Form Last Date: TODAY 31 Dec)",
+  "title": "BPSC AEDO 935 Posts, Bihar (Form Closed 31 Dec • Prelims 28 May)",
   "articleTitle": "BPSC AEDO Recruitment (935 Posts) — Apply 1–31 Dec",
-  "summary": "BPSC AEDO 935 Posts (Advt. 16/2026): आवेदन अंतिम तिथि 31 Dec (फीस 30 Dec)! सैलरी ₹29,200+, ग्रेजुएशन योग्यता और bpsconline.bihar.gov.in अप्लाई लिंक।",
+  "summary": "BPSC AEDO (935 पद, Advt. 16/2026) ऑनलाइन फॉर्म 31 Dec को बंद! अब प्रीलिम्स परीक्षा 28 May–1 June 2027 को होगी — सिलेबस, पैटर्न व bpsc.bihar.gov.in देखें।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -14,12 +14,12 @@
     "BPSC",
     "Bihar Jobs"
   ],
-  "status": "🔴 Final Form Submission Closes TODAY (31 Dec) • Prelims 28 May",
-  "lifecycleStatus": "CLOSING_SOON",
-  "badge": "🔴 Form TODAY: 31 Dec",
-  "priority": true,
+  "status": "Form Closed 31 Dec • Prelims 28 May–1 June 2027",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Prelims: 28 May",
+  "priority": false,
   "publishedDate": "2026-11-26",
-  "updatedDate": "2026-12-31",
+  "updatedDate": "2027-01-01",
   "applicationDeadline": "2026-12-31",
   "organization": "Bihar Public Service Commission",
   "shortName": "BPSC",
@@ -1032,5 +1032,5 @@
       ]
     }
   ],
-  "contentHash": "4fba3f35190f9363"
+  "contentHash": "c39a1980aa5a5662"
 }

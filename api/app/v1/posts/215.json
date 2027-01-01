@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "215",
   "slug": "cci-cotton-corporation-of-india-scorecard-result-2026",
-  "title": "CCI Result & Scorecard Download (Last Date: TODAY 31 Dec)",
+  "title": "CCI Result & Scorecard Window Closed (31 Dec)",
   "articleTitle": "CCI Result & Scorecard 2026 OUT — Download Till 31 Dec",
   "summary": "CCI Result & Scorecard: CCI रिजल्ट जारी/अपडेट! मेरिट लिस्ट PDF, स्कोरकार्ड, कट-ऑफ मार्क्स (cotcorp.org.in) और अगला चरण BiharResult.Live पर देखें।",
   "primaryCategory": "latest-results",
@@ -14,12 +14,12 @@
     "PSU",
     "CCI"
   ],
-  "status": "🔴 Scorecard Download Closes TODAY (31 Dec)",
-  "lifecycleStatus": "RESULT_DECLARED",
-  "badge": "TODAY: 31 Dec",
-  "priority": true,
+  "status": "Scorecard Download Closed (31 Dec 2026)",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Closed 31 Dec",
+  "priority": false,
   "publishedDate": "2026-12-08",
-  "updatedDate": "2026-12-31",
+  "updatedDate": "2027-01-01",
   "organization": "Cotton Corporation of India (CCI)",
   "shortName": "CCI",
   "state": "All India",
@@ -564,5 +564,5 @@
       ]
     }
   ],
-  "contentHash": "1bfa5cd2a1c6a0fd"
+  "contentHash": "5782b48329184ea8"
 }

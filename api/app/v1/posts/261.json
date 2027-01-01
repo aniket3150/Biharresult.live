@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "261",
   "slug": "bank-of-maharashtra-generalist-officer-scale-2-recruitment-2026-500-posts",
-  "title": "Bank of Maharashtra Scale-II 500 Posts (Last Date: TODAY 31 Dec)",
+  "title": "Bank of Maharashtra Scale-II 500 Posts (Closed 31 Dec • Exam Next)",
   "articleTitle": "Bank of Maharashtra Scale-II (500 Posts) — Apply 16–31 Dec",
-  "summary": "Bank of Maharashtra Generalist Officer Scale-II (500 पद): अंतिम तिथि 31 Dec 2026! Revised सैलरी ₹64,820–₹93,960, योग्यता और bankofmaharashtra.in लिंक देखें।",
+  "summary": "Bank of Maharashtra Generalist Officer Scale-II (500 पद) फॉर्म 31 Dec को बंद! अब परीक्षा, एडमिट कार्ड व इंटरव्यू अपडेट bankofmaharashtra.bank.in देखें।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -15,12 +15,12 @@
     "All India Jobs",
     "Central Jobs"
   ],
-  "status": "🔴 Apply Closes TODAY (31 Dec) • 500 Posts",
-  "lifecycleStatus": "ACTIVE",
-  "badge": "TODAY: 31 Dec",
-  "priority": true,
+  "status": "Form Closed 31 Dec • Online Exam & Admit Card Next",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Closed 31 Dec",
+  "priority": false,
   "publishedDate": "2026-12-16",
-  "updatedDate": "2026-12-31",
+  "updatedDate": "2027-01-01",
   "organization": "Bank of Maharashtra (BOM)",
   "shortName": "Bank of Maharashtra",
   "state": "Maharashtra",
@@ -819,5 +819,5 @@
       ]
     }
   ],
-  "contentHash": "d79710b02d2e1464"
+  "contentHash": "17585723f8004799"
 }

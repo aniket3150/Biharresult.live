@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "277",
   "slug": "bihar-biada-area-officer-manager-recruitment-2026-92-posts",
-  "title": "Bihar BIADA Area Officer 92 Posts (Last Date: TODAY 31 Dec)",
+  "title": "Bihar BIADA Area Officer 92 Posts (Closed 31 Dec • Merit Next)",
   "articleTitle": "Bihar BIADA Area Officer & Manager (92 Posts) — Apply 10–31 Dec",
-  "summary": "Bihar BIADA 92 Posts (Area Officer/Manager): आवेदन की अंतिम तिथि 31 Dec 2026! सैलरी, इंटरव्यू चयन प्रक्रिया और biadabihar.in ऑनलाइन अप्लाई लिंक यहाँ देखें।",
+  "summary": "Bihar BIADA 92 Posts (Area Officer/Manager, सैलरी ₹46.6k–₹70k) फॉर्म 31 Dec को बंद! अब शॉर्टलिस्ट व इंटरव्यू अपडेट biada1.bihar.gov.in पर यहाँ देखें।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -15,12 +15,12 @@
     "Bihar",
     "State Exams"
   ],
-  "status": "🔴 Apply Closes TODAY (31 Dec) • 92 Posts",
-  "lifecycleStatus": "CLOSING_SOON",
-  "badge": "TODAY: 31 Dec",
-  "priority": true,
+  "status": "Form Closed 31 Dec • Shortlist & Interview Next",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Closed 31 Dec",
+  "priority": false,
   "publishedDate": "2026-12-21",
-  "updatedDate": "2026-12-31",
+  "updatedDate": "2027-01-01",
   "applicationDeadline": "2026-12-31",
   "organization": "Bihar Industrial Area Development Authority (BIADA), Govt. of Bihar",
   "shortName": "BIADA Bihar",
@@ -618,5 +618,5 @@
       ]
     }
   ],
-  "contentHash": "914e977e6098e897"
+  "contentHash": "8c288ba52b231dcd"
 }

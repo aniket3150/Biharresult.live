@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "173",
   "slug": "bihar-deled-joint-entrance-exam-2027-29-online-form",
-  "title": "Bihar D.El.Ed. 2027–29 Extended Form (Last Date: TODAY 31 Dec)",
+  "title": "Bihar D.El.Ed. 2027–29 Online Form (31 Dec Window Closed) — Exam Next",
   "articleTitle": "Bihar D.El.Ed. 2027–29 Online Form Extended — Apply Till 31 Dec",
   "summary": "Bihar D.El.Ed. 2027–29 Admission: फॉर्म भरने की तारीख 31 Dec तक बढ़ी! 12वीं (50%) योग्यता, ₹960 फीस, एंट्रेंस सिलेबस और BSEB ऑनलाइन लिंक यहाँ देखें।",
   "primaryCategory": "admissions",
@@ -16,12 +16,12 @@
     "Bihar",
     "Entrance Exams"
   ],
-  "status": "🔴 Last Date TODAY (31 Dec) • Extended Apply Window",
-  "lifecycleStatus": "CLOSING_SOON",
-  "badge": "🔴 TODAY: 31 Dec",
-  "priority": true,
+  "status": "31 Dec Apply Window Closed • Entrance Exam Date Next",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Bihar • Exam Next",
+  "priority": false,
   "publishedDate": "2026-12-03",
-  "updatedDate": "2026-12-31",
+  "updatedDate": "2027-01-01",
   "applicationDeadline": "2026-12-31",
   "organization": "Bihar School Examination Board (BSEB)",
   "shortName": "BSEB",
@@ -916,5 +916,5 @@
       ]
     }
   ],
-  "contentHash": "2d1e93250f593def"
+  "contentHash": "0800156a39ba2546"
 }
