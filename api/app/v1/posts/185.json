@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "id": "185",
   "slug": "up-police-si-recruitment-2026-online-form",
-  "title": "UP Police SI Recruitment (1,668 Posts) — Apply 5 Dec–4 Jan",
+  "title": "UP Police SI Recruitment 1,668 Posts (Last Date: 4 Jan)",
   "articleTitle": "UP Police SI Recruitment (1,668 Posts) — Apply 5 Dec–4 Jan",
   "summary": "UP Police SI Recruitment (1,668 Posts) — Apply: UPPRPB (UP) भर्ती — Apply Online! पात्रता, आयु सीमा, फीस और ऑनलाइन फॉर्म लिंक (uppbpb.gov.in) यहाँ देखें।",
   "primaryCategory": "latest-jobs",
@@ -13,12 +13,12 @@
     "Latest Jobs",
     "UP Police"
   ],
-  "status": "Apply Online",
+  "status": "🔴 Closing in 2 Days (4 Jan 2027) • 1,668 Posts",
   "lifecycleStatus": "ACTIVE",
-  "badge": "Last Date: 4 Jan",
+  "badge": "🔴 Last Date: 4 Jan",
   "priority": true,
   "publishedDate": "2026-12-05",
-  "updatedDate": "2027-01-01",
+  "updatedDate": "2027-01-02",
   "organization": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
   "shortName": "UPPRPB",
   "state": "Uttar Pradesh",
@@ -841,5 +841,5 @@
       ]
     }
   ],
-  "contentHash": "e01548a5c33db5b1"
+  "contentHash": "4e0e12e589ec6f92"
 }

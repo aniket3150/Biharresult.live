@@ -2,23 +2,25 @@
   "schemaVersion": 2,
   "id": "239",
   "slug": "magadh-university-result-admit-card-2026",
-  "title": "Magadh University UG Sem 7 Exam Postponed (17 Dec Notice)",
-  "articleTitle": "Magadh University UG Sem 7 Exam Postponed (17 Dec Notice)",
-  "summary": "Magadh University 2026–27: PG 2nd Merit List (2 Jan 2027), UG/PG Result Marksheet व Pending Result सुधार लिंक magadhonline.in यहाँ देखें।",
+  "title": "Magadh University PG 2nd Merit List OUT (2–7 Jan) & UG Sem 7 Notice",
+  "articleTitle": "Magadh University PG 2nd Merit List (2–7 Jan) & UG Result/Admit Card 2027",
+  "summary": "Magadh University PG (2026–28) & M.LIS 2nd Merit List 2 Jan को जारी! 2–7 Jan 2027 तक एडमिशन/काउंसलिंग, UG रिजल्ट व Sem 7 नोटिस यहाँ देखें।",
   "primaryCategory": "university",
   "categories": [
-    "university"
+    "university",
+    "admissions"
   ],
   "tags": [
     "University",
+    "Admission",
     "Bihar"
   ],
-  "status": "⚠️ Sem 7 Exam Postponed (Notice 17 Dec)",
+  "status": "🟢 PG (2026–28) & M.LIS 2nd Merit List Admission 2–7 Jan",
   "lifecycleStatus": "ACTIVE",
-  "badge": "⚠️ Sem 7 Postponed",
+  "badge": "🟢 PG 2nd List • 2–7 Jan",
   "priority": true,
   "publishedDate": "2026-12-10",
-  "updatedDate": "2026-12-31",
+  "updatedDate": "2027-01-02",
   "organization": "Magadh University (Bodh Gaya)",
   "shortName": "Magadh Univ",
   "state": "Bihar",
@@ -126,7 +128,7 @@
           "bold": true
         },
         {
-          "text": " 20 December 2026"
+          "text": " 02 January 2027"
         }
       ]
     },
@@ -134,18 +136,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "⚠️ MAGADH UNIVERSITY POSTPONEMENT NOTICE (17–20 Dec 2026):",
+          "text": "🟢 PG 2ND MERIT LIST LIVE (2–7 JANUARY 2027):",
           "bold": true
         },
         {
-          "text": " Magadh University has officially "
+          "text": " Magadh University ने "
         },
         {
-          "text": "postponed the UG CBCS 7th Semester (2023–27) Exams",
+          "text": "PG (Session 2026–28) और M.LIS की 2nd Merit List",
           "bold": true
         },
         {
-          "text": " scheduled from 19 December 2026 until further notice. Track revised dates at magadhonline.in."
+          "text": " 2 जनवरी 2027 को जारी कर दी है! चयनित छात्र "
+        },
+        {
+          "text": "2 से 7 जनवरी 2027",
+          "bold": true
+        },
+        {
+          "text": " तक कॉलेज में दस्तावेज़ सत्यापन व फीस जमा कर एडमिशन पूरा करें। (UG CBCS 7th Sem 2023–27 परीक्षा की नई तिथि अभी magadhonline.in पर आनी बाकी है।)"
         }
       ]
     },
@@ -645,5 +654,5 @@
       ]
     }
   ],
-  "contentHash": "98d2a2b5c7f16034"
+  "contentHash": "9e9215ec1d947d8b"
 }

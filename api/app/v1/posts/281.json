@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "281",
   "slug": "upsc-direct-recruitment-advt-15-2026-assistant-legislative-counsel",
-  "title": "UPSC Direct Recruitment Advt. 15/2026 (Last Date: TODAY 1 Jan)",
-  "articleTitle": "UPSC Direct Recruitment (Advt. 15/2026) — Last Date 1 Jan",
-  "summary": "UPSC Advt. 15/2026 Assistant Legislative Counsel (Pay Level-11, ₹67,700+): अंतिम तिथि 1 Jan 2027 (6 PM), फीस ₹25 — upsconline.nic.in ORA लिंक देखें।",
+  "title": "UPSC Direct Recruitment Advt. 15/2026 (Closed 1 Jan • Interview Next)",
+  "articleTitle": "UPSC Direct Recruitment (Advt. 15/2026) — Closed 1 Jan (Interview Next)",
+  "summary": "UPSC Advt. 15/2026 Assistant Legislative Counsel (08 पद) का ऑनलाइन आवेदन 1 Jan 2027 को बंद हो गया — अब शॉर्टलिस्ट व इंटरव्यू शेड्यूल upsc.gov.in पर।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -15,12 +15,12 @@
     "All India Jobs",
     "Central Jobs"
   ],
-  "status": "🔴 Apply Closes TODAY (1 Jan 2027)",
-  "lifecycleStatus": "CLOSING_SOON",
-  "badge": "🔴 TODAY: 1 Jan",
-  "priority": true,
+  "status": "Form Closed 1 Jan 2027 • Shortlist & Interview Next",
+  "lifecycleStatus": "ARCHIVED",
+  "badge": "Closed 1 Jan",
+  "priority": false,
   "publishedDate": "2026-12-22",
-  "updatedDate": "2027-01-01",
+  "updatedDate": "2027-01-02",
   "applicationDeadline": "2027-01-01",
   "organization": "Union Public Service Commission (UPSC)",
   "shortName": "UPSC",
@@ -89,7 +89,7 @@
           "bold": true
         },
         {
-          "text": " 22 Dec 2026"
+          "text": " 02 Jan 2027"
         }
       ]
     },
@@ -121,11 +121,11 @@
       "type": "notice",
       "runs": [
         {
-          "text": "Important Notice:",
+          "text": "Application Closed (01 Jan 2027):",
           "bold": true
         },
         {
-          "text": " Online applications close strictly at 6:00 PM on 1 January 2027. Candidates must verify exact LLB + legal experience requirements in the official UPSC Advt. No. 15/2026 PDF before applying."
+          "text": " Online applications for UPSC Advt. No. 15/2026 closed at 6:00 PM on 1 January 2027. Candidates who submitted the form should track shortlist & interview dates on upsc.gov.in."
         }
       ]
     },
@@ -153,7 +153,7 @@
                 "href": "https://upsconline.nic.in/"
               },
               {
-                "text": " Last Date 1 Jan 2027"
+                "text": " Closed 1 Jan 2027"
               }
             ]
           }
@@ -548,5 +548,5 @@
       ]
     }
   ],
-  "contentHash": "338fadc0452cf337"
+  "contentHash": "b8e28097d66fb18d"
 }

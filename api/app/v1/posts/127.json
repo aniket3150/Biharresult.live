@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "127",
   "slug": "rrb-ntpc-inter-level-07-2026",
-  "title": "RRB NTPC 10+2 Inter Level Admit Card OUT (CBT Starts: Tomorrow 2 Jan)",
-  "articleTitle": "RRB NTPC 10+2 Inter Level Admit Card 2026 OUT (29 Dec) — CBT 2–11 Jan 2027",
-  "summary": "खुशखबरी! RRB NTPC 10+2 Inter Level (CEN 07/2026) एडमिट कार्ड आज 29 Dec को जारी हो गया! 2–11 Jan CBT-1 के लिए अभी rrbpatna.gov.in से डाउनलोड करें।",
+  "title": "RRB NTPC 10+2 Inter Level Admit Card OUT (CBT LIVE: 2–11 Jan)",
+  "articleTitle": "RRB NTPC 10+2 Inter Level Admit Card 2027 — CBT-1 LIVE (2–11 Jan)",
+  "summary": "RRB NTPC 10+2 Inter Level (CEN 07/2026) CBT-1 परीक्षा आज 2 Jan से शुरू! 2–11 Jan शिफ्ट के लिए rrbpatna.gov.in से एडमिट कार्ड डाउनलोड करें।",
   "primaryCategory": "admit-cards",
   "categories": [
     "admit-cards"
@@ -15,12 +15,12 @@
     "Railway",
     "Central Jobs"
   ],
-  "status": "🔴 CBT-1 Starts Tomorrow (2–11 Jan 2027) • Download Hall Ticket",
+  "status": "🔴 CBT-1 LIVE Now (2–11 Jan 2027) • Download Hall Ticket",
   "lifecycleStatus": "ADMIT_CARD_RELEASED",
-  "badge": "🔴 CBT Tomorrow: 2 Jan",
+  "badge": "🔴 CBT LIVE: 2–11 Jan",
   "priority": true,
   "publishedDate": "2026-12-01",
-  "updatedDate": "2027-01-01",
+  "updatedDate": "2027-01-02",
   "organization": "Railway Recruitment Boards (RRBs)",
   "shortName": "RRB Railway",
   "state": "All India",
@@ -66,7 +66,7 @@
       "host": "indianrailways.gov.in"
     },
     {
-      "label": "RRB NTPC Graduate (CEN 06/2026) CBT-1 LIVE (23–31 Dec)",
+      "label": "RRB NTPC Graduate (CEN 06/2026) CBT-1 Ended 31 Dec (Key Next)",
       "action": "Click Here",
       "url": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html",
       "type": "internal"
@@ -121,7 +121,7 @@
           "bold": true
         },
         {
-          "text": " 29 December 2026"
+          "text": " 02 January 2027"
         }
       ]
     },
@@ -129,7 +129,7 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "📌 सरल देसी हिंदी जानकारी (RRB NTPC 10+2 एडमिट कार्ड OUT):"
+          "text": "🔴 CBT-1 परीक्षा शुरू (2–11 जनवरी 2027 — RRB NTPC 10+2 एडमिट कार्ड):"
         }
       ]
     },
@@ -137,53 +137,32 @@
       "type": "paragraph",
       "runs": [
         {
-          "text": "खुशखबरी दोस्तों!",
+          "text": "ऑल द बेस्ट दोस्तों!",
           "bold": true
         },
         {
-          "text": " रेलवे भर्ती बोर्ड (RRB) ने "
+          "text": " रेलवे भर्ती बोर्ड (RRB) की "
         },
         {
-          "text": "NTPC 10+2 इंटर लेवल (CEN 07/2026 — 1,688 पद)",
+          "text": "NTPC 10+2 इंटर लेवल (CEN 07/2026 — 1,688 पद) CBT-1 परीक्षा आज 2 जनवरी 2027 से शुरू हो गई है!",
           "bold": true
         },
         {
-          "text": " का "
+          "text": " आगे की शिफ्ट्स "
         },
         {
-          "text": "फाइनल CBT-1 एडमिट कार्ड (E-Call Letter)",
+          "text": "4, 5, 6, 7, 8, 9 और 11 जनवरी 2027",
           "bold": true
         },
         {
-          "text": " आज "
-        },
-        {
-          "text": "29 दिसंबर 2026 से जारी",
-          "bold": true
-        },
-        {
-          "text": " कर दिया है! जिनकी परीक्षा "
-        },
-        {
-          "text": "2 जनवरी 2027",
-          "bold": true
-        },
-        {
-          "text": " को है वे अभी डाउनलोड कर सकते हैं — बाकी छात्रों का एडमिट कार्ड उनकी परीक्षा तारीख से ठीक "
+          "text": " को होंगी और प्रत्येक उम्मीदवार का ई-कॉल लेटर उसकी परीक्षा तारीख से ठीक "
         },
         {
           "text": "4 दिन पहले",
           "bold": true
         },
         {
-          "text": " खुलता जाएगा। CBT-1 परीक्षा "
-        },
-        {
-          "text": "2, 4, 5, 6, 7, 8, 9 व 11 जनवरी 2027",
-          "bold": true
-        },
-        {
-          "text": " को है। परीक्षा केंद्र पर प्रिंटेड एडमिट कार्ड और ओरिजिनल आधार/फोटो ID जरूर ले जाना!"
+          "text": " खुल रहा है। केंद्र पर प्रिंटेड एडमिट कार्ड और ओरिजिनल आधार/फोटो ID जरूर ले जाना!"
         }
       ]
     },
@@ -199,18 +178,25 @@
       "type": "notice",
       "runs": [
         {
-          "text": "🟢 ADMIT CARD OUT NOW (29 Dec 2026):",
+          "text": "🔴 CBT-1 LIVE NOW (2–11 Jan 2027):",
           "bold": true
         },
         {
-          "text": " Download your "
+          "text": " RRB NTPC 10+2 (CEN 07/2026) CBT-1 exam starts today ("
         },
         {
-          "text": "RRB NTPC 10+2 (CEN 07/2026) CBT-1 E-Call Letter",
+          "text": "2 Jan",
           "bold": true
         },
         {
-          "text": " for 2 January exams now (unlocks 4 days before each exam date through 11 Jan 2027)!"
+          "text": ") and continues on "
+        },
+        {
+          "text": "4, 5, 6, 7, 8, 9 & 11 January 2027",
+          "bold": true
+        },
+        {
+          "text": ". Download your E-Call Letter 4 days prior to your exam shift!"
         }
       ]
     },
@@ -268,7 +254,7 @@
           {
             "runs": [
               {
-                "text": "RRB NTPC Graduate (CEN 06/2026) CBT-1 LIVE (23–31 Dec)"
+                "text": "RRB NTPC Graduate (CEN 06/2026) CBT-1 Ended 31 Dec (Key Next)"
               }
             ],
             "header": true
@@ -280,7 +266,7 @@
                 "href": "https://biharresult.live/posts/admit-card/rrb-ntpc-graduate-level-06-2026.html"
               },
               {
-                "text": " Exam Live Now"
+                "text": " Ended 31 Dec"
               }
             ]
           }
@@ -787,5 +773,5 @@
       ]
     }
   ],
-  "contentHash": "616aee1fbbcbd6f8"
+  "contentHash": "f5a3bc71b9950381"
 }

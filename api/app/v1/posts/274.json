@@ -15,10 +15,10 @@
   ],
   "status": "Upcoming • City Slip 4 Jan 2027",
   "lifecycleStatus": "ADMIT_CARD_EXPECTED",
-  "badge": "CUET PG • Till 11 Jan",
+  "badge": "City Slip: 4 Jan",
   "priority": true,
   "publishedDate": "2026-12-20",
-  "updatedDate": "2026-12-20",
+  "updatedDate": "2027-01-02",
   "organization": "IIT Madras (GATE 2027)",
   "shortName": "GATE / IIT Madras",
   "state": "All India",
@@ -494,5 +494,5 @@
       ]
     }
   ],
-  "contentHash": "fb3b512feea915b8"
+  "contentHash": "a2795464d7e737fd"
 }

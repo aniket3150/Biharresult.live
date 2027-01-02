@@ -5,19 +5,19 @@
       "id": "latest-jobs",
       "name": "Latest Jobs",
       "topic": "latest_jobs",
-      "postCount": 76
+      "postCount": 77
     },
     {
       "id": "latest-results",
       "name": "Latest Results",
       "topic": "latest_results",
-      "postCount": 40
+      "postCount": 41
     },
     {
       "id": "admit-cards",
       "name": "Admit Cards",
       "topic": "admit_cards",
-      "postCount": 50
+      "postCount": 51
     },
     {
       "id": "bihar-board",
@@ -29,7 +29,7 @@
       "id": "admissions",
       "name": "Admissions",
       "topic": "admissions",
-      "postCount": 15
+      "postCount": 17
     },
     {
       "id": "university",
@@ -41,7 +41,7 @@
       "id": "answer-keys",
       "name": "Answer Keys",
       "topic": "answer_keys",
-      "postCount": 22
+      "postCount": 23
     },
     {
       "id": "syllabus",

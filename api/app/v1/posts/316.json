@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "id": "316",
   "slug": "lic-hfl-junior-assistant-recruitment-2026-27-16-posts",
-  "title": "LIC HFL Junior Assistant Recruitment 2027 (16 Posts) — Apply Till 10 Jan",
-  "articleTitle": "LIC HFL Junior Assistant Recruitment 2027 (16 Posts) — Apply Till 10 Jan",
-  "summary": "LIC HFL Junior Assistant: LIC HFL (All India) भर्ती — Apply LIVE (26 Dec–10 Jan • ₹0 F! पात्रता, आयु सीमा, फीस और ऑनलाइन फॉर्म लिंक (lichousing.com) यहाँ।",
+  "title": "LIC HFL Junior Assistant 16 Posts, ₹0 Fee (Revised Last Date: 4 Jan)",
+  "articleTitle": "LIC HFL Junior Assistant Recruitment 2027 (16 Posts) — Revised Last Date: 4 Jan",
+  "summary": "LIC HFL Junior Assistant (16 पद, ₹0 फीस) की अंतिम तिथि 30 Dec नोटिस से घटकर 4 Jan 2027 हो गई! अभी lichousing.com से तुरंत अप्लाई करें।",
   "primaryCategory": "latest-jobs",
   "categories": [
     "latest-jobs"
@@ -13,13 +13,13 @@
     "Latest Jobs",
     "Central Jobs"
   ],
-  "status": "Apply LIVE (26 Dec–10 Jan • ₹0 Fee)",
-  "lifecycleStatus": "ACTIVE",
-  "badge": "₹0 FEE • LAST DATE 10 JAN",
+  "status": "⚠️ Revised Last Date 4 Jan 2027 (Addendum) • ₹0 Fee",
+  "lifecycleStatus": "CLOSING_SOON",
+  "badge": "Revised: 4 Jan • ₹0",
   "priority": true,
   "publishedDate": "2026-12-28",
-  "updatedDate": "2026-12-28",
-  "applicationDeadline": "2027-01-10",
+  "updatedDate": "2027-01-02",
+  "applicationDeadline": "2027-01-04",
   "organization": "LIC Housing Finance Limited (LIC HFL)",
   "shortName": "LIC HFL",
   "state": "All India",
@@ -85,7 +85,7 @@
       "type": "internal"
     },
     {
-      "label": "IPPB Junior Associate & AM (285 Posts) — Apply Till 10 Jan",
+      "label": "IPPB Junior Associate & AM (285 Posts) — Revised Last Date: 4 Jan",
       "url": "https://biharresult.live/posts/jobs/ippb-junior-associate-assistant-manager-recruitment-2026-285-posts.html",
       "type": "internal"
     },
@@ -121,7 +121,7 @@
           "bold": true
         },
         {
-          "text": " 28 December 2026"
+          "text": " 02 January 2027"
         }
       ]
     },
@@ -151,7 +151,7 @@
           "text": " के लिए ऑनलाइन आवेदन "
         },
         {
-          "text": "26 दिसंबर 2026 से 10 जनवरी 2027",
+          "text": "26 दिसंबर 2026 से 4 जनवरी 2027 (संशोधित अंतिम तिथि — पहले 10 Jan थी)",
           "bold": true
         },
         {
@@ -198,7 +198,7 @@
           "text": " across 14 cities in 10 Indian states (notification dated 23 December 2026). Eligible regular graduates aged 21–30 years can apply online from "
         },
         {
-          "text": "26 December 2026 to 10 January 2027",
+          "text": "26 December 2026 to 4 January 2027 (revised earlier from 10 Jan via 30 Dec addendum)",
           "bold": true
         },
         {
@@ -217,7 +217,7 @@
       "type": "notice",
       "runs": [
         {
-          "text": "🟢 ZERO FEE GRADUATE DRIVE LIVE (26 Dec–10 Jan):",
+          "text": "🟢 ⚠️ REVISED LAST DATE 4 JAN 2027 (30 Dec Addendum):",
           "bold": true
         },
         {
@@ -248,7 +248,7 @@
     },
     {
       "type": "badge",
-      "text": "✅ APPLY LIVE • ₹0 FEE • LAST DATE: 10 JAN 2027"
+      "text": "✅ APPLY LIVE • ₹0 FEE • REVISED LAST DATE: 4 JAN 2027"
     },
     {
       "type": "heading",
@@ -274,7 +274,7 @@
                 "href": "https://www.lichousing.com/job-opportunities"
               },
               {
-                "text": " Apply 26 Dec – 10 Jan"
+                "text": " Apply 26 Dec – 4 Jan"
               }
             ]
           }
@@ -481,7 +481,7 @@
           {
             "runs": [
               {
-                "text": "10 January 2027",
+                "text": "4 January 2027 (Revised via 30 Dec Addendum)",
                 "bold": true
               }
             ]
@@ -817,7 +817,7 @@
                 "text": "Submit the form before "
               },
               {
-                "text": "10 January 2027",
+                "text": "4 January 2027 (Revised via 30 Dec Addendum)",
                 "bold": true
               },
               {
@@ -888,7 +888,7 @@
           "text": "Online registration is open from 26 December 2026 to "
         },
         {
-          "text": "10 January 2027",
+          "text": "4 January 2027 (Revised via 30 Dec Addendum)",
           "bold": true
         },
         {
@@ -981,7 +981,7 @@
       "items": [
         [
           {
-            "text": "IPPB Junior Associate & AM (285 Posts) — Apply Till 10 Jan",
+            "text": "IPPB Junior Associate & AM (285 Posts) — Revised Last Date: 4 Jan",
             "href": "https://biharresult.live/posts/jobs/ippb-junior-associate-assistant-manager-recruitment-2026-285-posts.html"
           }
         ],
@@ -1049,5 +1049,5 @@
       ]
     }
   ],
-  "contentHash": "6342ef0bad9d5bdf"
+  "contentHash": "7a93db4c5d6ad673"
 }
